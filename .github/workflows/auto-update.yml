@@ -1,9 +1,9 @@
-name: BUY物誌 Daily Auto-Expand & Deploy
+name: BUY物誌 Auto-Expand & Deploy (Every 6h)
 
 on:
   schedule:
-    # 每天 04:00 (台灣時間 UTC+8 = 每日 20:00 UTC) 自動擴充所有 3C 品類
-    - cron: "0 20 * * *"
+    # 每 6 小時自動執行一次（一天 4 輪，持續掃描 PChome 24h / momo / 酷澎 擴充 40 大 3C 品類）
+    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       category:
@@ -12,14 +12,14 @@ on:
         default: "all"
         type: string
       max_items:
-        description: "單次每個品類最多新增／更新筆數（控制每日 API 配額）"
+        description: "單次每個品類最多新增／更新筆數（控制每輪 API 配額）"
         required: false
-        default: "15"
+        default: "12"
         type: string
       batch_categories:
         description: "當 category=all 時，單次自動輪巡補齊幾個品類（0=全部）"
         required: false
-        default: "6"
+        default: "5"
         type: string
       dry_run:
         description: "僅測試驗證，不寫入與提交檔案"
@@ -57,8 +57,8 @@ jobs:
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
         run: |
           CATEGORY="${{ github.event.inputs.category || 'all' }}"
-          MAX_ITEMS="${{ github.event.inputs.max_items || '15' }}"
-          BATCH_CATS="${{ github.event.inputs.batch_categories || '6' }}"
+          MAX_ITEMS="${{ github.event.inputs.max_items || '12' }}"
+          BATCH_CATS="${{ github.event.inputs.batch_categories || '5' }}"
           ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --batch-categories ${BATCH_CATS} --workers 2"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             ARGS="${ARGS} --dry-run"

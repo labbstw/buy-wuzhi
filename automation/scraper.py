@@ -31,6 +31,7 @@ class PChomeItem:
     price: int | None
     origin_price: int | None
     url: str
+    source: str = "PChome 24h"
 
 
 @dataclass
@@ -51,10 +52,11 @@ class CollectedEvidence:
         parts: list[str] = [f"### 查詢目標：{self.query}"]
 
         if self.pchome_items:
-            parts.append("\n### PChome 24h 公開商品資訊")
+            parts.append("\n### 台灣電商（PChome 24h / momo / 酷澎）公開商品資訊")
             for item in self.pchome_items[:5]:
                 parts.append(
-                    f"- 品名：{item.name}\n"
+                    f"- 來源：{item.source}\n"
+                    f"  品名：{item.name}\n"
                     f"  參考價：{item.origin_price or item.price} TWD（活動價：{item.price}）\n"
                     f"  簡介：{item.describe[:600]}\n"
                     f"  網址：{item.url}"
@@ -190,6 +192,106 @@ class SpecScraper:
             if len(batch) < per_page:
                 break
         return collected
+
+    def search_momo_public(self, keyword: str, limit: int = 10) -> list[PChomeItem]:
+        """Politely fetch public momo mobile search listings; gracefully skip if blocked."""
+        url = f"https://m.momoshop.com.tw/search.momo?searchKeyword={quote_plus(keyword)}"
+        self._polite_wait()
+        try:
+            resp = self.client.get(url)
+            if resp.status_code != 200:
+                logger.info("momo public search returned HTTP %s; skipping gracefully.", resp.status_code)
+                return []
+            html = resp.text
+            if "captcha" in html.lower() or "access denied" in html.lower():
+                logger.info("momo returned bot verification page; skipping gracefully.")
+                return []
+            soup = BeautifulSoup(html, "html.parser")
+            results: list[PChomeItem] = []
+            for card in soup.select("li.goodsItemLi, div.goodsItemLi, a.goodsUrl")[:limit]:
+                title_el = card.select_one(".prdName, .goodsName, h3") or card
+                name = title_el.get_text(" ", strip=True)
+                if not name or len(name) < 5:
+                    continue
+                price_el = card.select_one(".price b, .price, .prdPrice")
+                price_val: int | None = None
+                if price_el:
+                    digits = "".join(ch for ch in price_el.get_text() if ch.isdigit())
+                    if digits:
+                        price_val = int(digits)
+                href = card.get("href") or (card.select_one("a") or {}).get("href") or ""
+                full_url = href if href.startswith("http") else f"https://m.momoshop.com.tw{href}"
+                results.append(
+                    PChomeItem(
+                        prod_id=f"momo-{abs(hash(name)) % 10**8}",
+                        name=name[:120],
+                        describe=name,
+                        price=price_val,
+                        origin_price=price_val,
+                        url=full_url,
+                        source="momo購物網",
+                    )
+                )
+            return results
+        except Exception as exc:  # noqa: BLE001
+            logger.info("momo public search skipped (%s)", str(exc)[:80])
+            return []
+
+    def search_coupang_public(self, keyword: str, limit: int = 10) -> list[PChomeItem]:
+        """Politely fetch public Coupang TW search listings; gracefully skip if blocked."""
+        url = f"https://www.tw.coupang.com/search?q={quote_plus(keyword)}"
+        self._polite_wait()
+        try:
+            resp = self.client.get(url)
+            if resp.status_code != 200:
+                logger.info("Coupang TW public search returned HTTP %s; skipping gracefully.", resp.status_code)
+                return []
+            html = resp.text
+            if "captcha" in html.lower() or "access denied" in html.lower() or "turnstile" in html.lower():
+                logger.info("Coupang TW returned anti-bot page; skipping gracefully.")
+                return []
+            soup = BeautifulSoup(html, "html.parser")
+            results: list[PChomeItem] = []
+            for card in soup.select("li.search-product, a.search-product-link")[:limit]:
+                name_el = card.select_one(".name, [class*='title']")
+                if not name_el:
+                    continue
+                name = name_el.get_text(" ", strip=True)
+                if not name or len(name) < 5:
+                    continue
+                price_el = card.select_one(".price-value, [class*='price']")
+                price_val: int | None = None
+                if price_el:
+                    digits = "".join(ch for ch in price_el.get_text() if ch.isdigit())
+                    if digits:
+                        price_val = int(digits)
+                href = card.get("href") or (card.select_one("a") or {}).get("href") or ""
+                full_url = href if href.startswith("http") else f"https://www.tw.coupang.com{href}"
+                results.append(
+                    PChomeItem(
+                        prod_id=f"coupang-{abs(hash(name)) % 10**8}",
+                        name=name[:120],
+                        describe=name,
+                        price=price_val,
+                        origin_price=price_val,
+                        url=full_url,
+                        source="酷澎 Coupang",
+                    )
+                )
+            return results
+        except Exception as exc:  # noqa: BLE001
+            logger.info("Coupang TW public search skipped (%s)", str(exc)[:80])
+            return []
+
+    def discover_across_marketplaces(
+        self, keyword: str, max_pages: int = 2, per_page: int = 20
+    ) -> list[PChomeItem]:
+        """Collect product candidates across PChome 24h, momo, and Coupang TW."""
+        items: list[PChomeItem] = []
+        items.extend(self.search_pchome_paginated(keyword, max_pages=max_pages, per_page=per_page))
+        items.extend(self.search_momo_public(keyword, limit=8))
+        items.extend(self.search_coupang_public(keyword, limit=8))
+        return items
 
     def check_evergreen_heat(
         self, query: str, ptt_board: str | None = None

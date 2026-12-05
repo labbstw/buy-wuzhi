@@ -334,10 +334,10 @@ def process_category(
 
     with SpecScraper(min_delay_sec=0.5) as scraper:
         if auto_discover or full_catalog:
-            max_pages = 4 if full_catalog else 1
+            max_pages = 3 if full_catalog else 1
             per_page = 20 if full_catalog else 8
             for kw in watch_cfg.get("discover_keywords", []):
-                discovered = scraper.search_pchome_paginated(
+                discovered = scraper.discover_across_marketplaces(
                     kw, max_pages=max_pages, per_page=per_page
                 )
                 for d in discovered:
