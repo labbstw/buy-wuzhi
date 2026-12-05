@@ -1,0 +1,101 @@
+{
+  "categoryId": "printers",
+  "name": "印表機／連續供墨事務機",
+  "description": "比較 Epson、Canon、HP 與 Brother 連續供墨與雷射印表機的列印技術、自動雙面列印、掃描複印、Wi-Fi 手機列印與單張耗材成本。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "print_tech",
+    "multifunction",
+    "auto_duplex",
+    "wifi_mobile_print",
+    "ppm_black"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    }
+  ],
+  "fields": [
+    {
+      "id": "print_tech",
+      "label": "列印技術",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "原廠連續供墨噴墨",
+        "黑白雷射",
+        "彩色雷射"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "multifunction",
+      "label": "多功能事務（列印/掃描/影印）",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "auto_duplex",
+      "label": "自動雙面列印",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "wifi_mobile_print",
+      "label": "Wi-Fi／AirPrint 手機直印",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "ppm_black",
+      "label": "黑白列印速度",
+      "group": "core",
+      "type": "number",
+      "unit": "頁/分",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "higher"
+    }
+  ]
+}

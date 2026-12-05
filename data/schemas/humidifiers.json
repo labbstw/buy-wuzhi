@@ -1,0 +1,95 @@
+{
+  "categoryId": "humidifiers",
+  "name": "加濕器",
+  "description": "比較 Dyson、Xiaomi、Sharp 與 Vornado 加濕器的加濕方式（無霧蒸發式 vs 超音波）、水箱容量、殺菌除菌技術與最低噪音。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "humidify_type",
+    "tank_capacity_l",
+    "uv_or_antibacterial",
+    "noise_db_min"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    },
+    {
+      "id": "body",
+      "label": "尺寸、噪音與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "humidify_type",
+      "label": "加濕原理",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "氣化無霧蒸發式（不留白粉）",
+        "超音波水霧式",
+        "加熱煮沸蒸氣式"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "tank_capacity_l",
+      "label": "水箱容量",
+      "group": "core",
+      "type": "number",
+      "unit": "L",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.5,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "uv_or_antibacterial",
+      "label": "UV 紫外線／銀離子抑菌",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "noise_db_min",
+      "label": "最低運轉噪音",
+      "group": "body",
+      "type": "number",
+      "unit": "dB",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "lower"
+    }
+  ]
+}

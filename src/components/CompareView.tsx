@@ -195,7 +195,7 @@ export function CompareView({
               className="bg-transparent pr-1 font-bold text-slate-900 outline-none"
               aria-label="切換比較品類"
             >
-              {["行動穿戴", "電腦周邊", "影音攝影", "生活家電"].map((grp) => {
+              {["行動穿戴", "電腦周邊", "影音攝影", "生活家電", "廚房家電"].map((grp) => {
                 const list = categories.filter((c) => (c.group || "生活家電") === grp);
                 if (list.length === 0) return null;
                 return (

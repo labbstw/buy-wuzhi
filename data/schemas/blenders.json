@@ -1,0 +1,90 @@
+{
+  "categoryId": "blenders",
+  "name": "調理機／破壁果汁機",
+  "description": "比較 Vitamix、Blendtec、Ninja 與九陽高速調理機的馬力瓦數、容杯容量、自動加熱煮豆漿機能與保固年限。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "power_w",
+    "jar_capacity_l",
+    "auto_heating",
+    "warranty_years"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    },
+    {
+      "id": "body",
+      "label": "尺寸、噪音與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "power_w",
+      "label": "馬達功率",
+      "group": "core",
+      "type": "number",
+      "unit": "W",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 100,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "jar_capacity_l",
+      "label": "容杯容量",
+      "group": "core",
+      "type": "number",
+      "unit": "L",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.2,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "auto_heating",
+      "label": "內建加熱煮湯／豆漿",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "warranty_years",
+      "label": "原廠保固",
+      "group": "body",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import { useCompare } from "./CompareContext";
 import { CategoryIcon } from "./CategoryIcon";
 import { CommandSearchDialog } from "./CommandSearchDialog";
 
-const GROUP_ORDER = ["行動穿戴", "電腦周邊", "影音攝影", "生活家電"];
+const GROUP_ORDER = ["行動穿戴", "電腦周邊", "影音攝影", "生活家電", "廚房家電"];
 
 export function SiteHeader({ categories }: { categories: CategorySummary[] }) {
   const pathname = usePathname();
@@ -85,8 +85,8 @@ export function SiteHeader({ categories }: { categories: CategorySummary[] }) {
                     className="fixed inset-0 z-10"
                     onClick={() => setMegaOpen(false)}
                   />
-                  <div className="absolute left-0 top-full z-20 mt-2 w-[780px] rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl shadow-slate-900/10">
-                    <div className="grid grid-cols-4 gap-5">
+                  <div className="absolute left-0 top-full z-20 mt-2 w-[900px] max-w-[92vw] rounded-2xl border border-slate-200 bg-white p-5 shadow-2xl shadow-slate-900/10">
+                    <div className="grid grid-cols-5 gap-4">
                       {grouped.map(({ group, items: groupItems }) => (
                         <div key={group}>
                           <p className="mb-2 border-b border-slate-100 pb-1.5 text-xs font-extrabold text-brand-700">

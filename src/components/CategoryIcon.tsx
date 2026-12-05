@@ -2,21 +2,27 @@
 
 import {
   BatteryCharging,
+  Blend,
   BookOpen,
   Bot,
   Box,
   Camera,
   Coffee,
   Cpu,
+  Droplet,
   Droplets,
   Fan,
+  Flame,
   Gamepad2,
   HardDrive,
   Headphones,
   Keyboard,
   Laptop,
+  Mic,
+  Microwave,
   Monitor,
   Mouse,
+  Printer,
   Projector,
   Refrigerator,
   Server,
@@ -27,6 +33,7 @@ import {
   Speaker,
   Tablet,
   Tv,
+  Utensils,
   Video,
   Watch,
   Wifi,
@@ -37,6 +44,7 @@ import {
 
 const ICON_MAP: Record<string, React.ComponentType<LucideProps>> = {
   Droplets,
+  Droplet,
   Monitor,
   Wind,
   Fan,
@@ -67,6 +75,12 @@ const ICON_MAP: Record<string, React.ComponentType<LucideProps>> = {
   Shirt,
   Refrigerator,
   Coffee,
+  Printer,
+  Mic,
+  Flame,
+  Microwave,
+  Utensils,
+  Blend,
 };
 
 export function CategoryIcon({

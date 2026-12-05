@@ -287,7 +287,7 @@
       "name": "變頻多門冰箱",
       "shortName": "冰箱",
       "icon": "Refrigerator",
-      "group": "生活家電",
+      "group": "廚房家電",
       "description": "比較日立、國際牌、三菱電機與 LG 變頻冰箱的總容量（L）、門數、一級能效、自動製冰與微凍結保鮮機能。",
       "productCount": 3,
       "lastUpdated": "2026-12-06"
@@ -297,8 +297,108 @@
       "name": "全自動／義式咖啡機",
       "shortName": "咖啡機",
       "icon": "Coffee",
-      "group": "生活家電",
+      "group": "廚房家電",
       "description": "比較 De'Longhi 迪朗奇、Philips 飛利浦、Breville 鉑富與 Nespresso 咖啡機的機型類型、幫浦壓力、自動奶泡系統與內建磨豆。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "speakers",
+      "name": "藍牙喇叭／桌上型音響",
+      "shortName": "喇叭音響",
+      "icon": "Speaker",
+      "group": "影音攝影",
+      "description": "比較 Marshall、JBL、Bose 與 Edifier 藍牙攜帶喇叭與桌上主動式喇叭的輸出功率、續航力、防水防塵等級與高音質編碼。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "printers",
+      "name": "印表機／連續供墨事務機",
+      "shortName": "印表機",
+      "icon": "Printer",
+      "group": "電腦周邊",
+      "description": "比較 Epson、Canon、HP 與 Brother 連續供墨與雷射印表機的列印技術、自動雙面列印、掃描複印、Wi-Fi 手機列印與單張耗材成本。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "webcams-mics",
+      "name": "視訊鏡頭／USB 麥克風",
+      "shortName": "視訊與麥克風",
+      "icon": "Mic",
+      "group": "電腦周邊",
+      "description": "比較 Logitech、Insta360 Link、Shure 與 HyperX 視訊攝影機與 USB/XLR 麥克風的解析度、AI 追蹤、收音指向性與即時監聽功能。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "air-fryers",
+      "name": "氣炸鍋／氣炸烤箱",
+      "shortName": "氣炸鍋",
+      "icon": "Flame",
+      "group": "廚房家電",
+      "description": "比較飛利浦 Philips、小米、Arlink 與 Ninja 氣炸鍋與氣炸烤箱的公升容量、最高溫度、可視透明窗、內鍋塗層與可進洗碗機清洗。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "microwaves",
+      "name": "微波爐／水波爐",
+      "shortName": "微波／水波爐",
+      "icon": "Microwave",
+      "group": "廚房家電",
+      "description": "比較 Panasonic、Sharp 夏普水波爐、Hitachi 與 LG 變頻微波爐與過熱水蒸氣烘烤爐的容量、變頻微波、紅外線感溫與無轉盤平台設計。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "toaster-ovens",
+      "name": "烤箱／蒸氣烤麵包機",
+      "shortName": "烤箱",
+      "icon": "Utensils",
+      "group": "廚房家電",
+      "description": "比較 BALMUDA 百慕達、Aladdin 阿拉丁與 Panasonic 蒸氣烤麵包機與電烤箱的加熱技術、公升數、蒸氣機能與溫控範圍。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "blenders",
+      "name": "調理機／破壁果汁機",
+      "shortName": "調理機",
+      "icon": "Blend",
+      "group": "廚房家電",
+      "description": "比較 Vitamix、Blendtec、Ninja 與九陽高速調理機的馬力瓦數、容杯容量、自動加熱煮豆漿機能與保固年限。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "dishwashers",
+      "name": "洗碗機",
+      "shortName": "洗碗機",
+      "icon": "Sparkles",
+      "group": "廚房家電",
+      "description": "比較 Bosch 博世、Panasonic、LG 與美寧獨立式／嵌入式／桌上型洗碗機的人份容量、自動開門烘乾、沸石烘乾與免安裝水箱設計。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "fans",
+      "name": "循環扇／DC 變頻電風扇",
+      "shortName": "電風扇／循環扇",
+      "icon": "Fan",
+      "group": "生活家電",
+      "description": "比較 BALMUDA、Vornado、Iris Ohyama、Panasonic 與奇美 DC 變頻電風扇與空氣循環扇的馬達類型、擺頭角度、最低噪音與遙控機能。",
+      "productCount": 3,
+      "lastUpdated": "2026-12-06"
+    },
+    {
+      "id": "humidifiers",
+      "name": "加濕器",
+      "shortName": "加濕器",
+      "icon": "Droplet",
+      "group": "生活家電",
+      "description": "比較 Dyson、Xiaomi、Sharp 與 Vornado 加濕器的加濕方式（無霧蒸發式 vs 超音波）、水箱容量、殺菌除菌技術與最低噪音。",
       "productCount": 3,
       "lastUpdated": "2026-12-06"
     }

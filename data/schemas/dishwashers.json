@@ -1,0 +1,96 @@
+{
+  "categoryId": "dishwashers",
+  "name": "洗碗機",
+  "description": "比較 Bosch 博世、Panasonic、LG 與美寧獨立式／嵌入式／桌上型洗碗機的人份容量、自動開門烘乾、沸石烘乾與免安裝水箱設計。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "install_type",
+    "place_settings",
+    "drying_tech",
+    "auto_door_open"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    }
+  ],
+  "fields": [
+    {
+      "id": "install_type",
+      "label": "安裝型態",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "獨立式 (60cm/45cm)",
+        "嵌入式／半嵌式",
+        "桌上型（免改廚櫃）"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "place_settings",
+      "label": "可洗碗盤人份",
+      "group": "core",
+      "type": "number",
+      "unit": "人份",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "drying_tech",
+      "label": "烘乾技術",
+      "group": "features",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "沸石烘乾 (Zeolith)",
+        "獨立熱風烘乾",
+        "自動開門餘溫烘乾",
+        "冷凝餘溫烘乾"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "auto_door_open",
+      "label": "洗畢自動開門透氣",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    }
+  ]
+}

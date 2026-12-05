@@ -79,7 +79,7 @@ export default function HomePage() {
         </div>
 
         <div className="mt-8 space-y-10">
-          {["行動穿戴", "電腦周邊", "影音攝影", "生活家電"].map((groupName) => {
+          {["行動穿戴", "電腦周邊", "影音攝影", "生活家電", "廚房家電"].map((groupName) => {
             const groupCats = catalog.categories.filter(
               (c) => (c.group || "生活家電") === groupName
             );

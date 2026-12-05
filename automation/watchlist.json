@@ -776,6 +776,253 @@
           "model": "Barista Express (BES870)"
         }
       ]
+    },
+    "speakers": {
+      "ptt_board": "Audiophile",
+      "discover_keywords": [
+        "Marshall 藍牙喇叭",
+        "JBL 藍牙喇叭",
+        "Bose 藍牙喇叭",
+        "Edifier 漫步者 桌上喇叭",
+        "Harman Kardon 藍牙喇叭",
+        "Sony 藍牙喇叭"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Marshall",
+          "model": "Emberton III 攜帶式藍牙喇叭"
+        },
+        {
+          "brand": "Edifier 漫步者",
+          "model": "MR4 專業監聽桌上型 2.0 喇叭"
+        },
+        {
+          "brand": "JBL",
+          "model": "Charge 5 防水攜帶式藍牙喇叭"
+        }
+      ]
+    },
+    "printers": {
+      "ptt_board": "Printer_scan",
+      "discover_keywords": [
+        "Epson 連續供墨印表機",
+        "Canon 連續供墨印表機",
+        "Brother 雷射印表機",
+        "HP 印表機",
+        "Epson L3250",
+        "Canon G3770"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Epson 愛普生",
+          "model": "L3250 三合一 Wi-Fi 連續供墨印表機"
+        },
+        {
+          "brand": "Brother 兄弟",
+          "model": "HL-L2375DW 黑白雙面無線雷射印表機"
+        },
+        {
+          "brand": "Canon 佳能",
+          "model": "PIXMA G3770 雙網三合一連續供墨"
+        }
+      ]
+    },
+    "webcams-mics": {
+      "ptt_board": "PC_Shopping",
+      "discover_keywords": [
+        "Logitech 視訊鏡頭",
+        "Insta360 Link 2 視訊鏡頭",
+        "Shure MV7 麥克風",
+        "HyperX QuadCast 麥克風",
+        "Elgato 麥克風",
+        "羅技 Brio 4K"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Insta360",
+          "model": "Link 2 4K AI 雲台視訊鏡頭"
+        },
+        {
+          "brand": "Shure 舒爾",
+          "model": "MV7+ Podcast USB/XLR 動圈麥克風"
+        },
+        {
+          "brand": "HyperX",
+          "model": "QuadCast S RGB USB 電容麥克風"
+        }
+      ]
+    },
+    "air-fryers": {
+      "ptt_board": "cookclub",
+      "discover_keywords": [
+        "飛利浦 氣炸鍋",
+        "小米 智慧氣炸鍋",
+        "Arlink 氣炸鍋",
+        "Ninja 氣炸鍋",
+        "科帥 氣炸鍋",
+        "美膳雅 氣炸烤箱"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Philips 飛利浦",
+          "model": "海星底盤透視氣炸鍋 5.6L (HD9257)"
+        },
+        {
+          "brand": "Xiaomi 小米",
+          "model": "智慧氣炸鍋 6.5L"
+        },
+        {
+          "brand": "Philips 飛利浦",
+          "model": "雙重海星氣炸鍋 9L (NA352)"
+        }
+      ]
+    },
+    "microwaves": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "Panasonic 變頻微波爐",
+        "Sharp 夏普 水波爐",
+        "Hitachi 日立 水波爐",
+        "LG 智慧變頻微波爐",
+        "國際牌 蒸氣烘烤爐"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "32L 變頻微波爐 (NN-ST65J)"
+        },
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "30L 日本製蒸氣烘烤爐 (NN-BS1700)"
+        },
+        {
+          "brand": "Sharp 夏普",
+          "model": "Healsio 30L 過熱水蒸氣水波爐 (AX-XP10T)"
+        }
+      ]
+    },
+    "toaster-ovens": {
+      "ptt_board": "cookclub",
+      "discover_keywords": [
+        "BALMUDA 蒸氣烤麵包機",
+        "Aladdin 阿拉丁 烤箱",
+        "Panasonic 烤箱",
+        "國際牌 電烤箱",
+        "晶工牌 烤箱"
+      ],
+      "tracked_models": [
+        {
+          "brand": "BALMUDA 百慕達",
+          "model": "The Toaster Pro 蒸氣烤麵包機"
+        },
+        {
+          "brand": "Aladdin 阿拉丁",
+          "model": "四枚燒遠紅外線石墨烤箱 (AGT-G13A)"
+        },
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "32L 雙溫控電烤箱 (NB-H3203)"
+        }
+      ]
+    },
+    "blenders": {
+      "ptt_board": "cookclub",
+      "discover_keywords": [
+        "Vitamix 調理機",
+        "Blendtec 調理機",
+        "Ninja 果汁機",
+        "九陽 破壁調理機",
+        "飛利浦 調理機",
+        "Oster 果汁機"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Vitamix",
+          "model": "E320 超跑級調理機"
+        },
+        {
+          "brand": "Joyoung 九陽",
+          "model": "免清洗多功能破壁調理機"
+        },
+        {
+          "brand": "Ninja",
+          "model": "專業雙杯高速調理機 (BN751)"
+        }
+      ]
+    },
+    "dishwashers": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "Bosch 洗碗機",
+        "Panasonic 桌上型洗碗機",
+        "LG 洗碗機",
+        "林內 洗碗機",
+        "美寧 洗碗機",
+        "ASKO 洗碗機"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Bosch 博世",
+          "model": "6系列 獨立式沸石洗碗機 (SMS6ZAW00X)"
+        },
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "桌上型 6人份獨立熱風洗碗機 (NP-TH4WHR1TW)"
+        },
+        {
+          "brand": "LG 樂金",
+          "model": "QuadWash Steam 14人份蒸氣自動開門洗碗機 (DFB335HS)"
+        }
+      ]
+    },
+    "fans": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "BALMUDA 電風扇",
+        "Vornado 循環扇",
+        "Iris Ohyama 循環扇",
+        "Panasonic DC 電風扇",
+        "奇美 DC 變頻電風扇",
+        "小米 直流變頻電風扇"
+      ],
+      "tracked_models": [
+        {
+          "brand": "BALMUDA 百慕達",
+          "model": "The GreenFan 果嶺風扇 (EGF-1700)"
+        },
+        {
+          "brand": "IRIS OHYAMA",
+          "model": "大風量 3D 靜音空氣循環扇 (PCF-SC15T)"
+        },
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "14吋 台灣製 DC 變頻立扇 (F-S14KMD)"
+        }
+      ]
+    },
+    "humidifiers": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "Dyson 加濕空氣清淨機",
+        "小米 無霧加濕器",
+        "Vornado 加濕器",
+        "Sharp 加濕器",
+        "Philips 飛利浦 加濕器"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Dyson 戴森",
+          "model": "Purifier Humidify+Cool Formaldehyde (PH04)"
+        },
+        {
+          "brand": "Xiaomi 小米",
+          "model": "米家純淨式無霧加濕器 3 (400mL/h)"
+        },
+        {
+          "brand": "Philips 飛利浦",
+          "model": "NanoCloud 奈米無霧加濕器 (HU2716)"
+        }
+      ]
     }
   }
 }

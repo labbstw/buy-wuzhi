@@ -1,0 +1,91 @@
+{
+  "categoryId": "toaster-ovens",
+  "name": "烤箱／蒸氣烤麵包機",
+  "description": "比較 BALMUDA 百慕達、Aladdin 阿拉丁與 Panasonic 蒸氣烤麵包機與電烤箱的加熱技術、公升數、蒸氣機能與溫控範圍。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "heating_tech",
+    "capacity_l",
+    "steam_function",
+    "max_temp_c"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    }
+  ],
+  "fields": [
+    {
+      "id": "heating_tech",
+      "label": "加熱技術",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "蒸氣＋精準溫控",
+        "遠紅外線石墨瞬熱",
+        "傳統上下獨立溫控"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "capacity_l",
+      "label": "烤箱容量",
+      "group": "core",
+      "type": "number",
+      "unit": "L",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "steam_function",
+      "label": "內建蒸氣補水機能",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "max_temp_c",
+      "label": "最高設定溫度",
+      "group": "core",
+      "type": "number",
+      "unit": "°C",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 10,
+      "betterDirection": "higher"
+    }
+  ]
+}

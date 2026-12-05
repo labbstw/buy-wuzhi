@@ -1,0 +1,101 @@
+{
+  "categoryId": "microwaves",
+  "name": "微波爐／水波爐",
+  "description": "比較 Panasonic、Sharp 夏普水波爐、Hitachi 與 LG 變頻微波爐與過熱水蒸氣烘烤爐的容量、變頻微波、紅外線感溫與無轉盤平台設計。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "oven_type",
+    "capacity_l",
+    "inverter_microwave",
+    "flatbed_design",
+    "infrared_sensor"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    }
+  ],
+  "fields": [
+    {
+      "id": "oven_type",
+      "label": "機種定位",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "純微波爐",
+        "微烤爐 (微波+燒烤)",
+        "過熱水蒸氣水波爐"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "capacity_l",
+      "label": "爐內容量",
+      "group": "core",
+      "type": "number",
+      "unit": "L",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "inverter_microwave",
+      "label": "變頻微波技術",
+      "group": "core",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "flatbed_design",
+      "label": "無轉盤平面爐腔（好清潔）",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "infrared_sensor",
+      "label": "紅外線定溫感測",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    }
+  ]
+}

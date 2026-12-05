@@ -1,0 +1,105 @@
+{
+  "categoryId": "fans",
+  "name": "循環扇／DC 變頻電風扇",
+  "description": "比較 BALMUDA、Vornado、Iris Ohyama、Panasonic 與奇美 DC 變頻電風扇與空氣循環扇的馬達類型、擺頭角度、最低噪音與遙控機能。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "fan_type",
+    "dc_motor",
+    "oscillation_3d",
+    "remote_or_app",
+    "noise_db_min"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    },
+    {
+      "id": "body",
+      "label": "尺寸、噪音與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "fan_type",
+      "label": "風扇類型",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "DC 變頻立扇",
+        "3D 空氣循環扇",
+        "無葉清淨涼風扇"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "dc_motor",
+      "label": "DC 直流變頻馬達",
+      "group": "core",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "oscillation_3d",
+      "label": "上下左右 3D 自動擺頭",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "remote_or_app",
+      "label": "遙控器／App 控制",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "noise_db_min",
+      "label": "最低運轉噪音",
+      "group": "body",
+      "type": "number",
+      "unit": "dB",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "lower"
+    }
+  ]
+}

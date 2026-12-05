@@ -1,0 +1,113 @@
+{
+  "categoryId": "speakers",
+  "name": "藍牙喇叭／桌上型音響",
+  "description": "比較 Marshall、JBL、Bose 與 Edifier 藍牙攜帶喇叭與桌上主動式喇叭的輸出功率、續航力、防水防塵等級與高音質編碼。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "speaker_type",
+    "output_power_w",
+    "battery_hrs",
+    "water_dust_rating",
+    "weight_kg"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與設計"
+    },
+    {
+      "id": "body",
+      "label": "尺寸、噪音與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "speaker_type",
+      "label": "喇叭型態",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "攜帶式藍牙喇叭",
+        "居家插電式藍牙喇叭",
+        "桌上型 2.0 主動書架喇叭"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "output_power_w",
+      "label": "總輸出功率",
+      "group": "core",
+      "type": "number",
+      "unit": "W",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "battery_hrs",
+      "label": "電池續航時間",
+      "group": "features",
+      "type": "number",
+      "unit": "小時",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "water_dust_rating",
+      "label": "防水防塵等級",
+      "group": "features",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "IP67",
+        "IP68",
+        "IPX4",
+        "無防水（室內專用）"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "weight_kg",
+      "label": "機身重量",
+      "group": "body",
+      "type": "number",
+      "unit": "kg",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.2,
+      "betterDirection": "lower"
+    }
+  ]
+}
