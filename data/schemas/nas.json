@@ -1,0 +1,107 @@
+{
+  "categoryId": "nas",
+  "name": "NAS 網路儲存伺服器",
+  "description": "比較 Synology 群暉、QNAP 威聯通與 Asustor 華芸 NAS 的硬碟槽數、2.5G/10G 網路、M.2 快取槽與照片備份生態。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "drive_bays",
+    "lan_speed_gbps",
+    "m2_nvme_slots",
+    "ram_expandable",
+    "warranty_years"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "drive_bays",
+      "label": "硬碟槽數 (Bay)",
+      "group": "core",
+      "type": "number",
+      "unit": "Bay",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "lan_speed_gbps",
+      "label": "內建網路孔速率",
+      "group": "core",
+      "type": "number",
+      "unit": "Gbps",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "1",
+        "2.5",
+        "10"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "m2_nvme_slots",
+      "label": "M.2 NVMe 插槽數",
+      "group": "features",
+      "type": "number",
+      "unit": "槽",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "ram_expandable",
+      "label": "支援記憶體擴充",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "warranty_years",
+      "label": "原廠保固",
+      "group": "features",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher"
+    }
+  ]
+}

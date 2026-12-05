@@ -1,0 +1,107 @@
+{
+  "categoryId": "mice",
+  "name": "電競／人體工學滑鼠",
+  "description": "比較 Logitech G、Razer、ZOWIE 與 MX Master 滑鼠的重量、輪詢率（Hz）、最高 DPI、多裝置切換與靜音微動。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "mouse_category",
+    "weight_g",
+    "polling_rate_hz",
+    "wireless",
+    "silent_clicks"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "mouse_category",
+      "label": "滑鼠定位",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "輕量化電競",
+        "商務人體工學",
+        "垂直防手腕痠痛"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "weight_g",
+      "label": "滑鼠重量",
+      "group": "core",
+      "type": "number",
+      "unit": "g",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "lower"
+    },
+    {
+      "id": "polling_rate_hz",
+      "label": "最高輪詢率",
+      "group": "core",
+      "type": "number",
+      "unit": "Hz",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "125",
+        "1000",
+        "4000",
+        "8000"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "wireless",
+      "label": "無線連接",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "silent_clicks",
+      "label": "靜音按鍵微動",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    }
+  ]
+}

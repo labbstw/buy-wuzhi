@@ -1,0 +1,106 @@
+{
+  "categoryId": "ssds",
+  "name": "SSD 固態硬碟",
+  "description": "比較 Samsung、WD、Crucial、Kingston 與 SanDisk 內接 NVMe M.2 與外接 SSD 的介面、讀取速度、DRAM 快取與保固年限。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "form_factor",
+    "capacity_tb",
+    "read_speed_mbps",
+    "has_dram",
+    "warranty_years"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "form_factor",
+      "label": "硬碟型態",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "M.2 NVMe PCIe 4.0",
+        "M.2 NVMe PCIe 5.0",
+        "外接 USB-C SSD"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "capacity_tb",
+      "label": "儲存容量",
+      "group": "core",
+      "type": "number",
+      "unit": "TB",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "1",
+        "2",
+        "4"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "read_speed_mbps",
+      "label": "最高連續讀取速度",
+      "group": "core",
+      "type": "number",
+      "unit": "MB/s",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 500,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "has_dram",
+      "label": "獨立 DRAM 快取",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "warranty_years",
+      "label": "原廠保固",
+      "group": "features",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher"
+    }
+  ]
+}

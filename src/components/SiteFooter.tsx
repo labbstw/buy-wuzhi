@@ -14,21 +14,23 @@ export function SiteFooter({ categories }: { categories: CategorySummary[] }) {
           </div>
 
           <div>
-            <p className="text-sm font-semibold text-slate-900">收錄品類</p>
-            <ul className="mt-3 space-y-2 text-sm text-slate-600">
-              {categories.map((cat) => (
+            <p className="text-sm font-semibold text-slate-900">
+              熱門收錄品類（共 {categories.length} 大 3C 類）
+            </p>
+            <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-xs text-slate-600">
+              {categories.slice(0, 10).map((cat) => (
                 <li key={cat.id}>
                   <Link
                     href={`/category/${cat.id}/`}
                     className="transition hover:text-brand-600"
                   >
-                    {cat.name}（{cat.productCount} 款）
+                    {cat.shortName}（{cat.productCount}）
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link href="/compare/" className="transition hover:text-brand-600">
-                  跨商品並排規格比較器
+              <li className="col-span-2 pt-1">
+                <Link href="/compare/" className="font-semibold text-brand-600 hover:underline">
+                  跨商品並排規格比較器 →
                 </Link>
               </li>
             </ul>

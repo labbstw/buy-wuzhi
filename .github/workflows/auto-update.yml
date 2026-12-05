@@ -14,7 +14,12 @@ on:
       max_items:
         description: "單次每個品類最多新增／更新筆數（控制每日 API 配額）"
         required: false
-        default: "12"
+        default: "15"
+        type: string
+      batch_categories:
+        description: "當 category=all 時，單次自動輪巡補齊幾個品類（0=全部）"
+        required: false
+        default: "6"
         type: string
       dry_run:
         description: "僅測試驗證，不寫入與提交檔案"
@@ -52,8 +57,9 @@ jobs:
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
         run: |
           CATEGORY="${{ github.event.inputs.category || 'all' }}"
-          MAX_ITEMS="${{ github.event.inputs.max_items || '12' }}"
-          ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --workers 2"
+          MAX_ITEMS="${{ github.event.inputs.max_items || '15' }}"
+          BATCH_CATS="${{ github.event.inputs.batch_categories || '6' }}"
+          ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --batch-categories ${BATCH_CATS} --workers 2"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             ARGS="${ARGS} --dry-run"
           fi

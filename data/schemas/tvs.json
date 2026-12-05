@@ -1,0 +1,121 @@
+{
+  "categoryId": "tvs",
+  "name": "4K／OLED 智慧電視",
+  "description": "比較 LG OLED、Sony BRAVIA、Samsung、TCL 與 BenQ 智慧電視的尺寸、面板技術（OLED/Mini-LED）、120Hz 更新率、HDMI 2.1 與系統。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "screen_size_inch",
+    "panel_type",
+    "refresh_rate_hz",
+    "hdmi_2_1_ports",
+    "smart_os"
+  ],
+  "groups": [
+    {
+      "id": "display",
+      "label": "顯示與畫質規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "screen_size_inch",
+      "label": "螢幕尺寸",
+      "group": "display",
+      "type": "number",
+      "unit": "吋",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "43",
+        "50",
+        "55",
+        "65",
+        "75",
+        "85"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "panel_type",
+      "label": "面板技術",
+      "group": "display",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "OLED",
+        "QD-OLED",
+        "Mini-LED",
+        "QLED",
+        "LED"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "refresh_rate_hz",
+      "label": "原生更新率",
+      "group": "display",
+      "type": "number",
+      "unit": "Hz",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "60",
+        "120",
+        "144"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "hdmi_2_1_ports",
+      "label": "HDMI 2.1 孔數",
+      "group": "features",
+      "type": "number",
+      "unit": "孔",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "smart_os",
+      "label": "智慧系統",
+      "group": "features",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "Google TV",
+        "webOS",
+        "Tizen"
+      ],
+      "betterDirection": null
+    }
+  ]
+}

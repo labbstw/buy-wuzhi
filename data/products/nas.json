@@ -1,0 +1,129 @@
+{
+  "categoryId": "nas",
+  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "products": [
+    {
+      "id": "synology-ds923-plus",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS923+ (4-Bay)",
+      "name": "Synology 群暉 DS923+ (4-Bay) NAS 網路儲存伺服器",
+      "tagline": "4-Bay 家庭與工作室主力，DSM 系統超好用＋支援選配 10G 網卡與 ECC RAM",
+      "buyingTip": "4-Bay 家庭與工作室主力，DSM 系統超好用＋支援選配 10G 網卡與 ECC RAM，購買前建議至下方通路比價確認當期促銷與贈品。",
+      "msrp_twd": 18999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "4-Bay 家庭與工作室主力，DSM 系統超好用＋支援選配 10G 網卡與 ECC RAM",
+        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+      ],
+      "cons": [
+        "實際促銷價浮動較大，建議比價後再入手",
+        "選購前請依個人使用環境確認尺寸與相容性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌台灣官網規格",
+        "PTT Storage_Zone 看板討論"
+      ]
+    },
+    {
+      "id": "synology-ds224-plus",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS224+ (2-Bay)",
+      "name": "Synology 群暉 DS224+ (2-Bay) NAS 網路儲存伺服器",
+      "tagline": "萬元入門 Intel 處理器 2-Bay 首選，手機照片自動備份與影音轉碼輕鬆搞定",
+      "buyingTip": "萬元入門 Intel 處理器 2-Bay 首選，手機照片自動備份與影音轉碼輕鬆搞定，購買前建議至下方通路比價確認當期促銷與贈品。",
+      "msrp_twd": 9999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": 0,
+        "ram_expandable": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "萬元入門 Intel 處理器 2-Bay 首選，手機照片自動備份與影音轉碼輕鬆搞定",
+        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+      ],
+      "cons": [
+        "實際促銷價浮動較大，建議比價後再入手",
+        "選購前請依個人使用環境確認尺寸與相容性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌台灣官網規格",
+        "PTT Storage_Zone 看板討論"
+      ]
+    },
+    {
+      "id": "qnap-ts-464",
+      "categoryId": "nas",
+      "brand": "QNAP 威聯通",
+      "model": "TS-464 (4-Bay)",
+      "name": "QNAP 威聯通 TS-464 (4-Bay) NAS 網路儲存伺服器",
+      "tagline": "同價位硬體給最滿：雙 2.5GbE 網路孔＋HDMI 輸出＋雙 M.2 NVMe 槽",
+      "buyingTip": "同價位硬體給最滿：雙 2.5GbE 網路孔＋HDMI 輸出＋雙 M.2 NVMe 槽，購買前建議至下方通路比價確認當期促銷與贈品。",
+      "msrp_twd": 16999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "同價位硬體給最滿：雙 2.5GbE 網路孔＋HDMI 輸出＋雙 M.2 NVMe 槽",
+        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+      ],
+      "cons": [
+        "實際促銷價浮動較大，建議比價後再入手",
+        "選購前請依個人使用環境確認尺寸與相容性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌台灣官網規格",
+        "PTT Storage_Zone 看板討論"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "categoryId": "washing-machines",
+  "name": "洗脫烘滾筒洗衣機",
+  "description": "比較 LG、Panasonic、Hitachi 與 Bosch 滾筒洗衣機的洗衣／烘衣公斤數、熱泵式烘乾、洗劑自動投入與窄機身尺寸。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "wash_kg",
+    "dry_kg",
+    "heat_pump_drying",
+    "auto_dosing",
+    "wifi_app_control"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "wash_kg",
+      "label": "洗衣容量",
+      "group": "core",
+      "type": "number",
+      "unit": "kg",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "dry_kg",
+      "label": "烘衣容量",
+      "group": "core",
+      "type": "number",
+      "unit": "kg",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "heat_pump_drying",
+      "label": "熱泵式低溫除濕烘衣",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "auto_dosing",
+      "label": "洗劑自動精準投入",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "wifi_app_control",
+      "label": "App 遠端行程通知",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    }
+  ]
+}

@@ -509,6 +509,12 @@ def main() -> int:
         default=4,
         help="Concurrent enrichment workers (default: 4)",
     )
+    parser.add_argument(
+        "--batch-categories",
+        type=int,
+        default=0,
+        help="When --category=all, pick the N least-populated / oldest categories per run (0 = all)",
+    )
     args = parser.parse_args()
 
     watchlist = load_watchlist()
@@ -517,6 +523,20 @@ def main() -> int:
 
     if args.category == "all":
         target_cats = all_cats
+        if args.batch_categories > 0 and not args.validate_only:
+            def _cat_priority(cid: str) -> tuple[int, str]:
+                try:
+                    ds = load_product_dataset(DATA_ROOT, cid)
+                    return (len(ds.products), ds.lastUpdated)
+                except Exception:  # noqa: BLE001
+                    return (0, "")
+
+            target_cats = sorted(all_cats, key=_cat_priority)[: args.batch_categories]
+            logger.info(
+                "Smart batch rotation selected %d categories (least populated first): %s",
+                len(target_cats),
+                target_cats,
+            )
     else:
         if args.category not in all_cats:
             logger.error("Unknown category %r. Available: %s", args.category, all_cats)

@@ -1,0 +1,107 @@
+{
+  "categoryId": "handheld-consoles",
+  "name": "掌上型遊戲機",
+  "description": "比較 ASUS ROG Ally X、Steam Deck OLED、Nintendo Switch OLED 與 Lenovo Legion Go 的作業系統、螢幕、電池容量與重量。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "platform_os",
+    "screen_size_inch",
+    "oled_screen",
+    "battery_wh",
+    "weight_g"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "display",
+      "label": "顯示與畫質規格"
+    },
+    {
+      "id": "body",
+      "label": "機身尺寸與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "platform_os",
+      "label": "遊戲平台系統",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "Windows 11",
+        "SteamOS",
+        "Nintendo Switch"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "screen_size_inch",
+      "label": "螢幕尺寸",
+      "group": "display",
+      "type": "number",
+      "unit": "吋",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.5,
+      "betterDirection": null
+    },
+    {
+      "id": "oled_screen",
+      "label": "OLED 螢幕",
+      "group": "display",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "battery_wh",
+      "label": "電池容量",
+      "group": "body",
+      "type": "number",
+      "unit": "Wh",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "weight_g",
+      "label": "主機重量",
+      "group": "body",
+      "type": "number",
+      "unit": "g",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 20,
+      "betterDirection": "lower"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "categoryId": "projectors",
+  "name": "智慧投影機",
+  "description": "比較 BenQ、EPSON、XGIMI 與 ViewSonic 家用與露營投影機的解析度、流明亮度、自動對焦梯形校正與內建系統。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "resolution",
+    "brightness_lumens",
+    "auto_focus_keystone",
+    "built_in_google_tv",
+    "portable_battery"
+  ],
+  "groups": [
+    {
+      "id": "display",
+      "label": "顯示與畫質規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "resolution",
+      "label": "原生解析度",
+      "group": "display",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "4K UHD",
+        "1080p FHD"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "brightness_lumens",
+      "label": "亮度 (流明)",
+      "group": "display",
+      "type": "number",
+      "unit": "lm",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 200,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "auto_focus_keystone",
+      "label": "自動對焦與側投校正",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "built_in_google_tv",
+      "label": "內建正版 Netflix / Google TV",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "portable_battery",
+      "label": "內建電池便攜露營",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    }
+  ]
+}

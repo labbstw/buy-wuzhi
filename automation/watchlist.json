@@ -2,109 +2,779 @@
   "retention_policy": {
     "recent_years": 5,
     "keep_evergreen": true,
-    "target_marketplaces": ["PChome 24h", "momo購物網", "酷澎 Coupang 台灣"],
+    "target_marketplaces": [
+      "PChome 24h",
+      "momo購物網",
+      "酷澎 Coupang 台灣"
+    ],
     "description": "每日自動擴充近 5 年內於台灣主流電商（PChome 24h／momo／酷澎）販售之 3C 與家電商品；超過 5 年之長銷高熱度型號持續保留（evergreen）。"
   },
   "categories": {
     "dehumidifiers": {
       "ptt_board": "E-appliance",
       "discover_keywords": [
-        "除濕機 一級能效", "變頻除濕機", "清淨除濕機 HEPA",
-        "Panasonic 除濕機", "日立 除濕機", "LG 除濕機", "三菱 除濕機",
-        "夏普 除濕機", "惠而浦 除濕機", "奇美 除濕機", "禾聯 除濕機", "大同 除濕機", "威技 除濕機", "聲寶 除濕機"
+        "除濕機 一級能效",
+        "變頻除濕機",
+        "清淨除濕機 HEPA",
+        "Panasonic 除濕機",
+        "日立 除濕機",
+        "LG 除濕機",
+        "三菱 除濕機",
+        "夏普 除濕機",
+        "惠而浦 除濕機",
+        "奇美 除濕機",
+        "禾聯 除濕機",
+        "大同 除濕機",
+        "威技 除濕機",
+        "聲寶 除濕機"
       ],
       "tracked_models": [
-        { "brand": "Panasonic 國際牌", "model": "F-Y20JH" },
-        { "brand": "Hitachi 日立", "model": "RD-200HH" },
-        { "brand": "LG 樂金", "model": "MD171QPE0" }
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "F-Y20JH"
+        },
+        {
+          "brand": "Hitachi 日立",
+          "model": "RD-200HH"
+        },
+        {
+          "brand": "LG 樂金",
+          "model": "MD171QPE0"
+        }
       ]
     },
     "monitors": {
       "ptt_board": "LCD",
       "discover_keywords": [
-        "32吋 4K OLED 電競螢幕", "27吋 4K Type-C 螢幕", "Mini-LED HDR1000 螢幕",
-        "ASUS ROG 4K 螢幕", "ASUS ProArt 4K 螢幕", "MSI 4K 電競螢幕",
-        "LG 4K 螢幕", "Dell UltraSharp 4K 螢幕", "Dell Alienware OLED 螢幕",
-        "BenQ 4K 螢幕", "GIGABYTE 4K 螢幕", "AOC Mini-LED 螢幕",
-        "Samsung Odyssey OLED 螢幕", "Acer 4K 電競螢幕", "Philips 4K 螢幕", "ViewSonic 4K 螢幕"
+        "32吋 4K OLED 電競螢幕",
+        "27吋 4K Type-C 螢幕",
+        "Mini-LED HDR1000 螢幕",
+        "ASUS ROG 4K 螢幕",
+        "ASUS ProArt 4K 螢幕",
+        "MSI 4K 電競螢幕",
+        "LG 4K 螢幕",
+        "Dell UltraSharp 4K 螢幕",
+        "Dell Alienware OLED 螢幕",
+        "BenQ 4K 螢幕",
+        "GIGABYTE 4K 螢幕",
+        "AOC Mini-LED 螢幕",
+        "Samsung Odyssey OLED 螢幕",
+        "Acer 4K 電競螢幕",
+        "Philips 4K 螢幕",
+        "ViewSonic 4K 螢幕"
       ],
       "tracked_models": [
-        { "brand": "ASUS ROG", "model": "PG32UCDM" },
-        { "brand": "MSI 微星", "model": "MPG 321URX QD-OLED" },
-        { "brand": "Dell 戴爾", "model": "U2723QE" }
+        {
+          "brand": "ASUS ROG",
+          "model": "PG32UCDM"
+        },
+        {
+          "brand": "MSI 微星",
+          "model": "MPG 321URX QD-OLED"
+        },
+        {
+          "brand": "Dell 戴爾",
+          "model": "U2723QE"
+        }
       ]
     },
     "air-purifiers": {
       "ptt_board": "E-appliance",
       "discover_keywords": [
-        "空氣清淨機 HEPA", "寵物空氣清淨機", "除甲醛空氣清淨機",
-        "LG 空氣清淨機", "飛利浦 空氣清淨機", "夏普 空氣清淨機",
-        "小米 空氣淨化器", "Dyson 空氣清淨機", "Blueair 空氣清淨機",
-        "Coway 空氣清淨機", "Electrolux 空氣清淨機", "3M 空氣清淨機", "Honeywell 空氣清淨機"
+        "空氣清淨機 HEPA",
+        "寵物空氣清淨機",
+        "除甲醛空氣清淨機",
+        "LG 空氣清淨機",
+        "飛利浦 空氣清淨機",
+        "夏普 空氣清淨機",
+        "小米 空氣淨化器",
+        "Dyson 空氣清淨機",
+        "Blueair 空氣清淨機",
+        "Coway 空氣清淨機",
+        "Electrolux 空氣清淨機",
+        "3M 空氣清淨機",
+        "Honeywell 空氣清淨機"
       ],
       "tracked_models": [
-        { "brand": "LG 樂金", "model": "AS651DSS0" },
-        { "brand": "Philips 飛利浦", "model": "AC1715" },
-        { "brand": "Xiaomi 小米", "model": "Air Purifier 4 Pro" }
+        {
+          "brand": "LG 樂金",
+          "model": "AS651DSS0"
+        },
+        {
+          "brand": "Philips 飛利浦",
+          "model": "AC1715"
+        },
+        {
+          "brand": "Xiaomi 小米",
+          "model": "Air Purifier 4 Pro"
+        }
       ]
     },
     "laptops": {
       "ptt_board": "nb-shopping",
       "discover_keywords": [
-        "MacBook Air M3", "MacBook Pro M4", "ASUS Zenbook 筆電", "ASUS ROG 電競筆電",
-        "Acer Swift 輕薄筆電", "Acer Nitro 電競筆電", "MSI 電競筆電", "MSI Prestige 筆電",
-        "Lenovo ThinkPad 筆電", "Lenovo Yoga 筆電", "HP Pavilion 筆電", "Dell XPS 筆電", "LG gram 輕薄筆電"
+        "MacBook Air M3",
+        "MacBook Pro M4",
+        "ASUS Zenbook 筆電",
+        "ASUS ROG 電競筆電",
+        "Acer Swift 輕薄筆電",
+        "Acer Nitro 電競筆電",
+        "MSI 電競筆電",
+        "MSI Prestige 筆電",
+        "Lenovo ThinkPad 筆電",
+        "Lenovo Yoga 筆電",
+        "HP Pavilion 筆電",
+        "Dell XPS 筆電",
+        "LG gram 輕薄筆電"
       ],
       "tracked_models": [
-        { "brand": "Apple 蘋果", "model": "MacBook Air 13 (M3)" },
-        { "brand": "ASUS 華碩", "model": "Zenbook 14 OLED (UX3405)" }
+        {
+          "brand": "Apple 蘋果",
+          "model": "MacBook Air 13 (M3)"
+        },
+        {
+          "brand": "ASUS 華碩",
+          "model": "Zenbook 14 OLED (UX3405)"
+        }
       ]
     },
     "smartphones": {
       "ptt_board": "MobileComm",
       "discover_keywords": [
-        "iPhone 16 Pro", "iPhone 16", "Samsung Galaxy S24", "Samsung Galaxy A55",
-        "Google Pixel 9", "ASUS Zenfone 11", "ASUS ROG Phone",
-        "Xiaomi 14 5G 手機", "POCO 5G 手機", "Sony Xperia 5G 手機", "OPPO Reno 5G 手機", "vivo X100 手機"
+        "iPhone 16 Pro",
+        "iPhone 16",
+        "Samsung Galaxy S24",
+        "Samsung Galaxy A55",
+        "Google Pixel 9",
+        "ASUS Zenfone 11",
+        "ASUS ROG Phone",
+        "Xiaomi 14 5G 手機",
+        "POCO 5G 手機",
+        "Sony Xperia 5G 手機",
+        "OPPO Reno 5G 手機",
+        "vivo X100 手機"
       ],
       "tracked_models": [
-        { "brand": "Apple 蘋果", "model": "iPhone 16 Pro (256GB)" },
-        { "brand": "Samsung 三星", "model": "Galaxy S24 Ultra (256GB)" }
+        {
+          "brand": "Apple 蘋果",
+          "model": "iPhone 16 Pro (256GB)"
+        },
+        {
+          "brand": "Samsung 三星",
+          "model": "Galaxy S24 Ultra (256GB)"
+        }
       ]
     },
     "headphones": {
       "ptt_board": "Headphone",
       "discover_keywords": [
-        "AirPods Pro 2", "Sony WF-1000XM5", "Sony WH-1000XM5",
-        "Bose 降噪耳機", "soundcore 降噪耳機", "Technics 真無線耳機",
-        "Sennheiser Momentum 真無線", "JBL 降噪耳機", "Audio-Technica 藍牙耳機", "Nothing Ear 藍牙耳機"
+        "AirPods Pro 2",
+        "Sony WF-1000XM5",
+        "Sony WH-1000XM5",
+        "Bose 降噪耳機",
+        "soundcore 降噪耳機",
+        "Technics 真無線耳機",
+        "Sennheiser Momentum 真無線",
+        "JBL 降噪耳機",
+        "Audio-Technica 藍牙耳機",
+        "Nothing Ear 藍牙耳機"
       ],
       "tracked_models": [
-        { "brand": "Apple 蘋果", "model": "AirPods Pro 2 (USB-C)" },
-        { "brand": "Sony 索尼", "model": "WF-1000XM5" }
+        {
+          "brand": "Apple 蘋果",
+          "model": "AirPods Pro 2 (USB-C)"
+        },
+        {
+          "brand": "Sony 索尼",
+          "model": "WF-1000XM5"
+        }
       ]
     },
     "robot-vacuums": {
       "ptt_board": "E-appliance",
       "discover_keywords": [
-        "石頭 掃拖機器人", "追覓 掃拖機器人", "小米 掃拖機器人",
-        "科沃斯 掃拖機器人", "iRobot 掃拖機器人", "Narwal 雲鯨 掃拖機器人", "SwitchBot 掃拖機器人"
+        "石頭 掃拖機器人",
+        "追覓 掃拖機器人",
+        "小米 掃拖機器人",
+        "科沃斯 掃拖機器人",
+        "iRobot 掃拖機器人",
+        "Narwal 雲鯨 掃拖機器人",
+        "SwitchBot 掃拖機器人"
       ],
       "tracked_models": [
-        { "brand": "Roborock 石頭科技", "model": "Qrevo Master" },
-        { "brand": "Dreame 追覓", "model": "X40 Ultra" }
+        {
+          "brand": "Roborock 石頭科技",
+          "model": "Qrevo Master"
+        },
+        {
+          "brand": "Dreame 追覓",
+          "model": "X40 Ultra"
+        }
       ]
     },
     "tablets": {
       "ptt_board": "MobileComm",
       "discover_keywords": [
-        "iPad Air M2", "iPad Pro M4", "iPad mini 平板",
-        "Samsung Galaxy Tab S9", "Samsung Galaxy Tab S10", "小米平板",
-        "Lenovo 平板電腦", "ASUS 平板", "OPPO Pad 平板"
+        "iPad Air M2",
+        "iPad Pro M4",
+        "iPad mini 平板",
+        "Samsung Galaxy Tab S9",
+        "Samsung Galaxy Tab S10",
+        "小米平板",
+        "Lenovo 平板電腦",
+        "ASUS 平板",
+        "OPPO Pad 平板"
       ],
       "tracked_models": [
-        { "brand": "Apple 蘋果", "model": "iPad Air 11 (M2)" },
-        { "brand": "Samsung 三星", "model": "Galaxy Tab S9 (128GB)" }
+        {
+          "brand": "Apple 蘋果",
+          "model": "iPad Air 11 (M2)"
+        },
+        {
+          "brand": "Samsung 三星",
+          "model": "Galaxy Tab S9 (128GB)"
+        }
+      ]
+    },
+    "smartwatches": {
+      "ptt_board": "MobileComm",
+      "discover_keywords": [
+        "Apple Watch",
+        "Garmin 智慧手錶",
+        "Samsung Galaxy Watch",
+        "小米手環 智慧手錶",
+        "Amazfit 智慧手錶",
+        "Coros 運動手錶"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Apple 蘋果",
+          "model": "Apple Watch Series 10 (46mm)"
+        },
+        {
+          "brand": "Garmin 佳明",
+          "model": "Forerunner 265"
+        },
+        {
+          "brand": "Samsung 三星",
+          "model": "Galaxy Watch 7 (44mm)"
+        }
+      ]
+    },
+    "power-banks": {
+      "ptt_board": "MobileComm",
+      "discover_keywords": [
+        "Anker 行動電源",
+        "小米 行動電源",
+        "紫米 行動電源",
+        "亞果元素 行動電源",
+        "Moztech 行動電源",
+        "PHILIPS 行動電源",
+        "台達 Innergie 行動電源"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Anker",
+          "model": "737 PowerCore 24K (140W)"
+        },
+        {
+          "brand": "Xiaomi 小米",
+          "model": "自帶線行動電源 10000 33W"
+        },
+        {
+          "brand": "Anker",
+          "model": "MagGo 10000mAh Qi2 磁吸行動電源"
+        }
+      ]
+    },
+    "gan-chargers": {
+      "ptt_board": "MobileComm",
+      "discover_keywords": [
+        "Innergie 充電器",
+        "Anker GaN 充電器",
+        "Allite 氮化鎵 充電器",
+        "小米 GaN 充電器",
+        "倍思 氮化鎵 充電器",
+        "亞果元素 充電器"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Innergie 台達電",
+          "model": "C6 Duo 63W"
+        },
+        {
+          "brand": "Anker",
+          "model": "Prime 100W GaN 三孔充電器"
+        },
+        {
+          "brand": "Allite",
+          "model": "A2 105W 雙孔氮化鎵快充"
+        }
+      ]
+    },
+    "e-readers": {
+      "ptt_board": "book",
+      "discover_keywords": [
+        "Kobo 電子書閱讀器",
+        "mooInk 讀墨 閱讀器",
+        "BOOX 文石 電子書閱讀器",
+        "Kindle 閱讀器",
+        "HyRead 電子書閱讀器"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Rakuten Kobo",
+          "model": "Libra Colour 7吋"
+        },
+        {
+          "brand": "Readmoo 讀墨",
+          "model": "mooInk Nana 7吋彩色"
+        },
+        {
+          "brand": "BOOX 文石",
+          "model": "Page 7吋"
+        }
+      ]
+    },
+    "keyboards": {
+      "ptt_board": "Key_Mou_Pad",
+      "discover_keywords": [
+        "Keychron 機械鍵盤",
+        "羅技 機械鍵盤",
+        "ASUS ROG 鍵盤",
+        "Razer 機械鍵盤",
+        "Ducky 機械鍵盤",
+        "Filco 鍵盤",
+        "Wooting 磁軸鍵盤"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Logitech 羅技",
+          "model": "MX Mechanical 無線矮軸"
+        },
+        {
+          "brand": "Keychron",
+          "model": "Q1 Max QMK/VIA 鋁坨坨"
+        },
+        {
+          "brand": "ASUS ROG",
+          "model": "ROG Azoth 75% 無線客製化"
+        }
+      ]
+    },
+    "mice": {
+      "ptt_board": "Key_Mou_Pad",
+      "discover_keywords": [
+        "羅技 電競滑鼠",
+        "羅技 MX Master 3S",
+        "Razer 電競滑鼠",
+        "ASUS ROG 滑鼠",
+        "ZOWIE 電競滑鼠",
+        "Pulsar 無線滑鼠"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Logitech 羅技",
+          "model": "MX Master 3S"
+        },
+        {
+          "brand": "Logitech G",
+          "model": "PRO X SUPERLIGHT 2"
+        },
+        {
+          "brand": "Razer 雷蛇",
+          "model": "Viper V3 Pro"
+        }
+      ]
+    },
+    "routers": {
+      "ptt_board": "Broad_Band",
+      "discover_keywords": [
+        "ASUS Wi-Fi 7 路由器",
+        "ASUS Wi-Fi 6 路由器",
+        "TP-Link Deco Mesh 路由器",
+        "TP-Link Archer 路由器",
+        "小米 路由器",
+        "Netgear 路由器"
+      ],
+      "tracked_models": [
+        {
+          "brand": "ASUS 華碩",
+          "model": "RT-BE88U Wi-Fi 7"
+        },
+        {
+          "brand": "TP-Link",
+          "model": "Deco BE65 (2入組) Wi-Fi 7 Mesh"
+        },
+        {
+          "brand": "ASUS 華碩",
+          "model": "RT-AX86U Pro Wi-Fi 6"
+        }
+      ]
+    },
+    "ssds": {
+      "ptt_board": "Storage_Zone",
+      "discover_keywords": [
+        "Samsung 990 Pro SSD",
+        "WD Black SN850X SSD",
+        "Kingston KC3000 SSD",
+        "Crucial T500 SSD",
+        "SanDisk 外接 SSD",
+        "美光 SSD"
+      ],
+      "tracked_models": [
+        {
+          "brand": "WD 威騰",
+          "model": "Black SN850X 2TB"
+        },
+        {
+          "brand": "Samsung 三星",
+          "model": "990 PRO 2TB"
+        },
+        {
+          "brand": "Kingston 金士頓",
+          "model": "KC3000 2TB"
+        }
+      ]
+    },
+    "nas": {
+      "ptt_board": "Storage_Zone",
+      "discover_keywords": [
+        "Synology NAS",
+        "QNAP NAS",
+        "Asustor NAS",
+        "群暉 DS923+",
+        "群暉 DS224+"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Synology 群暉",
+          "model": "DS923+ (4-Bay)"
+        },
+        {
+          "brand": "Synology 群暉",
+          "model": "DS224+ (2-Bay)"
+        },
+        {
+          "brand": "QNAP 威聯通",
+          "model": "TS-464 (4-Bay)"
+        }
+      ]
+    },
+    "graphics-cards": {
+      "ptt_board": "PC_Shopping",
+      "discover_keywords": [
+        "RTX 4060 顯示卡",
+        "RTX 4070 Super 顯示卡",
+        "RTX 4080 Super 顯示卡",
+        "RTX 5070 顯示卡",
+        "RX 7800 XT 顯示卡"
+      ],
+      "tracked_models": [
+        {
+          "brand": "ASUS 華碩",
+          "model": "DUAL RTX 4070 SUPER O12G"
+        },
+        {
+          "brand": "MSI 微星",
+          "model": "RTX 4060 VENTUS 2X BLACK 8G"
+        },
+        {
+          "brand": "GIGABYTE 技嘉",
+          "model": "RTX 4080 SUPER GAMING OC 16G"
+        }
+      ]
+    },
+    "mini-pcs": {
+      "ptt_board": "PC_Shopping",
+      "discover_keywords": [
+        "Apple Mac mini M4",
+        "ASUS NUC 迷你電腦",
+        "MSI Cubi 迷你電腦",
+        "Minisforum 迷你電腦",
+        "ASRock DeskMini"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Apple 蘋果",
+          "model": "Mac mini M4 (16GB/256GB)"
+        },
+        {
+          "brand": "ASUS 華碩",
+          "model": "NUC 14 Pro (Core Ultra 5)"
+        },
+        {
+          "brand": "MSI 微星",
+          "model": "Cubi N ADL 迷你文書主機"
+        }
+      ]
+    },
+    "tvs": {
+      "ptt_board": "Digitalhome",
+      "discover_keywords": [
+        "LG OLED 電視",
+        "Sony BRAVIA 4K 電視",
+        "Samsung 4K 電視",
+        "TCL Mini-LED 電視",
+        "BenQ 4K 電視",
+        "飛利浦 4K 電視",
+        "小米 智慧顯示器"
+      ],
+      "tracked_models": [
+        {
+          "brand": "LG 樂金",
+          "model": "OLED55C4PTA (55吋 evo C4)"
+        },
+        {
+          "brand": "TCL",
+          "model": "65C755 (65吋 QD-Mini LED)"
+        },
+        {
+          "brand": "Sony 索尼",
+          "model": "BRAVIA 7 K-65XR70 (65吋 Mini-LED)"
+        }
+      ]
+    },
+    "soundbars": {
+      "ptt_board": "Digitalhome",
+      "discover_keywords": [
+        "Samsung Soundbar Q990D",
+        "Sonos Beam Soundbar",
+        "Sony Soundbar 聲霸",
+        "Bose Soundbar 聲霸",
+        "JBL Soundbar 聲霸"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Samsung 三星",
+          "model": "HW-Q990D (11.1.4聲道)"
+        },
+        {
+          "brand": "Sonos",
+          "model": "Beam (Gen 2)"
+        },
+        {
+          "brand": "Sony 索尼",
+          "model": "HT-A5000 (5.1.2聲道)"
+        }
+      ]
+    },
+    "projectors": {
+      "ptt_board": "Digitalhome",
+      "discover_keywords": [
+        "BenQ 投影機",
+        "EPSON 投影機",
+        "XGIMI 投影機",
+        "ViewSonic 投影機",
+        "Samsung The Freestyle 投影機"
+      ],
+      "tracked_models": [
+        {
+          "brand": "BenQ 明基",
+          "model": "GV50 雷射天花板投影機"
+        },
+        {
+          "brand": "XGIMI 極米",
+          "model": "HORIZON Ultra 4K"
+        },
+        {
+          "brand": "EPSON 愛普生",
+          "model": "EF-22 3LCD 智慧雷射投影機"
+        }
+      ]
+    },
+    "cameras": {
+      "ptt_board": "DSLR",
+      "discover_keywords": [
+        "Sony A7C2 相機",
+        "Sony ZV-E10 相機",
+        "Canon EOS R 相機",
+        "Nikon Z 相機",
+        "Fujifilm X 相機"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Sony 索尼",
+          "model": "Alpha 7C II (ILCE-7CM2)"
+        },
+        {
+          "brand": "Fujifilm 富士",
+          "model": "X-T50 (單機身)"
+        },
+        {
+          "brand": "Canon 佳能",
+          "model": "EOS R8 (單機身)"
+        }
+      ]
+    },
+    "action-cameras": {
+      "ptt_board": "DC",
+      "discover_keywords": [
+        "DJI Osmo Pocket 3",
+        "DJI Osmo Action 5 Pro",
+        "Insta360 X4",
+        "Insta360 Ace Pro 2",
+        "GoPro HERO 13"
+      ],
+      "tracked_models": [
+        {
+          "brand": "DJI 大疆",
+          "model": "Osmo Pocket 3"
+        },
+        {
+          "brand": "DJI 大疆",
+          "model": "Osmo Action 5 Pro"
+        },
+        {
+          "brand": "Insta360",
+          "model": "X4 8K 全景運動相機"
+        }
+      ]
+    },
+    "handheld-consoles": {
+      "ptt_board": "Steam",
+      "discover_keywords": [
+        "ASUS ROG Ally X",
+        "Steam Deck OLED",
+        "Nintendo Switch OLED",
+        "MSI Claw 掌機",
+        "Lenovo Legion Go"
+      ],
+      "tracked_models": [
+        {
+          "brand": "ASUS ROG",
+          "model": "ROG Ally X (24GB/1TB)"
+        },
+        {
+          "brand": "Valve",
+          "model": "Steam Deck OLED (512GB)"
+        },
+        {
+          "brand": "Nintendo 任天堂",
+          "model": "Switch OLED 款式"
+        }
+      ]
+    },
+    "cordless-vacuums": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "Dyson 無線吸塵器",
+        "LG A9 吸塵器",
+        "日立 輕量吸塵器",
+        "小米 無線吸塵器",
+        "伊萊克斯 吸塵器",
+        "追覓 無線吸塵器"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Dyson 戴森",
+          "model": "V12 Detect Slim Submarine"
+        },
+        {
+          "brand": "LG 樂金",
+          "model": "CordZero A9X 清空塔"
+        },
+        {
+          "brand": "Hitachi 日立",
+          "model": "PV-XHL3P 極輕量日本製"
+        }
+      ]
+    },
+    "air-conditioners": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "日立 變頻冷暖冷氣",
+        "國際牌 變頻冷暖冷氣",
+        "大金 變頻冷暖冷氣",
+        "三菱重工 變頻冷氣",
+        "三菱電機 變頻冷氣",
+        "格力 變頻冷氣"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "UX 極致旗艦 3.6kW (CS-UX36BA2)"
+        },
+        {
+          "brand": "Hitachi 日立",
+          "model": "尊榮系列 3.6kW (RAS-36NYTP)"
+        },
+        {
+          "brand": "Daikin 大金",
+          "model": "橫綱 Z 系列 3.6kW (RXHF36ZAVLT)"
+        }
+      ]
+    },
+    "washing-machines": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "LG 滾筒洗脫烘洗衣機",
+        "Panasonic 滾筒洗脫烘",
+        "日立 日製滾筒洗衣機",
+        "Bosch 滾筒洗衣機",
+        "三星 滾筒洗脫烘"
+      ],
+      "tracked_models": [
+        {
+          "brand": "LG 樂金",
+          "model": "AIDD 15kg 蒸氣洗脫烘 (WD-S15TBD)"
+        },
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "15kg Heat Pump 熱泵洗脫烘 (NA-V150MDH)"
+        },
+        {
+          "brand": "Hitachi 日立",
+          "model": "11.5kg 日本製風熨斗洗脫烘 (BD-SV115GJ)"
+        }
+      ]
+    },
+    "refrigerators": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "日立 六門冰箱",
+        "國際牌 變頻冰箱",
+        "三菱電機 六門冰箱",
+        "LG 變頻冰箱",
+        "三星 變頻冰箱"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Panasonic 國際牌",
+          "model": "500L 日本製六門變頻冰箱 (NR-F509HX)"
+        },
+        {
+          "brand": "Hitachi 日立",
+          "model": "527L 日本製六門變頻冰箱 (RHSF53NJ)"
+        },
+        {
+          "brand": "LG 樂金",
+          "model": "525L 雙門敲敲看變頻冰箱 (GN-HL567SVN)"
+        }
+      ]
+    },
+    "coffee-machines": {
+      "ptt_board": "Coffee",
+      "discover_keywords": [
+        "迪朗奇 全自動咖啡機",
+        "飛利浦 全自動義式咖啡機",
+        "Breville 半自動咖啡機",
+        "Nespresso 膠囊咖啡機",
+        "JURA 全自動咖啡機"
+      ],
+      "tracked_models": [
+        {
+          "brand": "Philips 飛利浦",
+          "model": "EP3246 LatteGo 全自動義式咖啡機"
+        },
+        {
+          "brand": "De'Longhi 迪朗奇",
+          "model": "Magnifica S (ECAM 22.110.B)"
+        },
+        {
+          "brand": "Breville 鉑富",
+          "model": "Barista Express (BES870)"
+        }
       ]
     }
   }

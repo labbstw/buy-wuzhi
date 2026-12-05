@@ -1,0 +1,97 @@
+{
+  "categoryId": "cordless-vacuums",
+  "name": "無線手持吸塵器",
+  "description": "比較 Dyson、LG A9、Hitachi 日立與 Makita 無線吸塵器的主機重量、續航時間、自動集塵座、綠光顯塵與可替換電池。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "weight_kg",
+    "max_runtime_min",
+    "auto_empty_station",
+    "green_laser_dust",
+    "removable_battery"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "weight_kg",
+      "label": "手持全配重量",
+      "group": "core",
+      "type": "number",
+      "unit": "kg",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.1,
+      "betterDirection": "lower"
+    },
+    {
+      "id": "max_runtime_min",
+      "label": "最長續航時間",
+      "group": "core",
+      "type": "number",
+      "unit": "分鐘",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "auto_empty_station",
+      "label": "附自動集塵基座",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "green_laser_dust",
+      "label": "綠光／LED 顯塵吸頭",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "removable_battery",
+      "label": "可替換式電池",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    }
+  ]
+}

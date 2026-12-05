@@ -19,9 +19,9 @@ export default function HomePage() {
   const allProducts = getAllProducts();
   const categoryNameMap = new Map(catalog.categories.map((c) => [c.id, c.name]));
 
-  const featuredProducts = catalog.categories.flatMap((cat) =>
-    allProducts.filter((p) => p.categoryId === cat.id).slice(0, 4)
-  );
+  const featuredProducts = catalog.categories
+    .slice(0, 8)
+    .flatMap((cat) => allProducts.filter((p) => p.categoryId === cat.id).slice(0, 1));
 
   return (
     <div>
@@ -65,56 +65,76 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 品類總覽 */}
+      {/* 品類總覽（依四大分區呈現全部 30 大 3C 品類） */}
       <section className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
-        <div className="flex items-end justify-between gap-4">
+        <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-              品類深度規格庫
+              全站 {catalog.categories.length} 大 3C 與家電規格庫
             </h2>
             <p className="mt-1 text-sm text-slate-500">
-              點選品類進入完整規格篩選器，依你的空間與設備需求精準縮小範圍。
+              涵蓋行動穿戴、電腦周邊、影音攝影與生活家電，每日自動擴充台灣近 5 年市售機型。
             </p>
           </div>
         </div>
 
-        <div className="mt-6 grid gap-5 md:grid-cols-2">
-          {catalog.categories.map((cat) => (
-            <Link
-              key={cat.id}
-              href={`/category/${cat.id}/`}
-              className="group relative flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-xl hover:shadow-brand-600/5"
-            >
-              <div>
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-600 group-hover:text-white">
-                    <CategoryIcon name={cat.icon} className="h-6 w-6" />
-                  </div>
-                  <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
-                    收錄 {cat.productCount} 款型號
+        <div className="mt-8 space-y-10">
+          {["行動穿戴", "電腦周邊", "影音攝影", "生活家電"].map((groupName) => {
+            const groupCats = catalog.categories.filter(
+              (c) => (c.group || "生活家電") === groupName
+            );
+            if (groupCats.length === 0) return null;
+            return (
+              <div key={groupName}>
+                <div className="mb-4 flex items-center justify-between border-b border-slate-200 pb-2">
+                  <h3 className="text-base font-extrabold text-slate-900">
+                    {groupName}
+                  </h3>
+                  <span className="text-xs font-medium text-slate-400">
+                    {groupCats.length} 個品類
                   </span>
                 </div>
 
-                <h3 className="mt-4 text-xl font-bold text-slate-900 group-hover:text-brand-700">
-                  {cat.name}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                  {cat.description}
-                </p>
-              </div>
+                <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+                  {groupCats.map((cat) => (
+                    <Link
+                      key={cat.id}
+                      href={`/category/${cat.id}/`}
+                      className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lg hover:shadow-brand-600/5"
+                    >
+                      <div>
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-600 group-hover:text-white">
+                            <CategoryIcon name={cat.icon} className="h-5 w-5" />
+                          </div>
+                          <span className="rounded-full bg-slate-100 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-slate-700">
+                            {cat.productCount} 款
+                          </span>
+                        </div>
+                        <h4 className="mt-3 text-base font-bold text-slate-900 group-hover:text-brand-700">
+                          {cat.name}
+                        </h4>
+                        <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-500">
+                          {cat.description}
+                        </p>
+                      </div>
 
-              <div className="mt-6 flex items-center justify-between border-t border-slate-100 pt-4 text-xs">
-                <span className="inline-flex items-center gap-1.5 text-slate-400">
-                  <CalendarClock className="h-3.5 w-3.5" />
-                  最後更新：{cat.lastUpdated}
-                </span>
-                <span className="inline-flex items-center gap-1 font-semibold text-brand-600 group-hover:translate-x-0.5 transition">
-                  進入深度篩選
-                  <ArrowRight className="h-4 w-4" />
-                </span>
+                      <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px]">
+                        <span className="inline-flex items-center gap-1 text-slate-400">
+                          <CalendarClock className="h-3 w-3" />
+                          {cat.lastUpdated}
+                        </span>
+                        <span className="inline-flex items-center gap-0.5 font-semibold text-brand-600">
+                          篩選
+                          <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                        </span>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
               </div>
-            </Link>
-          ))}
+            );
+          })}
         </div>
       </section>
 

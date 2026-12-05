@@ -1,0 +1,112 @@
+{
+  "categoryId": "power-banks",
+  "name": "行動電源",
+  "description": "比較台灣市售行動電源的額定容量、最高輸出瓦數（PD 快充）、Qi2 無線磁吸、自帶線與機身重量，選購搭機合規快充神器。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "capacity_mah",
+    "max_output_w",
+    "qi2_magsafe",
+    "built_in_cable",
+    "weight_g"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    },
+    {
+      "id": "body",
+      "label": "機身尺寸與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "capacity_mah",
+      "label": "電池標稱容量",
+      "group": "core",
+      "type": "number",
+      "unit": "mAh",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1000,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "max_output_w",
+      "label": "單孔最高輸出瓦數",
+      "group": "core",
+      "type": "number",
+      "unit": "W",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "qi2_magsafe",
+      "label": "磁吸無線充電 (MagSafe/Qi2)",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "built_in_cable",
+      "label": "自帶充電線",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "built_in_plug",
+      "label": "自帶 AC 插頭",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "weight_g",
+      "label": "機身重量",
+      "group": "body",
+      "type": "number",
+      "unit": "g",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 20,
+      "betterDirection": "lower"
+    }
+  ]
+}

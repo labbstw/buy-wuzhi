@@ -1,0 +1,111 @@
+{
+  "categoryId": "e-readers",
+  "name": "電子書閱讀器",
+  "description": "比較 Kobo、讀墨 mooInk、BOOX 與 Kindle 電子紙閱讀器的螢幕尺寸、彩色 Kaleido 3 面板、實體翻頁鍵、開放系統與手寫筆記支援。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "screen_size_inch",
+    "color_eink",
+    "open_android",
+    "stylus_support",
+    "weight_g"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    },
+    {
+      "id": "body",
+      "label": "機身尺寸與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "screen_size_inch",
+      "label": "螢幕尺寸",
+      "group": "core",
+      "type": "number",
+      "unit": "吋",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.5,
+      "betterDirection": null
+    },
+    {
+      "id": "color_eink",
+      "label": "彩色電子紙 (Kaleido 3)",
+      "group": "core",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "open_android",
+      "label": "開放式 Android 系統",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "stylus_support",
+      "label": "支援手寫筆記",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "physical_buttons",
+      "label": "實體翻頁鍵",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "weight_g",
+      "label": "機身重量",
+      "group": "body",
+      "type": "number",
+      "unit": "g",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 10,
+      "betterDirection": "lower"
+    }
+  ]
+}

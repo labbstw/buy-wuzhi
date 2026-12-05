@@ -1,0 +1,108 @@
+{
+  "categoryId": "refrigerators",
+  "name": "變頻多門冰箱",
+  "description": "比較日立、國際牌、三菱電機與 LG 變頻冰箱的總容量（L）、門數、一級能效、自動製冰與微凍結保鮮機能。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "capacity_l",
+    "doors",
+    "energy_grade_1",
+    "auto_ice_maker",
+    "width_mm"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    },
+    {
+      "id": "body",
+      "label": "機身尺寸與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "capacity_l",
+      "label": "總有效容積",
+      "group": "core",
+      "type": "number",
+      "unit": "L",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 20,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "doors",
+      "label": "門數設計",
+      "group": "core",
+      "type": "number",
+      "unit": "門",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "energy_grade_1",
+      "label": "台灣一級能效（享貨物稅退稅）",
+      "group": "core",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "auto_ice_maker",
+      "label": "獨立自動製冰室",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "width_mm",
+      "label": "機身寬度",
+      "group": "body",
+      "type": "number",
+      "unit": "mm",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 20,
+      "betterDirection": "lower"
+    }
+  ]
+}

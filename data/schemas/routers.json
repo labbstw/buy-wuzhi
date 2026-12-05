@@ -1,0 +1,105 @@
+{
+  "categoryId": "routers",
+  "name": "Wi-Fi 6/7 路由器",
+  "description": "比較 ASUS、TP-Link、Netgear 與 Xiaomi 路由器的 Wi-Fi 世代（Wi-Fi 6 / 6E / 7）、2.5G/10G 網路孔、Mesh 串聯與保固。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "wifi_standard",
+    "has_6ghz",
+    "max_lan_gbps",
+    "mesh_support",
+    "warranty_years"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "wifi_standard",
+      "label": "Wi-Fi 世代",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "Wi-Fi 6",
+        "Wi-Fi 6E",
+        "Wi-Fi 7"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "has_6ghz",
+      "label": "支援 6GHz 頻段",
+      "group": "core",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "max_lan_gbps",
+      "label": "最高有線孔速率",
+      "group": "core",
+      "type": "number",
+      "unit": "Gbps",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "1",
+        "2.5",
+        "10"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "mesh_support",
+      "label": "支援 Mesh 網狀組網",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "warranty_years",
+      "label": "原廠保固",
+      "group": "features",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher"
+    }
+  ]
+}

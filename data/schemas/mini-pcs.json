@@ -1,0 +1,102 @@
+{
+  "categoryId": "mini-pcs",
+  "name": "迷你電腦／準系統",
+  "description": "比較 Apple Mac mini、ASUS NUC 與 Minisforum 迷你主機的處理器、記憶體、SSD、Thunderbolt/USB4 介面與體積。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "os",
+    "ram_gb",
+    "ssd_gb",
+    "thunderbolt_usb4",
+    "lan_2_5g_plus"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    }
+  ],
+  "fields": [
+    {
+      "id": "os",
+      "label": "作業系統",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "macOS",
+        "Windows 11",
+        "準系統 (不含OS)"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "ram_gb",
+      "label": "內建記憶體",
+      "group": "core",
+      "type": "number",
+      "unit": "GB",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 8,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "ssd_gb",
+      "label": "內建 SSD",
+      "group": "core",
+      "type": "number",
+      "unit": "GB",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 256,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "thunderbolt_usb4",
+      "label": "Thunderbolt / USB4 介面",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "lan_2_5g_plus",
+      "label": "2.5G 以上高速網路孔",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    }
+  ]
+}

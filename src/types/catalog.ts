@@ -7,6 +7,7 @@ export interface CategorySummary {
   name: string;
   shortName: string;
   icon: string;
+  group?: string;
   description: string;
   productCount: number;
   lastUpdated: string;

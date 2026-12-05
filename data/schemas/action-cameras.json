@@ -1,0 +1,106 @@
+{
+  "categoryId": "action-cameras",
+  "name": "運動相機／口袋雲台",
+  "description": "比較 DJI Osmo Pocket 3、Action 5 Pro、Insta360 Ace Pro / X4 與 GoPro 的感光元件尺寸、4K 120fps、裸機防水與防震技術。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "camera_type",
+    "max_video_res",
+    "waterproof_m",
+    "mechanical_gimbal",
+    "weight_g"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "features",
+      "label": "進階功能與擴充"
+    },
+    {
+      "id": "body",
+      "label": "機身尺寸與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "camera_type",
+      "label": "機型類型",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "傳統運動相機",
+        "三軸口袋雲台",
+        "360度全景相機"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "max_video_res",
+      "label": "最高錄影規格",
+      "group": "core",
+      "type": "string",
+      "unit": null,
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": null
+    },
+    {
+      "id": "waterproof_m",
+      "label": "裸機防水深度",
+      "group": "features",
+      "type": "number",
+      "unit": "公尺",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "mechanical_gimbal",
+      "label": "三軸機械雲台增穩",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "weight_g",
+      "label": "機身重量",
+      "group": "body",
+      "type": "number",
+      "unit": "g",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 10,
+      "betterDirection": "lower"
+    }
+  ]
+}

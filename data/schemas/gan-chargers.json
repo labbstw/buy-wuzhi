@@ -1,0 +1,108 @@
+{
+  "categoryId": "gan-chargers",
+  "name": "GaN 氮化鎵充電器",
+  "description": "比較台達 Innergie、Anker、Allite 與小米 GaN 氮化鎵多孔快充頭的總輸出瓦數、孔位數、折疊插腳與重量。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "max_output_w",
+    "usb_c_ports",
+    "foldable_plug",
+    "weight_g",
+    "warranty_years"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "核心效能規格"
+    },
+    {
+      "id": "body",
+      "label": "機身尺寸與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "max_output_w",
+      "label": "總最高輸出瓦數",
+      "group": "core",
+      "type": "number",
+      "unit": "W",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "usb_c_ports",
+      "label": "Type-C 孔數",
+      "group": "core",
+      "type": "number",
+      "unit": "孔",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "usb_a_ports",
+      "label": "USB-A 孔數",
+      "group": "core",
+      "type": "number",
+      "unit": "孔",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "foldable_plug",
+      "label": "折疊插腳設計",
+      "group": "body",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "weight_g",
+      "label": "本體重量",
+      "group": "body",
+      "type": "number",
+      "unit": "g",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 10,
+      "betterDirection": "lower"
+    },
+    {
+      "id": "warranty_years",
+      "label": "原廠保固",
+      "group": "body",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher"
+    }
+  ]
+}
