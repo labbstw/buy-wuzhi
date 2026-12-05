@@ -186,23 +186,30 @@ export function CompareView({
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
-          {/* 品類切換 */}
-          <div className="inline-flex rounded-xl border border-slate-200 bg-slate-50 p-1">
-            {categories.map((cat) => (
-              <button
-                key={cat.id}
-                type="button"
-                onClick={() => handleCategoryChange(cat.id)}
-                className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
-                  categoryId === cat.id
-                    ? "bg-white text-brand-700 shadow-sm"
-                    : "text-slate-600 hover:text-slate-900"
-                }`}
-              >
-                {cat.name}
-              </button>
-            ))}
-          </div>
+          {/* 精簡分組品類下拉選單（支援數百品類不爆版） */}
+          <label className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 shadow-sm">
+            <span className="text-slate-400">品類</span>
+            <select
+              value={categoryId}
+              onChange={(e) => handleCategoryChange(e.target.value)}
+              className="bg-transparent pr-1 font-bold text-slate-900 outline-none"
+              aria-label="切換比較品類"
+            >
+              {["行動穿戴", "電腦周邊", "影音攝影", "生活家電"].map((grp) => {
+                const list = categories.filter((c) => (c.group || "生活家電") === grp);
+                if (list.length === 0) return null;
+                return (
+                  <optgroup key={grp} label={grp}>
+                    {list.map((cat) => (
+                      <option key={cat.id} value={cat.id}>
+                        {cat.name}（{cat.productCount}）
+                      </option>
+                    ))}
+                  </optgroup>
+                );
+              })}
+            </select>
+          </label>
 
           {/* 僅顯示差異欄位開關 */}
           <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 shadow-sm">
