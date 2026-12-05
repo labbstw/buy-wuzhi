@@ -94,7 +94,7 @@ jobs:
           git push
 
       - name: Deploy latest out/ to Cloudflare Pages
-        if: ${{ github.event.inputs.dry_run != 'true' && secrets.CLOUDFLARE_API_TOKEN != '' }}
+        if: ${{ github.event.inputs.dry_run != 'true' }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
