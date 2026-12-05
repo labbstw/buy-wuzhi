@@ -47,6 +47,34 @@ export const metadata: Metadata = {
   },
 };
 
+const SPECULATION_RULES = JSON.stringify({
+  prefetch: [
+    {
+      tag: "buywuzhi-prefetch",
+      where: {
+        and: [
+          { href_matches: "/*" },
+          { not: { selector_matches: "[rel~=nofollow]" } },
+        ],
+      },
+      eagerness: "moderate",
+    },
+  ],
+  prerender: [
+    {
+      tag: "buywuzhi-prerender",
+      where: {
+        and: [
+          { href_matches: "/*" },
+          { not: { href_matches: "/compare/*" } },
+          { not: { selector_matches: "[rel~=nofollow]" } },
+        ],
+      },
+      eagerness: "moderate",
+    },
+  ],
+});
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -57,6 +85,11 @@ export default function RootLayout({
   return (
     <html lang="zh-Hant-TW" className={notoSansTC.variable}>
       <body className="min-h-screen flex flex-col font-sans">
+        <div className="reading-progress-bar" aria-hidden="true" />
+        <script
+          type="speculationrules"
+          dangerouslySetInnerHTML={{ __html: SPECULATION_RULES }}
+        />
         <CompareProvider>
           <SiteHeader categories={catalog.categories} />
           <main className="flex-1">{children}</main>

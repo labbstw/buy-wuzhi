@@ -259,7 +259,7 @@ export function CategoryExplorer({
 
     if (!sortOpt) return matched;
 
-    return [...matched].sort((a, b) => {
+    return matched.toSorted((a, b) => {
       const av = getNestedValue(a, sortOpt.field);
       const bv = getNestedValue(b, sortOpt.field);
       if (av === null && bv === null) return 0;
@@ -706,7 +706,7 @@ export function CategoryExplorer({
       <div className="mt-8 grid gap-8 lg:grid-cols-[290px_1fr]">
         {/* Desktop Sidebar */}
         <aside className="hidden lg:block">
-          <div className="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
+          <div className="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
             {filterPanelContent}
           </div>
         </aside>
@@ -745,12 +745,14 @@ export function CategoryExplorer({
             </div>
           ) : (
             <div className="grid gap-4 md:grid-cols-2">
-              {filteredProducts.map((product) => {
+              {filteredProducts.map((product, idx) => {
                 const selected = isSelected(product.id);
                 return (
                   <article
                     key={product.id}
                     className={`group flex flex-col justify-between rounded-2xl border bg-white p-5 transition ${
+                      idx >= 4 ? "product-card-deferred" : ""
+                    } ${
                       selected
                         ? "border-brand-500 ring-2 ring-brand-500/15 shadow-md"
                         : "border-slate-200 shadow-sm hover:border-brand-300 hover:shadow-md"

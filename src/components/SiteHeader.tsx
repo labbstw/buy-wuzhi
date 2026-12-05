@@ -7,6 +7,7 @@ import { useMemo, useState } from "react";
 import type { CategorySummary } from "@/types/catalog";
 import { useCompare } from "./CompareContext";
 import { CategoryIcon } from "./CategoryIcon";
+import { CommandSearchDialog } from "./CommandSearchDialog";
 
 const GROUP_ORDER = ["行動穿戴", "電腦周邊", "影音攝影", "生活家電"];
 
@@ -142,6 +143,7 @@ export function SiteHeader({ categories }: { categories: CategorySummary[] }) {
         </div>
 
         <div className="flex items-center gap-2">
+          <CommandSearchDialog />
           <Link
             href={compareHref}
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
