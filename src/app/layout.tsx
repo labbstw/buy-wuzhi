@@ -1,0 +1,68 @@
+import type { Metadata } from "next";
+import { Noto_Sans_TC } from "next/font/google";
+import "./globals.css";
+import { getCategoriesCatalog } from "@/lib/data";
+import { CompareProvider } from "@/components/CompareContext";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE_DEFAULT,
+  SITE_URL,
+} from "@config/site";
+
+const notoSansTC = Noto_Sans_TC({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-noto-sans-tc",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SITE_TITLE_DEFAULT,
+    template: `%s｜${SITE_NAME}`,
+  },
+  description: SITE_DESCRIPTION,
+  alternates: {
+    canonical: "/",
+  },
+  verification: {
+    google: "N5JQPg12DlQ61KFaf9x2BoAzLOXOe0W7zVOz-c2_JbQ",
+  },
+  openGraph: {
+    type: "website",
+    locale: "zh_TW",
+    siteName: SITE_NAME,
+    title: SITE_TITLE_DEFAULT,
+    description: SITE_DESCRIPTION,
+    url: SITE_URL,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE_DEFAULT,
+    description: SITE_DESCRIPTION,
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  const catalog = getCategoriesCatalog();
+
+  return (
+    <html lang="zh-Hant-TW" className={notoSansTC.variable}>
+      <body className="min-h-screen flex flex-col font-sans">
+        <CompareProvider>
+          <SiteHeader categories={catalog.categories} />
+          <main className="flex-1">{children}</main>
+          <SiteFooter categories={catalog.categories} />
+        </CompareProvider>
+      </body>
+    </html>
+  );
+}

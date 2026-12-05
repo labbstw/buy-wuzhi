@@ -1,0 +1,192 @@
+{
+  "categoryId": "air-purifiers",
+  "name": "空氣清淨機",
+  "description": "依據 CADR 潔淨輸出量、適用坪數、濾網等級、噪音與智慧連網功能完整整理台灣市售空氣清淨機。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    },
+    {
+      "id": "cadr_desc",
+      "label": "CADR 淨化效率：高到低",
+      "field": "specs.cadr_m3h",
+      "direction": "desc"
+    },
+    {
+      "id": "noise_asc",
+      "label": "最低噪音：安靜優先",
+      "field": "specs.noise_db_min",
+      "direction": "asc"
+    }
+  ],
+  "cardSpecIds": [
+    "cadr_m3h",
+    "applicable_ping",
+    "noise_db_min",
+    "hepa_grade",
+    "wifi_app_control"
+  ],
+  "groups": [
+    {
+      "id": "performance",
+      "label": "淨化效能與濾網"
+    },
+    {
+      "id": "features",
+      "label": "智慧功能與感測"
+    },
+    {
+      "id": "physical",
+      "label": "噪音、尺寸與保固"
+    }
+  ],
+  "fields": [
+    {
+      "id": "cadr_m3h",
+      "label": "CADR 潔淨空氣輸出量",
+      "group": "performance",
+      "type": "number",
+      "unit": "m³/h",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 20,
+      "betterDirection": "higher",
+      "description": "每小時可輸出的潔淨空氣立方公尺數"
+    },
+    {
+      "id": "applicable_ping",
+      "label": "適用坪數",
+      "group": "performance",
+      "type": "number",
+      "unit": "坪",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher",
+      "description": "原廠建議最大適用空間"
+    },
+    {
+      "id": "hepa_filter",
+      "label": "真 HEPA 濾網",
+      "group": "performance",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "搭載可過濾 PM0.3/PM2.5 之 HEPA 濾網"
+    },
+    {
+      "id": "hepa_grade",
+      "label": "濾網等級",
+      "group": "performance",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "H13 HEPA",
+        "H14 HEPA",
+        "True HEPA",
+        "靜電集塵免耗材"
+      ],
+      "betterDirection": null,
+      "description": "主濾網過濾等級或技術"
+    },
+    {
+      "id": "activated_carbon",
+      "label": "活性碳除臭／除甲醛",
+      "group": "performance",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "具備活性碳濾層去除異味與揮發性氣體"
+    },
+    {
+      "id": "pet_mode",
+      "label": "寵物毛髮專用模式",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "針對寵物浮毛與異味優化的進氣與濾網設計"
+    },
+    {
+      "id": "wifi_app_control",
+      "label": "App／Wi-Fi 遠端控制",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "手機 App 遠端控制與空氣品質紀錄"
+    },
+    {
+      "id": "pm25_display",
+      "label": "PM2.5 數值顯示",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "機身直接顯示即時 PM2.5 數字"
+    },
+    {
+      "id": "noise_db_min",
+      "label": "最低運轉噪音",
+      "group": "physical",
+      "type": "number",
+      "unit": "dB",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "lower",
+      "description": "睡眠模式最低音量"
+    },
+    {
+      "id": "weight_kg",
+      "label": "機身重量",
+      "group": "physical",
+      "type": "number",
+      "unit": "kg",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.5,
+      "betterDirection": "lower",
+      "description": "機身淨重"
+    },
+    {
+      "id": "warranty_years",
+      "label": "原廠保固",
+      "group": "physical",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher",
+      "description": "台灣公司貨全機保固年限"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+name: BUY物誌 Daily Auto-Expand & Deploy
+
+on:
+  schedule:
+    # 每天 04:00 (台灣時間 UTC+8 = 每日 20:00 UTC) 自動擴充所有 3C 品類
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+    inputs:
+      category:
+        description: "要擴充的品類（all 或指定品類 ID）"
+        required: true
+        default: "all"
+        type: string
+      max_items:
+        description: "單次每個品類最多新增／更新筆數（控制每日 API 配額）"
+        required: false
+        default: "12"
+        type: string
+      dry_run:
+        description: "僅測試驗證，不寫入與提交檔案"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  deployments: write
+
+jobs:
+  daily-expand:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "automation/requirements.txt"
+
+      - name: Install Python dependencies
+        run: pip install -r automation/requirements.txt
+
+      - name: Run daily 3C catalog expansion (5-year + evergreen policy)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'gemini-2.5-flash-lite' }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+        run: |
+          CATEGORY="${{ github.event.inputs.category || 'all' }}"
+          MAX_ITEMS="${{ github.event.inputs.max_items || '12' }}"
+          ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --workers 2"
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            ARGS="${ARGS} --dry-run"
+          fi
+          python automation/run_update.py ${ARGS}
+
+      - name: Strictly validate all JSON datasets against schemas
+        run: python automation/run_update.py --validate-only
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install & build static site + search index + sitemap
+        run: |
+          npm ci
+          npm run build
+
+      - name: Commit and push updated datasets
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "buywuzhi-bot"
+          git config user.email "buywuzhi-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes in data/ to commit."
+            exit 0
+          fi
+          DATE_STR=$(TZ=Asia/Taipei date +"%Y-%m-%d")
+          git commit -m "chore(data): daily auto-expand 3C catalog (${DATE_STR})"
+          git push
+
+      - name: Deploy latest out/ to Cloudflare Pages
+        if: ${{ github.event.inputs.dry_run != 'true' && secrets.CLOUDFLARE_API_TOKEN != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy out --project-name=${{ vars.CF_PAGES_PROJECT || 'buy-wuzhi' }} --branch=main

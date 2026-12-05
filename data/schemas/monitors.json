@@ -1,0 +1,256 @@
+{
+  "categoryId": "monitors",
+  "name": "4K／電競螢幕",
+  "description": "涵蓋 4K 創作螢幕、QD-OLED 與 Mini-LED 高刷電競螢幕，完整整理面板規格、色域、連接埠與人體工學支架。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    { "id": "msrp_asc", "label": "參考定價：低到高", "field": "msrp_twd", "direction": "asc" },
+    { "id": "msrp_desc", "label": "參考定價：高到低", "field": "msrp_twd", "direction": "desc" },
+    { "id": "release_desc", "label": "發售年份：最新優先", "field": "releaseYear", "direction": "desc" },
+    { "id": "refresh_desc", "label": "更新率：高到低", "field": "specs.refresh_rate_hz", "direction": "desc" },
+    { "id": "brightness_desc", "label": "峰值亮度：高到低", "field": "specs.peak_brightness_nits", "direction": "desc" },
+    { "id": "usbc_desc", "label": "Type-C 供電：高到低", "field": "specs.usb_c_pd_watts", "direction": "desc" }
+  ],
+  "cardSpecIds": [
+    "screen_size_inch",
+    "panel_type",
+    "refresh_rate_hz",
+    "usb_c_pd_watts",
+    "peak_brightness_nits"
+  ],
+  "groups": [
+    { "id": "display", "label": "面板與顯示效能" },
+    { "id": "color_hdr", "label": "色域與 HDR 表現" },
+    { "id": "connectivity", "label": "連接埠與擴充功能" },
+    { "id": "ergonomics", "label": "支架、壁掛與保固" }
+  ],
+  "fields": [
+    {
+      "id": "screen_size_inch",
+      "label": "螢幕尺寸",
+      "group": "display",
+      "type": "number",
+      "unit": "吋",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": ["27", "28", "32", "34", "42"],
+      "betterDirection": null,
+      "description": "面板對角線尺寸"
+    },
+    {
+      "id": "resolution",
+      "label": "解析度",
+      "group": "display",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "4K UHD (3840x2160)",
+        "2K QHD (2560x1440)",
+        "UWQHD (3440x1440)"
+      ],
+      "betterDirection": null,
+      "description": "原生像素解析度"
+    },
+    {
+      "id": "panel_type",
+      "label": "面板類型",
+      "group": "display",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "IPS",
+        "VA",
+        "OLED",
+        "QD-OLED",
+        "Mini-LED IPS",
+        "Mini-LED VA"
+      ],
+      "betterDirection": null,
+      "description": "液晶或自發光面板技術"
+    },
+    {
+      "id": "refresh_rate_hz",
+      "label": "最高更新率",
+      "group": "display",
+      "type": "number",
+      "unit": "Hz",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 10,
+      "betterDirection": "higher",
+      "description": "畫面每秒最高刷新次數"
+    },
+    {
+      "id": "response_time_ms",
+      "label": "反應時間 (GTG)",
+      "group": "display",
+      "type": "number",
+      "unit": "ms",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.1,
+      "betterDirection": "lower",
+      "description": "灰階反應時間，越低動態殘影越少"
+    },
+    {
+      "id": "color_gamut_srgb_pct",
+      "label": "sRGB 色域覆蓋",
+      "group": "color_hdr",
+      "type": "number",
+      "unit": "%",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher",
+      "description": "sRGB 色彩空間覆蓋百分比"
+    },
+    {
+      "id": "color_gamut_dcip3_pct",
+      "label": "DCI-P3 色域覆蓋",
+      "group": "color_hdr",
+      "type": "number",
+      "unit": "%",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher",
+      "description": "電影與 HDR 內容標準廣色域覆蓋率"
+    },
+    {
+      "id": "hdr_tier",
+      "label": "HDR 等級",
+      "group": "color_hdr",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "HDR10",
+        "DisplayHDR 400",
+        "DisplayHDR 600",
+        "DisplayHDR 1000",
+        "DisplayHDR True Black 400"
+      ],
+      "betterDirection": null,
+      "description": "VESA DisplayHDR 認證或 HDR 支援規格"
+    },
+    {
+      "id": "peak_brightness_nits",
+      "label": "峰值亮度",
+      "group": "color_hdr",
+      "type": "number",
+      "unit": "nits",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 50,
+      "betterDirection": "higher",
+      "description": "HDR 模式下的最高峰值亮度"
+    },
+    {
+      "id": "usb_c_pd_watts",
+      "label": "Type-C 影像輸出與供電",
+      "group": "connectivity",
+      "type": "number",
+      "unit": "W",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "higher",
+      "description": "USB-C DP Alt Mode 反向供電瓦數（0 表示無 Type-C 供電）"
+    },
+    {
+      "id": "hdmi_2_1_ports",
+      "label": "HDMI 2.1 孔數",
+      "group": "connectivity",
+      "type": "number",
+      "unit": "孔",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher",
+      "description": "支援 4K 120Hz+ 主機輸出的 HDMI 2.1 介面數量"
+    },
+    {
+      "id": "displayport_version",
+      "label": "DisplayPort 版本",
+      "group": "connectivity",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": ["DP 1.4", "DP 2.1"],
+      "betterDirection": null,
+      "description": "DisplayPort 訊號介面版本"
+    },
+    {
+      "id": "built_in_speakers",
+      "label": "內建喇叭",
+      "group": "connectivity",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "螢幕本體是否內建揚聲器"
+    },
+    {
+      "id": "kvm_switch",
+      "label": "KVM 切換器",
+      "group": "connectivity",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "支援一套鍵盤滑鼠在多台電腦間無縫切換"
+    },
+    {
+      "id": "stand_adjustments",
+      "label": "支架可調性",
+      "group": "ergonomics",
+      "type": "string_array",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": ["高度升降", "左右旋轉", "前後傾斜", "90度垂直樞軸"],
+      "betterDirection": null,
+      "description": "原廠支架支援的人體工學調整項目"
+    },
+    {
+      "id": "vesa_mount",
+      "label": "VESA 壁掛規格",
+      "group": "ergonomics",
+      "type": "enum",
+      "unit": null,
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": null,
+      "description": "支援第三方螢幕支架的標準孔距"
+    },
+    {
+      "id": "warranty_years",
+      "label": "保固年限",
+      "group": "ergonomics",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher",
+      "description": "台灣原廠保固年數"
+    },
+    {
+      "id": "warranty_notes",
+      "label": "保固條件備註",
+      "group": "ergonomics",
+      "type": "string",
+      "unit": null,
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": null,
+      "description": "亮點保固或 OLED 防烙印保固等特別條款"
+    }
+  ]
+}

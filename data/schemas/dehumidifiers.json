@@ -1,0 +1,234 @@
+{
+  "categoryId": "dehumidifiers",
+  "name": "除濕機",
+  "description": "依據台灣經濟部能源效率分級與實測規格整理，支援日除濕量、噪音、貨物稅減免與便利功能多維度篩選。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    { "id": "msrp_asc", "label": "參考定價：低到高", "field": "msrp_twd", "direction": "asc" },
+    { "id": "msrp_desc", "label": "參考定價：高到低", "field": "msrp_twd", "direction": "desc" },
+    { "id": "release_desc", "label": "發售年份：最新優先", "field": "releaseYear", "direction": "desc" },
+    { "id": "capacity_desc", "label": "日除濕量：高到低", "field": "specs.daily_capacity_l", "direction": "desc" },
+    { "id": "noise_asc", "label": "最低噪音：安靜優先", "field": "specs.noise_db_min", "direction": "asc" },
+    { "id": "tank_desc", "label": "水箱容量：大到小", "field": "specs.tank_capacity_l", "direction": "desc" }
+  ],
+  "cardSpecIds": [
+    "daily_capacity_l",
+    "applicable_ping",
+    "energy_efficiency_grade",
+    "noise_db_min",
+    "tank_capacity_l"
+  ],
+  "groups": [
+    { "id": "core", "label": "核心除濕與能效" },
+    { "id": "features", "label": "便利與空氣清淨功能" },
+    { "id": "physical", "label": "機身設計與噪音" },
+    { "id": "warranty", "label": "保固與稅賦補助" }
+  ],
+  "fields": [
+    {
+      "id": "daily_capacity_l",
+      "label": "日除濕量",
+      "group": "core",
+      "type": "number",
+      "unit": "L/日",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher",
+      "description": "室溫 27°C、相對濕度 60% 環境下的每日除濕公升數"
+    },
+    {
+      "id": "applicable_ping",
+      "label": "適用坪數",
+      "group": "core",
+      "type": "number",
+      "unit": "坪",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher",
+      "description": "原廠建議最大適用空間坪數"
+    },
+    {
+      "id": "energy_efficiency_grade",
+      "label": "能源效率分級",
+      "group": "core",
+      "type": "number",
+      "unit": "級",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": ["1", "2", "3", "4", "5"],
+      "betterDirection": "lower",
+      "description": "台灣經濟部能源效率分級，1 級最省電"
+    },
+    {
+      "id": "inverter_compressor",
+      "label": "變頻壓縮機",
+      "group": "core",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "具備變頻壓縮機通常運轉更安靜且省電"
+    },
+    {
+      "id": "tank_capacity_l",
+      "label": "水箱容量",
+      "group": "core",
+      "type": "number",
+      "unit": "L",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.5,
+      "betterDirection": "higher",
+      "description": "儲水箱滿水容量，越大越不需頻繁倒水"
+    },
+    {
+      "id": "continuous_drainage",
+      "label": "支援連續排水",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "可外接排水管直接排水，長時間除濕免倒水"
+    },
+    {
+      "id": "clothes_drying_mode",
+      "label": "烘衣／乾衣模式",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "具備專屬乾衣風向或烘衣運轉模式"
+    },
+    {
+      "id": "hepa_purification",
+      "label": "空氣清淨／HEPA 濾網",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "內建或可選配 HEPA 濾網兼顧空氣清淨機能"
+    },
+    {
+      "id": "wifi_app_control",
+      "label": "App／Wi-Fi 遠端控制",
+      "group": "features",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "可透過手機 App 遠端開關機、預約排程或接收滿水通知"
+    },
+    {
+      "id": "noise_db_min",
+      "label": "最低運轉噪音",
+      "group": "physical",
+      "type": "number",
+      "unit": "dB",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "lower",
+      "description": "靜音或低風速模式下的最低運轉音量"
+    },
+    {
+      "id": "noise_db_max",
+      "label": "最高運轉噪音",
+      "group": "physical",
+      "type": "number",
+      "unit": "dB",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "lower",
+      "description": "強力或乾衣模式下的最高運轉音量"
+    },
+    {
+      "id": "mobility_features",
+      "label": "萬向輪／提把設計",
+      "group": "physical",
+      "type": "string_array",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": ["萬向輪", "單向滑輪", "隱藏式提把", "側邊提把", "電線自動收納"],
+      "betterDirection": null,
+      "description": "跨房間移動與收納的便利設計"
+    },
+    {
+      "id": "dimensions_mm",
+      "label": "機身尺寸 (寬×深×高)",
+      "group": "physical",
+      "type": "string",
+      "unit": "mm",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": null,
+      "description": "機身外部尺寸"
+    },
+    {
+      "id": "weight_kg",
+      "label": "機身重量",
+      "group": "physical",
+      "type": "number",
+      "unit": "kg",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "lower",
+      "description": "空水箱狀態下的機身淨重"
+    },
+    {
+      "id": "tax_refund_eligible",
+      "label": "符合貨物稅減免",
+      "group": "warranty",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null,
+      "description": "符合台灣節能家電貨物稅退稅資格（1、2 級能效）"
+    },
+    {
+      "id": "tax_refund_twd",
+      "label": "貨物稅減免金額",
+      "group": "warranty",
+      "type": "number",
+      "unit": "NT$",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher",
+      "description": "依日除濕量級距可申請之退稅金額（500 / 900 / 1200 元）"
+    },
+    {
+      "id": "warranty_full_years",
+      "label": "全機保固",
+      "group": "warranty",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher",
+      "description": "台灣代理商／原廠全機保固年限"
+    },
+    {
+      "id": "warranty_compressor_years",
+      "label": "壓縮機保固",
+      "group": "warranty",
+      "type": "number",
+      "unit": "年",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher",
+      "description": "壓縮機核心零件保固年限"
+    }
+  ]
+}

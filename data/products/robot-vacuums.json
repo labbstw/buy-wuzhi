@@ -1,0 +1,276 @@
+{
+  "categoryId": "robot-vacuums",
+  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "products": [
+    {
+      "id": "roborock-qrevo-master",
+      "categoryId": "robot-vacuums",
+      "brand": "Roborock 石頭科技",
+      "model": "Qrevo Master",
+      "name": "Roborock 石頭科技 Qrevo Master 雙機械臂全能掃拖機器人",
+      "tagline": "10,000Pa 超強吸力＋邊刷與拖布雙機械臂外擴＋60°C 熱水洗烘",
+      "buyingTip": "石頭科技中高階水桶旗艦，牆角與桌腳覆蓋率極高、App 穩定度業界第一。",
+      "msrp_twd": 28888,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "suction_pa": 10000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 102
+      },
+      "pros": [
+        "邊刷與旋轉拖布皆具伸縮機械臂，牆角縫隙清潔零死角",
+        "雙全膠主刷＋10,000Pa 吸力，長髮與寵物毛髮不易纏繞",
+        "60°C 熱水洗布＋熱風烘乾＋基站自清潔底盤"
+      ],
+      "cons": [
+        "主機高度 102mm，極低矮沙發底需先量高度",
+        "自動上下水套件需另購安裝"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.roborocktw.com/"
+      },
+      "sources": [
+        "石頭科技台灣官網",
+        "PTT E-appliance 看板"
+      ]
+    },
+    {
+      "id": "dreame-x40-ultra",
+      "categoryId": "robot-vacuums",
+      "brand": "Dreame 追覓",
+      "model": "X40 Ultra",
+      "name": "Dreame 追覓 X40 Ultra 仿生雙機械臂全能掃拖機器人",
+      "tagline": "12,000Pa 頂天吸力＋70°C 熱水洗＋可自動拆卸拖布留基站",
+      "buyingTip": "家有厚長毛地毯必看：可將拖布直接留在基站內純吸塵，完全不弄濕地毯。",
+      "msrp_twd": 32880,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "suction_pa": 12000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 103
+      },
+      "pros": [
+        "12,000Pa 頂規吸力搭配主動式割毛滾刷，徹底解決毛髮纏繞",
+        "可於基站自動卸下拖布再去純吸長毛地毯",
+        "70°C 高溫洗抹布除油污效果出色"
+      ],
+      "cons": [
+        "機身高度 103.8mm 偏高",
+        "高階旗艦定價破 3 萬元"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.dreame.tw/"
+      },
+      "sources": [
+        "追覓台灣官網",
+        "PTT E-appliance 看板"
+      ]
+    },
+    {
+      "id": "xiaomi-robot-vacuum-x20-pro",
+      "categoryId": "robot-vacuums",
+      "brand": "Xiaomi 小米",
+      "model": "X20 Pro",
+      "name": "Xiaomi 小米掃拖機器人 X20 Pro 全能基站版",
+      "tagline": "萬元出頭全能基站價格殺手：7,000Pa＋熱風烘乾＋自動集塵＋拖布抬升",
+      "buyingTip": "1.2 萬左右就能一次解放雙手，預算有限小家庭 CP 值最高的全能機。",
+      "msrp_twd": 12995,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "suction_pa": 7000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": false,
+        "anti_tangle_brush": false,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": false,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 97
+      },
+      "pros": [
+        "不到 1.3 萬元完整具備自動集塵、洗布、熱風烘乾與拖布抬升",
+        "4L 大水箱設計，中小坪數多天免換水",
+        "米家 App 穩定直覺、耗材超便宜"
+      ],
+      "cons": [
+        "無熱水洗布與機械臂外擴功能",
+        "細小電線避障精準度不如高階 AI 雙目旗艦"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.mi.com/tw/"
+      },
+      "sources": [
+        "小米台灣官網",
+        "PTT E-appliance 看板"
+      ]
+    },
+    {
+      "id": "ecovacs-deebot-t30-pro-omni",
+      "categoryId": "robot-vacuums",
+      "brand": "ECOVACS 科沃斯",
+      "model": "DEEBOT T30 PRO OMNI",
+      "name": "ECOVACS 科沃斯 DEEBOT T30 PRO OMNI 恆貼邊防纏繞掃拖機器人",
+      "tagline": "11,000Pa 吸力＋ZeroTangle 靈纏防毛髮＋小體積迷你基站",
+      "buyingTip": "基站體積比同級縮小約 30%，空間有限的小家庭擺放更輕鬆。",
+      "msrp_twd": 23988,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "suction_pa": 11000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 104
+      },
+      "pros": [
+        "迷你全能基站省空間，支援 70°C 熱水洗布與腳踢一鍵啟動",
+        "ZeroTangle V 型防纏繞滾刷表現優秀",
+        "TruEdge 恆貼邊機械臂沿牆覆蓋率高"
+      ],
+      "cons": [
+        "App 建圖與分區編輯偶爾需微調",
+        "主機高度 104mm 略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.ecovacs.com/tw/"
+      },
+      "sources": [
+        "科沃斯台灣官網",
+        "PTT E-appliance 看板"
+      ]
+    },
+    {
+      "id": "roborock-s8-maxv-ultra",
+      "categoryId": "robot-vacuums",
+      "brand": "Roborock 石頭科技",
+      "model": "S8 MaxV Ultra",
+      "name": "Roborock 石頭科技 S8 MaxV Ultra 聲波震動旗艦掃拖機器人",
+      "tagline": "石頭頂級旗艦，每分鐘 4000 次聲波震動強拖＋智慧自動投放清潔液",
+      "buyingTip": "偏好平板聲波震動拖地＋超精準 AI 寵物避障的頂級旗艦首選。",
+      "msrp_twd": 36888,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "suction_pa": 10000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 103
+      },
+      "pros": [
+        "VibraRise 3.0 聲波震動擦地搭配獨立貼邊小圓拖，頑固污漬清潔力強",
+        "內建清潔液自動添加盒與語音助理 Rocky",
+        "Reactive AI 2.0 障礙物識別精準度高"
+      ],
+      "cons": [
+        "3.6 萬以上高單價定位",
+        "基站功能繁多，水箱清潔需定期保養"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.roborocktw.com/"
+      },
+      "sources": [
+        "石頭科技台灣官網",
+        "PTT E-appliance 看板"
+      ]
+    },
+    {
+      "id": "dreame-l10s-pro-ultra-heat",
+      "categoryId": "robot-vacuums",
+      "brand": "Dreame 追覓",
+      "model": "L10s Pro Ultra Heat",
+      "name": "Dreame 追覓 L10s Pro Ultra Heat 仿生機械臂熱水洗掃拖機器人",
+      "tagline": "2 萬元內買到仿生機械臂＋58°C 熱水洗烘＋AI 避障，中階高性價比款",
+      "buyingTip": "預算控制在 2 萬內又不想妥協熱水洗布與仿生伸手拖地的絕佳甜點機。",
+      "msrp_twd": 19980,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "suction_pa": 7000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 97
+      },
+      "pros": [
+        "不到 2 萬元下放高階才有的機械臂貼邊拖地與熱水洗烘",
+        "97mm 主機高度比旗艦略矮，更容易鑽入家具底部",
+        "支援自動添加清潔液與語音視訊巡邏"
+      ],
+      "cons": [
+        "7,000Pa 吸力雖夠用但略低於新一代萬 Pa 旗艦",
+        "邊刷無外擴機械臂"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.dreame.tw/"
+      },
+      "sources": [
+        "追覓台灣官網",
+        "PTT E-appliance 看板"
+      ]
+    }
+  ]
+}

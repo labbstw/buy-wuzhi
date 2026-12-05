@@ -1,0 +1,111 @@
+{
+  "retention_policy": {
+    "recent_years": 5,
+    "keep_evergreen": true,
+    "target_marketplaces": ["PChome 24h", "momo購物網", "酷澎 Coupang 台灣"],
+    "description": "每日自動擴充近 5 年內於台灣主流電商（PChome 24h／momo／酷澎）販售之 3C 與家電商品；超過 5 年之長銷高熱度型號持續保留（evergreen）。"
+  },
+  "categories": {
+    "dehumidifiers": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "除濕機 一級能效", "變頻除濕機", "清淨除濕機 HEPA",
+        "Panasonic 除濕機", "日立 除濕機", "LG 除濕機", "三菱 除濕機",
+        "夏普 除濕機", "惠而浦 除濕機", "奇美 除濕機", "禾聯 除濕機", "大同 除濕機", "威技 除濕機", "聲寶 除濕機"
+      ],
+      "tracked_models": [
+        { "brand": "Panasonic 國際牌", "model": "F-Y20JH" },
+        { "brand": "Hitachi 日立", "model": "RD-200HH" },
+        { "brand": "LG 樂金", "model": "MD171QPE0" }
+      ]
+    },
+    "monitors": {
+      "ptt_board": "LCD",
+      "discover_keywords": [
+        "32吋 4K OLED 電競螢幕", "27吋 4K Type-C 螢幕", "Mini-LED HDR1000 螢幕",
+        "ASUS ROG 4K 螢幕", "ASUS ProArt 4K 螢幕", "MSI 4K 電競螢幕",
+        "LG 4K 螢幕", "Dell UltraSharp 4K 螢幕", "Dell Alienware OLED 螢幕",
+        "BenQ 4K 螢幕", "GIGABYTE 4K 螢幕", "AOC Mini-LED 螢幕",
+        "Samsung Odyssey OLED 螢幕", "Acer 4K 電競螢幕", "Philips 4K 螢幕", "ViewSonic 4K 螢幕"
+      ],
+      "tracked_models": [
+        { "brand": "ASUS ROG", "model": "PG32UCDM" },
+        { "brand": "MSI 微星", "model": "MPG 321URX QD-OLED" },
+        { "brand": "Dell 戴爾", "model": "U2723QE" }
+      ]
+    },
+    "air-purifiers": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "空氣清淨機 HEPA", "寵物空氣清淨機", "除甲醛空氣清淨機",
+        "LG 空氣清淨機", "飛利浦 空氣清淨機", "夏普 空氣清淨機",
+        "小米 空氣淨化器", "Dyson 空氣清淨機", "Blueair 空氣清淨機",
+        "Coway 空氣清淨機", "Electrolux 空氣清淨機", "3M 空氣清淨機", "Honeywell 空氣清淨機"
+      ],
+      "tracked_models": [
+        { "brand": "LG 樂金", "model": "AS651DSS0" },
+        { "brand": "Philips 飛利浦", "model": "AC1715" },
+        { "brand": "Xiaomi 小米", "model": "Air Purifier 4 Pro" }
+      ]
+    },
+    "laptops": {
+      "ptt_board": "nb-shopping",
+      "discover_keywords": [
+        "MacBook Air M3", "MacBook Pro M4", "ASUS Zenbook 筆電", "ASUS ROG 電競筆電",
+        "Acer Swift 輕薄筆電", "Acer Nitro 電競筆電", "MSI 電競筆電", "MSI Prestige 筆電",
+        "Lenovo ThinkPad 筆電", "Lenovo Yoga 筆電", "HP Pavilion 筆電", "Dell XPS 筆電", "LG gram 輕薄筆電"
+      ],
+      "tracked_models": [
+        { "brand": "Apple 蘋果", "model": "MacBook Air 13 (M3)" },
+        { "brand": "ASUS 華碩", "model": "Zenbook 14 OLED (UX3405)" }
+      ]
+    },
+    "smartphones": {
+      "ptt_board": "MobileComm",
+      "discover_keywords": [
+        "iPhone 16 Pro", "iPhone 16", "Samsung Galaxy S24", "Samsung Galaxy A55",
+        "Google Pixel 9", "ASUS Zenfone 11", "ASUS ROG Phone",
+        "Xiaomi 14 5G 手機", "POCO 5G 手機", "Sony Xperia 5G 手機", "OPPO Reno 5G 手機", "vivo X100 手機"
+      ],
+      "tracked_models": [
+        { "brand": "Apple 蘋果", "model": "iPhone 16 Pro (256GB)" },
+        { "brand": "Samsung 三星", "model": "Galaxy S24 Ultra (256GB)" }
+      ]
+    },
+    "headphones": {
+      "ptt_board": "Headphone",
+      "discover_keywords": [
+        "AirPods Pro 2", "Sony WF-1000XM5", "Sony WH-1000XM5",
+        "Bose 降噪耳機", "soundcore 降噪耳機", "Technics 真無線耳機",
+        "Sennheiser Momentum 真無線", "JBL 降噪耳機", "Audio-Technica 藍牙耳機", "Nothing Ear 藍牙耳機"
+      ],
+      "tracked_models": [
+        { "brand": "Apple 蘋果", "model": "AirPods Pro 2 (USB-C)" },
+        { "brand": "Sony 索尼", "model": "WF-1000XM5" }
+      ]
+    },
+    "robot-vacuums": {
+      "ptt_board": "E-appliance",
+      "discover_keywords": [
+        "石頭 掃拖機器人", "追覓 掃拖機器人", "小米 掃拖機器人",
+        "科沃斯 掃拖機器人", "iRobot 掃拖機器人", "Narwal 雲鯨 掃拖機器人", "SwitchBot 掃拖機器人"
+      ],
+      "tracked_models": [
+        { "brand": "Roborock 石頭科技", "model": "Qrevo Master" },
+        { "brand": "Dreame 追覓", "model": "X40 Ultra" }
+      ]
+    },
+    "tablets": {
+      "ptt_board": "MobileComm",
+      "discover_keywords": [
+        "iPad Air M2", "iPad Pro M4", "iPad mini 平板",
+        "Samsung Galaxy Tab S9", "Samsung Galaxy Tab S10", "小米平板",
+        "Lenovo 平板電腦", "ASUS 平板", "OPPO Pad 平板"
+      ],
+      "tracked_models": [
+        { "brand": "Apple 蘋果", "model": "iPad Air 11 (M2)" },
+        { "brand": "Samsung 三星", "model": "Galaxy Tab S9 (128GB)" }
+      ]
+    }
+  }
+}

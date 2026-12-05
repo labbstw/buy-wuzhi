@@ -1,0 +1,294 @@
+{
+  "categoryId": "laptops",
+  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "products": [
+    {
+      "id": "apple-macbook-air-13-m3",
+      "categoryId": "laptops",
+      "brand": "Apple 蘋果",
+      "model": "MacBook Air 13 (M3)",
+      "name": "Apple MacBook Air 13吋 M3 16GB/512GB 輕薄筆電",
+      "tagline": "無風扇零噪音＋全天候 18 小時續航，學生與上班族萬用標竿",
+      "buyingTip": "標配升級 16GB RAM 後戰力大增，文書、寫程式與輕剪片首選。",
+      "msrp_twd": 39900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "macOS",
+        "cpu_series": "Apple M3 (8核CPU/10核GPU)",
+        "gpu_type": "Apple Silicon GPU",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "screen_size_inch": 13.6,
+        "panel_type": "IPS",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.24,
+        "battery_wh": 52.6,
+        "usb_c_pd_charging": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "1.24 kg 鋁合金輕薄機身，無風扇設計完全靜音",
+        "實測文書續航可輕鬆撐過完整工作日不帶充電器",
+        "MagSafe 磁吸充電＋雙 Thunderbolt 支援外接雙螢幕（闔蓋）"
+      ],
+      "cons": [
+        "螢幕仍為 60Hz 更新率",
+        "原廠標準保固僅 1 年（AppleCare+ 需另購）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/macbook-air/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT Mac 看板"
+      ]
+    },
+    {
+      "id": "apple-macbook-pro-14-m4",
+      "categoryId": "laptops",
+      "brand": "Apple 蘋果",
+      "model": "MacBook Pro 14 (M4)",
+      "name": "Apple MacBook Pro 14吋 M4 16GB/512GB 專業筆電",
+      "tagline": "120Hz Mini-LED 頂級螢幕＋完整 HDMI/SD 卡槽，創作者與工程師主力",
+      "buyingTip": "重度編譯、4K 剪片或追求 120Hz XDR 螢幕畫質直接上 Pro 14。",
+      "msrp_twd": 54900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "macOS",
+        "cpu_series": "Apple M4 (10核CPU/10核GPU)",
+        "gpu_type": "Apple Silicon GPU",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "screen_size_inch": 14.2,
+        "panel_type": "Mini-LED",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.55,
+        "battery_wh": 72.4,
+        "usb_c_pd_charging": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "Liquid Retina XDR 120Hz Mini-LED 螢幕畫質與亮度業界頂尖",
+        "內建 HDMI 2.1、SDXC 讀卡機與三組 Thunderbolt 4",
+        "六揚聲器音響與長效續航表現極佳"
+      ],
+      "cons": [
+        "定價破 5.4 萬元且升級記憶體／硬碟選配價格高",
+        "1.55 kg 略重於極致輕薄筆電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/macbook-pro/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT Mac 看板"
+      ]
+    },
+    {
+      "id": "asus-zenbook-14-oled-ux3405",
+      "categoryId": "laptops",
+      "brand": "ASUS 華碩",
+      "model": "Zenbook 14 OLED (UX3405)",
+      "name": "ASUS 華碩 Zenbook 14 OLED UX3405 Core Ultra 7 32GB/1TB 輕薄筆電",
+      "tagline": "1.2 kg 超輕薄 Windows 旗艦，直給 3K 120Hz OLED 與 32GB RAM",
+      "buyingTip": "Windows 輕薄筆電顏值與規格天花板，32GB+1TB 一步到位免煩惱。",
+      "msrp_twd": 42900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 7 155H",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 32,
+        "ssd_gb": 1024,
+        "screen_size_inch": 14.0,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.2,
+        "battery_wh": 75,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "1.2 kg 輕盈機身塞入 75Wh 大電池與雙 Thunderbolt 4 + HDMI 2.1",
+        "3K 120Hz OLED 螢幕色彩鮮豔流暢",
+        "32GB RAM + 1TB SSD 與台灣 2 年保固誠意足"
+      ],
+      "cons": [
+        "記憶體為板載焊死不可自行擴充",
+        "高負載時風扇聲略明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.asus.com/tw/laptops/for-home/zenbook/"
+      },
+      "sources": [
+        "ASUS 台灣官網",
+        "PTT nb-shopping 看板"
+      ]
+    },
+    {
+      "id": "acer-swift-go-14-sfg14-73",
+      "categoryId": "laptops",
+      "brand": "Acer 宏碁",
+      "model": "Swift Go 14 (SFG14-73)",
+      "name": "Acer 宏碁 Swift Go 14 SFG14-73 Core Ultra 5 16GB/512GB AI 輕薄筆電",
+      "tagline": "3 萬元內 Windows 文書筆電高 CP 值神機，連接埠完整免帶轉接器",
+      "buyingTip": "大學生與小資上班族最推的 2.5～3 萬級輕薄筆電，支援雙 SSD 擴充。",
+      "msrp_twd": 28900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 5 125H",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "screen_size_inch": 14.0,
+        "panel_type": "IPS",
+        "refresh_rate_hz": 60,
+        "weight_kg": 1.32,
+        "battery_wh": 65,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "不到 3 萬元即享 Core Ultra 處理器、雙 Thunderbolt 4 與 HDMI",
+        "保留第二組 M.2 SSD 插槽方便日後自行擴充容量",
+        "1.32 kg 輕量好攜帶"
+      ],
+      "cons": [
+        "部分版本為 60Hz IPS 面板，色彩不如 OLED 款驚豔",
+        "記憶體不可擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.acer.com/tw-zh/"
+      },
+      "sources": [
+        "Acer 台灣官網",
+        "PTT nb-shopping 看板"
+      ]
+    },
+    {
+      "id": "asus-rog-zephyrus-g14-ga403",
+      "categoryId": "laptops",
+      "brand": "ASUS ROG",
+      "model": "Zephyrus G14 (GA403)",
+      "name": "ASUS ROG Zephyrus G14 GA403 14吋 3K 120Hz OLED RTX 4060 西風之神電競筆電",
+      "tagline": "CNC 全鋁機身僅 1.5 kg 的西風之神，3K OLED＋RTX 4060 行動創作電競全能",
+      "buyingTip": "討厭傳統電競筆電笨重外型、想一台兼顧質感辦公與 3A 遊戲的夢幻機種。",
+      "msrp_twd": 59999,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "AMD Ryzen 9 8945HS",
+        "gpu_type": "RTX 4050/4060 獨顯",
+        "ram_gb": 32,
+        "ssd_gb": 1024,
+        "screen_size_inch": 14.0,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "weight_kg": 1.5,
+        "battery_wh": 73,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "1.5 kg CNC 鋁合金機身質感媲美 MacBook，帶去咖啡廳毫無違和感",
+        "3K 120Hz G-Sync OLED 螢幕＋六揚聲器影音體驗頂級",
+        "支援 100W USB-C PD 外出輕便充電"
+      ],
+      "cons": [
+        "高階定價近 6 萬元",
+        "14 吋薄型機身全速跑 3A 遊戲時鍵盤上方溫度較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://rog.asus.com/tw/laptops/rog-zephyrus/"
+      },
+      "sources": [
+        "ASUS ROG 台灣官網",
+        "PTT nb-shopping 看板"
+      ]
+    },
+    {
+      "id": "msi-katana-15-b13v",
+      "categoryId": "laptops",
+      "brand": "MSI 微星",
+      "model": "Katana 15 B13V",
+      "name": "MSI 微星 Katana 15 B13V 15.6吋 144Hz RTX 4060 電競筆電",
+      "tagline": "3.5 萬元級滿血 RTX 4060 高 CP 值電競主力，擴充記憶體與硬碟彈性大",
+      "buyingTip": "預算有限想暢玩 3A 遊戲與跑繪圖軟體的實用首選；機身較重適合定點使用。",
+      "msrp_twd": 35900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core i7-13620H",
+        "gpu_type": "RTX 4050/4060 獨顯",
+        "ram_gb": 16,
+        "ssd_gb": 1024,
+        "screen_size_inch": 15.6,
+        "panel_type": "IPS",
+        "refresh_rate_hz": 144,
+        "weight_kg": 2.25,
+        "battery_wh": 53.5,
+        "usb_c_pd_charging": false,
+        "warranty_years": 2
+      },
+      "pros": [
+        "105W 滿血版 RTX 4060 獨顯，遊戲效能對得起價格",
+        "雙記憶體插槽與雙 M.2 插槽可自由升級",
+        "15.6 吋 144Hz 螢幕＋獨立數字鍵盤"
+      ],
+      "cons": [
+        "2.25 kg 較重且不支援 Type-C PD 充電",
+        "螢幕色域為基礎 45% NTSC，不適合專業修圖"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://tw.msi.com/Laptops"
+      },
+      "sources": [
+        "MSI 台灣官網",
+        "PTT nb-shopping 看板"
+      ]
+    }
+  ]
+}

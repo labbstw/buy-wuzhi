@@ -1,0 +1,276 @@
+{
+  "categoryId": "tablets",
+  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "products": [
+    {
+      "id": "apple-ipad-air-11-m2",
+      "categoryId": "tablets",
+      "brand": "Apple 蘋果",
+      "model": "iPad Air 11 (M2)",
+      "name": "Apple iPad Air 11吋 M2 128GB Wi-Fi 平板電腦",
+      "tagline": "學生筆記與日常主力最均衡 iPad，M2 晶片＋支援 Apple Pencil Pro",
+      "buyingTip": "多數人買平板的黃金甜蜜點，128GB 起跳不再捉襟見肘。",
+      "msrp_twd": 19900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "iPadOS",
+        "screen_size_inch": 11.0,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 60,
+        "stylus_included": false,
+        "chipset": "Apple M2",
+        "storage_gb": 128,
+        "weight_g": 462,
+        "battery_mah": 7606
+      },
+      "pros": [
+        "M2 晶片效能充裕，搭配 GoodNotes / Procreate 筆記繪圖超流暢",
+        "橫向前置鏡頭視訊構圖自然，支援最新 Apple Pencil Pro",
+        "462g 輕巧好攜帶"
+      ],
+      "cons": [
+        "螢幕仍維持 60Hz 更新率",
+        "觸控筆與巧控鍵盤皆需額外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/ipad-air/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT iOS / MobileComm 看板"
+      ]
+    },
+    {
+      "id": "apple-ipad-pro-11-m4",
+      "categoryId": "tablets",
+      "brand": "Apple 蘋果",
+      "model": "iPad Pro 11 (M4)",
+      "name": "Apple iPad Pro 11吋 M4 256GB 串聯式 OLED 旗艦平板",
+      "tagline": "5.3mm 史上最薄機身＋雙層串聯式 120Hz OLED 螢幕，平板界絕對天花板",
+      "buyingTip": "專業插畫、影音剪輯與極致螢幕控唯一首選，444g 甚至比 iPad Air 還輕。",
+      "msrp_twd": 34900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "iPadOS",
+        "screen_size_inch": 11.0,
+        "panel_type": "OLED / AMOLED",
+        "refresh_rate_hz": 120,
+        "stylus_included": false,
+        "chipset": "Apple M4",
+        "storage_gb": 256,
+        "weight_g": 444,
+        "battery_mah": 8160
+      },
+      "pros": [
+        "Ultra Retina XDR 雙層 OLED 120Hz 畫質、對比與 HDR 亮度無可挑剔",
+        "444g 超輕量＋5.3mm 纖薄機身，單手握持無負擔",
+        "M4 晶片＋Thunderbolt 4 高速傳輸"
+      ],
+      "cons": [
+        "起跳價 3.49 萬元，加上筆與鍵盤逼近一台 MacBook",
+        "僅相容新款 Apple Pencil Pro / USB-C，舊筆不通用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/ipad-pro/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT iOS 看板"
+      ]
+    },
+    {
+      "id": "apple-ipad-10th",
+      "categoryId": "tablets",
+      "brand": "Apple 蘋果",
+      "model": "iPad (第 10 代)",
+      "name": "Apple iPad 第10代 10.9吋 64GB Wi-Fi 平板電腦",
+      "tagline": "萬元出頭入門蘋果平板，追劇、看 PDF 與長輩視訊長銷首選",
+      "buyingTip": "預算一萬出頭純追劇與輕度上網非常夠用；若要裝大量遊戲建議選 256GB。",
+      "msrp_twd": 11900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "iPadOS",
+        "screen_size_inch": 10.9,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 60,
+        "stylus_included": false,
+        "chipset": "Apple A14 Bionic",
+        "storage_gb": 64,
+        "weight_g": 477,
+        "battery_mah": 7606
+      },
+      "pros": [
+        "官方調降定價至 1.19 萬元，改採全螢幕與 USB-C 介面",
+        "系統流暢耐用，追劇與長輩看股票新聞超省心",
+        "橫向立體聲雙揚聲器"
+      ],
+      "cons": [
+        "非全貼合螢幕，手寫時筆尖與畫面略有間距",
+        "64GB 容量較緊繃，不支援磁吸無線充電手寫筆"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/ipad-10.9/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT iOS 看板"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-s9",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab S9 (128GB)",
+      "name": "Samsung 三星 Galaxy Tab S9 11吋 120Hz AMOLED 防水旗艦平板",
+      "tagline": "盒裝直接送 S Pen＋IP68 全機防水＋120Hz AMOLED，Android 旗艦首選",
+      "buyingTip": "不用額外花四千塊買筆，16:10 比例看 Netflix 與漫畫比 iPad 黑邊更少。",
+      "msrp_twd": 23990,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11.0,
+        "panel_type": "OLED / AMOLED",
+        "refresh_rate_hz": 120,
+        "stylus_included": true,
+        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
+        "storage_gb": 128,
+        "weight_g": 498,
+        "battery_mah": 8400
+      },
+      "pros": [
+        "隨盒標配免充電低延遲 S Pen，開箱直接做筆記",
+        "平板界極罕見 IP68 防水防塵，泡澡追劇也安心",
+        "120Hz Dynamic AMOLED 2X 螢幕＋AKG 四揚聲器＋支援 microSD 擴充"
+      ],
+      "cons": [
+        "部分專業創作 App 生態仍略少於 iPadOS",
+        "498g 重量略重於 iPad Pro 11"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.samsung.com/tw/tablets/galaxy-tab-s/"
+      },
+      "sources": [
+        "三星台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-s9-fe",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab S9 FE (128GB)",
+      "name": "Samsung 三星 Galaxy Tab S9 FE 10.9吋 90Hz 防水含 S Pen 平板",
+      "tagline": "1.3 萬級學生筆記神機：附贈 S Pen＋IP68 防水＋可插記憶卡",
+      "buyingTip": "預算 1.3 萬左右想買來上課做筆記與看講義，免額外買筆 CP 值極高。",
+      "msrp_twd": 13900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 10.9,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 90,
+        "stylus_included": true,
+        "chipset": "Exynos 1380",
+        "storage_gb": 128,
+        "weight_g": 523,
+        "battery_mah": 8000
+      },
+      "pros": [
+        "1.39 萬元即內附 S Pen 並具備 IP68 防水防塵",
+        "90Hz 螢幕＋Samsung Notes 免費好用免訂閱",
+        "支援 microSD 記憶卡擴充最高 1TB"
+      ],
+      "cons": [
+        "Exynos 1380 處理器偏文書定位，不適合大型 3D 遊戲",
+        "523g 重量偏沉"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.samsung.com/tw/tablets/galaxy-tab-s/"
+      },
+      "sources": [
+        "三星台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "xiaomi-pad-6",
+      "categoryId": "tablets",
+      "brand": "Xiaomi 小米",
+      "model": "Xiaomi Pad 6 (256GB)",
+      "name": "Xiaomi 小米平板 6 11吋 2.8K 144Hz 8GB/256GB 平板電腦",
+      "tagline": "萬元內追劇遊戲無敵神機：2.8K 144Hz 螢幕＋Snapdragon 870＋四喇叭",
+      "buyingTip": "預算萬元內純追劇、打手遊、看漫畫 CP 值第一名。",
+      "msrp_twd": 10999,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11.0,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 144,
+        "stylus_included": false,
+        "chipset": "Snapdragon 870",
+        "storage_gb": 256,
+        "weight_g": 490,
+        "battery_mah": 8840
+      },
+      "pros": [
+        "萬元價位直給 2.8K 144Hz 高刷螢幕、金屬一體機身與 256GB 大容量",
+        "8840mAh 大電池＋33W 快充＋Dolby Atmos 四揚聲器",
+        "Snapdragon 870 效能穩定發熱低"
+      ],
+      "cons": [
+        "觸控筆與鍵盤需另購，筆記生態不如三星與蘋果",
+        "不支援指紋辨識與記憶卡擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.mi.com/tw/"
+      },
+      "sources": [
+        "小米台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "categoryId": "headphones",
+  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "products": [
+    {
+      "id": "apple-airpods-pro-2-usbc",
+      "categoryId": "headphones",
+      "brand": "Apple 蘋果",
+      "model": "AirPods Pro 2 (USB-C)",
+      "name": "Apple AirPods Pro (第 2 代) 配備 MagSafe 充電盒 (USB-C)",
+      "tagline": "iPhone 用戶唯一真神，業界標竿通透模式＋頂級降噪與生態無縫切換",
+      "buyingTip": "只要主力機是 iPhone / Mac，直接買這副幾乎零踩雷。",
+      "msrp_twd": 7490,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 6,
+        "total_battery_hrs": 30,
+        "multipoint": false,
+        "wireless_charging": true,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "通透模式自然度至今無人能敵，自適應音訊超聰明",
+        "Apple 裝置間無縫自動切換＋充電盒精確尋找功能",
+        "IP54 防塵抗汗與 USB-C / MagSafe 雙重充電"
+      ],
+      "cons": [
+        "不支援 LDAC / aptX 等 Android 高解析編碼",
+        "非 Apple 裝置無法使用完整多點連線與設定功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/airpods-pro/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT Headphone 看板"
+      ]
+    },
+    {
+      "id": "sony-wf-1000xm5",
+      "categoryId": "headphones",
+      "brand": "Sony 索尼",
+      "model": "WF-1000XM5",
+      "name": "Sony 索尼 WF-1000XM5 真無線主動降噪藍牙耳機",
+      "tagline": "Android 旗艦音質與降噪雙冠王，支援 LDAC 與多點連線",
+      "buyingTip": "體積比前代 XM4 縮小 25% 更好戴，搭配海綿耳塞物理隔音極強。",
+      "msrp_twd": 8990,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC",
+          "LC3"
+        ],
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 24,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "雙處理器＋8.4mm 單體，降噪深度與 LDAC 音質表現頂尖",
+        "單次開降噪續航達 8 小時，支援雙裝置藍牙多點連線",
+        "機身圓潤輕巧，配戴舒適度遠勝前代"
+      ],
+      "cons": [
+        "原廠海綿耳塞屬消耗品，約半年至一年需更換",
+        "亮面外殼略滑，單手從充電盒取出需習慣"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://store.sony.com.tw/"
+      },
+      "sources": [
+        "Sony 台灣官網",
+        "PTT Headphone 看板"
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm5",
+      "categoryId": "headphones",
+      "brand": "Sony 索尼",
+      "model": "WH-1000XM5",
+      "name": "Sony 索尼 WH-1000XM5 無線主動降噪耳罩式耳機",
+      "tagline": "通勤、搭機與咖啡廳專注神器，8 麥克風頂尖降噪＋30 小時長續航",
+      "buyingTip": "耳罩式降噪耳機長銷王者，配戴輕盈（250g）久戴不夾頭。",
+      "msrp_twd": 11900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 30,
+        "total_battery_hrs": 30,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "8 麥克風系統帶來頂級低中頻降噪與清晰通話收音",
+        "開降噪續航達 30 小時，快充 3 分鐘可聽 3 小時",
+        "支援 LDAC 與多點連線"
+      ],
+      "cons": [
+        "機身無法向內折疊收納，收納盒體積較大",
+        "無防水認證，不適合運動流汗使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://store.sony.com.tw/"
+      },
+      "sources": [
+        "Sony 台灣官網",
+        "PTT Headphone 看板"
+      ]
+    },
+    {
+      "id": "bose-qc-ultra-headphones",
+      "categoryId": "headphones",
+      "brand": "Bose",
+      "model": "QuietComfort Ultra",
+      "name": "Bose QuietComfort Ultra 消噪耳罩式耳機",
+      "tagline": "公認耳罩式消噪與配戴舒適度天花板，可折疊收納＋aptX Adaptive",
+      "buyingTip": "長途飛行與極度重視配戴鬆軟舒適感的使用者首選。",
+      "msrp_twd": 15800,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": 24,
+        "total_battery_hrs": 24,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "消噪深度與耳壓控制堪稱業界第一，久戴極為舒適",
+        "保留經典折疊設計，隨身收納比 Sony XM5 省空間",
+        "支援 Snapdragon Sound / aptX Adaptive"
+      ],
+      "cons": [
+        "開啟沉浸式空間音訊時續航會降至約 18 小時",
+        "定價偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.bose.tw/"
+      },
+      "sources": [
+        "Bose 台灣官網",
+        "PTT Headphone 看板"
+      ]
+    },
+    {
+      "id": "soundcore-liberty-4-nc",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "Liberty 4 NC",
+      "name": "soundcore Liberty 4 NC 主動降噪真無線藍牙耳機",
+      "tagline": "3 千元級降噪與續航 CP 值霸主，50 小時總續航＋LDAC＋多點連線",
+      "buyingTip": "預算 3 千上下想要接近旗艦級降噪與超長續航的通勤首選。",
+      "msrp_twd": 3490,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 50,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "3 千多元即給齊強力降噪、LDAC、無線充電與藍牙多點連線",
+        "總續航最高 50 小時，一週充一次電也夠用",
+        "App 內建豐富 EQ 與聽力補償調整"
+      ],
+      "cons": [
+        "預設調音低頻偏重，建議在 App 內微調 EQ",
+        "通透模式自然度不如高階旗艦"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.soundcore.com.tw/"
+      },
+      "sources": [
+        "soundcore 台灣官網",
+        "PTT Headphone 看板"
+      ]
+    },
+    {
+      "id": "technics-eah-az80",
+      "categoryId": "headphones",
+      "brand": "Technics",
+      "model": "EAH-AZ80",
+      "name": "Technics EAH-AZ80 旗艦降噪真無線藍牙耳機",
+      "tagline": "發燒友口碑神機，獨創三裝置多點連線＋10mm 鋁合金單體絕美音質",
+      "buyingTip": "重視純粹音質與同時連線手機／筆電／平板三裝置的商務發燒首選。",
+      "msrp_twd": 9990,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 7,
+        "total_battery_hrs": 24,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "業界罕見支援 3 裝置同時藍牙多點連線",
+        "10mm 振膜帶來極均衡細膩的解析力與寬闊音場",
+        "耳廓人體工學外殼配戴穩固舒適"
+      ],
+      "cons": [
+        "降噪深度略遜於 Sony WF-1000XM5 與 Bose",
+        "定價近萬元屬高階定位"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.panasonic.com/tw/"
+      },
+      "sources": [
+        "Technics 台灣官網",
+        "PTT Headphone 看板"
+      ]
+    }
+  ]
+}

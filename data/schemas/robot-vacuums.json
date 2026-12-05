@@ -1,0 +1,143 @@
+{
+  "categoryId": "robot-vacuums",
+  "name": "掃拖機器人",
+  "description": "比較台灣市售全能掃拖機器人的吸力、熱水洗抹布、熱風烘乾、拖布自動抬升、AI 避障與自動集塵規格。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    },
+    {
+      "id": "suction_desc",
+      "label": "最大吸力：強到弱",
+      "field": "specs.suction_pa",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "suction_pa",
+    "hot_water_mop_wash",
+    "auto_empty_dust",
+    "edge_mop_arm",
+    "body_height_mm"
+  ],
+  "groups": [
+    {
+      "id": "cleaning",
+      "label": "吸塵與拖地效能"
+    },
+    {
+      "id": "station",
+      "label": "全能基站與避障"
+    }
+  ],
+  "fields": [
+    {
+      "id": "suction_pa",
+      "label": "最大吸力",
+      "group": "cleaning",
+      "type": "number",
+      "unit": "Pa",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1000,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "mop_auto_lift",
+      "label": "遇地毯拖布自動抬升",
+      "group": "cleaning",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "edge_mop_arm",
+      "label": "仿生機械臂貼邊拖地",
+      "group": "cleaning",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "anti_tangle_brush",
+      "label": "防毛髮纏繞滾刷",
+      "group": "cleaning",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "auto_empty_dust",
+      "label": "基站自動集塵",
+      "group": "station",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "hot_water_mop_wash",
+      "label": "熱水洗抹布",
+      "group": "station",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "hot_air_drying",
+      "label": "熱風烘乾抹布",
+      "group": "station",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "ai_obstacle_avoidance",
+      "label": "AI 鏡頭／結構光避障",
+      "group": "station",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "body_height_mm",
+      "label": "主機高度",
+      "group": "station",
+      "type": "number",
+      "unit": "mm",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "lower"
+    }
+  ]
+}

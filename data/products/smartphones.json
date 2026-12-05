@@ -1,0 +1,294 @@
+{
+  "categoryId": "smartphones",
+  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "products": [
+    {
+      "id": "apple-iphone-16-pro",
+      "categoryId": "smartphones",
+      "brand": "Apple 蘋果",
+      "model": "iPhone 16 Pro (256GB)",
+      "name": "Apple iPhone 16 Pro 256GB 鈦金屬 5G 智慧型手機",
+      "tagline": "A18 Pro 晶片＋5 倍四重反射稜鏡長焦＋4K 120fps 錄影旗艦",
+      "buyingTip": "今年小尺寸 Pro 終於下放 5 倍光學長焦，手感與錄影規格無可挑剔。",
+      "msrp_twd": 40400,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "iOS",
+        "chipset": "Apple A18 Pro",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "screen_size_inch": 6.3,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 3582,
+        "fast_charge_w": 27,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 199
+      },
+      "pros": [
+        "6.3 吋超窄邊框機身同時擁有 5 倍光學長焦鏡頭",
+        "4K 120fps 杜比視界錄影與混音功能業界無對手",
+        "A18 Pro 單核效能與長期 iOS 更新支援度頂尖"
+      ],
+      "cons": [
+        "有線快充速度仍落後 Android 陣營旗艦",
+        "新增相機控制鍵初次使用需時間適應位置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/iphone-16-pro/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "apple-iphone-16",
+      "categoryId": "smartphones",
+      "brand": "Apple 蘋果",
+      "model": "iPhone 16 (128GB)",
+      "name": "Apple iPhone 16 128GB 5G 智慧型手機",
+      "tagline": "170g 輕巧手感＋A18 晶片＋動作按鈕，日常最順手的新世代 iPhone",
+      "buyingTip": "不執著 120Hz 與長焦鏡頭的果粉首選，重量比 Pro 輕了近 30 克。",
+      "msrp_twd": 29900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "iOS",
+        "chipset": "Apple A18",
+        "ram_gb": 8,
+        "storage_gb": 128,
+        "screen_size_inch": 6.1,
+        "refresh_rate_hz": 60,
+        "telephoto_lens": false,
+        "battery_mah": 3561,
+        "fast_charge_w": 25,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 170
+      },
+      "pros": [
+        "170g 輕盈好握，直上 A18 晶片與 8GB RAM 支援 Apple Intelligence",
+        "新增微距攝影與動作按鈕，日常體驗大幅升級",
+        "續航表現較前代明顯進步"
+      ],
+      "cons": [
+        "螢幕仍停留在 60Hz 更新率",
+        "無獨立光學長焦鏡頭，USB-C 為 USB 2.0 速度"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.apple.com/tw/iphone-16/"
+      },
+      "sources": [
+        "Apple 台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s24-ultra",
+      "categoryId": "smartphones",
+      "brand": "Samsung 三星",
+      "model": "Galaxy S24 Ultra (256GB)",
+      "name": "Samsung 三星 Galaxy S24 Ultra 12GB/256GB 鈦金屬 AI 旗艦手機",
+      "tagline": "演唱會神機＋抗反光平面螢幕＋內建 S Pen＋Galaxy AI 全能機皇",
+      "buyingTip": "愛拍演唱會、常記事或需要雙長焦（3x+5x）的 Android 旗艦不二之選。",
+      "msrp_twd": 43900,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Android",
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.8,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 5000,
+        "fast_charge_w": 45,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 232
+      },
+      "pros": [
+        "獨家 Gorilla Armor 抗反光平面螢幕，大太陽下閱讀清晰度稱王",
+        "雙光學長焦（3x + 5x 5000萬畫素）搭配 S Pen 實用度無可取代",
+        "承諾 7 年系統與安全性更新"
+      ],
+      "cons": [
+        "232g 機身偏重且直角邊框單手久握略硌手",
+        "45W 快充速度相較陸系旗艦保守"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.samsung.com/tw/smartphones/galaxy-s24-ultra/"
+      },
+      "sources": [
+        "三星台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "google-pixel-9-pro",
+      "categoryId": "smartphones",
+      "brand": "Google",
+      "model": "Pixel 9 Pro (256GB)",
+      "name": "Google Pixel 9 Pro 16GB/256GB 5G AI 旗艦手機",
+      "tagline": "6.3 吋單手尺寸塞入完整 Pro 三鏡頭與 16GB RAM，純淨 Android 拍照標竿",
+      "buyingTip": "喜歡小機身單手操作、重視原生 AI 功能與自然人像色彩的最佳選擇。",
+      "msrp_twd": 36990,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Android",
+        "chipset": "Google Tensor G4",
+        "ram_gb": 16,
+        "storage_gb": 256,
+        "screen_size_inch": 6.3,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 4700,
+        "fast_charge_w": 27,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 199
+      },
+      "pros": [
+        "6.3 吋黃金握感完整保留 5 倍長焦與 Super Actua 超亮螢幕",
+        "16GB 大記憶體＋7 年 Pixel Feature Drop 更新",
+        "超音波指紋辨識與散熱表現較前代大幅改善"
+      ],
+      "cons": [
+        "Tensor G4 遊戲極限效能不及同代 Snapdragon 旗艦",
+        "有線充電僅 27W 偏慢"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://store.google.com/tw/"
+      },
+      "sources": [
+        "Google Store 台灣",
+        "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-a55",
+      "categoryId": "smartphones",
+      "brand": "Samsung 三星",
+      "model": "Galaxy A55 5G (256GB)",
+      "name": "Samsung 三星 Galaxy A55 5G 8GB/256GB 防水中階手機",
+      "tagline": "台灣萬元中階機銷量冠軍，金屬邊框＋IP67 防水＋大電量超穩口碑",
+      "buyingTip": "孝親機、學生機與日常備用機無腦首選，通訊行與電商特價常破萬元。",
+      "msrp_twd": 15990,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Android",
+        "chipset": "Exynos 1480",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "screen_size_inch": 6.6,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": false,
+        "battery_mah": 5000,
+        "fast_charge_w": 25,
+        "wireless_charging": false,
+        "ip_rating": "IP67",
+        "weight_g": 213
+      },
+      "pros": [
+        "萬元價位罕見鋁合金金屬邊框＋雙面玻璃＋IP67 防水防塵",
+        "保留 microSD 記憶卡擴充與 5000mAh 長續航",
+        "120Hz Super AMOLED 螢幕顯示細膩"
+      ],
+      "cons": [
+        "213g 重量略沉且無無線充電",
+        "無獨立長焦鏡頭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.samsung.com/tw/smartphones/galaxy-a/"
+      },
+      "sources": [
+        "三星台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "asus-zenfone-11-ultra",
+      "categoryId": "smartphones",
+      "brand": "ASUS 華碩",
+      "model": "Zenfone 11 Ultra (256GB)",
+      "name": "ASUS 華碩 Zenfone 11 Ultra 12GB/256GB 旗艦 AI 手機",
+      "tagline": "極罕見保留 3.5mm 耳機孔＋65W 快充＋5500mAh 超大電量＋通話錄音",
+      "buyingTip": "需要內建通話錄音、有線耳機孔與兩天一充超強續航的台灣在地旗艦。",
+      "msrp_twd": 29990,
+      "priceUpdatedAt": "2026-12-05",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-05",
+      "specs": {
+        "os": "Android",
+        "chipset": "Snapdragon 8 Gen 3",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.78,
+        "refresh_rate_hz": 144,
+        "telephoto_lens": true,
+        "battery_mah": 5500,
+        "fast_charge_w": 65,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 224
+      },
+      "pros": [
+        "5500mAh 大電池＋65W 快充＋15W 無線充電，續航名列旗艦前段班",
+        "保留 3.5mm 耳機孔與台灣人超愛的內建通話錄音",
+        "搭載六軸防手震 Hybrid 雲台 3.0 與 3 倍長焦"
+      ],
+      "cons": [
+        "系統大版本更新年限（2 年）短於三星與 Google",
+        "6.78 吋大機身重量達 224g"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": "https://www.asus.com/tw/mobile-handhelds/phones/zenfone/"
+      },
+      "sources": [
+        "ASUS 台灣官網",
+        "PTT MobileComm 看板"
+      ]
+    }
+  ]
+}

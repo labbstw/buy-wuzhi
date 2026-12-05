@@ -1,0 +1,165 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = process.cwd();
+const DATA_DIR = path.join(ROOT, "data");
+const PUBLIC_DIR = path.join(ROOT, "public");
+const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://buy-wuzhi.pages.dev"
+).replace(/\/+$/, "");
+
+const GUIDE_ROUTES = [
+  "/guide/dehumidifiers/quiet-grade-1/",
+  "/guide/dehumidifiers/clothes-drying/",
+  "/guide/dehumidifiers/large-space-16l/",
+  "/guide/monitors/macbook-usbc-65w/",
+  "/guide/monitors/oled-240hz-gaming/",
+  "/guide/monitors/ps5-hdmi21-4k/",
+];
+
+function getTopVsSlugs(products, maxPairs = 20) {
+  const eligible = products
+    .filter((p) => typeof p.msrp_twd === "number" && p.msrp_twd > 0)
+    .slice(0, 24);
+  const slugs = [];
+  const seen = new Set();
+
+  for (let i = 0; i < eligible.length; i++) {
+    const a = eligible[i];
+    const candidates = eligible
+      .slice(i + 1)
+      .filter((b) => {
+        if (!a.msrp_twd || !b.msrp_twd) return false;
+        const ratio =
+          Math.abs(a.msrp_twd - b.msrp_twd) / Math.max(a.msrp_twd, b.msrp_twd);
+        return ratio <= 0.35;
+      })
+      .sort((x, y) => {
+        const xd = x.brand !== a.brand ? 0 : 1;
+        const yd = y.brand !== a.brand ? 0 : 1;
+        if (xd !== yd) return xd - yd;
+        return (
+          Math.abs((x.msrp_twd ?? 0) - (a.msrp_twd ?? 0)) -
+          Math.abs((y.msrp_twd ?? 0) - (a.msrp_twd ?? 0))
+        );
+      });
+
+    for (const b of candidates.slice(0, 2)) {
+      const sortedIds = [a.id, b.id].sort();
+      const slug = `${sortedIds[0]}-vs-${sortedIds[1]}`;
+      if (seen.has(slug)) continue;
+      seen.add(slug);
+      slugs.push(slug);
+      if (slugs.length >= maxPairs) return slugs;
+    }
+  }
+  return slugs;
+}
+
+function escapeXml(str) {
+  return str
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+function main() {
+  const today = new Date().toISOString().slice(0, 10);
+  const categoriesJson = JSON.parse(
+    fs.readFileSync(path.join(DATA_DIR, "categories.json"), "utf-8")
+  );
+
+  const urls = [
+    { loc: `${SITE_URL}/`, lastmod: today, changefreq: "daily", priority: "1.0" },
+    { loc: `${SITE_URL}/compare/`, lastmod: today, changefreq: "weekly", priority: "0.7" },
+  ];
+
+  for (const g of GUIDE_ROUTES) {
+    urls.push({
+      loc: `${SITE_URL}${g}`,
+      lastmod: today,
+      changefreq: "weekly",
+      priority: "0.9",
+    });
+  }
+
+  for (const cat of categoriesJson.categories || []) {
+    const catId = cat.id;
+    const prodPath = path.join(DATA_DIR, "products", `${catId}.json`);
+    const schemaPath = path.join(DATA_DIR, "schemas", `${catId}.json`);
+    if (!fs.existsSync(prodPath) || !fs.existsSync(schemaPath)) continue;
+
+    const dataset = JSON.parse(fs.readFileSync(prodPath, "utf-8"));
+    const schema = JSON.parse(fs.readFileSync(schemaPath, "utf-8"));
+    const activeProducts = (dataset.products || []).filter(
+      (p) => p.lifecycleStatus !== "archived"
+    );
+    const catLastMod = (dataset.lastUpdated || today).slice(0, 10);
+
+    urls.push({
+      loc: `${SITE_URL}/category/${catId}/`,
+      lastmod: catLastMod,
+      changefreq: "daily",
+      priority: "0.9",
+    });
+
+    // High-value static A vs B comparison pages
+    for (const vsSlug of getTopVsSlugs(activeProducts, 20)) {
+      urls.push({
+        loc: `${SITE_URL}/vs/${catId}/${vsSlug}/`,
+        lastmod: catLastMod,
+        changefreq: "weekly",
+        priority: "0.8",
+      });
+    }
+
+    // Quality-gated product detail pages
+    const fieldCount = (schema.fields || []).length || 1;
+    for (const p of activeProducts) {
+      let filled = 0;
+      for (const f of schema.fields || []) {
+        const v = p.specs?.[f.id];
+        if (v !== null && v !== undefined && v !== "") filled++;
+      }
+      const completeness = filled / fieldCount;
+      const shouldIndex = completeness >= 0.45 && (p.pros || []).length > 0;
+      if (!shouldIndex) continue;
+
+      urls.push({
+        loc: `${SITE_URL}/product/${catId}/${p.id}/`,
+        lastmod: (p.last_updated || catLastMod).slice(0, 10),
+        changefreq: "weekly",
+        priority: "0.8",
+      });
+    }
+  }
+
+  const xmlLines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...urls.map(
+      (u) =>
+        `  <url>\n    <loc>${escapeXml(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
+    ),
+    "</urlset>",
+    "",
+  ];
+
+  fs.mkdirSync(PUBLIC_DIR, { recursive: true });
+  fs.writeFileSync(path.join(PUBLIC_DIR, "sitemap.xml"), xmlLines.join("\n"), "utf-8");
+
+  const robotsTxt = [
+    "User-agent: *",
+    "Allow: /",
+    "",
+    `Sitemap: ${SITE_URL}/sitemap.xml`,
+    "",
+  ].join("\n");
+  fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf-8");
+
+  console.log(`[seo-files] Generated public/sitemap.xml (${urls.length} URLs) and public/robots.txt`);
+}
+
+main();

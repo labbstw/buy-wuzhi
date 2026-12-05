@@ -1,0 +1,208 @@
+{
+  "categoryId": "smartphones",
+  "name": "智慧型手機",
+  "description": "比較台灣市售 iPhone 與各大 Android 5G 手機的晶片、螢幕、相機焦段、快充續航與防水規格。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    },
+    {
+      "id": "battery_desc",
+      "label": "電池容量：大到小",
+      "field": "specs.battery_mah",
+      "direction": "desc"
+    },
+    {
+      "id": "weight_asc",
+      "label": "機身重量：輕巧優先",
+      "field": "specs.weight_g",
+      "direction": "asc"
+    }
+  ],
+  "cardSpecIds": [
+    "screen_size_inch",
+    "storage_gb",
+    "battery_mah",
+    "fast_charge_w",
+    "weight_g"
+  ],
+  "groups": [
+    {
+      "id": "core",
+      "label": "系統與核心效能"
+    },
+    {
+      "id": "display_cam",
+      "label": "螢幕與相機系統"
+    },
+    {
+      "id": "battery_body",
+      "label": "電池、快充與機身"
+    }
+  ],
+  "fields": [
+    {
+      "id": "os",
+      "label": "作業系統",
+      "group": "core",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "iOS",
+        "Android"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "chipset",
+      "label": "處理器晶片",
+      "group": "core",
+      "type": "string",
+      "unit": null,
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": null
+    },
+    {
+      "id": "ram_gb",
+      "label": "記憶體 (RAM)",
+      "group": "core",
+      "type": "number",
+      "unit": "GB",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "storage_gb",
+      "label": "儲存容量",
+      "group": "core",
+      "type": "number",
+      "unit": "GB",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "128",
+        "256",
+        "512",
+        "1024"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "screen_size_inch",
+      "label": "螢幕尺寸",
+      "group": "display_cam",
+      "type": "number",
+      "unit": "吋",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 0.1,
+      "betterDirection": null
+    },
+    {
+      "id": "refresh_rate_hz",
+      "label": "螢幕更新率",
+      "group": "display_cam",
+      "type": "number",
+      "unit": "Hz",
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "60",
+        "120",
+        "144",
+        "165"
+      ],
+      "betterDirection": "higher"
+    },
+    {
+      "id": "telephoto_lens",
+      "label": "獨立長焦鏡頭",
+      "group": "display_cam",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "battery_mah",
+      "label": "電池容量",
+      "group": "battery_body",
+      "type": "number",
+      "unit": "mAh",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 200,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "fast_charge_w",
+      "label": "有線快充瓦數",
+      "group": "battery_body",
+      "type": "number",
+      "unit": "W",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "wireless_charging",
+      "label": "支援無線充電",
+      "group": "battery_body",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "ip_rating",
+      "label": "防水防塵等級",
+      "group": "battery_body",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "IP68",
+        "IP67",
+        "IP54",
+        "無認證"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "weight_g",
+      "label": "機身重量",
+      "group": "battery_body",
+      "type": "number",
+      "unit": "g",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 5,
+      "betterDirection": "lower"
+    }
+  ]
+}

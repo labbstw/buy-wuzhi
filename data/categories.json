@@ -1,0 +1,128 @@
+{
+  "siteName": "BUY物誌",
+  "siteTagline": "台灣 3C 與家電深度規格選購資料庫",
+  "categories": [
+    {
+      "id": "dehumidifiers",
+      "name": "除濕機",
+      "shortName": "除濕機",
+      "icon": "Droplets",
+      "description": "完整收錄台灣市售熱銷除濕機，從日除濕量、一級能效貨物稅減免、運轉噪音、連續排水到乾衣清淨一次精準對比。",
+      "productCount": 107,
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "monitors",
+      "name": "4K／電競螢幕",
+      "shortName": "螢幕",
+      "icon": "Monitor",
+      "description": "深度解析 IPS、OLED、Mini-LED 面板規格，快速篩選更新率、色域覆蓋、HDMI 2.1、Type-C 供電瓦數與 KVM 切換器。",
+      "productCount": 42,
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "air-purifiers",
+      "name": "空氣清淨機",
+      "shortName": "清淨機",
+      "icon": "Wind",
+      "description": "比較台灣市售空氣清淨機的 CADR 潔淨空氣輸出量、適用坪數、HEPA 濾網等級、最低噪音、耗材成本與 App 遠端監控。",
+      "productCount": 6,
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "laptops",
+      "name": "筆記型電腦",
+      "shortName": "筆電",
+      "icon": "Laptop",
+      "description": "深度對比 MacBook、輕薄文書與電競筆電的處理器、記憶體、SSD、螢幕面板與更新率、機身重量、Type-C PD 供電與續航。",
+      "productCount": 6,
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "smartphones",
+      "name": "智慧型手機",
+      "shortName": "手機",
+      "icon": "Smartphone",
+      "description": "完整整理台灣 5G 旗艦與中高階手機的處理器、螢幕更新率、RAM/容量、長焦鏡頭、電池容量、快充瓦數與 IP 防水等級。",
+      "productCount": 6,
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "headphones",
+      "name": "藍牙／降噪耳機",
+      "shortName": "耳機",
+      "icon": "Headphones",
+      "description": "比較真無線與耳罩式主動降噪（ANC）耳機的藍牙高音質編碼（LDAC/aptX）、續航時間、防水等級、多點連線與配戴重量。",
+      "productCount": 6,
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "robot-vacuums",
+      "name": "掃拖機器人",
+      "shortName": "掃拖機",
+      "icon": "Bot",
+      "description": "對比全能基站掃拖機器人的最大吸力（Pa）、自動集塵、熱水洗抹布與熱風烘乾、拖布抬升、AI 避障與邊角伸手清潔力。",
+      "productCount": 6,
+      "lastUpdated": "2026-12-05"
+    },
+    {
+      "id": "tablets",
+      "name": "平板電腦",
+      "shortName": "平板",
+      "icon": "Tablet",
+      "description": "比較 iPad、Samsung Tab 與各大 Android 平板的螢幕尺寸與面板、更新率、處理器、觸控筆支援、重量與續航電池容量。",
+      "productCount": 6,
+      "lastUpdated": "2026-12-05"
+    }
+  ],
+  "quickScenarios": [
+    {
+      "id": "quiet-grade1-dehumidifier",
+      "title": "一級能效＋低噪音除濕機",
+      "subtitle": "運轉靜音 ≦ 36 dB 且享貨物稅退稅，臥室過夜首選",
+      "category": "dehumidifiers",
+      "query": "energy_efficiency_grade=1&noise_db_min_max=36",
+      "badge": "除濕機熱門"
+    },
+    {
+      "id": "clothes-drying-dehumidifier",
+      "title": "租屋乾衣＋連續排水大水箱",
+      "subtitle": "支援烘衣模式與外接水管，梅雨季室內晾衣不發霉",
+      "category": "dehumidifiers",
+      "query": "clothes_drying_mode=true&continuous_drainage=true&daily_capacity_l_min=10",
+      "badge": "雨季必備"
+    },
+    {
+      "id": "macbook-usbc-monitor",
+      "title": "MacBook 單線 65W 以上供電螢幕",
+      "subtitle": "4K 高解析度搭配 Type-C 一線通，桌面俐落免帶變壓器",
+      "category": "monitors",
+      "query": "usb_c_pd_watts_min=65&resolution=4K+UHD+(3840x2160)",
+      "badge": "辦公創作"
+    },
+    {
+      "id": "oled-gaming-monitor",
+      "title": "OLED／QD-OLED 高刷電競螢幕",
+      "subtitle": "240Hz 以上極速反應＋HDMI 2.1，PC 與主機雙棲旗艦",
+      "category": "monitors",
+      "query": "panel_type=OLED,QD-OLED&refresh_rate_hz_min=240",
+      "badge": "電競旗艦"
+    },
+    {
+      "id": "quiet-hepa-purifier",
+      "title": "臥室極靜音 HEPA 空氣清淨機",
+      "subtitle": "最低噪音 ≦ 25 dB＋真 HEPA 濾網，過敏族安心好眠",
+      "category": "air-purifiers",
+      "query": "noise_db_min_max=25&hepa_filter=true",
+      "badge": "抗敏必備"
+    },
+    {
+      "id": "lightweight-laptop",
+      "title": "1.4kg 以下輕薄長續航筆電",
+      "subtitle": "支援 Type-C PD 充電＋16GB 以上記憶體，通勤工作首選",
+      "category": "laptops",
+      "query": "weight_kg_max=1.4&ram_gb_min=16&usb_c_pd_charging=true",
+      "badge": "行動辦公"
+    }
+  ]
+}

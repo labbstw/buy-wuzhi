@@ -1,0 +1,163 @@
+{
+  "categoryId": "headphones",
+  "name": "藍牙／降噪耳機",
+  "description": "比較真無線藍牙耳機與耳罩式降噪耳機的 ANC 降噪、藍牙編碼、續航力、多點連線與防水等級。",
+  "defaultSort": "msrp_asc",
+  "sortOptions": [
+    {
+      "id": "msrp_asc",
+      "label": "參考定價：低到高",
+      "field": "msrp_twd",
+      "direction": "asc"
+    },
+    {
+      "id": "msrp_desc",
+      "label": "參考定價：高到低",
+      "field": "msrp_twd",
+      "direction": "desc"
+    },
+    {
+      "id": "release_desc",
+      "label": "發售年份：最新優先",
+      "field": "releaseYear",
+      "direction": "desc"
+    },
+    {
+      "id": "battery_desc",
+      "label": "總續航時間：長到短",
+      "field": "specs.total_battery_hrs",
+      "direction": "desc"
+    }
+  ],
+  "cardSpecIds": [
+    "form_factor",
+    "anc_support",
+    "total_battery_hrs",
+    "bluetooth_codecs",
+    "water_resistance"
+  ],
+  "groups": [
+    {
+      "id": "audio",
+      "label": "聲學與降噪規格"
+    },
+    {
+      "id": "connectivity",
+      "label": "連線、續航與防護"
+    }
+  ],
+  "fields": [
+    {
+      "id": "form_factor",
+      "label": "耳機型態",
+      "group": "audio",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "真無線入耳式",
+        "真無線半入耳式",
+        "耳罩式",
+        "開放式耳掛"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "anc_support",
+      "label": "主動降噪 (ANC)",
+      "group": "audio",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "transparency_mode",
+      "label": "通透／環境音模式",
+      "group": "audio",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "bluetooth_codecs",
+      "label": "支援藍牙編碼",
+      "group": "audio",
+      "type": "string_array",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "AAC",
+        "LDAC",
+        "aptX Adaptive",
+        "aptX Lossless",
+        "LC3"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "single_battery_hrs",
+      "label": "單次續航（開降噪）",
+      "group": "connectivity",
+      "type": "number",
+      "unit": "小時",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 1,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "total_battery_hrs",
+      "label": "含充電盒總續航",
+      "group": "connectivity",
+      "type": "number",
+      "unit": "小時",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 2,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "multipoint",
+      "label": "藍牙多點連線",
+      "group": "connectivity",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "wireless_charging",
+      "label": "充電盒無線充電",
+      "group": "connectivity",
+      "type": "boolean",
+      "unit": null,
+      "filterable": true,
+      "filterType": "boolean",
+      "betterDirection": null
+    },
+    {
+      "id": "water_resistance",
+      "label": "防水防塵等級",
+      "group": "connectivity",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "IPX4",
+        "IP54",
+        "IP55",
+        "IPX7",
+        "無防水認證"
+      ],
+      "betterDirection": null
+    }
+  ]
+}
