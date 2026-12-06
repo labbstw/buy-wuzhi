@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-06T22:47:15+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -123,6 +123,334 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Storage_Zone 看板討論"
+      ]
+    },
+    {
+      "id": "synology-ds223",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS223",
+      "name": "Synology DiskStation DS223 2Bay NAS 網路儲存伺服器",
+      "tagline": "適合家庭與小型辦公室的入門級 2Bay NAS 儲存方案",
+      "buyingTip": "適合預算有限且著重於基本檔案備份與私有雲架設的用戶。",
+      "msrp_twd": 8850,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": false,
+        "warranty_years": 2
+      },
+      "pros": [
+        "價格親民，適合新手入門",
+        "支援 2Bay 磁碟陣列保護資料"
+      ],
+      "cons": [
+        "記憶體無法擴充",
+        "網路孔僅支援 1Gbps"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds725",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS725+",
+      "name": "Synology DiskStation DS725+ 2Bay NAS 網路儲存伺服器",
+      "tagline": "高效能 2Bay 企業級私有雲與虛擬化應用主機",
+      "buyingTip": "適合需要較高效能處理能力及擴充彈性的小型工作團隊。",
+      "msrp_twd": 25399,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "搭載 AMD 處理器，運算效能強勁",
+        "支援 M.2 NVMe 插槽可作快取加速"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "僅 2 個硬碟槽，容量擴充受限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds425",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS425+",
+      "name": "Synology DiskStation DS425+ 4Bay NAS 網路儲存伺服器",
+      "tagline": "兼具容量與效能的 4Bay 資料集中管理中心",
+      "buyingTip": "推薦給需要更大儲存空間與多硬碟容錯能力的進階家庭與SOHO族。",
+      "msrp_twd": 18150,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "4Bay 槽數提供更大儲存容量與彈性",
+        "支援記憶體擴充與 SSD 快取"
+      ],
+      "cons": [
+        "內建網路孔僅 1Gbps",
+        "體積較 2Bay 機型稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds225",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS225+",
+      "name": "Synology DiskStation DS225+ 2Bay NAS 網路儲存伺服器",
+      "tagline": "效能升級的 2Bay 檔案伺服器與備份中心",
+      "buyingTip": "追求效能與穩定性的個人工作室與進階玩家首選。",
+      "msrp_twd": 11150,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援記憶體擴充提升多工表現",
+        "完整的 Plus 系列軟體生態系支援"
+      ],
+      "cons": [
+        "硬碟槽數僅有 2 個",
+        "未內建高速網路孔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds925",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS925+",
+      "name": "Synology DiskStation DS925+ 4Bay NAS 網路儲存伺服器",
+      "tagline": "旗艦級 4Bay 高效能資料儲存與虛擬化應用伺服器",
+      "buyingTip": "適合對讀寫效能、虛擬化及擴充性有高要求的專業工作室與中小企業。",
+      "msrp_twd": 27199,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "4Bay 大容量搭配高效能處理器",
+        "支援 2.5GbE 網路與 M.2 NVMe 插槽"
+      ],
+      "cons": [
+        "售價較高，適合商用或重度玩家",
+        "運作時需注意散熱與噪音空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds223j",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS223j",
+      "name": "Synology DiskStation DS223j 2Bay NAS 網路儲存伺服器",
+      "tagline": "經濟實惠的輕量級 2Bay 個人雲端備份解決方案",
+      "buyingTip": "預算有限且僅需基礎檔案備份與照片同步的使用者最佳選擇。",
+      "msrp_twd": 5999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": false,
+        "warranty_years": 2
+      },
+      "pros": [
+        "價格極具競爭力",
+        "省電且操作介面直覺友善"
+      ],
+      "cons": [
+        "硬體規格較基本，不支援進階虛擬化",
+        "記憶體與硬體無法擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds423",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS423",
+      "name": "Synology DiskStation DS423 4Bay NAS 網路儲存伺服器",
+      "tagline": "多硬碟槽高效能資料共享與安全監控中心",
+      "buyingTip": "適合需要大容量儲存及多路監控錄影功能的中小企業或家庭。",
+      "msrp_twd": 11800,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "提供 4Bay 充裕硬碟擴充空間",
+        "原廠提供三年保固更安心"
+      ],
+      "cons": [
+        "記憶體無法自行擴充",
+        "網路孔維持 1Gbps 標準速率"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds925neo",
+      "categoryId": "nas",
+      "brand": "Synology",
+      "model": "DS925neo+",
+      "name": "Synology 群暉 DiskStation DS925neo+ 4Bay NAS網路儲存伺服器",
+      "tagline": "效能強悍的 4Bay 網路儲存伺服器，滿足家庭與小型辦公室的多工需求",
+      "buyingTip": "適合需要大容量、資料備份與虛擬化應用的進階使用者。",
+      "msrp_twd": 19999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 4 個硬碟槽，擴充性佳",
+        "具備 M.2 NVMe 插槽可作為快取加速"
+      ],
+      "cons": [
+        "價格相對入門款偏高",
+        "高負載時需注意散熱與噪音"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

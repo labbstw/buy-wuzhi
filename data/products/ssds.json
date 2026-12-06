@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-06T22:46:54+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -123,6 +123,498 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Storage_Zone 看板討論"
+      ]
+    },
+    {
+      "id": "samsung-mz-v9p2t0bw",
+      "categoryId": "ssds",
+      "brand": "Samsung 三星",
+      "model": "MZ-V9P2T0BW",
+      "name": "SAMSUNG 三星 990 PRO 2TB NVMe M.2 2280 PCIe 固態硬碟",
+      "tagline": "旗艦級高速效能，搭載獨立 DRAM 快取的頂級 PCIe 4.0 SSD",
+      "buyingTip": "適合高階電競玩家、創作者及追求極致讀寫速度的專業工作者。",
+      "msrp_twd": 16999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 2,
+        "read_speed_mbps": 7450,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "頂級 PCIe 4.0 讀寫效能，近乎榨乾介面極限",
+        "配備獨立 DRAM 快取，大檔案傳輸穩定"
+      ],
+      "cons": [
+        "官方定價與售價相對高昂",
+        "高負載運作下發熱量較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-mz-v9p4t0bw",
+      "categoryId": "ssds",
+      "brand": "Samsung 三星",
+      "model": "MZ-V9P4T0BW",
+      "name": "SAMSUNG 三星 990 PRO 4TB NVMe M.2 2280 PCIe 固態硬碟",
+      "tagline": "超大容量旗艦固態硬碟，兼具速度與海量儲存空間",
+      "buyingTip": "適合需要存放大量 4K 影片、3A 大作遊戲庫的重度使用者。",
+      "msrp_twd": 30499,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 4,
+        "read_speed_mbps": 7450,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "擁有 4TB 超大容量與旗艦讀寫速度",
+        "具備獨立 DRAM 快取，維持長效穩定"
+      ],
+      "cons": [
+        "價格昂貴，入手門檻高",
+        "無內建散熱片版本需額外加裝主機板散熱片"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-mz-v9p1t0bw",
+      "categoryId": "ssds",
+      "brand": "Samsung 三星",
+      "model": "MZ-V9P1T0BW",
+      "name": "SAMSUNG 三星 990 PRO 1TB NVMe M.2 2280 PCIe 固態硬碟",
+      "tagline": "高效能 PCIe 4.0 系統碟首選，速度與穩定兼具",
+      "buyingTip": "適合做為一般遊戲玩家與日常高效能系統碟使用。",
+      "msrp_twd": 8799,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": 7450,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "強悍的隨機讀寫能力",
+        "支援三星 Magician 軟體管理工具"
+      ],
+      "cons": [
+        "1TB 容量在現今大作遊戲時代較易用盡",
+        "價格比同級競品略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-mz-v9p2t0cw",
+      "categoryId": "ssds",
+      "brand": "Samsung 三星",
+      "model": "MZ-V9P2T0CW",
+      "name": "SAMSUNG 三星 990 PRO 含散熱片 2TB NVMe M.2 2280 PCIe 固態硬碟",
+      "tagline": "PS5 擴充推薦，原廠專用散熱片提供最佳散熱與效能",
+      "buyingTip": "PS5 主機擴充或無主機板散熱片使用者的絕佳選擇。",
+      "msrp_twd": 17699,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 2,
+        "read_speed_mbps": 7450,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "內建高效原廠散熱片，完美相容 PS5 規範",
+        "有效壓制高速運轉時的溫度"
+      ],
+      "cons": [
+        "帶散熱片的厚度需注意部分筆電或小主機相容性",
+        "價格較無散熱片版本稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-mz-v9p4t0cw",
+      "categoryId": "ssds",
+      "brand": "Samsung 三星",
+      "model": "MZ-V9P4T0CW",
+      "name": "SAMSUNG 三星 990 PRO 含散熱片 4TB NVMe M.2 2280 PCIe 固態硬碟",
+      "tagline": "海量大容量與強效散熱片兼備，PS5 與旗艦PC升級首選",
+      "buyingTip": "推薦給預算充足且需要極致容量與散熱防護的玩家。",
+      "msrp_twd": 23999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 4,
+        "read_speed_mbps": 7450,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "4TB 超大容量搭配原廠散熱片",
+        "長時間高效運作依然穩定"
+      ],
+      "cons": [
+        "售價高昂",
+        "散熱片體積較大，安裝前需確認空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-mz-v9p1t0cw",
+      "categoryId": "ssds",
+      "brand": "Samsung 三星",
+      "model": "MZ-V9P1T0CW",
+      "name": "SAMSUNG 三星 990 PRO 含散熱片 1TB NVMe M.2 2280 PCIe 固態硬碟",
+      "tagline": "內建專屬散熱片，隨裝即用的高效能 1TB SSD",
+      "buyingTip": "適合想直接享有良好散熱配置、無需另外購買散熱片的消費者。",
+      "msrp_twd": 9499,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": 7450,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "出廠即附美觀且高效的散熱片",
+        "讀寫效能頂尖"
+      ],
+      "cons": [
+        "1TB 容量偏小",
+        "體積受限於散熱片無法用於多數輕薄筆電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "wd-wds200t2x0e",
+      "categoryId": "ssds",
+      "brand": "WD_BLACK 黑標",
+      "model": "WDS200T2X0E",
+      "name": "WD_BLACK黑標 SN850X 2TB Gen4 NVMe PCIe SSD固態硬碟",
+      "tagline": "專為玩家打造的極速黑標，提供卓越遊戲加載體驗",
+      "buyingTip": "遊戲玩家與高效能需求者的熱門高 CP 值選擇。",
+      "msrp_twd": 19195,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 2,
+        "read_speed_mbps": 7300,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "遊戲模式 2.0 支援，針對遊戲效能優化",
+        "具備優秀的持續寫入表現與 DRAM 快取"
+      ],
+      "cons": [
+        "高負載下溫度表現一般，建議搭配主機板散熱片",
+        "標準版未附散熱片"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-skc3000d-4096g",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "SKC3000D/4096G",
+      "name": "金士頓 Kingston KC3000 4TB PCIe 4.0 NVMe M.2 SSD",
+      "tagline": "石墨烯鋁合金散熱貼片，兼顧大容量與高速表現",
+      "buyingTip": "適合需要大容量、高耐寫度且看重品牌保固與性價比的專業用戶。",
+      "msrp_twd": 22666,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 4,
+        "read_speed_mbps": 7000,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "4TB 大容量中相對實惠的選擇",
+        "搭載獨立 DRAM 快取與石墨烯散熱貼"
+      ],
+      "cons": [
+        "極速表現略遜於三星 990 PRO",
+        "薄型設計在緊湊空間需注意散熱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "crucial-ct2000t500ssd8",
+      "categoryId": "ssds",
+      "brand": "Crucial 美光",
+      "model": "CT2000T500SSD8",
+      "name": "Crucial T500 2TB PCIe Gen4 NVMe SSD 固態硬碟",
+      "tagline": "美光原廠高品質快閃記憶體，效能與能耗比表現優異",
+      "buyingTip": "追求穩定性與原廠顆粒品質的進階玩家首選。",
+      "msrp_twd": 13490,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 2,
+        "read_speed_mbps": 7300,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "美光原廠 NAND 顆粒，品質有保障",
+        "讀寫速度快且具備不俗的能源效率"
+      ],
+      "cons": [
+        "標準版散熱貼片較薄",
+        "高負載下需要良好的主機對流散熱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-creator-phone-ssd-2tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "CREATOR PHONE SSD 2TB",
+      "name": "SanDisk CREATOR PHONE SSD MagSafe 磁吸外接式 SSD 2TB",
+      "tagline": "專為手機創作者設計的 MagSafe 磁吸外接固態硬碟",
+      "buyingTip": "適合搭配 iPhone 進行 ProRes 影片直錄與行動辦公的影音創作者。",
+      "msrp_twd": 11688,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 2,
+        "read_speed_mbps": 2000,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "MagSafe 磁吸設計，完美貼合支援的手機設備",
+        "提供高速外接傳輸，適合手機直錄 4K 影片"
+      ],
+      "cons": [
+        "價格相較傳統外接硬碟偏高",
+        "僅限特定支援磁吸或需搭配磁吸殼使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e62m-2tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk",
+      "model": "E62M 2TB",
+      "name": "SanDisk E62M 2TB PHONE SSD MagSafe 外接式 SSD",
+      "tagline": "專為手機創作打造的 MagSafe 磁吸高速外接硬碟",
+      "buyingTip": "支援 MagSafe 磁吸設計，非常適合 iPhone 拍片與行動創作者使用。",
+      "msrp_twd": 11688,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 2,
+        "read_speed_mbps": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援 MagSafe 磁吸功能，完美搭配 iPhone 使用",
+        "2TB 大容量可存放大量高畫質影片素材"
+      ],
+      "cons": [
+        "價格相對一般外接硬碟高昂",
+        "詳細讀取速度與效能規格原廠未完整揭露"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-creator-phone-ssd-1tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk",
+      "model": "Creator Phone SSD 1TB",
+      "name": "SanDisk 1TB CREATOR PHONE SSD MagSafe 磁吸外接式 SSD",
+      "tagline": "演唱會與手機拍片神器，MagSafe 磁吸帶著走",
+      "buyingTip": "1TB 容量適合日常手機 4K 影片拍攝與快速備份。",
+      "msrp_twd": 7088,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "MagSafe 磁吸設計方便固定於手機背面",
+        "體積輕巧便於攜帶，適合演唱會與戶外拍攝"
+      ],
+      "cons": [
+        "1TB 容量對長時間 4K 錄影來說較為吃緊",
+        "詳細效能規格數據有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,16 +1,16 @@
 {
   "categoryId": "routers",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-06T22:46:30+08:00",
   "products": [
     {
       "id": "asus-rt-be88u",
       "categoryId": "routers",
       "brand": "ASUS 華碩",
-      "model": "RT-BE88U Wi-Fi 7",
-      "name": "ASUS 華碩 RT-BE88U Wi-Fi 7 Wi-Fi 6/7 路由器",
-      "tagline": "雙 10G 埠＋四組 2.5G 埠有線怪獸，中華電信 1G/2G 光世代首選",
-      "buyingTip": "定價 NT$ 10,990 落在同品類主流價位帶；最高有線孔速率達 10Gbps（高於同級中位數）。",
-      "msrp_twd": 10990,
+      "model": "RT-BE88U",
+      "name": "ASUS RT-BE88U BE7200 WiFi 7 AiMesh 雙頻電競路由器",
+      "tagline": "豐富有線擴充與強大雙頻效能的 Wi-Fi 7 路由器",
+      "buyingTip": "適合有多台有線設備連接需求的重度網路使用者。",
+      "msrp_twd": 9999,
       "priceUpdatedAt": "2026-12-06",
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -24,12 +24,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "雙 10G 埠＋四組 2.5G 埠有線怪獸，中華電信 1G/2G 光世代首選",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "具備豐富的有線連接埠與 10G 支援",
+        "雙頻 Wi-Fi 7 速率表現優異"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "雙頻設計未包含 6GHz 頻段",
+        "機身較重且佔空間"
       ],
       "links": {
         "shopee": null,
@@ -39,8 +39,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT Broad_Band 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -123,6 +123,293 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Broad_Band 看板討論"
+      ]
+    },
+    {
+      "id": "asus-rt-be92u",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "RT-BE92U",
+      "name": "ASUS RT-BE92U BE9700 三頻 WiFi 7 路由器",
+      "tagline": "支援 10G 有線連接的頂級三頻 Wi-Fi 7 路由器",
+      "buyingTip": "適合需要高速有線與無線傳輸的進階家庭或小型辦公室。",
+      "msrp_twd": 7899,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援最新的 Wi-Fi 7 與三頻技術",
+        "配備 10G 有線連接埠"
+      ],
+      "cons": [
+        "價格相對一般雙頻路由器偏高",
+        "體積可能較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rog-rapture-gt-be25000",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "ROG Rapture GT-BE25000",
+      "name": "ASUS ROG Rapture GT-BE25000 WiFi 7 AiMesh 四頻電競路由器",
+      "tagline": "極致效能的 Wi-Fi 7 四頻旗艦電競路由器",
+      "buyingTip": "專為硬核玩家打造，提供頂級無線速率與低延遲表現。",
+      "msrp_twd": 23990,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "頂規四頻配置，頻段分配充裕",
+        "專屬電競加速與炫酷外型"
+      ],
+      "cons": [
+        "價格極高，適合發燒友",
+        "耗電量與發熱量較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rog-strix-gs-be18000",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "ROG STRIX GS-BE18000",
+      "name": "ASUS ROG STRIX GS-BE18000 WiFi 7 AiMesh 三頻電競路由器",
+      "tagline": "兼具潮流外型與高效能的 Wi-Fi 7 三頻電競路由器",
+      "buyingTip": "適合預算較旗艦款親民但仍追求電競低延遲的玩家。",
+      "msrp_twd": 12999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "三頻 Wi-Fi 7 效能強悍",
+        "ROG Strix 系列電競風格設計"
+      ],
+      "cons": [
+        "體積偏大",
+        "價格仍屬中高階定位"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-zenwifi-bd5",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "ZenWiFi BD5 三入組",
+      "name": "ASUS ZenWiFi BD5 雙頻 Wi-Fi 7 網狀路由器（三入組）",
+      "tagline": "親民好上手的 Wi-Fi 7 Mesh 組合，全屋無死角高速覆蓋",
+      "buyingTip": "適合預算有限但想升級 Wi-Fi 7 網狀網路的中大型透天或坪數較大家庭。",
+      "msrp_twd": 7999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援最新 Wi-Fi 7 技術，提供更低延遲",
+        "三入組配置覆蓋範圍廣，組網方便"
+      ],
+      "cons": [
+        "僅為雙頻規格且未支援 6GHz 頻段",
+        "有線網路孔最高速率僅 1Gbps"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rt-be82u",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "RT-BE82U",
+      "name": "ASUS RT-BE82U WiFi 7 雙頻 BE6500 路由器",
+      "tagline": "高性價比的 Wi-Fi 7 入門進階雙頻路由器",
+      "buyingTip": "適合想以合理預算升級 Wi-Fi 7 世代的一般家庭。",
+      "msrp_twd": 4799,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "價格親民的 Wi-Fi 7 機種",
+        "支援 AiMesh 擴充彈性高"
+      ],
+      "cons": [
+        "僅支援雙頻，無 6GHz",
+        "有線孔為 2.5G 規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-zenwifi-bt8",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "ZenWiFi BT8",
+      "name": "ASUS ZenWiFi BT8 BE14000 三頻 WiFi 7 AiMesh 網狀路由器",
+      "tagline": "旗艦級三頻 Wi-Fi 7 Mesh 網狀系統",
+      "buyingTip": "適合追求極速無線回程與大坪數無縫覆蓋的高階家庭。",
+      "msrp_twd": 7999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "三頻 Wi-Fi 7 支援 6GHz 頻段",
+        "提供 10G 有線連接能力"
+      ],
+      "cons": [
+        "單價較高",
+        "體積相對一般路由器稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-zenwifi-bt10",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "ZenWiFi BT10",
+      "name": "ASUS ZenWiFi BT10 三頻 Wi-Fi 7 AiMesh 路由器（單入）",
+      "tagline": "旗艦級三頻 Wi-Fi 7 效能，多重高速有線孔滿足極致需求",
+      "buyingTip": "適合追求頂級網路效能、擁有光纖多gigabit寬頻或大量高速傳輸需求的使用者。",
+      "msrp_twd": 12990,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 6GHz 頻段與三頻架構，頻寬超大",
+        "具備高階有線網路孔速率，滿足高速傳輸"
+      ],
+      "cons": [
+        "單入價格較高，組建 Mesh 成本相對提升",
+        "體積較大，擺放需要較多空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
