@@ -31,7 +31,7 @@ DATA_ROOT = REPO_ROOT / "data"
 if str(AUTOMATION_DIR) not in sys.path:
     sys.path.insert(0, str(AUTOMATION_DIR))
 
-from llm_enricher import LLMEnricher
+from llm_enricher import LLMEnricher, QuotaExhaustedError
 from schemas import (
     CategorySchema,
     ProductDataset,
@@ -379,71 +379,115 @@ def process_category(
     )
 
     updated_products = list(dataset.products)
-    changes_since_save = 0
+    batch_size = 10
 
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        future_map = {}
-        for query, official_url, prefetched_item in targets:
-            existing_rec = next(
-                (rec for m, rec in existing_by_model.items() if m in query.lower()),
-                None,
-            )
-            fut = pool.submit(
-                _enrich_single_candidate,
-                enricher,
-                schema,
-                query,
-                prefetched_item,
-                ptt_board,
-                official_url,
-                existing_rec,
-                full_catalog,
-            )
-            future_map[fut] = (query, existing_rec)
-
-        done_count = 0
-        for fut in as_completed(future_map):
-            done_count += 1
-            query, existing_rec = future_map[fut]
-            _, enriched, err = fut.result()
-            if err:
-                if err.startswith("SKIP_NON_PRODUCT") or err == "no public evidence found":
-                    summary["skipped"].append(f"{query} ({err})")
-                else:
-                    summary["errors"].append(f"{query}: {err[:160]}")
-                continue
-            if enriched is None:
-                continue
-
-            # Enforce 5-year / evergreen admission for newly discovered products
-            if (
-                existing_rec is None
-                and enriched.releaseYear is not None
-                and enriched.releaseYear < cutoff_year
-                and not enriched.isEvergreen
-            ):
-                summary["skipped"].append(
-                    f"{enriched.brand} {enriched.model} (released {enriched.releaseYear} < {cutoff_year})"
-                )
-                continue
-
-            updated_products, action = merge_product(updated_products, enriched)
-            summary[action].append(f"{enriched.brand} {enriched.model}")
-            changes_since_save += 1
+    # Batch mode: 10 candidates per LLM API request (10x quota efficiency!)
+    prefetched_items = [item for _, _, item in targets if item is not None]
+    if full_catalog and prefetched_items:
+        total_batches = (len(prefetched_items) + batch_size - 1) // batch_size
+        for b_idx in range(total_batches):
+            chunk = prefetched_items[b_idx * batch_size : (b_idx + 1) * batch_size]
             logger.info(
-                "[%s] (%d/%d) %s -> %s (%d total)",
+                "[%s] Batch %d/%d: enriching %d candidates in 1 LLM call...",
                 cat_id,
-                done_count,
-                len(targets),
-                action.upper(),
-                enriched.id,
-                len(updated_products),
+                b_idx + 1,
+                total_batches,
+                len(chunk),
             )
+            try:
+                records = enricher.enrich_batch(schema, chunk)
+            except QuotaExhaustedError as exc:
+                logger.warning("[%s] Quota exhausted; stopping early cleanly: %s", cat_id, str(exc)[:120])
+                summary["errors"].append("quota_exhausted_stopped_early")
+                break
+            except Exception as exc:  # noqa: BLE001
+                logger.warning("[%s] Batch %d failed: %s", cat_id, b_idx + 1, str(exc)[:140])
+                summary["errors"].append(f"batch_{b_idx + 1}: {str(exc)[:140]}")
+                continue
 
-            # Incremental checkpoint save every 10 additions/updates
-            if not dry_run and changes_since_save >= 10:
+            for enriched in records:
+                if (
+                    enriched.releaseYear is not None
+                    and enriched.releaseYear < cutoff_year
+                    and not enriched.isEvergreen
+                ):
+                    summary["skipped"].append(
+                        f"{enriched.brand} {enriched.model} (released {enriched.releaseYear} < {cutoff_year})"
+                    )
+                    continue
+                updated_products, action = merge_product(updated_products, enriched)
+                summary[action].append(f"{enriched.brand} {enriched.model}")
+
+            if not dry_run and (summary["added"] or summary["updated"]):
                 save_dataset(cat_id, updated_products)
-                changes_since_save = 0
+                logger.info(
+                    "[%s] Checkpoint saved (%d total products).",
+                    cat_id,
+                    len(updated_products),
+                )
+    else:
+        changes_since_save = 0
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            future_map = {}
+            for query, official_url, prefetched_item in targets:
+                existing_rec = next(
+                    (rec for m, rec in existing_by_model.items() if m in query.lower()),
+                    None,
+                )
+                fut = pool.submit(
+                    _enrich_single_candidate,
+                    enricher,
+                    schema,
+                    query,
+                    prefetched_item,
+                    ptt_board,
+                    official_url,
+                    existing_rec,
+                    full_catalog,
+                )
+                future_map[fut] = (query, existing_rec)
+
+            done_count = 0
+            for fut in as_completed(future_map):
+                done_count += 1
+                query, existing_rec = future_map[fut]
+                _, enriched, err = fut.result()
+                if err:
+                    if err.startswith("SKIP_NON_PRODUCT") or err == "no public evidence found":
+                        summary["skipped"].append(f"{query} ({err})")
+                    else:
+                        summary["errors"].append(f"{query}: {err[:160]}")
+                    continue
+                if enriched is None:
+                    continue
+
+                if (
+                    existing_rec is None
+                    and enriched.releaseYear is not None
+                    and enriched.releaseYear < cutoff_year
+                    and not enriched.isEvergreen
+                ):
+                    summary["skipped"].append(
+                        f"{enriched.brand} {enriched.model} (released {enriched.releaseYear} < {cutoff_year})"
+                    )
+                    continue
+
+                updated_products, action = merge_product(updated_products, enriched)
+                summary[action].append(f"{enriched.brand} {enriched.model}")
+                changes_since_save += 1
+                logger.info(
+                    "[%s] (%d/%d) %s -> %s (%d total)",
+                    cat_id,
+                    done_count,
+                    len(targets),
+                    action.upper(),
+                    enriched.id,
+                    len(updated_products),
+                )
+
+                if not dry_run and changes_since_save >= 10:
+                    save_dataset(cat_id, updated_products)
+                    changes_since_save = 0
 
     updated_products, lifecycle_stats = apply_lifecycle_policy(
         updated_products,

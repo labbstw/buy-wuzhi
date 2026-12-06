@@ -5,7 +5,7 @@ const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, "data");
 const PUBLIC_DIR = path.join(ROOT, "public");
 const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://buy-wuzhi.pages.dev"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://buywho.pages.dev"
 ).replace(/\/+$/, "");
 
 const GUIDE_ROUTES = [

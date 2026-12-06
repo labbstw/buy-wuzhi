@@ -1,5 +1,5 @@
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://buy-wuzhi.pages.dev"
+  process.env.NEXT_PUBLIC_SITE_URL || "https://buywho.pages.dev"
 ).replace(/\/+$/, "");
 
 export const SITE_NAME = "BUY物誌";
