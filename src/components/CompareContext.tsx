@@ -18,6 +18,7 @@ interface CompareContextValue {
   items: CompareItem[];
   activeCategoryId: string | null;
   notice: string | null;
+  hasVisibleBar: boolean;
   isSelected: (id: string) => boolean;
   toggleItem: (item: CompareItem) => void;
   removeItem: (id: string) => void;
@@ -104,6 +105,7 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
         items,
         activeCategoryId,
         notice,
+        hasVisibleBar,
         isSelected,
         toggleItem,
         removeItem,
@@ -113,7 +115,7 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
     >
       <div
         className={`flex min-h-screen flex-col transition-[padding] duration-200 ${
-          hasVisibleBar ? "pb-32 md:pb-24" : ""
+          hasVisibleBar ? "pb-40 md:pb-28" : ""
         }`}
       >
         {children}

@@ -19,7 +19,7 @@ export function ProductVisualCard({
   const showImage = Boolean(product.image) && !imgFailed;
 
   const altText =
-    product.imageAlt || `${product.brand} ${product.model} ${schema.name} 商品圖`;
+    product.imageAlt || `${product.brand} ${product.model} ${schema.name}`;
 
   if (showImage && product.image) {
     return (

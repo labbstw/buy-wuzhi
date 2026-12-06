@@ -149,6 +149,14 @@ export default async function ProductDetailPage({
     })
     .filter(Boolean);
 
+  const productImageUrl = product.image
+    ? product.image.startsWith("http")
+      ? product.image
+      : `${SITE_URL}${product.image.startsWith("/") ? "" : "/"}${product.image}`
+    : allInCat.length >= MIN_PRODUCTS_FOR_INDEX
+    ? `${SITE_URL}/og/prod-${schema.categoryId}-${product.id}.png`
+    : `${SITE_URL}/og/home.png`;
+
   const productLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -161,10 +169,7 @@ export default async function ProductDetailPage({
     },
     category: schema.name,
     description: `${product.tagline} ${product.buyingTip}`,
-    image:
-      allInCat.length >= MIN_PRODUCTS_FOR_INDEX
-        ? `${SITE_URL}/og/prod-${schema.categoryId}-${product.id}.png`
-        : `${SITE_URL}/og/home.png`,
+    image: productImageUrl,
     ...(additionalProperty.length > 0 ? { additionalProperty } : {}),
     ...(typeof product.msrp_twd === "number"
       ? {

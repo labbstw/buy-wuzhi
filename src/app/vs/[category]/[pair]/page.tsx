@@ -21,6 +21,7 @@ import {
 import { getTopVsPairs } from "@/lib/seo";
 import { MIN_PRODUCTS_FOR_INDEX, SITE_NAME, SITE_URL } from "@config/site";
 import { AffiliateButtons } from "@/components/AffiliateButtons";
+import { ProductVisualCard } from "@/components/ProductVisualCard";
 import { JsonLd } from "@/components/JsonLd";
 
 export function generateStaticParams() {
@@ -237,6 +238,9 @@ export default async function VsComparePage({
         {/* 自動生成的「誰該買哪台」結論卡 */}
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           <div className="rounded-2xl border border-brand-200/80 bg-brand-50/40 p-5">
+            <div className="mb-3.5">
+              <ProductVisualCard product={a} schema={schema} variant="card" />
+            </div>
             <h2 className="text-sm font-extrabold text-brand-900">
               什麼時候選 {a.brand.split(" ")[0]} {a.model}？
             </h2>
@@ -261,6 +265,9 @@ export default async function VsComparePage({
           </div>
 
           <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
+            <div className="mb-3.5">
+              <ProductVisualCard product={b} schema={schema} variant="card" />
+            </div>
             <h2 className="text-sm font-extrabold text-slate-900">
               什麼時候選 {b.brand.split(" ")[0]} {b.model}？
             </h2>

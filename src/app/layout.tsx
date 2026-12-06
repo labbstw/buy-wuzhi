@@ -19,6 +19,8 @@ const notoSansTC = Noto_Sans_TC({
   display: "swap",
 });
 
+const GSC_VERIFICATION = process.env.NEXT_PUBLIC_GSC_VERIFICATION?.trim();
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -29,9 +31,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  verification: {
-    google: "N5JQPg12DlQ61KFaf9x2BoAzLOXOe0W7zVOz-c2_JbQ",
-  },
+  ...(GSC_VERIFICATION
+    ? {
+        verification: {
+          google: GSC_VERIFICATION,
+        },
+      }
+    : {}),
   openGraph: {
     type: "website",
     locale: "zh_TW",
