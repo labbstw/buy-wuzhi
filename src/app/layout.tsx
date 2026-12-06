@@ -39,11 +39,20 @@ export const metadata: Metadata = {
     title: SITE_TITLE_DEFAULT,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
+    images: [
+      {
+        url: `${SITE_URL}/og/home.png`,
+        width: 1200,
+        height: 630,
+        alt: SITE_TITLE_DEFAULT,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE_TITLE_DEFAULT,
     description: SITE_DESCRIPTION,
+    images: [`${SITE_URL}/og/home.png`],
   },
 };
 
@@ -81,6 +90,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const catalog = getCategoriesCatalog();
+  // P1-5 RSC Payload 瘦身：只序列化導覽列實際需要的最小欄位，剔除 40 個品類長簡介
+  const navCategories = catalog.categories.map((c) => ({
+    id: c.id,
+    shortName: c.shortName,
+    icon: c.icon,
+    group: c.group,
+    productCount: c.productCount,
+  }));
 
   return (
     <html lang="zh-Hant-TW" className={notoSansTC.variable}>
@@ -91,9 +108,9 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: SPECULATION_RULES }}
         />
         <CompareProvider>
-          <SiteHeader categories={catalog.categories} />
+          <SiteHeader categories={navCategories} />
           <main className="flex-1">{children}</main>
-          <SiteFooter categories={catalog.categories} />
+          <SiteFooter categories={navCategories} />
         </CompareProvider>
       </body>
     </html>

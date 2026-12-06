@@ -19,7 +19,7 @@ import {
   formatSpecValue,
 } from "@/lib/format";
 import { getTopVsPairs } from "@/lib/seo";
-import { SITE_URL } from "@config/site";
+import { MIN_PRODUCTS_FOR_INDEX, SITE_NAME, SITE_URL } from "@config/site";
 import { AffiliateButtons } from "@/components/AffiliateButtons";
 import { JsonLd } from "@/components/JsonLd";
 
@@ -49,18 +49,41 @@ export async function generateMetadata({
   const { category, pair } = await params;
   try {
     const schema = getCategorySchema(category);
+    const allInCat = getProductsByCategory(category);
     const found = resolvePair(category, pair);
     if (!found) return { title: "找不到比較組合" };
     const { a, b } = found;
+    const isIndexed = allInCat.length >= MIN_PRODUCTS_FOR_INDEX;
+    const ogImg = isIndexed
+      ? `${SITE_URL}/og/vs-${category}-${pair}.png`
+      : `${SITE_URL}/og/home.png`;
+    const title = `${a.brand.split(" ")[0]} ${a.model} vs ${b.brand.split(" ")[0]} ${b.model} 規格差異比較｜哪台值得買？（2026）`;
+    const description = `深入比較 ${a.brand} ${a.model}（${formatCurrencyTwd(
+      a.msrp_twd
+    )}）與 ${b.brand} ${b.model}（${formatCurrencyTwd(
+      b.msrp_twd
+    )}）全套 ${schema.name}規格差異、優缺點與選購結論。`;
+
     return {
-      title: `${a.brand.split(" ")[0]} ${a.model} vs ${b.brand.split(" ")[0]} ${b.model} 規格差異比較｜哪台值得買？（2026）`,
-      description: `深入比較 ${a.brand} ${a.model}（${formatCurrencyTwd(
-        a.msrp_twd
-      )}）與 ${b.brand} ${b.model}（${formatCurrencyTwd(
-        b.msrp_twd
-      )}）全套 ${schema.name}規格差異、優缺點與選購結論。`,
+      title,
+      description,
       alternates: {
         canonical: `/vs/${category}/${pair}/`,
+      },
+      robots: isIndexed
+        ? { index: true, follow: true }
+        : { index: false, follow: true },
+      openGraph: {
+        title,
+        description,
+        url: `${SITE_URL}/vs/${category}/${pair}/`,
+        images: [{ url: ogImg, width: 1200, height: 630, alt: title }],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
+        images: [ogImg],
       },
     };
   } catch {
@@ -131,9 +154,58 @@ export default async function VsComparePage({
     ],
   };
 
+  const articleLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: `${a.brand} ${a.model} vs ${b.brand} ${b.model} 規格差異與選購結論`,
+    description: `深入比較 ${a.brand} ${a.model} 與 ${b.brand} ${b.model} 全套 ${schema.name} 規格差異。`,
+    inLanguage: "zh-Hant-TW",
+    dateModified: a.last_updated,
+    author: { "@type": "Organization", name: SITE_NAME },
+    publisher: { "@type": "Organization", name: SITE_NAME },
+    mainEntityOfPage: `${SITE_URL}/vs/${category}/${pair}/`,
+  };
+
+  const vsFaqs = [
+    {
+      q: `${a.model} 和 ${b.model} 官方參考定價差多少？`,
+      a: `${a.brand} ${a.model} 官方參考定價為 ${formatCurrencyTwd(
+        a.msrp_twd
+      )}，${b.brand} ${b.model} 官方參考定價為 ${formatCurrencyTwd(
+        b.msrp_twd
+      )}，實際優惠與贈品請以各電商通路當期活動為準。`,
+    },
+    {
+      q: `${a.model} 相較於 ${b.model} 有哪些核心優勢？`,
+      a:
+        aWins.length > 0
+          ? `${a.model} 在數據對比中勝出的項目包含：${aWins.slice(0, 3).join("、")}。`
+          : `${a.model} 主打定位為：${a.tagline}。`,
+    },
+    {
+      q: `什麼情況下更推薦購買 ${b.model}？`,
+      a:
+        bWins.length > 0
+          ? `若您重視 ${bWins.slice(0, 3).join("、")}，選擇 ${b.model} 會更符合需求。`
+          : `${b.model} 主打定位為：${b.tagline}。`,
+    },
+  ];
+
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: vsFaqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
       <JsonLd data={breadcrumbLd} />
+      <JsonLd data={articleLd} />
+      <JsonLd data={faqLd} />
 
       <div className="flex items-center gap-2 text-xs text-slate-500">
         <Link href="/" className="hover:text-brand-600">

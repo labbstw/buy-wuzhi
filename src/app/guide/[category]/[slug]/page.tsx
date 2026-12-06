@@ -10,7 +10,7 @@ import {
 import { getCategorySchema, getProductsByCategory } from "@/lib/data";
 import { formatCurrencyTwd, formatSpecValue } from "@/lib/format";
 import { getGuideBySlug, SEO_GUIDES } from "@/lib/seo";
-import { SITE_URL } from "@config/site";
+import { SITE_NAME, SITE_URL } from "@config/site";
 import { JsonLd } from "@/components/JsonLd";
 
 export function generateStaticParams() {
@@ -100,9 +100,21 @@ export default async function GuidePage({
     })),
   };
 
+  const articleLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: guide.h1,
+    description: guide.description,
+    inLanguage: "zh-Hant-TW",
+    author: { "@type": "Organization", name: SITE_NAME },
+    publisher: { "@type": "Organization", name: SITE_NAME },
+    mainEntityOfPage: `${SITE_URL}/guide/${category}/${slug}/`,
+  };
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
       <JsonLd data={breadcrumbLd} />
+      <JsonLd data={articleLd} />
       <JsonLd data={faqLd} />
       <JsonLd data={itemListLd} />
 

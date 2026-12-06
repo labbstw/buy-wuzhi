@@ -6,9 +6,10 @@
     "validate:data": "node scripts/validate-data.mjs",
     "build:search-index": "node scripts/build-search-index.mjs",
     "build:seo": "node scripts/build-seo-files.mjs",
+    "build:og": "node scripts/build-og-images.mjs",
     "predev": "node scripts/validate-data.mjs && node scripts/build-search-index.mjs && node scripts/build-seo-files.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/validate-data.mjs && node scripts/build-search-index.mjs && node scripts/build-seo-files.mjs",
+    "prebuild": "node scripts/validate-data.mjs && node scripts/build-search-index.mjs && node scripts/build-seo-files.mjs && node scripts/build-og-images.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
@@ -21,6 +22,7 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.6",
     "@types/react-dom": "^19.0.2",

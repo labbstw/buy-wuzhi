@@ -4,21 +4,28 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Grid2X2, Menu, Scale, SlidersHorizontal, X } from "lucide-react";
 import { useMemo, useState } from "react";
-import type { CategorySummary } from "@/types/catalog";
 import { useCompare } from "./CompareContext";
 import { CategoryIcon } from "./CategoryIcon";
 import { CommandSearchDialog } from "./CommandSearchDialog";
 
+export interface NavCategoryItem {
+  id: string;
+  shortName: string;
+  icon: string;
+  group?: string;
+  productCount: number;
+}
+
 const GROUP_ORDER = ["行動穿戴", "電腦周邊", "影音攝影", "生活家電", "廚房家電"];
 
-export function SiteHeader({ categories }: { categories: CategorySummary[] }) {
+export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
   const pathname = usePathname();
   const { items, activeCategoryId } = useCompare();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
 
   const grouped = useMemo(() => {
-    const map = new Map<string, CategorySummary[]>();
+    const map = new Map<string, NavCategoryItem[]>();
     for (const c of categories) {
       const g = c.group || "其他品類";
       const list = map.get(g) ?? [];

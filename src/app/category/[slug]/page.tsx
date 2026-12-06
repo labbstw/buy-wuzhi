@@ -9,7 +9,7 @@ import {
   getProductsByCategory,
 } from "@/lib/data";
 import { getGuidesByCategory, getTopVsPairs } from "@/lib/seo";
-import { SITE_URL } from "@config/site";
+import { MIN_PRODUCTS_FOR_INDEX, SITE_URL } from "@config/site";
 import { CategoryExplorer } from "@/components/CategoryExplorer";
 import { JsonLd } from "@/components/JsonLd";
 
@@ -26,11 +26,33 @@ export async function generateMetadata({
   try {
     const schema = getCategorySchema(slug);
     const products = getProductsByCategory(slug);
+    const isIndexed = products.length >= MIN_PRODUCTS_FOR_INDEX;
+    const ogImg = isIndexed
+      ? `${SITE_URL}/og/cat-${slug}.png`
+      : `${SITE_URL}/og/home.png`;
+    const title = `2026 ${schema.name}規格篩選與比較推薦（收錄 ${products.length} 款）`;
+    const description = `${schema.description} 支援多條件規格篩選與並排對比，快速找出最適合的台灣市售 ${schema.name}。`;
+
     return {
-      title: `2026 ${schema.name}規格篩選與比較推薦（收錄 ${products.length} 款）`,
-      description: `${schema.description} 支援多條件規格篩選與並排對比，快速找出最適合的台灣市售 ${schema.name}。`,
+      title,
+      description,
       alternates: {
         canonical: `/category/${slug}/`,
+      },
+      robots: isIndexed
+        ? { index: true, follow: true }
+        : { index: false, follow: true },
+      openGraph: {
+        title,
+        description,
+        url: `${SITE_URL}/category/${slug}/`,
+        images: [{ url: ogImg, width: 1200, height: 630, alt: title }],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
+        images: [ogImg],
       },
     };
   } catch {
@@ -84,9 +106,20 @@ export default async function CategoryPage({
     })),
   };
 
+  const collectionLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: `${schema.name}深度規格資料庫`,
+    description: schema.description,
+    url: `${SITE_URL}/category/${slug}/`,
+    inLanguage: "zh-Hant-TW",
+    numberOfItems: products.length,
+  };
+
   return (
     <>
       <JsonLd data={breadcrumbLd} />
+      <JsonLd data={collectionLd} />
       <JsonLd data={itemListLd} />
       <Suspense
         fallback={

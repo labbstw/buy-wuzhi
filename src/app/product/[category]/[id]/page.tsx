@@ -23,7 +23,7 @@ import {
   getSpecCompleteness,
   getTopVsPairs,
 } from "@/lib/seo";
-import { SITE_URL } from "@config/site";
+import { MIN_PRODUCTS_FOR_INDEX, SITE_URL } from "@config/site";
 import { AffiliateButtons } from "@/components/AffiliateButtons";
 import { ProductCompareButton } from "@/components/ProductCompareButton";
 import { JsonLd } from "@/components/JsonLd";
@@ -43,23 +43,43 @@ export async function generateMetadata({
   const { category, id } = await params;
   try {
     const schema = getCategorySchema(category);
+    const allInCat = getProductsByCategory(category);
     const product = getProductById(category, id);
     if (!product) return { title: "找不到商品" };
 
+    const categoryEligible = allInCat.length >= MIN_PRODUCTS_FOR_INDEX;
     const completeness = getSpecCompleteness(product, schema);
-    const shouldIndex = completeness >= 0.45 && product.pros.length > 0;
+    const shouldIndex =
+      categoryEligible && completeness >= 0.45 && product.pros.length > 0;
+    const ogImg = categoryEligible
+      ? `${SITE_URL}/og/prod-${category}-${id}.png`
+      : `${SITE_URL}/og/home.png`;
+    const title = `${product.brand} ${product.model} 完整規格、優缺點與避雷評價（2026）`;
+    const description = `${product.tagline}。參考定價 ${formatCurrencyTwd(
+      product.msrp_twd
+    )}，${product.buyingTip}`;
 
     return {
-      title: `${product.brand} ${product.model} 完整規格、優缺點與避雷評價（2026）`,
-      description: `${product.tagline}。參考定價 ${formatCurrencyTwd(
-        product.msrp_twd
-      )}，${product.buyingTip}`,
+      title,
+      description,
       alternates: {
         canonical: `/product/${category}/${id}/`,
       },
       robots: shouldIndex
         ? { index: true, follow: true }
         : { index: false, follow: true },
+      openGraph: {
+        title,
+        description,
+        url: `${SITE_URL}/product/${category}/${id}/`,
+        images: [{ url: ogImg, width: 1200, height: 630, alt: title }],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
+        images: [ogImg],
+      },
     };
   } catch {
     return { title: "找不到商品" };
@@ -115,6 +135,18 @@ export default async function ProductDetailPage({
     ],
   };
 
+  const additionalProperty = schema.fields
+    .map((f) => {
+      const val = product.specs[f.id];
+      if (val === null || val === undefined || val === "") return null;
+      return {
+        "@type": "PropertyValue",
+        name: f.label,
+        value: formatSpecValue(val, f),
+      };
+    })
+    .filter(Boolean);
+
   const productLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -127,6 +159,11 @@ export default async function ProductDetailPage({
     },
     category: schema.name,
     description: `${product.tagline} ${product.buyingTip}`,
+    image:
+      allInCat.length >= MIN_PRODUCTS_FOR_INDEX
+        ? `${SITE_URL}/og/prod-${schema.categoryId}-${product.id}.png`
+        : `${SITE_URL}/og/home.png`,
+    ...(additionalProperty.length > 0 ? { additionalProperty } : {}),
     ...(typeof product.msrp_twd === "number"
       ? {
           offers: {

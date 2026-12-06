@@ -8,6 +8,9 @@ const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://buywho.pages.dev"
 ).replace(/\/+$/, "");
 
+// Must match MIN_PRODUCTS_FOR_INDEX in config/site.ts
+const MIN_PRODUCTS_FOR_INDEX = 15;
+
 const GUIDE_ROUTES = [
   "/guide/dehumidifiers/quiet-grade-1/",
   "/guide/dehumidifiers/clothes-drying/",
@@ -15,6 +18,13 @@ const GUIDE_ROUTES = [
   "/guide/monitors/macbook-usbc-65w/",
   "/guide/monitors/oled-240hz-gaming/",
   "/guide/monitors/ps5-hdmi21-4k/",
+];
+
+const TRUST_ROUTES = [
+  "/about/",
+  "/methodology/",
+  "/privacy/",
+  "/contact/",
 ];
 
 function getTopVsSlugs(products, maxPairs = 20) {
@@ -76,6 +86,15 @@ function main() {
     { loc: `${SITE_URL}/compare/`, lastmod: today, changefreq: "weekly", priority: "0.7" },
   ];
 
+  for (const t of TRUST_ROUTES) {
+    urls.push({
+      loc: `${SITE_URL}${t}`,
+      lastmod: today,
+      changefreq: "monthly",
+      priority: "0.5",
+    });
+  }
+
   for (const g of GUIDE_ROUTES) {
     urls.push({
       loc: `${SITE_URL}${g}`,
@@ -84,6 +103,10 @@ function main() {
       priority: "0.9",
     });
   }
+
+  let indexedCatCount = 0;
+  let indexedProductCount = 0;
+  let indexedVsCount = 0;
 
   for (const cat of categoriesJson.categories || []) {
     const catId = cat.id;
@@ -96,6 +119,13 @@ function main() {
     const activeProducts = (dataset.products || []).filter(
       (p) => p.lifecycleStatus !== "archived"
     );
+
+    // P1-1 Thin-content protection: skip categories below MIN_PRODUCTS_FOR_INDEX
+    if (activeProducts.length < MIN_PRODUCTS_FOR_INDEX) {
+      continue;
+    }
+
+    indexedCatCount++;
     const catLastMod = (dataset.lastUpdated || today).slice(0, 10);
 
     urls.push({
@@ -105,8 +135,8 @@ function main() {
       priority: "0.9",
     });
 
-    // High-value static A vs B comparison pages
     for (const vsSlug of getTopVsSlugs(activeProducts, 20)) {
+      indexedVsCount++;
       urls.push({
         loc: `${SITE_URL}/vs/${catId}/${vsSlug}/`,
         lastmod: catLastMod,
@@ -115,7 +145,6 @@ function main() {
       });
     }
 
-    // Quality-gated product detail pages
     const fieldCount = (schema.fields || []).length || 1;
     for (const p of activeProducts) {
       let filled = 0;
@@ -127,6 +156,7 @@ function main() {
       const shouldIndex = completeness >= 0.45 && (p.pros || []).length > 0;
       if (!shouldIndex) continue;
 
+      indexedProductCount++;
       urls.push({
         loc: `${SITE_URL}/product/${catId}/${p.id}/`,
         lastmod: (p.last_updated || catLastMod).slice(0, 10),
@@ -159,7 +189,9 @@ function main() {
   ].join("\n");
   fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf-8");
 
-  console.log(`[seo-files] Generated public/sitemap.xml (${urls.length} URLs) and public/robots.txt`);
+  console.log(
+    `[seo-files] Generated public/sitemap.xml (${urls.length} URLs: ${indexedCatCount} categories >= ${MIN_PRODUCTS_FOR_INDEX} items, ${indexedProductCount} products, ${indexedVsCount} vs pages, ${GUIDE_ROUTES.length} guides, ${TRUST_ROUTES.length} trust pages) and public/robots.txt`
+  );
 }
 
 main();
