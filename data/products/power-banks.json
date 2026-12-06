@@ -1,6 +1,6 @@
 {
   "categoryId": "power-banks",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-06T21:36:43+08:00",
   "products": [
     {
       "id": "anker-737-powercore-24k",
@@ -47,12 +47,12 @@
     {
       "id": "xiaomi-powerbank-10000-33w",
       "categoryId": "power-banks",
-      "brand": "Xiaomi 小米",
+      "brand": "小米 Xiaomi",
       "model": "自帶線行動電源 10000 33W",
-      "name": "Xiaomi 小米 自帶線行動電源 10000 33W 行動電源",
-      "tagline": "不到 600 元自帶 Type-C 快充線＋33W 輸出，日常隨身 CP 值冠軍",
-      "buyingTip": "不到 600 元自帶 Type-C 快充線＋33W 輸出，日常隨身 CP 值冠軍，購買前建議至下方通路比價確認當期促銷與贈品。",
-      "msrp_twd": 595,
+      "name": "小米自帶線行動電源 10000 33W",
+      "tagline": "高CP值之選，內建充電線並支援 33W 快速充電",
+      "buyingTip": "追求高性價比、喜歡內建線材且需要 33W 快充的小米手機或一般用戶首選。",
+      "msrp_twd": 699,
       "priceUpdatedAt": "2026-12-06",
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -64,15 +64,16 @@
         "qi2_magsafe": false,
         "built_in_cable": true,
         "built_in_plug": false,
-        "weight_g": 212
+        "weight_g": null
       },
       "pros": [
-        "不到 600 元自帶 Type-C 快充線＋33W 輸出，日常隨身 CP 值冠軍",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "具備高性價比價格優勢",
+        "內建充電線使用方便",
+        "支援 33W 快速充電"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "外型設計較為大眾化",
+        "質感與細節處理中規中矩"
       ],
       "links": {
         "shopee": null,
@@ -82,8 +83,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT MobileComm 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -126,6 +127,391 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT MobileComm 看板討論"
+      ]
+    },
+    {
+      "id": "anker-a1664",
+      "categoryId": "power-banks",
+      "brand": "Anker",
+      "model": "A1664",
+      "name": "Anker A1664 超薄磁吸行動電源 10000mAh Qi2 30W",
+      "tagline": "支援 Qi2 磁吸快充與 30W 功率的超薄 10000mAh 行動電源",
+      "buyingTip": "支援最新的 Qi2 磁吸充電標準，適合追求極致輕薄與高功率的 iPhone 與相容手機用戶。",
+      "msrp_twd": 1890,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 30,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "支援 Qi2 磁吸無線充電技術",
+        "具備最高 30W 有線輸出快充",
+        "內建溫度監控，使用更安全"
+      ],
+      "cons": [
+        "價格相對一般行動電源高",
+        "重量與厚度因磁吸線圈會增加"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a1638",
+      "categoryId": "power-banks",
+      "brand": "Anker",
+      "model": "A1638",
+      "name": "Anker A1638 行動電源 10000mAh 45W 自帶伸縮線",
+      "tagline": "10000mAh 容量搭配 45W 強悍輸出與自帶伸縮線設計",
+      "buyingTip": "內建實用伸縮線並支援 45W 快充，能滿足多數平板與手機的快速補電需求。",
+      "msrp_twd": 1590,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 45,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "自帶伸縮線，出門免帶線更方便",
+        "單孔最高 45W 輸出，支援快充協議廣",
+        "具備數字顯示螢幕，電量一目了然"
+      ],
+      "cons": [
+        "自帶線若損壞維修較麻煩",
+        "體積因收納線材結構略顯厚重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a1695",
+      "categoryId": "power-banks",
+      "brand": "Anker",
+      "model": "A1695",
+      "name": "Anker A1695 165W 自帶伸縮線 25000mAh 行動電源",
+      "tagline": "高達 25000mAh 容量與 165W 極致功率的行動電源怪獸",
+      "buyingTip": "適合需要同時幫筆電、平板與手機充電的商務出差族與重度 3C 使用者。",
+      "msrp_twd": 2790,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 25000,
+        "max_output_w": 165,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "擁有 25000mAh 大容量，可充筆電",
+        "總輸出高達 165W，多設備同時快充",
+        "配備智慧數顯螢幕掌握狀態"
+      ],
+      "cons": [
+        "體積與重量較大，不適合日常輕便攜帶",
+        "價格帶較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a1653",
+      "categoryId": "power-banks",
+      "brand": "Anker",
+      "model": "A1653",
+      "name": "Anker A1653 直插式行動電源 5000mAh 22.5W",
+      "tagline": "輕巧便攜的直插式設計，隨插即用免接線",
+      "buyingTip": "適合不想帶著長線逛街、追求極致輕便與應急充電的族群。",
+      "msrp_twd": 690,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "直插式設計，無需額外攜帶充電線",
+        "5000mAh 輕量好拿，應急首選",
+        "具備 22.5W 快充能力"
+      ],
+      "cons": [
+        "容量較小僅能提供約一次應急充電",
+        "直插接頭可能受手機殼厚度限制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a1259",
+      "categoryId": "power-banks",
+      "brand": "Anker",
+      "model": "A1259",
+      "name": "Anker A1259 行動電源 10000mAh 30W 自帶線",
+      "tagline": "內建自帶線與 30W 輸出功率的實用 10000mAh 行動電源",
+      "buyingTip": "整合自帶線與雙向快充，日常通勤與輕旅行的平衡之選。",
+      "msrp_twd": 1290,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 30,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "內建充電線，出門少帶一條線",
+        "提供 30W 輸出與數字電量顯示",
+        "兼顧容量與體積的實用配置"
+      ],
+      "cons": [
+        "自帶線故障時整機維修較麻煩",
+        "重量略重於無自帶線款式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a1665",
+      "categoryId": "power-banks",
+      "brand": "Anker",
+      "model": "A1665",
+      "name": "Anker A1665 磁吸行動電源 5000mAh Qi2",
+      "tagline": "極致超薄 0.86cm 搭配 Qi2 磁吸快充的 5000mAh 行動電源",
+      "buyingTip": "極薄機身設計，磁吸充電不擋鏡頭，最適合 iPhone 輕量日常吸附使用。",
+      "msrp_twd": 1390,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": 20,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "0.86cm 超薄機身，手感極佳不卡手",
+        "支援 Qi2 磁吸無線快充技術",
+        "便攜無負擔"
+      ],
+      "cons": [
+        "5000mAh 容量偏小，僅適合輕度補電",
+        "無線充電轉換率通常較有線低"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-10000",
+      "categoryId": "power-banks",
+      "brand": "小米 Xiaomi",
+      "model": "磁吸自帶線行動電源 10000",
+      "name": "小米 Xiaomi 磁吸自帶線行動電源 10000 33W",
+      "tagline": "結合磁吸、大容量與自帶線的高效能行動電源。",
+      "buyingTip": "支援 33W 快充並內建充電線，兼顧無線與有線充電的多功能需求。",
+      "msrp_twd": 799,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 33.0,
+        "qi2_magsafe": true,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "10000 mAh 容量充足，滿足整日電力所需",
+        "內建充電線與磁吸設計，出門不用另外帶線"
+      ],
+      "cons": [
+        "因容量與內建線材設計，重量會比單純超薄款重",
+        "長時間快充時需注意機身發熱情況"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-10000-165w",
+      "categoryId": "power-banks",
+      "brand": "小米 Xiaomi",
+      "model": "自帶線行動電源 10000 165W",
+      "name": "小米自帶線行動電源 10000 165W",
+      "tagline": "擁有 165W 狂暴輸出的 10000mAh 頂規自帶線行動電源",
+      "buyingTip": "適合需要極致快充速度、擁有高效能筆電或特定高功率快充手機的小米生態系用戶。",
+      "msrp_twd": 1199,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 165,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "支援高達 165W 的頂級單/總輸出功率",
+        "內建充電線設計，整合度高",
+        "以 10000mAh 容量級距提供極高輸出"
+      ],
+      "cons": [
+        "10000mAh 容量消耗速度在 165W 高功率下會非常快",
+        "高功率運作時須注意發熱情況"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-5000",
+      "categoryId": "power-banks",
+      "brand": "小米 Xiaomi",
+      "model": "磁吸超薄行動電源 5000",
+      "name": "小米 Xiaomi 磁吸超薄行動電源 5000 7.5W",
+      "tagline": "極致輕薄的磁吸無線充電選擇，專為日常隨身攜帶設計。",
+      "buyingTip": "適合輕度外出、追求極致輕薄與 iPhone 磁吸便利性的使用者。",
+      "msrp_twd": 499,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": 7.5,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "機身輕薄，磁吸貼合不阻擋鏡頭",
+        "日常隨身攜帶無負擔"
+      ],
+      "cons": [
+        "容量僅 5000 mAh，無法完整充滿大容量手機",
+        "無線充電最高輸出僅 7.5W"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

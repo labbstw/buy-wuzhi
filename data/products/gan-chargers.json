@@ -1,6 +1,6 @@
 {
   "categoryId": "gan-chargers",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-06T21:36:59+08:00",
   "products": [
     {
       "id": "innergie-c6-duo-63w",
@@ -126,6 +126,174 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT MobileComm 看板討論"
+      ]
+    },
+    {
+      "id": "anker-a2683",
+      "categoryId": "gan-chargers",
+      "brand": "ANKER",
+      "model": "A2683",
+      "name": "ANKER 200W GaN 6孔桌面充電器 4C2A A2683",
+      "tagline": "擁有 6 個充電孔的高瓦數桌面充電器，滿足多設備同時充電需求",
+      "buyingTip": "適合擁有大量 3C 設備或辦公室桌面共用，注意體積較一般單頭充電器大。",
+      "msrp_twd": 2800,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "max_output_w": 200,
+        "usb_c_ports": 4,
+        "usb_a_ports": 2,
+        "foldable_plug": false,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "提供高達 200W 總輸出瓦數",
+        "具備 4 個 Type-C 與 2 個 USB-A 孔，擴充性極佳"
+      ],
+      "cons": [
+        "體積與重量較大，不適合隨身攜帶",
+        "官方詳細規格與保固年限需另行查詢"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a2674",
+      "categoryId": "gan-chargers",
+      "brand": "ANKER",
+      "model": "A2674",
+      "name": "ANKER A2674 GaN 67W 急速充電器 礦石黑",
+      "tagline": "體積小巧兼具 67W 高功率輸出，支援多種裝置急速快充",
+      "buyingTip": "日常攜帶與筆電充電的極佳平衡選擇，留意孔數配置是否符合需求。",
+      "msrp_twd": 990,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "max_output_w": 67,
+        "usb_c_ports": null,
+        "usb_a_ports": null,
+        "foldable_plug": null,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用氮化鎵技術，體積輕巧好攜帶",
+        "具備 67W 輸出，可滿足多數輕薄筆電與手機快充"
+      ],
+      "cons": [
+        "具體孔位配置與摺疊設計於原始資料中未詳載",
+        "原廠保固年限需依通路公告為準"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a121d",
+      "categoryId": "gan-chargers",
+      "brand": "ANKER",
+      "model": "A121D",
+      "name": "Anker Nano 45W GaN 螢幕充電器 (護機模式/摺疊插角)",
+      "tagline": "配備螢幕顯示與護機模式的 45W 氮化鎵充電器，支援摺疊插角",
+      "buyingTip": "適合重視即時充電狀態與安全防護的使用者。",
+      "msrp_twd": 890,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "max_output_w": 45,
+        "usb_c_ports": null,
+        "usb_a_ports": null,
+        "foldable_plug": true,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "具備實用螢幕顯示與護機模式",
+        "採用摺疊插角設計，收納方便不刮傷其他物品"
+      ],
+      "cons": [
+        "45W 瓦數對於高效能電競筆電較為不足",
+        "確切孔位數量與重量規格未完整公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "allite-65w",
+      "categoryId": "gan-chargers",
+      "brand": "Allite",
+      "model": "65W",
+      "name": "Allite 65W 氮化鎵雙孔快充",
+      "tagline": "地表最強輕巧快充，筆電手機平板一顆搞定",
+      "buyingTip": "支援多裝置快充，體積小巧並有多款美型特殊色可選。",
+      "msrp_twd": 990,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "max_output_w": 65,
+        "usb_c_ports": 2,
+        "usb_a_ports": 0,
+        "foldable_plug": true,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "體積小巧攜帶方便，比原廠充電器更輕量",
+        "雙 Type-C 孔設計，可同時為多個裝置充電"
+      ],
+      "cons": [
+        "未附帶充電線，需另外選購",
+        "原廠詳細保固年限資訊未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h 購物",
+        "嘖嘖集資專案公開資訊"
       ]
     }
   ]

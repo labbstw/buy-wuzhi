@@ -1,6 +1,6 @@
 {
   "categoryId": "smartwatches",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-06T21:36:13+08:00",
   "products": [
     {
       "id": "apple-watch-series-10",
@@ -129,6 +129,264 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT MobileComm 看板討論"
+      ]
+    },
+    {
+      "id": "apple-watch-ultra-3",
+      "categoryId": "smartwatches",
+      "brand": "Apple",
+      "model": "Watch Ultra 3",
+      "name": "Apple Watch Ultra 3 GPS + LTE 49mm 黑色鈦金屬錶殼搭配黑色配木炭色越野錶環",
+      "tagline": "極致堅固與專業運動導向的旗艦智慧手錶",
+      "buyingTip": "適合戶外極限運動愛好者及需要長效續航的 Apple 用戶。",
+      "msrp_twd": 26900,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 3,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": 61.4
+      },
+      "pros": [
+        "支援雙頻 GPS，戶外定位精準度極高",
+        "擁有 10ATM 防水等級與極致耐用的鈦金屬錶殼"
+      ],
+      "cons": [
+        "錶體較大且厚重，手腕較細者需試戴",
+        "價格昂貴，僅支援 iOS 系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw",
+        "coupang": null,
+        "official": "https://www.apple.com/tw"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-watch-series-12",
+      "categoryId": "smartwatches",
+      "brand": "Apple",
+      "model": "Watch Series 12",
+      "name": "Apple Watch Series 12 GPS+LTE 46mm 鋁金屬錶殼 深古銅色錶面-深古銅色米蘭錶帶",
+      "tagline": "具備獨立通話能力的旗艦智慧手錶",
+      "buyingTip": "適合常需外出運動且不想隨身攜帶手機的行動派用戶。",
+      "msrp_twd": 19900,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 1,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": 36.4
+      },
+      "pros": [
+        "支援 LTE 行動網路，可獨立接聽電話與收發訊息",
+        "集結完整的健康與運動追蹤配置"
+      ],
+      "cons": [
+        "需電信商申辦 eSIM 方案並支付月租費",
+        "電池續航力較短"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw",
+        "coupang": null,
+        "official": "https://www.apple.com/tw"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-watch-se-3",
+      "categoryId": "smartwatches",
+      "brand": "Apple",
+      "model": "Watch SE 3",
+      "name": "Apple Watch SE 3 GPS 40mm 午夜色鋁金屬錶殼搭配海軍色運動錶帶",
+      "tagline": "小手腕專屬的高性價比智慧手錶",
+      "buyingTip": "適合手腕較細或喜愛輕巧配戴感的 iOS 入門使用者。",
+      "msrp_twd": 7900,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 1,
+        "dual_band_gps": false,
+        "ecg_spo2": false,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": 26.4
+      },
+      "pros": [
+        "40mm 錶徑小巧輕量，無負擔感",
+        "價格實惠，享有順暢的 watchOS 生態體驗"
+      ],
+      "cons": [
+        "未搭載心電圖與血氧感測器",
+        "不支援隨顯螢幕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw",
+        "coupang": null,
+        "official": "https://www.apple.com/tw"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-watch-ultra-4",
+      "categoryId": "smartwatches",
+      "brand": "Apple",
+      "model": "Watch Ultra 4",
+      "name": "Apple Watch Ultra 4 GPS + LTE 49mm 原色鈦金屬錶殼搭配沙色越野錶環",
+      "tagline": "頂級戶外探險智慧手錶，極致效能與續航",
+      "buyingTip": "追求最新頂規戶外運動科技與軍規級耐用度的玩家首選。",
+      "msrp_twd": 25999,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 3,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": 61.8
+      },
+      "pros": [
+        "雙頻 GPS 定位極度精準，適合山林與長距離運動",
+        "頂級鈦金屬材質與 10ATM 防水，堅固耐操"
+      ],
+      "cons": [
+        "售價高昂",
+        "體積大，不適合手腕較細的使用者"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw",
+        "coupang": null,
+        "official": "https://www.apple.com/tw"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-watch-se-3-40mm",
+      "categoryId": "smartwatches",
+      "brand": "Apple",
+      "model": "Watch SE 3 40mm",
+      "name": "Apple Watch SE 3 GPS 40mm 星光色鋁金屬錶殼搭配沙色運動錶帶",
+      "tagline": "高性價比的入門智慧手錶，滿足日常健康與通知需求",
+      "buyingTip": "適合預算有限且主要使用 iPhone 的果粉入手",
+      "msrp_twd": 7900,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 1,
+        "dual_band_gps": false,
+        "ecg_spo2": false,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "價格相對親民",
+        "完整整合 Apple 蘋果生態圈"
+      ],
+      "cons": [
+        "續航力較短需每日充電",
+        "缺少進階心電圖與血氧監測"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-watch-ultra-4-49mm",
+      "categoryId": "smartwatches",
+      "brand": "Apple",
+      "model": "Watch Ultra 4 49mm",
+      "name": "Apple Watch Ultra 4 GPS + LTE 49mm 原色鈦金屬錶殼搭配原色鈦金屬米蘭式錶環",
+      "tagline": "極致堅固與戶外專業導向的旗艦智慧手錶",
+      "buyingTip": "適合戶外運動愛好者及追求頂級功能的 iPhone 用戶",
+      "msrp_twd": 30900,
+      "priceUpdatedAt": "2026-12-06",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-06",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 3,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "戶外雙頻 GPS 定位極度精準",
+        "高達 10ATM 防水等級與堅固鈦金屬錶殼"
+      ],
+      "cons": [
+        "售價高昂",
+        "錶體較大較重，不適合細手腕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
