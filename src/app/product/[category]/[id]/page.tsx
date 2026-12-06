@@ -26,6 +26,8 @@ import {
 import { MIN_PRODUCTS_FOR_INDEX, SITE_URL } from "@config/site";
 import { AffiliateButtons } from "@/components/AffiliateButtons";
 import { ProductCompareButton } from "@/components/ProductCompareButton";
+import { ProductVisualCard } from "@/components/ProductVisualCard";
+import { MobileProductActionBar } from "@/components/MobileProductActionBar";
 import { JsonLd } from "@/components/JsonLd";
 
 export function generateStaticParams() {
@@ -178,7 +180,7 @@ export default async function ProductDetailPage({
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+    <div className="mx-auto max-w-6xl px-4 py-8 pb-24 sm:px-6 md:pb-8 lg:px-8">
       <JsonLd data={breadcrumbLd} />
       <JsonLd data={productLd} />
       {/* 麵包屑 */}
@@ -209,6 +211,13 @@ export default async function ProductDetailPage({
 
       {/* 頂部總覽卡片 */}
       <section className="mt-5 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+        <div className="mb-6">
+          <ProductVisualCard
+            product={product}
+            schema={schema}
+            variant="hero"
+          />
+        </div>
         <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
           <div className="max-w-3xl">
             <div className="flex flex-wrap items-center gap-2">
@@ -254,6 +263,13 @@ export default async function ProductDetailPage({
               <span className="mt-1 block font-mono text-3xl font-extrabold text-slate-900">
                 {formatCurrencyTwd(product.msrp_twd)}
               </span>
+              {typeof product.streetPriceMin === "number" &&
+                typeof product.streetPriceMax === "number" && (
+                  <p className="mt-2 inline-flex items-center rounded-lg bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-800">
+                    近期通路行情區間：{formatCurrencyTwd(product.streetPriceMin)} ~{" "}
+                    {formatCurrencyTwd(product.streetPriceMax)}
+                  </p>
+                )}
               <p className="mt-1.5 flex items-start gap-1 text-[11px] leading-snug text-slate-500">
                 <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
                 <span>
@@ -288,7 +304,10 @@ export default async function ProductDetailPage({
         </div>
 
         {/* 高轉換導購按鈕區 */}
-        <div className="mt-6 border-t border-slate-100 pt-6">
+        <div
+          id="affiliate-buy-box"
+          className="mt-6 scroll-mt-20 border-t border-slate-100 pt-6"
+        >
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-sm font-bold text-slate-900">
               各通路即時比價與官方資訊
@@ -297,7 +316,7 @@ export default async function ProductDetailPage({
               點擊開啟新分頁查詢最新促銷與庫存
             </span>
           </div>
-          <AffiliateButtons product={product} />
+          <AffiliateButtons product={product} sourcePage="product_detail" />
         </div>
       </section>
 
@@ -528,6 +547,7 @@ export default async function ProductDetailPage({
           </div>
         </section>
       )}
+      <MobileProductActionBar product={product} />
     </div>
   );
 }

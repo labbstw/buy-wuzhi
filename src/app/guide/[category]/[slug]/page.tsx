@@ -5,6 +5,7 @@ import {
   ArrowRight,
   CheckCircle2,
   HelpCircle,
+  Scale,
   SlidersHorizontal,
 } from "lucide-react";
 import { getCategorySchema, getProductsByCategory } from "@/lib/data";
@@ -163,6 +164,22 @@ export default async function GuidePage({
             <SlidersHorizontal className="h-4 w-4" />
             在互動篩選器中進一步微調條件
           </Link>
+          {matched.length >= 2 && (
+            <Link
+              href={`/compare/?category=${encodeURIComponent(
+                category
+              )}&ids=${encodeURIComponent(
+                matched
+                  .slice(0, 3)
+                  .map((p) => p.id)
+                  .join(",")
+              )}`}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-brand-200 bg-white px-4 py-2.5 text-xs font-bold text-brand-700 shadow-sm hover:bg-brand-50"
+            >
+              <Scale className="h-4 w-4" />
+              一鍵並排比較前 {Math.min(matched.length, 3)} 名
+            </Link>
+          )}
         </div>
       </header>
 

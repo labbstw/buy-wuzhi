@@ -183,79 +183,40 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 快速選購情境 */}
+      {/* 快速選購情境與 2026 熱門選購指南（靜態 SEO 專題入口） */}
       <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
         <div className="flex items-center gap-2">
           <Sparkles className="h-5 w-5 text-brand-600" />
           <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-            快速選購情境入口
+            快速選購情境與 2026 規格排行指南
           </h2>
         </div>
         <p className="mt-1 text-sm text-slate-500">
-          一鍵帶入常見台灣選購條件，直接查看符合規格的推薦清單。
+          直接進入靜態 SEO 情境專題頁，瀏覽符合台灣居住與使用條件的精選機型、選購檢查表與常見問題 FAQ，並支援一鍵帶入互動比較器。
         </p>
 
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {catalog.quickScenarios.map((scenario) => (
-            <Link
-              key={scenario.id}
-              href={`/category/${scenario.category}/?${scenario.query}`}
-              className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-slate-50/60 p-5 transition hover:border-brand-300 hover:bg-white hover:shadow-md"
-            >
-              <div>
-                <span className="inline-block rounded-md bg-brand-100/80 px-2 py-0.5 text-[11px] font-bold text-brand-700">
-                  {scenario.badge}
-                </span>
-                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 group-hover:text-brand-700">
-                  {scenario.title}
-                </h3>
-                <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                  {scenario.subtitle}
-                </p>
-              </div>
-              <div className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600">
-                立即套用篩選
-                <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* 熱門選購指南（SEO 靜態專題） */}
-      <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
-        <div className="flex items-end justify-between gap-4">
-          <div>
-            <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-              2026 熱門選購指南與規格排行榜
-            </h2>
-            <p className="mt-1 text-sm text-slate-500">
-              依真實使用情境整理選購重點、常見問題 FAQ 與自動篩選榜單。
-            </p>
-          </div>
-        </div>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
           {SEO_GUIDES.map((g) => (
             <Link
               key={`${g.categoryId}-${g.slug}`}
               href={`/guide/${g.categoryId}/${g.slug}/`}
-              className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-brand-300 hover:shadow-md"
+              className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-md"
             >
               <div>
-                <span className="inline-block rounded bg-brand-50 px-2 py-0.5 text-[11px] font-bold text-brand-700">
+                <span className="inline-block rounded-md bg-brand-50 px-2 py-0.5 text-[11px] font-bold text-brand-700">
                   {g.badge}
                 </span>
-                <h3 className="mt-2.5 text-base font-bold text-slate-900 group-hover:text-brand-700">
+                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 group-hover:text-brand-700">
                   {g.h1}
                 </h3>
                 <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600">
                   {g.description}
                 </p>
               </div>
-              <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600">
-                查看完整指南與排行
-                <ArrowRight className="h-3.5 w-3.5" />
-              </span>
+              <div className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600">
+                查看專題與規格排行
+                <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+              </div>
             </Link>
           ))}
         </div>

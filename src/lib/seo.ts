@@ -358,6 +358,62 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
       },
     ],
   },
+  {
+    slug: "budget-under-10k",
+    categoryId: "dehumidifiers",
+    badge: "高 CP 值入門",
+    title: "2026 萬元以下一級能效除濕機推薦｜租屋套房小資省電首選",
+    h1: "2026 萬元內高 CP 值一級能效除濕機推薦",
+    description:
+      "預算 1 萬元以內也能買到台灣一級能效除濕機！完整比較 6L～12L 入門高銷量機型的水箱容量、運轉噪音、貨物稅減免與全機保固年限。",
+    intro:
+      "小資族與租屋族挑選除濕機，最在意「預算控制在萬元內」、「一級能效省電且可領貨物稅退稅 NT$500～1,200」。下方已從 BUY物誌資料庫自動篩選出所有參考定價 NT$10,000 以下且達一級能效的市售型號。",
+    buyingChecklist: [
+      "5～8 坪套房選 6L～8L 輕巧機型即可；9～13 坪建議挑 10L～12L（退稅多 NT$400～700）。",
+      "平價入門款較常出現全機保固僅 1 年的機型，在意售後建議優先看 3 年全機保固款。",
+      "若打算放在床邊過夜，務必比較最低噪音（dB），避免貪便宜買到高噪音定頻機。",
+    ],
+    filterQuery: "energy_efficiency_grade=1&price_max=10000",
+    matches: (p) =>
+      p.specs.energy_efficiency_grade === 1 &&
+      typeof p.msrp_twd === "number" &&
+      p.msrp_twd <= 10000,
+    faqs: [
+      {
+        q: "萬元以下的除濕機也能申請貨物稅退稅嗎？",
+        a: "可以！只要符合經濟部能源效率 1 級或 2 級，不論售價高低皆可依日除濕量級距申請 NT$500、NT$900 或 NT$1,200 退稅。",
+      },
+      {
+        q: "租屋小套房 6L 除濕機夠用嗎？",
+        a: "若房間在 5～8 坪以內且主要用於維持室內乾爽，6L 機型體積輕巧非常夠用；若頻繁在室內大量晾衣，建議直上 10L 以上機型效率更高。",
+      },
+    ],
+  },
+  {
+    slug: "kvm-work-gaming",
+    categoryId: "monitors",
+    badge: "雙機一鍵切換",
+    title: "2026 內建 KVM 切換器 4K 螢幕推薦｜MacBook 辦公＋桌機電競一鍵切換",
+    h1: "2026 內建 KVM 切換器 4K 螢幕推薦清單",
+    description:
+      "一套鍵盤滑鼠同時控制公司筆電與家用桌機！精選內建硬體 KVM 切換器的 4K 辦公與電競螢幕，對比 Type-C 供電瓦數、更新率與面板類型。",
+    intro:
+      "居家辦公（WFH）與雙機玩家最討厭桌面兩套鍵鼠打架。選擇內建硬體 KVM 切換器的 4K 螢幕，只需一條 Type-C 接筆電、一條 DP/HDMI 接桌機，按一下螢幕快捷鍵就能同步切換畫面與鍵盤滑鼠。",
+    buyingChecklist: [
+      "確認 KVM 搭配的 USB-C 是否具備 65W～90W 反向供電，才真正做到單線俐落桌面。",
+      "兼顧 3A 遊戲與 FPS 者可直上 144Hz～240Hz 電競 KVM 螢幕；純辦公與寫程式選 60Hz IPS Black 最護眼。",
+    ],
+    filterQuery: "kvm_switch=true&resolution=4K+UHD+(3840x2160)",
+    matches: (p) =>
+      p.specs.kvm_switch === true &&
+      p.specs.resolution === "4K UHD (3840x2160)",
+    faqs: [
+      {
+        q: "螢幕內建 KVM 切換器怎麼接線？",
+        a: "電腦 A（例如筆電）直接用一條全功能 USB-C 線連螢幕即可同時傳畫面、充電與接鍵鼠；電腦 B（例如桌機）則接 HDMI/DP 影像線加上一條 USB-B/USB-C 上行線，鍵盤滑鼠插在螢幕背後的 USB 孔即可一鍵切換。",
+      },
+    ],
+  },
 ];
 
 export function getGuidesByCategory(categoryId: string): SeoGuideConfig[] {

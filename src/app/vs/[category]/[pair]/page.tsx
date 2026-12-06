@@ -417,7 +417,7 @@ export default async function VsComparePage({
               官方參考定價：{formatCurrencyTwd(p.msrp_twd)}
             </p>
             <div className="mt-4">
-              <AffiliateButtons product={p} />
+              <AffiliateButtons product={p} sourcePage="vs_compare" />
             </div>
           </div>
         ))}

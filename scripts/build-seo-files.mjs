@@ -15,9 +15,11 @@ const GUIDE_ROUTES = [
   "/guide/dehumidifiers/quiet-grade-1/",
   "/guide/dehumidifiers/clothes-drying/",
   "/guide/dehumidifiers/large-space-16l/",
+  "/guide/dehumidifiers/budget-under-10k/",
   "/guide/monitors/macbook-usbc-65w/",
   "/guide/monitors/oled-240hz-gaming/",
   "/guide/monitors/ps5-hdmi21-4k/",
+  "/guide/monitors/kvm-work-gaming/",
 ];
 
 const TRUST_ROUTES = [

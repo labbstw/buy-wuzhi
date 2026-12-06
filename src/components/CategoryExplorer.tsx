@@ -21,6 +21,7 @@ import {
   getNumericBounds,
 } from "@/lib/format";
 import { useCompare } from "./CompareContext";
+import { ProductVisualCard } from "./ProductVisualCard";
 
 interface RangeState {
   min?: number;
@@ -759,6 +760,13 @@ export function CategoryExplorer({
                     }`}
                   >
                     <div>
+                      <div className="mb-3.5">
+                        <ProductVisualCard
+                          product={product}
+                          schema={schema}
+                          variant="card"
+                        />
+                      </div>
                       {/* 頂部品牌與參考定價 */}
                       <div className="flex items-start justify-between gap-3">
                         <div className="min-w-0">

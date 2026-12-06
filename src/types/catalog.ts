@@ -85,7 +85,11 @@ export interface Product {
   tagline: string;
   buyingTip: string;
   msrp_twd: number | null;
+  streetPriceMin?: number | null;
+  streetPriceMax?: number | null;
   priceUpdatedAt: string;
+  image?: string | null;
+  imageAlt?: string | null;
   releaseYear?: number | null;
   isEvergreen?: boolean;
   lifecycleStatus?: "active" | "evergreen" | "archived";

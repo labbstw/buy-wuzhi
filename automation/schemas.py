@@ -33,7 +33,11 @@ class ProductRecord(BaseModel):
     tagline: str = Field(..., min_length=4)
     buyingTip: str = Field(..., min_length=4)
     msrp_twd: int | None = Field(default=None, ge=0, description="Official MSRP in TWD")
+    streetPriceMin: int | None = Field(default=None, ge=0, description="Recent street price low in TWD")
+    streetPriceMax: int | None = Field(default=None, ge=0, description="Recent street price high in TWD")
     priceUpdatedAt: str = Field(..., pattern=r"^\d{4}-\d{2}-\d{2}$")
+    image: str | None = Field(default=None, description="Optional verified product image URL or /images/ path")
+    imageAlt: str | None = Field(default=None, description="Semantic alt text for product image")
     releaseYear: int | None = Field(default=None, ge=2015, le=2035)
     isEvergreen: bool = Field(
         default=False,

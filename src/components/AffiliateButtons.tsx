@@ -1,3 +1,5 @@
+"use client";
+
 import { ExternalLink } from "lucide-react";
 import {
   AFFILIATE_CONFIG,
@@ -5,6 +7,7 @@ import {
   type AffiliatePlatform,
 } from "@config/affiliate";
 import type { Product } from "@/types/catalog";
+import { trackAffiliateClick } from "@/lib/analytics";
 
 const PLATFORMS: AffiliatePlatform[] = [
   "shopee",
@@ -28,7 +31,13 @@ const PLATFORM_BUTTON_CLASSES: Record<AffiliatePlatform, string> = {
     "bg-slate-900 hover:bg-slate-800 text-white border border-slate-900 focus-visible:ring-slate-900",
 };
 
-export function AffiliateButtons({ product }: { product: Product }) {
+export function AffiliateButtons({
+  product,
+  sourcePage = "product_detail",
+}: {
+  product: Product;
+  sourcePage?: "product_detail" | "vs_compare";
+}) {
   return (
     <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
       {PLATFORMS.map((platform) => {
@@ -41,6 +50,16 @@ export function AffiliateButtons({ product }: { product: Product }) {
             href={url}
             target="_blank"
             rel="sponsored noopener noreferrer"
+            onClick={() =>
+              trackAffiliateClick({
+                categoryId: product.categoryId,
+                productId: product.id,
+                brand: product.brand,
+                model: product.model,
+                platform,
+                sourcePage,
+              })
+            }
             className={`group flex flex-col items-center justify-center rounded-xl px-3.5 py-3 text-center shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${colorClasses}`}
           >
             <span className="inline-flex items-center gap-1.5 text-sm font-bold text-white">
