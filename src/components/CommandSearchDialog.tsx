@@ -6,37 +6,40 @@ import { ArrowUpRight, Loader2, Search, X } from "lucide-react";
 import { formatCurrencyTwd } from "@/lib/format";
 import type { SearchableProduct } from "./GlobalSearch";
 
-export function CommandSearchDialog() {
+type IndexStatus = "idle" | "loading" | "ready" | "error";
+
+export function CommandSearchDialog({
+  categoryCount,
+  totalCount,
+}: {
+  categoryCount: number;
+  totalCount: number;
+}) {
   const router = useRouter();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const [query, setQuery] = useState("");
-  const [products, setProducts] = useState<SearchableProduct[] | null>(null);
-  const [loading, setLoading] = useState(false);
+  const [products, setProducts] = useState<SearchableProduct[]>([]);
+  const [status, setStatus] = useState<IndexStatus>("idle");
   const [activeIdx, setActiveIdx] = useState(0);
-  const fetchStarted = useRef(false);
 
   const ensureIndexLoaded = useCallback(async () => {
-    if (fetchStarted.current) return;
-    fetchStarted.current = true;
-    setLoading(true);
+    if (status === "loading" || status === "ready") return;
+    setStatus("loading");
     try {
       const res = await fetch("/search-index.json");
-      if (res.ok) {
-        setProducts((await res.json()) as SearchableProduct[]);
-      } else {
-        setProducts([]);
-      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = (await res.json()) as SearchableProduct[];
+      setProducts(Array.isArray(data) ? data : []);
+      setStatus("ready");
     } catch {
-      setProducts([]);
-    } finally {
-      setLoading(false);
+      setStatus("error");
     }
-  }, []);
+  }, [status]);
 
   const openModal = useCallback(() => {
-    ensureIndexLoaded();
+    void ensureIndexLoaded();
     const dlg = dialogRef.current;
     if (dlg && !dlg.open) {
       dlg.showModal();
@@ -52,7 +55,6 @@ export function CommandSearchDialog() {
     }
   }, []);
 
-  // 全站 Ctrl+K / Cmd+K 與 `/` 快速搜尋快捷鍵
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
@@ -79,7 +81,7 @@ export function CommandSearchDialog() {
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q || !products) return [];
+    if (!q || status !== "ready") return [];
     const tokens = q.split(/\s+/).filter(Boolean);
     return products
       .filter((p) => {
@@ -88,7 +90,11 @@ export function CommandSearchDialog() {
         return tokens.every((t) => hay.includes(t));
       })
       .slice(0, 10);
-  }, [products, query]);
+  }, [products, query, status]);
+
+  useEffect(() => {
+    setActiveIdx(0);
+  }, [results.length]);
 
   const navigateTo = (item: SearchableProduct) => {
     closeModal();
@@ -142,13 +148,17 @@ export function CommandSearchDialog() {
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
-              setActiveIdx(0);
+              if (status === "idle" || status === "error") {
+                void ensureIndexLoaded();
+              }
             }}
             onKeyDown={handleInputKeyDown}
-            placeholder="輸入品牌、型號或功能（例如：PG32UCDM、F-Y20JH、MacBook、iPhone）..."
+            placeholder={`輸入品牌或型號（共 ${categoryCount} 大品類、${totalCount} 款商品）...`}
             className="w-full bg-transparent px-3 py-1 text-sm text-slate-900 outline-none placeholder:text-slate-400"
           />
-          {loading && <Loader2 className="mr-2 h-4 w-4 animate-spin text-brand-600" />}
+          {status === "loading" && (
+            <Loader2 className="mr-2 h-4 w-4 animate-spin text-brand-600" />
+          )}
           <button
             type="button"
             onClick={closeModal}
@@ -163,11 +173,20 @@ export function CommandSearchDialog() {
           {query.trim().length === 0 ? (
             <div className="px-5 py-8 text-center text-xs text-slate-500">
               <p className="font-semibold text-slate-700">
-                輸入關鍵字即時搜尋全站 30 大 3C 品類商品
+                輸入關鍵字即時搜尋全站 {categoryCount} 大 3C 品類（共 {totalCount} 款商品）
               </p>
               <p className="mt-1.5 text-slate-400">
                 支援方向鍵 ↑↓ 選擇、Enter 直達詳情頁、ESC 關閉
               </p>
+            </div>
+          ) : status === "loading" ? (
+            <div className="flex items-center justify-center gap-2 px-5 py-8 text-sm text-slate-500">
+              <Loader2 className="h-4 w-4 animate-spin text-brand-600" />
+              <span>正在載入全站索引，載入完成將自動顯示結果...</span>
+            </div>
+          ) : status === "error" ? (
+            <div className="px-5 py-8 text-center text-sm text-rose-600">
+              索引載入失敗，請關閉重試。
             </div>
           ) : results.length === 0 ? (
             <div className="px-5 py-8 text-center text-sm text-slate-500">

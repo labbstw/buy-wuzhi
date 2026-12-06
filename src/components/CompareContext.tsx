@@ -94,6 +94,10 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
   const clearAll = () => setItems([]);
   const dismissNotice = () => setNotice(null);
 
+  const pathname = usePathname();
+  const hasVisibleBar =
+    !pathname?.startsWith("/compare") && (items.length > 0 || Boolean(notice));
+
   return (
     <CompareContext.Provider
       value={{
@@ -107,7 +111,13 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
         dismissNotice,
       }}
     >
-      {children}
+      <div
+        className={`flex min-h-screen flex-col transition-[padding] duration-200 ${
+          hasVisibleBar ? "pb-32 md:pb-24" : ""
+        }`}
+      >
+        {children}
+      </div>
       <StickyCompareBar />
     </CompareContext.Provider>
   );

@@ -35,6 +35,10 @@ export function SiteHeader({ categories }: { categories: CategorySummary[] }) {
   }, [categories]);
 
   const topQuickLinks = categories.slice(0, 4);
+  const totalProductCount = useMemo(
+    () => categories.reduce((sum, c) => sum + c.productCount, 0),
+    [categories]
+  );
 
   const compareHref =
     activeCategoryId && items.length >= 2
@@ -143,7 +147,10 @@ export function SiteHeader({ categories }: { categories: CategorySummary[] }) {
         </div>
 
         <div className="flex items-center gap-2">
-          <CommandSearchDialog />
+          <CommandSearchDialog
+            categoryCount={categories.length}
+            totalCount={totalProductCount}
+          />
           <Link
             href={compareHref}
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"

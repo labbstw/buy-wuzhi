@@ -270,7 +270,7 @@ export default async function ProductDetailPage({
           <div className="flex items-center gap-2 text-brand-800">
             <BarChart3 className="h-5 w-5" />
             <h2 className="text-base font-extrabold">
-              同品類規格數據定位（基於 {allInCat.length} 款 {schema.name}實測資料）
+              全站收錄規格資料庫定位（基於 {allInCat.length} 款 {schema.name}官方規格彙整）
             </h2>
           </div>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">

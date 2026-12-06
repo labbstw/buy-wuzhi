@@ -59,7 +59,7 @@ export default function HomePage() {
             </span>
             <span className="inline-flex items-center gap-1.5">
               <CheckCircle2 className="h-3.5 w-3.5 text-brand-600" />
-              官方參考定價＋社群實測避雷筆記
+              官方參考定價＋社群評價避雷彙整
             </span>
           </div>
         </div>

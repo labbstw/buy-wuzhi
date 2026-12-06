@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Loader2, Search, X } from "lucide-react";
 import { formatCurrencyTwd } from "@/lib/format";
@@ -16,35 +16,31 @@ export interface SearchableProduct {
   msrp_twd: number | null;
 }
 
+type IndexStatus = "idle" | "loading" | "ready" | "error";
+
 export function GlobalSearch({ totalCount }: { totalCount: number }) {
   const [query, setQuery] = useState("");
   const [focused, setFocused] = useState(false);
-  const [products, setProducts] = useState<SearchableProduct[] | null>(null);
-  const [loading, setLoading] = useState(false);
-  const fetchStarted = useRef(false);
+  const [products, setProducts] = useState<SearchableProduct[]>([]);
+  const [status, setStatus] = useState<IndexStatus>("idle");
 
   const ensureIndexLoaded = useCallback(async () => {
-    if (fetchStarted.current) return;
-    fetchStarted.current = true;
-    setLoading(true);
+    if (status === "loading" || status === "ready") return;
+    setStatus("loading");
     try {
       const res = await fetch("/search-index.json");
-      if (res.ok) {
-        const data = (await res.json()) as SearchableProduct[];
-        setProducts(data);
-      } else {
-        setProducts([]);
-      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = (await res.json()) as SearchableProduct[];
+      setProducts(Array.isArray(data) ? data : []);
+      setStatus("ready");
     } catch {
-      setProducts([]);
-    } finally {
-      setLoading(false);
+      setStatus("error");
     }
-  }, []);
+  }, [status]);
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q || !products) return [];
+    if (!q || status !== "ready") return [];
     const tokens = q.split(/\s+/).filter(Boolean);
     return products
       .filter((p) => {
@@ -53,7 +49,7 @@ export function GlobalSearch({ totalCount }: { totalCount: number }) {
         return tokens.every((t) => haystack.includes(t));
       })
       .slice(0, 10);
-  }, [products, query]);
+  }, [products, query, status]);
 
   const showDropdown = focused && query.trim().length > 0;
 
@@ -65,19 +61,23 @@ export function GlobalSearch({ totalCount }: { totalCount: number }) {
           type="text"
           value={query}
           onChange={(e) => {
-            ensureIndexLoaded();
             setQuery(e.target.value);
+            if (status === "idle" || status === "error") {
+              void ensureIndexLoaded();
+            }
           }}
           onFocus={() => {
             setFocused(true);
-            ensureIndexLoaded();
+            if (status === "idle" || status === "error") {
+              void ensureIndexLoaded();
+            }
           }}
-          onBlur={() => setTimeout(() => setFocused(false), 180)}
+          onBlur={() => setTimeout(() => setFocused(false), 200)}
           placeholder={`搜尋全站 ${totalCount} 款品牌、型號或關鍵字（例如：F-Y20JH、QD-OLED、Dell、變頻）...`}
           className="w-full rounded-2xl border border-slate-200 bg-white py-3.5 pl-12 pr-11 text-sm text-slate-900 shadow-lg shadow-slate-900/5 outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 sm:text-base"
           aria-label="全站型號即時搜尋"
         />
-        {loading ? (
+        {status === "loading" ? (
           <Loader2 className="absolute right-3.5 h-4 w-4 animate-spin text-brand-600" />
         ) : (
           query && (
@@ -95,9 +95,14 @@ export function GlobalSearch({ totalCount }: { totalCount: number }) {
 
       {showDropdown && (
         <div className="absolute inset-x-0 top-full z-20 mt-2 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl shadow-slate-900/10">
-          {loading && !products ? (
-            <div className="px-5 py-6 text-center text-sm text-slate-500">
-              正在載入全站型號索引...
+          {status === "loading" ? (
+            <div className="flex items-center justify-center gap-2 px-5 py-6 text-sm text-slate-500">
+              <Loader2 className="h-4 w-4 animate-spin text-brand-600" />
+              <span>正在載入全站 {totalCount} 款型號索引，載入後將自動顯示結果...</span>
+            </div>
+          ) : status === "error" ? (
+            <div className="px-5 py-6 text-center text-sm text-rose-600">
+              搜尋索引載入暫時失敗，請點擊搜尋框重試。
             </div>
           ) : results.length === 0 ? (
             <div className="px-5 py-6 text-center text-sm text-slate-500">

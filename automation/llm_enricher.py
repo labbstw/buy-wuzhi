@@ -7,6 +7,7 @@ import logging
 import os
 import time
 from datetime import date
+from pathlib import Path
 from typing import Any
 
 from schemas import (
@@ -84,6 +85,25 @@ def _build_batch_instruction(schema: CategorySchema) -> str:
 """
 
 
+def _load_brand_alias_map() -> dict[str, str]:
+    brands_path = Path(__file__).resolve().parent.parent / "config" / "brands.json"
+    if not brands_path.exists():
+        return {}
+    try:
+        data = json.loads(brands_path.read_text(encoding="utf-8"))
+        return {k.lower(): v for k, v in (data.get("brandAliasMap") or {}).items()}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+_BRAND_ALIAS_MAP = _load_brand_alias_map()
+
+
+def normalize_brand_name(raw_brand: str) -> str:
+    cleaned = " ".join(raw_brand.strip().split())
+    return _BRAND_ALIAS_MAP.get(cleaned.lower(), cleaned)
+
+
 def _normalize_record_payload(
     payload: dict[str, Any], schema: CategorySchema
 ) -> ProductRecord | None:
@@ -92,8 +112,9 @@ def _normalize_record_payload(
 
     payload = dict(payload)
     payload["categoryId"] = schema.categoryId
-    brand = str(payload.get("brand") or "unknown").strip()
+    brand = normalize_brand_name(str(payload.get("brand") or "unknown"))
     model = str(payload.get("model") or payload.get("id") or "item").strip()
+    payload["brand"] = brand
     payload["id"] = slugify_product_id(brand, model)
 
     raw_specs = payload.get("specs") or {}
