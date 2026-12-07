@@ -1,35 +1,39 @@
 {
   "categoryId": "projectors",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-07T12:49:46+08:00",
   "products": [
     {
       "id": "benq-gv50",
       "categoryId": "projectors",
       "brand": "BenQ 明基",
-      "model": "GV50 雷射天花板投影機",
-      "name": "BenQ 明基 GV50 雷射天花板投影機 智慧投影機",
-      "tagline": "臥室躺床投天花板神器！雷射光源＋內建電池＋正版 Google TV 與 Netflix",
-      "buyingTip": "核心規格具備 原生解析度 1080p FHD、亮度 (流明) 500lm，並支援 自動對焦與側投校正、內建正版 Netflix / Google TV、內建電池便攜露營（參考定價 NT$ 24,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 24900,
-      "priceUpdatedAt": "2026-12-06",
+      "model": "GV50",
+      "name": "BenQ 1080P Google TV 雷射智慧微型投影機 GV50",
+      "tagline": "內建 Google TV 與雷射光源的智慧微型投影機，適合居家娛樂與露營",
+      "buyingTip": "支援自動對焦與側投，並內建正版 Google TV 與串流影音。",
+      "msrp_twd": 22900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-07",
       "specs": {
         "resolution": "1080p FHD",
         "brightness_lumens": 500,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
-        "portable_battery": true
+        "portable_battery": false
       },
       "pros": [
-        "臥室躺床投天花板神器！雷射光源＋內建電池＋正版 Google TV 與 Netflix",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "內建正版 Google TV，觀看串流極為方便",
+        "具備自動對焦與側投校正功能，擺放彈性高"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "亮度在白天或開燈環境下可能略顯不足",
+        "體積雖可攜但未內建大容量便攜電池"
       ],
       "links": {
         "shopee": null,
@@ -39,8 +43,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT Digitalhome 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -52,7 +56,11 @@
       "tagline": "雙光源雷射+LED 2300 ISO 流明＋Dolby Vision，客廳百吋大畫面旗艦",
       "buyingTip": "核心規格具備 原生解析度 4K UHD、亮度 (流明) 2300lm，並支援 自動對焦與側投校正、內建正版 Netflix / Google TV（參考定價 NT$ 54,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 54900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "3LCD 無彩虹效應＋1000 流明高彩度＋360 度雲台支架＋Google TV",
       "buyingTip": "核心規格具備 原生解析度 1080p FHD、亮度 (流明) 1000lm，並支援 自動對焦與側投校正、內建正版 Netflix / Google TV（參考定價 NT$ 29,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,321 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Digitalhome 看板討論"
+      ]
+    },
+    {
+      "id": "benq-mx560",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "MX560",
+      "name": "BenQ 4000流明 XGA高亮度會議室投影機 MX560",
+      "tagline": "4000流明高亮度商用投影機，適合明亮會議室與教室使用",
+      "buyingTip": "採用傳統燈泡光源，解析度為 XGA，主要針對商務簡報設計。",
+      "msrp_twd": 16500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000流明高亮度，開燈環境下依然清晰",
+        "價格實惠，性價比高適合辦公室採購"
+      ],
+      "cons": [
+        "原生解析度僅 XGA，不適合看高畫質影片",
+        "未內建智慧系統或自動對焦功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-lw655",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "LW655",
+      "name": "BenQ WXGA 雷射高亮會議室投影機 4000流明 LW655",
+      "tagline": "4000流明雷射光源會議室投影機，壽命長且亮度衰減低",
+      "buyingTip": "採用雷射光源，適合長時間運作的會議室環境。",
+      "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "雷射光源壽命長，省去頻繁更換燈泡成本",
+        "4000流明亮度應對商務簡報綽綽有餘"
+      ],
+      "cons": [
+        "解析度為 WXGA，非主流 1080p 或 4K",
+        "無智慧系統需外接訊號源"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-lh650",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "LH650",
+      "name": "BenQ 雷射高亮度會議室投影機 LH650",
+      "tagline": "高亮度雷射商務投影機，提供清晰銳利的簡報畫質",
+      "buyingTip": "商務與教育高階應用款，著重於長效穩定與高亮度表現。",
+      "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "1080p解析度搭配高流明雷射光源",
+        "商務耐用度高，適合大型會議室"
+      ],
+      "cons": [
+        "定價較高，無內建娛樂串流系統",
+        "體積較大不適合攜帶移動"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-lh655",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "LH655",
+      "name": "BenQ 1080P 雷射高亮會議室投影機 4000流明 LH655",
+      "tagline": "1080P 高解析度搭配雷射高亮光源的專業會議投影機",
+      "buyingTip": "商務高階款式，畫質與亮度兼備。",
+      "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "1080p 配合 4000 流明，細節與亮度表現俱佳",
+        "雷射光源維護成本低"
+      ],
+      "cons": [
+        "針對商務市場設計，缺少家用智慧功能",
+        "價格偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-mh560",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "MH560",
+      "name": "BENQ 明基 MH560 3800流明 高亮度會議室投影機",
+      "tagline": "3800流明 1080p 高亮度會議室投影機",
+      "buyingTip": "適合有高畫質簡報需求的明亮會議空間。",
+      "msrp_twd": 23000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 3800,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "提供 1080p 解析度，文字與圖表顯示清晰",
+        "3800流明亮度在多數辦公環境皆適用"
+      ],
+      "cons": [
+        "燈泡機型需定期更換燈泡耗材",
+        "無自動對焦與智慧系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-mw560",
+      "categoryId": "projectors",
+      "brand": "BenQ",
+      "model": "MW560",
+      "name": "BenQ 4000流明 WXGA 節能高亮商用投影機 MW560",
+      "tagline": "4000流明高亮度與節能設計，滿足明亮商務會議需求",
+      "buyingTip": "解析度為 WXGA，適合簡報與辦公使用，若需看電影建議挑選 1080p 機型",
+      "msrp_twd": 21900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000流明高亮度，在開燈的會議室依然清晰",
+        "具備 BenQ 節能技術，降低燈泡耗損與耗電量"
+      ],
+      "cons": [
+        "解析度僅 WXGA，細緻度不如 1080p 或 4K",
+        "未內建智慧系統或電池，需外接設備"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-mx808sth",
+      "categoryId": "projectors",
+      "brand": "BenQ",
+      "model": "MX808STH",
+      "name": "BenQ 3600流明 短焦高亮投影機 MX808STH",
+      "tagline": "短焦投影設計，小空間也能投影大畫面",
+      "buyingTip": "短焦鏡頭適合教室或小空間辦公室，能有效減少簡報者被強光直射與陰影干擾",
+      "msrp_twd": 22900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 3600,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "短焦設計可在短距離投射大畫面，適合空間受限的環境",
+        "3600流明高亮度，確保商務及教育簡報清晰可見"
+      ],
+      "cons": [
+        "原生解析度非 Full HD",
+        "不具備智慧電視系統，需額外搭配電視棒使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

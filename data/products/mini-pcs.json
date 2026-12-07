@@ -1,35 +1,40 @@
 {
   "categoryId": "mini-pcs",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-07T12:48:27+08:00",
   "products": [
     {
       "id": "apple-mac-mini-m4",
       "categoryId": "mini-pcs",
       "brand": "Apple 蘋果",
-      "model": "Mac mini M4 (16GB/256GB)",
-      "name": "Apple 蘋果 Mac mini M4 (16GB/256GB) 迷你電腦／準系統",
-      "tagline": "不到兩萬元史上最高 CP 值 Mac！全新 12.7cm 迷你方塊＋前置 USB-C＋三組 TB4",
-      "buyingTip": "核心規格具備 作業系統 macOS、內建記憶體 16GB、內建 SSD 256GB，並支援 Thunderbolt / USB4 介面（參考定價 NT$ 19,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 19900,
-      "priceUpdatedAt": "2026-12-06",
+      "model": "Mac mini M4",
+      "name": "Apple Mac mini M4 晶片 10核心CPU/10核心GPU/16GB/256GB SSD",
+      "tagline": "全新極致精巧外型，搭載強大 M4 晶片，帶來前所未有的效能與 AI 體驗。",
+      "buyingTip": "256GB 版本讀寫速度極快，若有大量檔案儲存需求建議直接選購 512GB 以上或搭配外接 SSD。",
+      "msrp_twd": 26900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-07",
       "specs": {
         "os": "macOS",
         "ram_gb": 16,
         "ssd_gb": 256,
         "thunderbolt_usb4": true,
-        "lan_2_5g_plus": false
+        "lan_2_5g_plus": true
       },
       "pros": [
-        "不到兩萬元史上最高 CP 值 Mac！全新 12.7cm 迷你方塊＋前置 USB-C＋三組 TB4",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "全新外型設計更加小巧省空間",
+        "M4 晶片效能強大且極致省電安靜",
+        "標配 16GB 記憶體，日常文書與剪輯更順暢"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "記憶體與 SSD 皆無法自行升級擴充",
+        "連接埠全改至正面與背面，部分線材連接需適應"
       ],
       "links": {
         "shopee": null,
@@ -39,8 +44,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT PC_Shopping 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -52,7 +57,11 @@
       "tagline": "承襲 Intel NUC 血統，免工具拆裝升級 RAM/SSD＋雙 Thunderbolt 4＋2.5G 網孔",
       "buyingTip": "核心規格具備 作業系統 準系統 (不含OS)、內建記憶體 0GB、內建 SSD 0GB，並支援 Thunderbolt / USB4 介面、2.5G 以上高速網路孔（參考定價 NT$ 18,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 18900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +102,11 @@
       "tagline": "超靜音省電迷你主機，支援 VESA 掛於螢幕後方完全不佔桌面",
       "buyingTip": "核心規格具備 作業系統 Windows 11、內建記憶體 8GB、內建 SSD 256GB（參考定價 NT$ 10,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 10900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +136,234 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT PC_Shopping 看板討論"
+      ]
+    },
+    {
+      "id": "asus-nuc-13-pro",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS",
+      "model": "NUC 13 PRO",
+      "name": "ASUS 華碩 NUC 13 PRO i5-13420H 迷你電腦",
+      "tagline": "搭載第 13 代 Intel 處理器，提供穩定高效的商務與日常文書表現。",
+      "buyingTip": "此款為特仕機搭配 8GB 記憶體，建議購買後自行升級至 16GB 以上以發揮最佳效能。",
+      "msrp_twd": 22899,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 8,
+        "ssd_gb": 500,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "華碩品質保證，商務運作穩定可靠",
+        "介面豐富，支援多螢幕輸出與高速網路",
+        "體積小巧可輕鬆安裝於螢幕後方"
+      ],
+      "cons": [
+        "內建 8GB RAM 略顯不足，多工需自行擴充",
+        "高負載下風扇運轉聲音較明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-15-pro-ain3-026w",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS",
+      "model": "NUC 15 PRO AIN3-026W",
+      "name": "ASUS 華碩 NUC 15 PRO 迷你電腦 (C3-100U/8G D5/512G/WIN11)",
+      "tagline": "新一代 NUC 平台，支援最新 DDR5 記憶體與高效能 AI 文書體驗。",
+      "buyingTip": "適合需要低功耗、長期穩定運作的辦公環境與居家空間。",
+      "msrp_twd": 22879,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 8,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "搭載 DDR5 記憶體，資料傳輸效率提升",
+        "預載 Windows 11 作業系統，開機即用",
+        "極省空間的機身設計"
+      ],
+      "cons": [
+        "8GB 記憶體容量對重度多工稍有侷限",
+        "不適合進行高負載的 3D 遊戲或渲染"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-15-pro-ain3-031",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS",
+      "model": "NUC 15 PRO AIN3-031",
+      "name": "ASUS 華碩 NUC 15 PRO 迷你電腦 (C3-100U/16G D5/512G/FD)",
+      "tagline": "標配 16GB DDR5 記憶體，提供流暢的商務運算與文書處理效能。",
+      "buyingTip": "此機型為無作業系統版本（FD），購買前需確認是否需自行安裝作業系統。",
+      "msrp_twd": 21999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "直接標配 16GB DDR5 記憶體免煩惱升級",
+        "支援高速網路與 Thunderbolt 介面",
+        "極佳的散熱與靜音表現"
+      ],
+      "cons": [
+        "不含作業系統，需具備系統安裝能力",
+        "顯示效能僅適合日常辦公與影音播放"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ain5-019",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS",
+      "model": "AIN5-019",
+      "name": "ASUS NUC 13 PRO 迷你電腦 (i5-13420H/16G/512G)",
+      "tagline": "商務辦公與日常多工的精巧利器，效能穩定且擴充便利。",
+      "buyingTip": "不含作業系統版本，購買前請確認需自行安裝 OS。",
+      "msrp_twd": 21799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "搭載第 13 代 Intel Core 處理器，效能表現出色",
+        "體積小巧，支援 VESA 壁掛不佔桌面空間"
+      ],
+      "cons": [
+        "未預載作業系統需另外處理",
+        "D4 記憶體規格略顯過時"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ain5-021",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS",
+      "model": "AIN5-021",
+      "name": "ASUS NUC 13 PRO 迷你電腦 (i5-13420H/16G/1TB)",
+      "tagline": "大容量 1TB SSD 配置，滿足更多檔案與應用程式儲存需求。",
+      "buyingTip": "原廠提供 1TB 儲存空間，適合需要較多檔案存放的辦公情境。",
+      "msrp_twd": 24299,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 16,
+        "ssd_gb": 1000,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "內建 1TB SSD 儲存空間，免去日後升級麻煩",
+        "介面豐富，支援高速網路與 Thunderbolt"
+      ],
+      "cons": [
+        "未預載 Windows 作業系統",
+        "價格比 512GB 版本高出一些"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

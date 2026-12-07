@@ -1,6 +1,6 @@
 {
   "categoryId": "tvs",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-07T12:48:56+08:00",
   "products": [
     {
       "id": "lg-oled55c4pta",
@@ -11,7 +11,11 @@
       "tagline": "PS5 與劇院玩家公認神機：4 組滿血 HDMI 2.1＋144Hz＋絕美純黑 evo OLED",
       "buyingTip": "核心規格具備 螢幕尺寸 55 吋、面板技術 OLED、原生更新率 144Hz（參考定價 NT$ 46,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 46900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -52,7 +56,11 @@
       "tagline": "3 萬出頭 65 吋 512 區 Mini-LED＋144Hz＋Google TV，客廳高 CP 值爆款",
       "buyingTip": "核心規格具備 螢幕尺寸 65 吋、面板技術 Mini-LED、原生更新率 144Hz（參考定價 NT$ 32,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 32990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "XR 認知智慧處理器帶來頂尖色調與升頻畫質，電影與第四台通吃",
       "buyingTip": "核心規格具備 螢幕尺寸 65 吋、面板技術 Mini-LED、原生更新率 120Hz（參考定價 NT$ 69,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 69900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,411 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Digitalhome 看板討論"
+      ]
+    },
+    {
+      "id": "lg-oled55g6pta",
+      "categoryId": "tvs",
+      "brand": "LG 樂金",
+      "model": "OLED55G6PTA",
+      "name": "LG 55型 4K 165Hz VRR OLED evo G6 零間隙藝廊系列 AI物聯網智慧顯示器",
+      "tagline": "頂級零間隙藝廊設計，結合極致 165Hz 更新率與 OLED 完美畫質。",
+      "buyingTip": "適合追求壁掛美學與頂級遊戲體驗的玩家，需注意零間隙壁掛對牆面施工的要求。",
+      "msrp_twd": 79900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 55,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "hdmi_2_1_ports": null,
+        "smart_os": "webOS"
+      },
+      "pros": [
+        "支援 165Hz 超高原生更新率，滿足極致遊戲需求",
+        "零間隙藝廊系列外型，壁掛完美貼合牆面"
+      ],
+      "cons": [
+        "官方建議售價較高",
+        "不包含傳統立架，壁掛安裝需求較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-oled65c5pta",
+      "categoryId": "tvs",
+      "brand": "LG 樂金",
+      "model": "OLED65C5PTA",
+      "name": "LG 65型 4K OLED 120Hz C5極緻系列 智慧聯網顯示器",
+      "tagline": "OLED C系列經典升級，提供沈浸感十足的大尺寸劇院級視覺享受。",
+      "buyingTip": "主流 65 吋黃金尺寸，兼具高畫質與完整的智慧聯網功能，適合多數現代客廳。",
+      "msrp_twd": 79900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 65,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": null,
+        "smart_os": "webOS"
+      },
+      "pros": [
+        "OLED 面板帶來絕佳的黑階表現與對比度",
+        "支援 120Hz 更新率，對應次世代遊戲主機流暢運行"
+      ],
+      "cons": [
+        "價格定位偏中高階",
+        "極亮環境下反光需注意"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-oled55c5pta",
+      "categoryId": "tvs",
+      "brand": "LG 樂金",
+      "model": "OLED55C5PTA",
+      "name": "LG 55型 4K OLED 120Hz C5極緻系列 智慧聯網顯示器",
+      "tagline": "熱銷 55 吋 OLED 畫質標竿，極緻纖薄與智慧影音兼備。",
+      "buyingTip": "適合大多數一般家庭客廳，能完美展現 4K HDR 電影與遊戲細節。",
+      "msrp_twd": 59900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 55,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": null,
+        "smart_os": "webOS"
+      },
+      "pros": [
+        "OLED 自體發光技術，無漏光問題",
+        "搭載 webOS 系統，App 支援豐富且操作直覺"
+      ],
+      "cons": [
+        "內建喇叭瓦數與音場表現中規中矩，建議搭配 Soundbar",
+        "長時間固定畫面需注意烙印風險"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-oled65c6pta",
+      "categoryId": "tvs",
+      "brand": "LG 樂金",
+      "model": "OLED65C6PTA",
+      "name": "LG 65型 OLED evo C6 極緻系列 4K AI物聯網智慧顯示器",
+      "tagline": "結合 AI 晶片與 evo 面板，打造 65 吋旗艦級智慧視聽新體驗。",
+      "buyingTip": "追求最新一代 C 系列技術與大尺寸視覺效果的買家首選。",
+      "msrp_twd": 84900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 65,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": null,
+        "smart_os": "webOS"
+      },
+      "pros": [
+        "OLED evo 面板亮度較傳統 OLED 更為突出",
+        "強大 AI 物聯網與語音控制整合"
+      ],
+      "cons": [
+        "售價較高",
+        "機身纖薄搬運需特別小心"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-oled55b6pta",
+      "categoryId": "tvs",
+      "brand": "LG 樂金",
+      "model": "OLED55B6PTA",
+      "name": "LG 55型 4K 120Hz OLED evo B6 極緻系列 AI物聯網智慧顯示器",
+      "tagline": "高性價比的 55 吋 OLED evo 選擇，輕鬆擁有完美黑階。",
+      "buyingTip": "預算有限但堅持要 OLED 面板與 120Hz 遊戲規格的好選擇。",
+      "msrp_twd": 56081,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 55,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": null,
+        "smart_os": "webOS"
+      },
+      "pros": [
+        "以 OLED 機種來說價格相對親民",
+        "具備 120Hz 更新率與 4K 高畫質"
+      ],
+      "cons": [
+        "處理器等級較 C 系列或 G 系列略低",
+        "峰值亮度表現不及高階旗艦型號"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-oled55c6pta",
+      "categoryId": "tvs",
+      "brand": "LG 樂金",
+      "model": "OLED55C6PTA",
+      "name": "LG 55型 4K 120Hz OLED evo C6 極緻系列 AI物聯網智慧顯示器",
+      "tagline": "全新 C6 系列 55 吋 OLED evo，升級 AI 運算與流暢動態表現。",
+      "buyingTip": "適合在意畫質細節、追求最新一代 OLED 技術的影音與遊戲玩家。",
+      "msrp_twd": 59900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 55,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": null,
+        "smart_os": "webOS"
+      },
+      "pros": [
+        "C 系列成熟的 evo 面板技術，色彩飽和精準",
+        "AI 智慧影像與聲音升級顯著"
+      ],
+      "cons": [
+        "上市初期優惠組合較多，單機議價空間有限",
+        "腳座設計較為佔用電視櫃深度"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-oled42c6pta",
+      "categoryId": "tvs",
+      "brand": "LG 樂金",
+      "model": "OLED42C6PTA",
+      "name": "LG 42型 4K 120Hz OLED evo C6 極緻 AI物聯網智慧顯示器",
+      "tagline": "黃金尺寸 42 吋 OLED，兼具高階桌面顯示器與小空間電視雙重功能。",
+      "buyingTip": "非常適合高階 PC 玩家當作大型電竞螢幕，或安裝於臥室、書房等小空間。",
+      "msrp_twd": 49900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 43,
+        "panel_type": "OLED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": null,
+        "smart_os": "webOS"
+      },
+      "pros": [
+        "42 吋小巧尺寸即可享有 OLED 完美黑階與 120Hz",
+        "極適合用作高階電競桌面顯示器"
+      ],
+      "cons": [
+        "單位吋數價格比大尺寸稍高",
+        "擺放在一般辦公桌上需要足夠的桌面深度"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-y-75xr50",
+      "categoryId": "tvs",
+      "brand": "Sony 索尼",
+      "model": "Y-75XR50",
+      "name": "SONY BRAVIA 5 75吋 4K 智慧聯網電視",
+      "tagline": "大尺寸劇院享受，SONY 卓越影像處理晶片帶來細膩畫質。",
+      "buyingTip": "適合客廳空間較大、重視大螢幕與 SONY 品牌影像調校的消費者。",
+      "msrp_twd": 66000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 75,
+        "panel_type": "LED",
+        "refresh_rate_hz": 60,
+        "hdmi_2_1_ports": null,
+        "smart_os": "Google TV"
+      },
+      "pros": [
+        "75吋大畫面帶來震撼的觀影體驗",
+        "內建 Google TV 智慧系統，影音串流豐富"
+      ],
+      "cons": [
+        "原生更新率較低，對極致遊戲玩家略顯不足",
+        "售價與高階 Mini-LED 機型相比功能較基礎"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-y-75xr70",
+      "categoryId": "tvs",
+      "brand": "Sony 索尼",
+      "model": "Y-75XR70",
+      "name": "SONY BRAVIA 7 75型 Mini LED 4K 120Hz 智慧電視",
+      "tagline": "Mini-LED 背光技術結合 120Hz 高更新率，提供極致明暗對比與流暢遊戲表現。",
+      "buyingTip": "追求頂級畫質、強悍區域控光與次世代遊戲體驗的玩家首選。",
+      "msrp_twd": 76990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "screen_size_inch": 75,
+        "panel_type": "Mini-LED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": 2,
+        "smart_os": "Google TV"
+      },
+      "pros": [
+        "搭載 Mini-LED 背光，黑色表現與峰值亮度極佳",
+        "支援 120Hz 原生更新率與 HDMI 2.1，適合 PS5 等次世代主機"
+      ],
+      "cons": [
+        "價格帶較高，預算需相對充足",
+        "機身重量與體積較大，安裝需注意壁掛承重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

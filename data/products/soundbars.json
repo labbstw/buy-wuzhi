@@ -1,6 +1,6 @@
 {
   "categoryId": "soundbars",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-07T12:49:11+08:00",
   "products": [
     {
       "id": "samsung-hw-q990d",
@@ -11,7 +11,11 @@
       "tagline": "RTINGS 多年蟬聯劇院聲霸王座！11.1.4 實體後環繞＋HDMI 2.1 直通",
       "buyingTip": "核心規格具備 聲道配置 11.1.4，並支援 支援 Dolby Atmos 杜比全景聲、內附獨立無線重低音、內附實體無線後環繞（參考定價 NT$ 39,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -52,7 +56,11 @@
       "tagline": "小客廳與臥室質感精品，一體式極簡機身＋優異人聲對白清晰度",
       "buyingTip": "核心規格具備 聲道配置 5.0，並支援 支援 Dolby Atmos 杜比全景聲、支援 HDMI eARC（參考定價 NT$ 18,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 18990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "360 空間音效定位精準，可與 Sony BRAVIA 電視中置聲場同步",
       "buyingTip": "核心規格具備 聲道配置 5.1.2，並支援 支援 Dolby Atmos 杜比全景聲、支援 HDMI eARC（參考定價 NT$ 24,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 24900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,231 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Digitalhome 看板討論"
+      ]
+    },
+    {
+      "id": "samsung-hw-q990h-zw",
+      "categoryId": "soundbars",
+      "brand": "Samsung 三星",
+      "model": "HW-Q990H/ZW",
+      "name": "SAMSUNG 三星 11.1.4聲道 Q系列 Soundbar 家庭劇院 HW-Q990H/ZW",
+      "tagline": "頂級 11.1.4 聲道旗艦劇院，全方位沉浸式杜比全景聲體驗",
+      "buyingTip": "適合預算充足、追求極致劇院環繞音效的大空間客廳用戶。",
+      "msrp_twd": 59900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "channels": "11.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "支援 11.1.4 聲道與天空聲道，音場極度寬廣開闊",
+        "標配獨立無線重低音與實體無線後環繞喇叭"
+      ],
+      "cons": [
+        "體積龐大需要較充裕的擺放空間",
+        "價格帶偏高，對一般預算消費者較有門檻"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-hw-q930h-zw",
+      "categoryId": "soundbars",
+      "brand": "Samsung 三星",
+      "model": "HW-Q930H/ZW",
+      "name": "SAMSUNG 三星 HW-Q930H/ZW Q 系列 Soundbar 9.1.4 聲道家庭劇院",
+      "tagline": "9.1.4 聲道劇院享受，細膩震撼的空間環繞表現",
+      "buyingTip": "想要完整 Dolby Atmos 實體後環繞體驗的高 CP 值旗艦選擇。",
+      "msrp_twd": 49900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "channels": "9.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "具備 9.1.4 聲道與天空聲道配置",
+        "內附無線重低音與無線後環繞喇叭"
+      ],
+      "cons": [
+        "後環繞喇叭需要額外插座電源供電",
+        "整體售價仍屬中高階水準"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-hw-q800h-zw",
+      "categoryId": "soundbars",
+      "brand": "Samsung 三星",
+      "model": "HW-Q800H/ZW",
+      "name": "SAMSUNG 三星 HW-Q800H/ZW Q 系列 Soundbar 5.1.2 聲道家庭劇院",
+      "tagline": "5.1.2 聲道黃金比例，享受靈活多變的杜比全景聲",
+      "buyingTip": "適合一般家庭客廳，兼顧杜比全景聲效與簡潔擺設。",
+      "msrp_twd": 35900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "channels": "5.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "支援 Dolby Atmos 杜比全景聲與天空聲道",
+        "內附無線重低音，低頻表現深沉有力"
+      ],
+      "cons": [
+        "未內附實體後環繞，需另外加購",
+        "中高階定價帶競爭激烈"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-hw-qs90h-zw",
+      "categoryId": "soundbars",
+      "brand": "Samsung 三星",
+      "model": "HW-QS90H/ZW",
+      "name": "SAMSUNG 三星 HW-QS90H/ZW Q 系列 Soundbar 7.1.2 聲道家庭劇院",
+      "tagline": "7.1.2 聲道優異包覆感，打造沉浸劇院美學",
+      "buyingTip": "追求多聲道包覆感但空間有限的進階影音玩家推薦。",
+      "msrp_twd": 36900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "channels": "7.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "7.1.2 聲道帶來更具立體感的環繞音場",
+        "支援 HDMI eARC 高音質無損傳輸"
+      ],
+      "cons": [
+        "不包含實體後環繞喇叭",
+        "長條主機長度較長需注意電視櫃尺寸"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-hw-qs700f-zw",
+      "categoryId": "soundbars",
+      "brand": "Samsung 三星",
+      "model": "HW-QS700F/ZW",
+      "name": "Samsung 三星 3.1.2聲道 Q系列 Soundbar 家庭劇院 HW-QS700F/ZW",
+      "tagline": "3.1.2 聲道纖薄設計，輕鬆升級全景聲劇院",
+      "buyingTip": "適合空間有限或重視外型設計、美觀導向的現代小家庭。",
+      "msrp_twd": 19900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-07",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-07",
+      "specs": {
+        "channels": "3.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "支援 Dolby Atmos 杜比全景聲與天空聲道",
+        "外型纖薄精緻，適合搭配現代美型電視"
+      ],
+      "cons": [
+        "低音震撼力與大體積重低音相比略顯不足",
+        "無實體後環繞音效延伸有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
