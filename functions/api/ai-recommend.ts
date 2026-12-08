@@ -253,7 +253,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
 
     const budget = parseBudgetTwd(query);
     const reqCount = parseItemCount(query);
-    const modelName = env.GEMINI_MODEL || "gemini-2.5-flash";
+    const modelName = env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 
     const systemPrompt = `你是台灣 3C 與家電導購網站「BUY物誌」的專業選購顧問。
 你只能從下方提供的「站內真實商品清單」挑選商品，絕對不可編造清單以外的 id、品牌或價格。

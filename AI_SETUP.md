@@ -11,7 +11,7 @@
 | 變數名稱 | 類型 | 是否必填 | 說明 |
 | :--- | :--- | :--- | :--- |
 | `GEMINI_API_KEY` | Secret（加密） | 建議填入 | Google AI Studio 核發的 Gemini API Key。**未設定時系統會自動切換至本地規則引擎降級模式，不會報錯當機。** |
-| `GEMINI_MODEL` | Plaintext | 選填 | 預設為 `gemini-2.5-flash`，可視成本與速度需求改為 `gemini-2.0-flash` 或 `gemini-2.5-flash-lite`。 |
+| `GEMINI_MODEL` | Plaintext | 選填 | 預設為 `gemini-3.5-flash-lite`，可視成本與速度需求改為其他 Google AI Studio 支援模型。 |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Plaintext（Build-time） | 選填（防盜刷建議） | Cloudflare Turnstile 免費人機驗證的 Site Key（前端建置時嵌入）。未設定時前端不載入驗證元件。 |
 | `TURNSTILE_SECRET_KEY` | Secret（加密） | 選填（搭配上項） | Cloudflare Turnstile 的 Secret Key（後端 `siteverify` 驗證用）。未設定時後端自動略過驗證。 |
 
