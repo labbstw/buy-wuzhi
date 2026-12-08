@@ -12,14 +12,14 @@ on:
         default: "all"
         type: string
       max_items:
-        description: "單次每個品類最多新增／更新筆數（控制每輪 API 配額）"
+        description: "單次每個品類最多新增／更新筆數（留空則依總數自動切換：<2000 為 20、>=2000 為 15）"
         required: false
-        default: "15"
+        default: ""
         type: string
       batch_categories:
-        description: "當 category=all 時，單次自動輪巡補齊幾個品類（0=全部）"
+        description: "當 category=all 時，單次自動輪巡補齊幾個品類（留空則依總數自動切換：<2000 為 20、>=2000 為 10）"
         required: false
-        default: "10"
+        default: ""
         type: string
       dry_run:
         description: "僅測試驗證，不寫入與提交檔案"
@@ -56,10 +56,22 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
         run: |
+          TOTAL_PRODUCTS=$(python -c "import glob, json; print(sum(len(json.load(open(f, encoding='utf-8')).get('products', [])) for f in glob.glob('data/products/*.json')))")
+          echo "Current total products: ${TOTAL_PRODUCTS}"
+          if [ "${TOTAL_PRODUCTS}" -lt 2000 ]; then
+            AUTO_MAX_ITEMS="20"
+            AUTO_BATCH_CATS="20"
+          else
+            AUTO_MAX_ITEMS="15"
+            AUTO_BATCH_CATS="10"
+          fi
           CATEGORY="${{ github.event.inputs.category || 'all' }}"
-          MAX_ITEMS="${{ github.event.inputs.max_items || '15' }}"
-          BATCH_CATS="${{ github.event.inputs.batch_categories || '10' }}"
-          ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --batch-categories ${BATCH_CATS} --workers 2"
+          MAX_ITEMS="${{ github.event.inputs.max_items }}"
+          BATCH_CATS="${{ github.event.inputs.batch_categories }}"
+          MAX_ITEMS="${MAX_ITEMS:-$AUTO_MAX_ITEMS}"
+          BATCH_CATS="${BATCH_CATS:-$AUTO_BATCH_CATS}"
+          echo "Running expansion: category=${CATEGORY}, batch_categories=${BATCH_CATS}, max_items=${MAX_ITEMS}"
+          ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --batch-categories ${BATCH_CATS} --workers 3"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             ARGS="${ARGS} --dry-run"
           fi
