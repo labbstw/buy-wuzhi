@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -121,15 +120,7 @@ export default async function CategoryPage({
       <JsonLd data={breadcrumbLd} />
       <JsonLd data={collectionLd} />
       <JsonLd data={itemListLd} />
-      <Suspense
-        fallback={
-          <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-slate-500">
-            正在載入規格篩選器...
-          </div>
-        }
-      >
-        <CategoryExplorer schema={schema} products={products} />
-      </Suspense>
+      <CategoryExplorer schema={schema} products={products} />
 
       {/* SEO 內部連結區：選購情境指南 + 熱門 A vs B 靜態對比 */}
       <section className="mx-auto mt-12 max-w-7xl space-y-10 border-t border-slate-200 px-4 pt-10 sm:px-6 lg:px-8">

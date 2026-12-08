@@ -1,8 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import {
   ArrowUpDown,
   Check,
@@ -118,24 +117,32 @@ export function CategoryExplorer({
   schema: CategorySchema;
   products: Product[];
 }) {
-  const searchParams = useSearchParams();
   const { isSelected, toggleItem, hasVisibleBar, collapsed } = useCompare();
   const priceTiers = useMemo(() => computePriceTiers(products), [products]);
 
   const [filters, setFilters] = useState<FilterState>(() =>
-    parseInitialFilters(new URLSearchParams(searchParams.toString()), schema)
+    parseInitialFilters(new URLSearchParams(), schema)
   );
+  const urlHydratedRef = useRef(false);
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  // 當外部 URL 變更（例如從快速情境進來）同步狀態
-  const searchKey = searchParams.toString();
+  // 於 client 掛載時從瀏覽器 URL Query 還原篩選條件（不依賴 useSearchParams，確保靜態 HTML 完整預渲染商品列表）
   useEffect(() => {
-    setFilters(parseInitialFilters(new URLSearchParams(searchKey), schema));
-  }, [searchKey, schema]);
+    const syncFromUrl = () => {
+      setFilters(
+        parseInitialFilters(new URLSearchParams(window.location.search), schema)
+      );
+      urlHydratedRef.current = true;
+    };
+    syncFromUrl();
+    window.addEventListener("popstate", syncFromUrl);
+    return () => window.removeEventListener("popstate", syncFromUrl);
+  }, [schema]);
 
   // 篩選條件變動時同步回瀏覽器 URL Query
   useEffect(() => {
+    if (!urlHydratedRef.current) return;
     const params = new URLSearchParams();
     if (filters.keyword.trim()) params.set("q", filters.keyword.trim());
     if (filters.tier) params.set("tier", filters.tier);
@@ -585,6 +592,7 @@ export function CategoryExplorer({
             onChange={(e) =>
               setFilters((prev) => ({
                 ...prev,
+                tier: undefined,
                 price: {
                   ...prev.price,
                   min: e.target.value === "" ? undefined : Number(e.target.value),
@@ -601,6 +609,7 @@ export function CategoryExplorer({
             onChange={(e) =>
               setFilters((prev) => ({
                 ...prev,
+                tier: undefined,
                 price: {
                   ...prev.price,
                   max: e.target.value === "" ? undefined : Number(e.target.value),

@@ -130,6 +130,11 @@ export function computePriceTiers(products: Product[]): PriceTiersInfo | null {
     else flagship++;
   }
 
+  // 若任一分級區間為 0 款（價格分布過於稀疏或集中），自動隱藏預算分級列
+  if (basic === 0 || mainstream === 0 || flagship === 0) {
+    return null;
+  }
+
   return {
     p33,
     p66,
