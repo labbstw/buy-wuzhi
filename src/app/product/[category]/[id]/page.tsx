@@ -278,7 +278,7 @@ export default async function ProductDetailPage({
               <p className="mt-1.5 flex items-start gap-1 text-[11px] leading-snug text-slate-500">
                 <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
                 <span>
-                  參考定價（更新於 {product.priceUpdatedAt}），實際優惠以各通路為準
+                  價格採集日：{product.priceUpdatedAt || product.last_updated}（實際優惠與庫存以各通路為準）
                 </span>
               </p>
             </div>
@@ -315,10 +315,10 @@ export default async function ProductDetailPage({
         >
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-sm font-bold text-slate-900">
-              各通路即時比價與官方資訊
+              前往各通路查價與官方資訊
             </h2>
             <span className="text-[11px] text-slate-400">
-              點擊開啟新分頁查詢最新促銷與庫存
+              點擊開啟新分頁前往通路搜尋最新優惠與庫存
             </span>
           </div>
           <AffiliateButtons product={product} sourcePage="product_detail" />

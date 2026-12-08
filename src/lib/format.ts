@@ -79,3 +79,65 @@ export function findBestProductIds(
   }
   return winners;
 }
+
+export type PriceTierKey = "basic" | "mainstream" | "flagship";
+
+export interface PriceTiersInfo {
+  p33: number;
+  p66: number;
+  counts: {
+    all: number;
+    basic: number;
+    mainstream: number;
+    flagship: number;
+  };
+}
+
+function roundTwdThreshold(value: number): number {
+  if (value < 5000) {
+    return Math.max(100, Math.round(value / 100) * 100);
+  }
+  return Math.max(1000, Math.round(value / 1000) * 1000);
+}
+
+export function computePriceTiers(products: Product[]): PriceTiersInfo | null {
+  if (products.length < 10) return null;
+
+  const prices = products
+    .map((p) => p.msrp_twd)
+    .filter((v): v is number => typeof v === "number" && !Number.isNaN(v) && v > 0)
+    .toSorted((a, b) => a - b);
+
+  if (prices.length < 6) return null;
+
+  const rawP33 = prices[Math.floor((prices.length - 1) * 0.33)];
+  const rawP66 = prices[Math.floor((prices.length - 1) * 0.66)];
+
+  const p33 = roundTwdThreshold(rawP33);
+  let p66 = roundTwdThreshold(rawP66);
+  if (p66 <= p33) {
+    p66 = p33 + (p33 < 5000 ? 500 : 1000);
+  }
+
+  let basic = 0;
+  let mainstream = 0;
+  let flagship = 0;
+
+  for (const p of products) {
+    if (typeof p.msrp_twd !== "number" || Number.isNaN(p.msrp_twd)) continue;
+    if (p.msrp_twd <= p33) basic++;
+    else if (p.msrp_twd <= p66) mainstream++;
+    else flagship++;
+  }
+
+  return {
+    p33,
+    p66,
+    counts: {
+      all: products.length,
+      basic,
+      mainstream,
+      flagship,
+    },
+  };
+}

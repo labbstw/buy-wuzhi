@@ -13,7 +13,12 @@ import { CategoryIcon } from "@/components/CategoryIcon";
 import { GlobalSearch } from "@/components/GlobalSearch";
 import { JsonLd } from "@/components/JsonLd";
 import { formatCurrencyTwd } from "@/lib/format";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@config/site";
+import {
+  MIN_PRODUCTS_FOR_INDEX,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_URL,
+} from "@config/site";
 
 export default function HomePage() {
   const catalog = getCategoriesCatalog();
@@ -166,11 +171,18 @@ export default function HomePage() {
                       <li key={cat.id}>
                         <Link
                           href={`/category/${cat.id}/`}
-                          className="flex items-center justify-between rounded-lg bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"
+                          className="flex items-center justify-between gap-2 rounded-lg bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"
                         >
                           <span className="truncate">{cat.shortName}</span>
-                          <span className="ml-2 shrink-0 font-mono text-[11px] text-slate-400">
-                            {cat.productCount}
+                          <span className="ml-auto flex shrink-0 items-center gap-1.5">
+                            {cat.productCount < MIN_PRODUCTS_FOR_INDEX && (
+                              <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-400">
+                                收錄中
+                              </span>
+                            )}
+                            <span className="font-mono text-[11px] text-slate-400">
+                              {cat.productCount}
+                            </span>
                           </span>
                         </Link>
                       </li>

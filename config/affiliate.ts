@@ -20,7 +20,7 @@ export const AFFILIATE_CONFIG: Record<
   shopee: {
     id: "shopee",
     label: "蝦皮購物",
-    ctaText: "前往蝦皮比價",
+    ctaText: "前往蝦皮查價",
     accentClass: "bg-[#ee4d2d] hover:bg-[#d73d1f] text-white",
     trackingParams: {
       utm_source: "buywuzhi",
@@ -56,7 +56,7 @@ export const AFFILIATE_CONFIG: Record<
   coupang: {
     id: "coupang",
     label: "酷澎 Coupang",
-    ctaText: "前往酷澎比價",
+    ctaText: "前往酷澎查價",
     accentClass: "bg-[#0074e9] hover:bg-[#005bb8] text-white",
     trackingParams: {
       utm_source: "buywuzhi",

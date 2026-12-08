@@ -381,7 +381,7 @@ export function CompareView({
               {/* 底部詳情頁連結列 */}
               <tr className="bg-slate-50/70">
                 <th className="sticky left-0 z-10 bg-slate-50 px-4 py-4 text-xs font-bold text-slate-600 shadow-[1px_0_0_0_#e2e8f0]">
-                  詳細評析與比價
+                  詳細評析與查價
                 </th>
                 {comparedProducts.map((p) => (
                   <td key={p.id} className="px-4 py-4">

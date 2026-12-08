@@ -21,7 +21,7 @@
         "applicable_ping": 13,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": 4.8,
+        "tank_capacity_l": 5.5,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": false,
@@ -34,7 +34,7 @@
           "電線自動收納"
         ],
         "dimensions_mm": "370 × 225 × 580",
-        "weight_kg": 14.5,
+        "weight_kg": 16.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 900,
         "warranty_full_years": 3,
@@ -2540,9 +2540,9 @@
       "categoryId": "dehumidifiers",
       "brand": "Panasonic 國際牌",
       "model": "F-YV24NN",
-      "name": "Panasonic 國際牌 一級能效 12L變頻高效型除濕機 F-YV24NN",
-      "tagline": "高效變頻科技結合一級能效，提供安靜且省電的日常乾爽體驗",
-      "buyingTip": "注意 F-YV24NN 實際型號為 24L 日除濕量規格（常被網購品名誤植或標示為 12L 級距對應），購買前請確認空間需求與擺放尺寸。",
+      "name": "Panasonic 國際牌 12公升雙變頻高效型除濕機 F-YV24NN",
+      "tagline": "12L 雙變頻一級能效除濕機，適用約 15 坪空間，搭載 nanoe X 與 IoT 智慧聯網。",
+      "buyingTip": "日除濕量 12L（適用約 15 坪）搭配雙變頻壓縮機、4.0L 水箱與 nanoe X 抑菌，適合中大型臥室或客廳日常節能除濕。",
       "msrp_twd": 15600,
       "priceUpdatedAt": "2026-12-05",
       "releaseYear": 2024,
@@ -2550,7 +2550,7 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-05",
       "specs": {
-        "daily_capacity_l": 24,
+        "daily_capacity_l": 12,
         "applicable_ping": 15,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
@@ -4159,7 +4159,7 @@
       "last_updated": "2026-12-05",
       "specs": {
         "daily_capacity_l": 19,
-        "applicable_ping": 10,
+        "applicable_ping": 24,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
         "tank_capacity_l": null,
@@ -5108,63 +5108,6 @@
       ]
     },
     {
-      "id": "mitsubishi-mj-ehv220kx",
-      "categoryId": "dehumidifiers",
-      "brand": "Mitsubishi 三菱電機",
-      "model": "MJ-EHV220KX",
-      "name": "三菱 22.5L日製變頻空氣清淨除濕機 MJ-EHV220KX",
-      "tagline": "日製旗艦級變頻除濕，搭載強效空氣清淨與智慧物聯功能，守護全室乾爽清新。",
-      "buyingTip": "具備大除濕能力與一級能效，支援貨物稅減免，適合大坪數空間與追求日系高品質的家庭。",
-      "msrp_twd": 27810,
-      "priceUpdatedAt": "2026-12-05",
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
-      "specs": {
-        "daily_capacity_l": 22.5,
-        "applicable_ping": 24,
-        "energy_efficiency_grade": 1,
-        "inverter_compressor": true,
-        "tank_capacity_l": null,
-        "continuous_drainage": true,
-        "clothes_drying_mode": true,
-        "hepa_purification": true,
-        "wifi_app_control": true,
-        "noise_db_min": null,
-        "noise_db_max": null,
-        "mobility_features": [
-          "萬向輪",
-          "側邊提把"
-        ],
-        "dimensions_mm": null,
-        "weight_kg": null,
-        "tax_refund_eligible": true,
-        "tax_refund_twd": 1200,
-        "warranty_full_years": 3,
-        "warranty_compressor_years": 5
-      },
-      "pros": [
-        "日製變頻壓縮機運轉靜音且高效省電，符合一級能效",
-        "結合空氣清淨功能與 IoT 智慧遠端控制，便利性高",
-        "具備 35 項安全裝置與專用烘鞋烘衣配件，使用更安心"
-      ],
-      "cons": [
-        "官方售價與機身定位較高，入手預算需求大",
-        "機身重量與體積相對扎實，跨樓層搬運較為費力"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": "https://24h.pchome.com.tw/prod/DMBQ02-A900JISLL",
-        "official": null
-      },
-      "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
-      ]
-    },
-    {
       "id": "mitsubishi-mj-ev220kx-tw",
       "categoryId": "dehumidifiers",
       "brand": "Mitsubishi 三菱電機",
@@ -5216,62 +5159,6 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DMBQ02-A900JZEFK",
-        "official": null
-      },
-      "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
-      ]
-    },
-    {
-      "id": "mitsubishi-mj-ev220kx",
-      "categoryId": "dehumidifiers",
-      "brand": "Mitsubishi 三菱電機",
-      "model": "MJ-EV220KX",
-      "name": "MITSUBISHI 三菱 22.5公升大容量變頻空氣清淨除濕機 MJ-EV220KX",
-      "tagline": "日除濕量大容量變頻、結合空氣清淨與智慧聯網的旗艦除濕機。",
-      "buyingTip": "具備一級能效並支援貨物稅退稅，大坪數與潮濕空間的高階首選。",
-      "msrp_twd": 25110,
-      "priceUpdatedAt": "2026-12-05",
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
-      "specs": {
-        "daily_capacity_l": 22.5,
-        "applicable_ping": 24,
-        "energy_efficiency_grade": 1,
-        "inverter_compressor": true,
-        "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": true,
-        "hepa_purification": true,
-        "wifi_app_control": true,
-        "noise_db_min": null,
-        "noise_db_max": null,
-        "mobility_features": [
-          "萬向輪",
-          "隱藏式提把"
-        ],
-        "dimensions_mm": null,
-        "weight_kg": null,
-        "tax_refund_eligible": true,
-        "tax_refund_twd": 1200,
-        "warranty_full_years": 3,
-        "warranty_compressor_years": 5
-      },
-      "pros": [
-        "22.5公升超大除濕量，適合大坪數空間快速除濕",
-        "變頻壓縮機兼顧高效能、靜音與省電表現"
-      ],
-      "cons": [
-        "機身價格較高，屬於旗艦高價位機種",
-        "大容量機型體積與重量相對較大，移動需依賴輪子"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": "https://24h.pchome.com.tw/prod/DMBQ02-A900JUKRF",
         "official": null
       },
       "sources": [
@@ -5454,8 +5341,8 @@
       "brand": "Mitsubishi 三菱電機",
       "model": "MJ-EHV280KX-TW",
       "name": "三菱日製28L旗艦款HEPA空氣清淨變頻除濕機 MJ-EHV280KX-TW",
-      "tagline": "日本原裝進口大容量旗艦除濕，兼具 HEPA 清淨與變頻省電高效率。",
-      "buyingTip": "大坪數空間或追求日系頂級組裝品質的首選，具備變頻低噪音與高效清淨能力。",
+      "tagline": "日本製 28L 變頻空清除濕旗艦，除濕適用 18～35 坪大空間，搭配 HEPA 與活性碳濾網。",
+      "buyingTip": "日除濕量 28L 適用 18～35 坪大客廳或開放式空間，搭載變頻壓縮機與 5.5L 水箱；注意純空氣清淨模式建議空間約 6 坪。",
       "msrp_twd": 31365,
       "priceUpdatedAt": "2026-12-05",
       "releaseYear": 2024,
@@ -5479,7 +5366,7 @@
           "側邊提把"
         ],
         "dimensions_mm": null,
-        "weight_kg": null,
+        "weight_kg": 17.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
@@ -5499,63 +5386,6 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DMBQ02-A900JHY0C",
-        "official": null
-      },
-      "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
-      ]
-    },
-    {
-      "id": "mitsubishi-mj-ehv280kx",
-      "categoryId": "dehumidifiers",
-      "brand": "Mitsubishi 三菱電機",
-      "model": "MJ-EHV280KX",
-      "name": "28L日製變頻空氣清淨除濕機 MJ-EHV280KX",
-      "tagline": "日系頂級大容量變頻除濕，結合高效空氣清淨與智慧節能科技",
-      "buyingTip": "適合大坪數空間、追求頂級日製工藝與靜音省電表現的家庭選購。",
-      "msrp_twd": 31365,
-      "priceUpdatedAt": "2026-12-05",
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
-      "specs": {
-        "daily_capacity_l": 28,
-        "applicable_ping": 18,
-        "energy_efficiency_grade": 1,
-        "inverter_compressor": true,
-        "tank_capacity_l": 5.5,
-        "continuous_drainage": true,
-        "clothes_drying_mode": true,
-        "hepa_purification": true,
-        "wifi_app_control": false,
-        "noise_db_min": 34,
-        "noise_db_max": 48,
-        "mobility_features": [
-          "萬向輪",
-          "側邊提把",
-          "電線自動收納"
-        ],
-        "dimensions_mm": "410x299x630",
-        "weight_kg": 17.5,
-        "tax_refund_eligible": true,
-        "tax_refund_twd": 1200,
-        "warranty_full_years": 3,
-        "warranty_compressor_years": 5
-      },
-      "pros": [
-        "每日高達 28 公升強效除濕力，大坪數空間也能快速乾燥",
-        "搭載變頻壓縮機，運轉安靜且符合 1 級能效非常省電"
-      ],
-      "cons": [
-        "機身重量較重且體積偏大，跨樓層搬運較為費力",
-        "官方售價與市場價格偏高，入手預算需求較大"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": "https://24h.pchome.com.tw/prod/DMBQ02-A900KEOKS",
         "official": null
       },
       "sources": [

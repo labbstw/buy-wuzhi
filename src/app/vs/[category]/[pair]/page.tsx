@@ -298,7 +298,7 @@ export default async function VsComparePage({
         <table className="w-full min-w-[600px] border-collapse text-left">
           <thead>
             <tr className="border-b border-slate-200 bg-slate-50">
-              <th className="w-48 p-4 text-xs font-bold text-slate-500">
+              <th className="sticky left-0 z-10 w-36 bg-slate-50 p-4 text-xs font-bold text-slate-500 shadow-[1px_0_0_0_#e2e8f0] sm:w-48">
                 規格項目
               </th>
               {compared.map((p) => (
@@ -318,7 +318,9 @@ export default async function VsComparePage({
           </thead>
           <tbody className="divide-y divide-slate-100 text-xs">
             <tr className="bg-brand-50/30">
-              <th className="px-4 py-3.5 font-bold text-slate-800">官方參考定價</th>
+              <th className="sticky left-0 z-10 bg-slate-50 px-4 py-3.5 font-bold text-slate-800 shadow-[1px_0_0_0_#e2e8f0]">
+                官方參考定價
+              </th>
               {compared.map((p) => {
                 const isBest = bestPriceIds.has(p.id);
                 return (
@@ -355,7 +357,7 @@ export default async function VsComparePage({
 
               return (
                 <tr key={field.id} className="hover:bg-slate-50/70">
-                  <th className="px-4 py-3 font-semibold text-slate-700">
+                  <th className="sticky left-0 z-10 bg-white px-4 py-3 font-semibold text-slate-700 shadow-[1px_0_0_0_#e2e8f0]">
                     {field.label}
                   </th>
                   {compared.map((p) => {
@@ -418,7 +420,7 @@ export default async function VsComparePage({
             className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
           >
             <h2 className="text-base font-extrabold text-slate-900">
-              {p.brand} {p.model} 各通路查價
+              {p.brand} {p.model} 前往各通路查價
             </h2>
             <p className="mt-1 text-xs text-slate-500">
               官方參考定價：{formatCurrencyTwd(p.msrp_twd)}

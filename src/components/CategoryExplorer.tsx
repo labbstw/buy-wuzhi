@@ -16,9 +16,11 @@ import {
 } from "lucide-react";
 import type { CategorySchema, Product, SchemaField } from "@/types/catalog";
 import {
+  computePriceTiers,
   formatCurrencyTwd,
   formatSpecValue,
   getNumericBounds,
+  type PriceTierKey,
 } from "@/lib/format";
 import { useCompare } from "./CompareContext";
 import { ProductVisualCard } from "./ProductVisualCard";
@@ -30,6 +32,7 @@ interface RangeState {
 
 interface FilterState {
   keyword: string;
+  tier?: PriceTierKey;
   brands: string[];
   price: RangeState;
   ranges: Record<string, RangeState>;
@@ -54,6 +57,11 @@ function parseInitialFilters(
   schema: CategorySchema
 ): FilterState {
   const keyword = searchParams.get("q") ?? "";
+  const tierRaw = searchParams.get("tier");
+  const tier: PriceTierKey | undefined =
+    tierRaw === "basic" || tierRaw === "mainstream" || tierRaw === "flagship"
+      ? tierRaw
+      : undefined;
   const brandsRaw = searchParams.get("brand");
   const brands = brandsRaw ? brandsRaw.split(",").filter(Boolean) : [];
   const priceMin = searchParams.get("price_min");
@@ -93,6 +101,7 @@ function parseInitialFilters(
 
   return {
     keyword,
+    tier,
     brands,
     price,
     ranges,
@@ -110,7 +119,8 @@ export function CategoryExplorer({
   products: Product[];
 }) {
   const searchParams = useSearchParams();
-  const { isSelected, toggleItem } = useCompare();
+  const { isSelected, toggleItem, hasVisibleBar, collapsed } = useCompare();
+  const priceTiers = useMemo(() => computePriceTiers(products), [products]);
 
   const [filters, setFilters] = useState<FilterState>(() =>
     parseInitialFilters(new URLSearchParams(searchParams.toString()), schema)
@@ -128,6 +138,7 @@ export function CategoryExplorer({
   useEffect(() => {
     const params = new URLSearchParams();
     if (filters.keyword.trim()) params.set("q", filters.keyword.trim());
+    if (filters.tier) params.set("tier", filters.tier);
     if (filters.brands.length > 0) params.set("brand", filters.brands.join(","));
     if (filters.price.min !== undefined) params.set("price_min", String(filters.price.min));
     if (filters.price.max !== undefined) params.set("price_max", String(filters.price.max));
@@ -190,6 +201,7 @@ export function CategoryExplorer({
   const activeFilterCount = useMemo(() => {
     let count = 0;
     if (filters.keyword.trim()) count++;
+    if (filters.tier) count++;
     if (filters.brands.length > 0) count++;
     if (filters.price.min !== undefined || filters.price.max !== undefined) count++;
     for (const r of Object.values(filters.ranges)) {
@@ -215,6 +227,20 @@ export function CategoryExplorer({
 
       if (filters.brands.length > 0 && !filters.brands.includes(p.brand)) {
         return false;
+      }
+
+      if (filters.tier && priceTiers) {
+        if (p.msrp_twd === null || Number.isNaN(p.msrp_twd)) return false;
+        if (filters.tier === "basic" && p.msrp_twd > priceTiers.p33) return false;
+        if (
+          filters.tier === "mainstream" &&
+          (p.msrp_twd <= priceTiers.p33 || p.msrp_twd > priceTiers.p66)
+        ) {
+          return false;
+        }
+        if (filters.tier === "flagship" && p.msrp_twd <= priceTiers.p66) {
+          return false;
+        }
       }
 
       if (filters.price.min !== undefined) {
@@ -268,11 +294,12 @@ export function CategoryExplorer({
       if (bv === null) return -1;
       return sortOpt.direction === "asc" ? av - bv : bv - av;
     });
-  }, [products, filters, schema.sortOptions]);
+  }, [products, filters, schema.sortOptions, priceTiers]);
 
   const resetFilters = () => {
     setFilters({
       keyword: "",
+      tier: undefined,
       brands: [],
       price: {},
       ranges: {},
@@ -707,13 +734,117 @@ export function CategoryExplorer({
       <div className="mt-8 grid gap-8 lg:grid-cols-[290px_1fr]">
         {/* Desktop Sidebar */}
         <aside className="hidden lg:block">
-          <div className="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
+          <div
+            id="category-filter-sidebar"
+            tabIndex={-1}
+            className={`sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-slate-50/70 p-5 outline-none focus:ring-2 focus:ring-brand-400/50 ${
+              hasVisibleBar && !collapsed ? "pb-28" : ""
+            }`}
+          >
             {filterPanelContent}
           </div>
         </aside>
 
         {/* Product List */}
         <div>
+          {/* 預算分級快速切換列（商品數 >= 10 時顯示，預設全部商品不傷 SEO） */}
+          {priceTiers && (
+            <div
+              className="mb-5 flex items-center gap-2 overflow-x-auto pb-1.5"
+              role="tablist"
+              aria-label="預算分級快速切換"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected={!filters.tier}
+                onClick={() =>
+                  setFilters((prev) => ({ ...prev, tier: undefined }))
+                }
+                className={`shrink-0 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                  !filters.tier
+                    ? "border-brand-600 bg-brand-600 text-white shadow-sm"
+                    : "border-slate-200 bg-white text-slate-700 hover:border-brand-300 hover:bg-brand-50"
+                }`}
+              >
+                全部商品 ({priceTiers.counts.all})
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={filters.tier === "basic"}
+                onClick={() =>
+                  setFilters((prev) => ({
+                    ...prev,
+                    tier: prev.tier === "basic" ? undefined : "basic",
+                  }))
+                }
+                className={`shrink-0 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                  filters.tier === "basic"
+                    ? "border-brand-600 bg-brand-600 text-white shadow-sm"
+                    : "border-slate-200 bg-white text-slate-700 hover:border-brand-300 hover:bg-brand-50"
+                }`}
+              >
+                入門基本型（NT$ {priceTiers.p33.toLocaleString("zh-TW")} 以下）(
+                {priceTiers.counts.basic})
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={filters.tier === "mainstream"}
+                onClick={() =>
+                  setFilters((prev) => ({
+                    ...prev,
+                    tier: prev.tier === "mainstream" ? undefined : "mainstream",
+                  }))
+                }
+                className={`shrink-0 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                  filters.tier === "mainstream"
+                    ? "border-brand-600 bg-brand-600 text-white shadow-sm"
+                    : "border-slate-200 bg-white text-slate-700 hover:border-brand-300 hover:bg-brand-50"
+                }`}
+              >
+                主流消費級（NT$ {priceTiers.p33.toLocaleString("zh-TW")}–
+                {priceTiers.p66.toLocaleString("zh-TW")}）(
+                {priceTiers.counts.mainstream})
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={filters.tier === "flagship"}
+                onClick={() =>
+                  setFilters((prev) => ({
+                    ...prev,
+                    tier: prev.tier === "flagship" ? undefined : "flagship",
+                  }))
+                }
+                className={`shrink-0 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                  filters.tier === "flagship"
+                    ? "border-brand-600 bg-brand-600 text-white shadow-sm"
+                    : "border-slate-200 bg-white text-slate-700 hover:border-brand-300 hover:bg-brand-50"
+                }`}
+              >
+                頂規旗艦級（NT$ {priceTiers.p66.toLocaleString("zh-TW")} 以上）(
+                {priceTiers.counts.flagship})
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  if (window.innerWidth < 1024) {
+                    setMobileFilterOpen(true);
+                  } else {
+                    const el = document.getElementById("category-filter-sidebar");
+                    el?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+                    el?.focus();
+                  }
+                }}
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-brand-200 bg-brand-50/80 px-3.5 py-2 text-xs font-bold text-brand-700 transition hover:bg-brand-100"
+              >
+                <SlidersHorizontal className="h-3.5 w-3.5" />
+                依功能篩選
+              </button>
+            </div>
+          )}
           <div className="mb-4 flex items-center justify-between text-xs text-slate-500">
             <span>
               共顯示{" "}
@@ -864,7 +995,7 @@ export function CategoryExplorer({
                         href={`/product/${product.categoryId}/${product.id}/`}
                         className="inline-flex items-center gap-1 rounded-lg bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-brand-600"
                       >
-                        完整規格與比價
+                        完整規格與查價
                       </Link>
                     </div>
                   </article>
@@ -879,7 +1010,7 @@ export function CategoryExplorer({
       {mobileFilterOpen && (
         <div className="fixed inset-0 z-50 flex lg:hidden">
           <div
-            className="fixed inset-0 bg-slate-900/40 backdrop-blur-xs"
+            className="fixed inset-0 bg-slate-900/40 backdrop-blur-sm"
             onClick={() => setMobileFilterOpen(false)}
           />
           <div className="relative ml-auto flex h-full w-full max-w-sm flex-col bg-white shadow-2xl">
@@ -894,8 +1025,8 @@ export function CategoryExplorer({
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <div className="flex-1 overflow-y-auto p-5">{filterPanelContent}</div>
-            <div className="border-t border-slate-200 p-4">
+            <div className="flex-1 overflow-y-auto p-5 pb-12">{filterPanelContent}</div>
+            <div className="border-t border-slate-200 bg-white p-4">
               <button
                 type="button"
                 onClick={() => setMobileFilterOpen(false)}

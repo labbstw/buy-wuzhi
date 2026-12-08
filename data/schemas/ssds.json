@@ -1,7 +1,7 @@
 {
   "categoryId": "ssds",
   "name": "SSD 固態硬碟",
-  "description": "比較 Samsung、WD、Crucial、Kingston 與 SanDisk 內接 NVMe M.2 與外接 SSD 的介面、讀取速度、DRAM 快取與保固年限。",
+  "description": "比較 Samsung、WD、Crucial、Kingston 與 SanDisk 內接 NVMe M.2 與外接 SSD 的介面、讀寫速度、TBW 寫入壽命、NAND 顆粒、主控晶片與保固年限。",
   "defaultSort": "msrp_asc",
   "sortOptions": [
     {
@@ -17,6 +17,18 @@
       "direction": "desc"
     },
     {
+      "id": "read_desc",
+      "label": "讀取速度：高到低",
+      "field": "specs.read_speed_mbps",
+      "direction": "desc"
+    },
+    {
+      "id": "write_desc",
+      "label": "寫入速度：高到低",
+      "field": "specs.writeSpeedMBs",
+      "direction": "desc"
+    },
+    {
       "id": "release_desc",
       "label": "發售年份：最新優先",
       "field": "releaseYear",
@@ -24,20 +36,20 @@
     }
   ],
   "cardSpecIds": [
-    "form_factor",
     "capacity_tb",
     "read_speed_mbps",
-    "has_dram",
-    "warranty_years"
+    "writeSpeedMBs",
+    "tbw",
+    "nandType"
   ],
   "groups": [
     {
       "id": "core",
-      "label": "核心效能規格"
+      "label": "核心效能與壽命"
     },
     {
       "id": "features",
-      "label": "進階功能與擴充"
+      "label": "顆粒、主控與保固"
     }
   ],
   "fields": [
@@ -81,6 +93,51 @@
       "filterType": "range",
       "filterStep": 500,
       "betterDirection": "higher"
+    },
+    {
+      "id": "writeSpeedMBs",
+      "label": "最高連續寫入速度",
+      "group": "core",
+      "type": "number",
+      "unit": "MB/s",
+      "filterable": true,
+      "filterType": "range",
+      "filterStep": 500,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "tbw",
+      "label": "寫入壽命 (TBW)",
+      "group": "core",
+      "type": "number",
+      "unit": "TBW",
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": "higher"
+    },
+    {
+      "id": "nandType",
+      "label": "NAND 顆粒類型",
+      "group": "features",
+      "type": "enum",
+      "unit": null,
+      "filterable": true,
+      "filterType": "multiselect",
+      "options": [
+        "TLC",
+        "QLC"
+      ],
+      "betterDirection": null
+    },
+    {
+      "id": "controller",
+      "label": "主控晶片",
+      "group": "features",
+      "type": "string",
+      "unit": null,
+      "filterable": false,
+      "filterType": null,
+      "betterDirection": null
     },
     {
       "id": "has_dram",

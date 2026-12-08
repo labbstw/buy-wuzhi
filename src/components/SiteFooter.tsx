@@ -5,12 +5,12 @@ import type { NavCategoryItem } from "./SiteHeader";
 import { useCompare } from "./CompareContext";
 
 export function SiteFooter({ categories }: { categories: NavCategoryItem[] }) {
-  const { hasVisibleBar } = useCompare();
+  const { hasVisibleBar, collapsed } = useCompare();
 
   return (
     <footer
       className={`mt-16 border-t border-slate-200 bg-slate-50/80 pt-12 transition-[padding] duration-200 ${
-        hasVisibleBar ? "pb-36 md:pb-28" : "pb-16"
+        hasVisibleBar && !collapsed ? "pb-36 md:pb-28" : "pb-16"
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

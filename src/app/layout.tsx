@@ -105,6 +105,10 @@ export default function RootLayout({
     productCount: c.productCount,
   }));
 
+  const categoryNameMap = Object.fromEntries(
+    catalog.categories.map((c) => [c.id, c.shortName || c.name])
+  );
+
   return (
     <html lang="zh-Hant-TW" className={notoSansTC.variable}>
       <body className="min-h-screen flex flex-col font-sans">
@@ -113,7 +117,7 @@ export default function RootLayout({
           type="speculationrules"
           dangerouslySetInnerHTML={{ __html: SPECULATION_RULES }}
         />
-        <CompareProvider>
+        <CompareProvider categoryNameMap={categoryNameMap}>
           <SiteHeader categories={navCategories} />
           <main className="flex-1">{children}</main>
           <SiteFooter categories={navCategories} />

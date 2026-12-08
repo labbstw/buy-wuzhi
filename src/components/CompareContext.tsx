@@ -3,7 +3,14 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowRight, Scale, Trash2, X } from "lucide-react";
+import {
+  ArrowRight,
+  ChevronDown,
+  ChevronUp,
+  Scale,
+  Trash2,
+  X,
+} from "lucide-react";
 
 export interface CompareItem {
   id: string;
@@ -19,6 +26,8 @@ interface CompareContextValue {
   activeCategoryId: string | null;
   notice: string | null;
   hasVisibleBar: boolean;
+  collapsed: boolean;
+  setCollapsed: (v: boolean) => void;
   isSelected: (id: string) => boolean;
   toggleItem: (item: CompareItem) => void;
   removeItem: (id: string) => void;
@@ -31,10 +40,17 @@ const MAX_COMPARE = 4;
 
 const CompareContext = createContext<CompareContextValue | null>(null);
 
-export function CompareProvider({ children }: { children: React.ReactNode }) {
+export function CompareProvider({
+  children,
+  categoryNameMap = {},
+}: {
+  children: React.ReactNode;
+  categoryNameMap?: Record<string, string>;
+}) {
   const [items, setItems] = useState<CompareItem[]>([]);
   const [notice, setNotice] = useState<string | null>(null);
   const [hydrated, setHydrated] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
 
   useEffect(() => {
     try {
@@ -72,6 +88,7 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
   const isSelected = (id: string) => items.some((item) => item.id === id);
 
   const toggleItem = (item: CompareItem) => {
+    setCollapsed(false);
     setItems((prev) => {
       if (prev.some((p) => p.id === item.id)) {
         return prev.filter((p) => p.id !== item.id);
@@ -92,7 +109,10 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
     setItems((prev) => prev.filter((p) => p.id !== id));
   };
 
-  const clearAll = () => setItems([]);
+  const clearAll = () => {
+    setItems([]);
+    setCollapsed(false);
+  };
   const dismissNotice = () => setNotice(null);
 
   const pathname = usePathname();
@@ -106,6 +126,8 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
         activeCategoryId,
         notice,
         hasVisibleBar,
+        collapsed,
+        setCollapsed,
         isSelected,
         toggleItem,
         removeItem,
@@ -115,12 +137,12 @@ export function CompareProvider({ children }: { children: React.ReactNode }) {
     >
       <div
         className={`flex min-h-screen flex-col transition-[padding] duration-200 ${
-          hasVisibleBar ? "pb-40 md:pb-28" : ""
+          hasVisibleBar && !collapsed ? "pb-40 md:pb-28" : ""
         }`}
       >
         {children}
       </div>
-      <StickyCompareBar />
+      <StickyCompareBar categoryNameMap={categoryNameMap} />
     </CompareContext.Provider>
   );
 }
@@ -133,13 +155,40 @@ export function useCompare() {
   return ctx;
 }
 
-function StickyCompareBar() {
+function getPathnameCategory(pathname: string | null): string | null {
+  if (!pathname) return null;
+  const m = pathname.match(/^\/(?:category|product|vs|guide)\/([^/]+)/);
+  return m ? decodeURIComponent(m[1]) : null;
+}
+
+function StickyCompareBar({
+  categoryNameMap,
+}: {
+  categoryNameMap: Record<string, string>;
+}) {
   const pathname = usePathname();
-  const { items, activeCategoryId, notice, removeItem, clearAll, dismissNotice } =
-    useCompare();
+  const {
+    items,
+    activeCategoryId,
+    notice,
+    collapsed,
+    setCollapsed,
+    removeItem,
+    clearAll,
+    dismissNotice,
+  } = useCompare();
 
   if (pathname?.startsWith("/compare")) return null;
   if (items.length === 0 && !notice) return null;
+
+  const currentPageCat = getPathnameCategory(pathname);
+  const isCrossCategory =
+    Boolean(activeCategoryId) &&
+    Boolean(currentPageCat) &&
+    activeCategoryId !== currentPageCat;
+  const activeCategoryName = activeCategoryId
+    ? categoryNameMap[activeCategoryId] || activeCategoryId
+    : "";
 
   const compareHref =
     activeCategoryId && items.length >= 2
@@ -165,8 +214,41 @@ function StickyCompareBar() {
           </div>
         )}
 
-        {items.length > 0 && (
+        {items.length > 0 && collapsed ? (
+          <div className="pointer-events-auto ml-auto flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white/95 px-3.5 py-2 shadow-xl backdrop-blur-md">
+            <Scale className="h-4 w-4 text-brand-600" />
+            <span className="text-xs font-bold text-slate-800">
+              {isCrossCategory
+                ? `已保留「${activeCategoryName}」${items.length} 款`
+                : `已選 ${items.length}/${MAX_COMPARE} 款`}
+            </span>
+            <button
+              type="button"
+              onClick={() => setCollapsed(false)}
+              className="inline-flex items-center gap-1 rounded-full bg-brand-50 px-2.5 py-1 text-xs font-semibold text-brand-700 hover:bg-brand-100"
+              aria-label="展開比較列"
+            >
+              展開
+              <ChevronUp className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        ) : items.length > 0 ? (
           <div className="pointer-events-auto rounded-2xl border border-slate-200/90 bg-white/95 p-3 shadow-2xl shadow-slate-900/10 backdrop-blur-md sm:p-4">
+            {isCrossCategory && (
+              <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200/80 bg-amber-50/90 px-3 py-1.5 text-xs text-amber-900">
+                <span className="font-semibold">
+                  已保留「{activeCategoryName}」{items.length} 款比較（跨品類無法混排）
+                </span>
+                <button
+                  type="button"
+                  onClick={clearAll}
+                  className="rounded-lg bg-amber-600 px-2.5 py-1 text-[11px] font-bold text-white transition hover:bg-amber-700"
+                >
+                  清空並改比本品類
+                </button>
+              </div>
+            )}
+
             <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
               <div className="flex items-center gap-2.5 overflow-x-auto pb-1 md:pb-0">
                 <div className="flex shrink-0 items-center gap-1.5 rounded-lg bg-brand-50 px-2.5 py-1.5 text-xs font-semibold text-brand-700">
@@ -221,10 +303,21 @@ function StickyCompareBar() {
                     請再選至少 1 款
                   </span>
                 )}
+
+                <button
+                  type="button"
+                  onClick={() => setCollapsed(true)}
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-xs font-medium text-slate-500 transition hover:bg-slate-100 hover:text-slate-800"
+                  aria-label="收合比較列"
+                  title="收合比較列"
+                >
+                  <ChevronDown className="h-3.5 w-3.5" />
+                  <span className="hidden sm:inline">收合</span>
+                </button>
               </div>
             </div>
           </div>
-        )}
+        ) : null}
       </div>
     </div>
   );

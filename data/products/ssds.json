@@ -11,17 +11,21 @@
       "tagline": "PS5 與電競主機公認首選 Gen4 旗艦，7300 MB/s＋獨立 DRAM＋5 年保固",
       "buyingTip": "核心規格具備 硬碟型態 M.2 NVMe PCIe 4.0、儲存容量 2 TB、最高連續讀取速度 7300MB/s，並支援 獨立 DRAM 快取（參考定價 NT$ 4,890）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 4890,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 2,
         "read_speed_mbps": 7300,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 6600,
+        "tbw": 1200,
+        "nandType": "TLC",
+        "controller": "WD Black G2 (20-82-20035-B2)"
       },
       "pros": [
         "PS5 與電競主機公認首選 Gen4 旗艦，7300 MB/s＋獨立 DRAM＋5 年保固",
@@ -52,17 +56,21 @@
       "tagline": "隨機讀寫效能與溫控天花板，專業剪片與系統碟指標",
       "buyingTip": "核心規格具備 硬碟型態 M.2 NVMe PCIe 4.0、儲存容量 2 TB、最高連續讀取速度 7450MB/s，並支援 獨立 DRAM 快取（參考定價 NT$ 5,690）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 5690,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 2,
         "read_speed_mbps": 7450,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 6900,
+        "tbw": 1200,
+        "nandType": "TLC",
+        "controller": "Samsung Pascal (S4LV008)"
       },
       "pros": [
         "隨機讀寫效能與溫控天花板，專業剪片與系統碟指標",
@@ -93,17 +101,21 @@
       "tagline": "台灣裝機高 CP 值常勝軍，Phison 主控＋DRAM＋5 年保固",
       "buyingTip": "核心規格具備 硬碟型態 M.2 NVMe PCIe 4.0、儲存容量 2 TB、最高連續讀取速度 7000MB/s，並支援 獨立 DRAM 快取（參考定價 NT$ 4,390）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 4390,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 2,
         "read_speed_mbps": 7000,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 7000,
+        "tbw": 1600,
+        "nandType": "TLC",
+        "controller": "Phison E18"
       },
       "pros": [
         "台灣裝機高 CP 值常勝軍，Phison 主控＋DRAM＋5 年保固",
@@ -126,47 +138,6 @@
       ]
     },
     {
-      "id": "samsung-mz-v9p2t0bw",
-      "categoryId": "ssds",
-      "brand": "Samsung 三星",
-      "model": "MZ-V9P2T0BW",
-      "name": "SAMSUNG 三星 990 PRO 2TB NVMe M.2 2280 PCIe 固態硬碟",
-      "tagline": "旗艦級高速效能，搭載獨立 DRAM 快取的頂級 PCIe 4.0 SSD",
-      "buyingTip": "適合高階電競玩家、創作者及追求極致讀寫速度的專業工作者。",
-      "msrp_twd": 16999,
-      "priceUpdatedAt": "2026-12-06",
-      "releaseYear": 2022,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
-      "specs": {
-        "form_factor": "M.2 NVMe PCIe 4.0",
-        "capacity_tb": 2,
-        "read_speed_mbps": 7450,
-        "has_dram": true,
-        "warranty_years": 5
-      },
-      "pros": [
-        "頂級 PCIe 4.0 讀寫效能，近乎榨乾介面極限",
-        "配備獨立 DRAM 快取，大檔案傳輸穩定"
-      ],
-      "cons": [
-        "官方定價與售價相對高昂",
-        "高負載運作下發熱量較大"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
       "id": "samsung-mz-v9p4t0bw",
       "categoryId": "ssds",
       "brand": "Samsung 三星",
@@ -174,18 +145,22 @@
       "name": "SAMSUNG 三星 990 PRO 4TB NVMe M.2 2280 PCIe 固態硬碟",
       "tagline": "超大容量旗艦固態硬碟，兼具速度與海量儲存空間",
       "buyingTip": "適合需要存放大量 4K 影片、3A 大作遊戲庫的重度使用者。",
-      "msrp_twd": 30499,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 10990,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 4,
         "read_speed_mbps": 7450,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 6900,
+        "tbw": 2400,
+        "nandType": "TLC",
+        "controller": "Samsung Pascal (S4LV008)"
       },
       "pros": [
         "擁有 4TB 超大容量與旗艦讀寫速度",
@@ -215,18 +190,22 @@
       "name": "SAMSUNG 三星 990 PRO 1TB NVMe M.2 2280 PCIe 固態硬碟",
       "tagline": "高效能 PCIe 4.0 系統碟首選，速度與穩定兼具",
       "buyingTip": "適合做為一般遊戲玩家與日常高效能系統碟使用。",
-      "msrp_twd": 8799,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 3290,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 1,
         "read_speed_mbps": 7450,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 6900,
+        "tbw": 600,
+        "nandType": "TLC",
+        "controller": "Samsung Pascal (S4LV008)"
       },
       "pros": [
         "強悍的隨機讀寫能力",
@@ -256,18 +235,22 @@
       "name": "SAMSUNG 三星 990 PRO 含散熱片 2TB NVMe M.2 2280 PCIe 固態硬碟",
       "tagline": "PS5 擴充推薦，原廠專用散熱片提供最佳散熱與效能",
       "buyingTip": "PS5 主機擴充或無主機板散熱片使用者的絕佳選擇。",
-      "msrp_twd": 17699,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 6190,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 2,
         "read_speed_mbps": 7450,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 6900,
+        "tbw": 1200,
+        "nandType": "TLC",
+        "controller": "Samsung Pascal (S4LV008)"
       },
       "pros": [
         "內建高效原廠散熱片，完美相容 PS5 規範",
@@ -297,18 +280,22 @@
       "name": "SAMSUNG 三星 990 PRO 含散熱片 4TB NVMe M.2 2280 PCIe 固態硬碟",
       "tagline": "海量大容量與強效散熱片兼備，PS5 與旗艦PC升級首選",
       "buyingTip": "推薦給預算充足且需要極致容量與散熱防護的玩家。",
-      "msrp_twd": 23999,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 11690,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 4,
         "read_speed_mbps": 7450,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 6900,
+        "tbw": 2400,
+        "nandType": "TLC",
+        "controller": "Samsung Pascal (S4LV008)"
       },
       "pros": [
         "4TB 超大容量搭配原廠散熱片",
@@ -338,18 +325,22 @@
       "name": "SAMSUNG 三星 990 PRO 含散熱片 1TB NVMe M.2 2280 PCIe 固態硬碟",
       "tagline": "內建專屬散熱片，隨裝即用的高效能 1TB SSD",
       "buyingTip": "適合想直接享有良好散熱配置、無需另外購買散熱片的消費者。",
-      "msrp_twd": 9499,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 3690,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 1,
         "read_speed_mbps": 7450,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 6900,
+        "tbw": 600,
+        "nandType": "TLC",
+        "controller": "Samsung Pascal (S4LV008)"
       },
       "pros": [
         "出廠即附美觀且高效的散熱片",
@@ -372,47 +363,6 @@
       ]
     },
     {
-      "id": "wd-wds200t2x0e",
-      "categoryId": "ssds",
-      "brand": "WD_BLACK 黑標",
-      "model": "WDS200T2X0E",
-      "name": "WD_BLACK黑標 SN850X 2TB Gen4 NVMe PCIe SSD固態硬碟",
-      "tagline": "專為玩家打造的極速黑標，提供卓越遊戲加載體驗",
-      "buyingTip": "遊戲玩家與高效能需求者的熱門高 CP 值選擇。",
-      "msrp_twd": 19195,
-      "priceUpdatedAt": "2026-12-06",
-      "releaseYear": 2022,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
-      "specs": {
-        "form_factor": "M.2 NVMe PCIe 4.0",
-        "capacity_tb": 2,
-        "read_speed_mbps": 7300,
-        "has_dram": true,
-        "warranty_years": 5
-      },
-      "pros": [
-        "遊戲模式 2.0 支援，針對遊戲效能優化",
-        "具備優秀的持續寫入表現與 DRAM 快取"
-      ],
-      "cons": [
-        "高負載下溫度表現一般，建議搭配主機板散熱片",
-        "標準版未附散熱片"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
       "id": "kingston-skc3000d-4096g",
       "categoryId": "ssds",
       "brand": "Kingston 金士頓",
@@ -420,18 +370,22 @@
       "name": "金士頓 Kingston KC3000 4TB PCIe 4.0 NVMe M.2 SSD",
       "tagline": "石墨烯鋁合金散熱貼片，兼顧大容量與高速表現",
       "buyingTip": "適合需要大容量、高耐寫度且看重品牌保固與性價比的專業用戶。",
-      "msrp_twd": 22666,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 8990,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2021,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 4,
         "read_speed_mbps": 7000,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 7000,
+        "tbw": 3200,
+        "nandType": "TLC",
+        "controller": "Phison E18"
       },
       "pros": [
         "4TB 大容量中相對實惠的選擇",
@@ -461,18 +415,22 @@
       "name": "Crucial T500 2TB PCIe Gen4 NVMe SSD 固態硬碟",
       "tagline": "美光原廠高品質快閃記憶體，效能與能耗比表現優異",
       "buyingTip": "追求穩定性與原廠顆粒品質的進階玩家首選。",
-      "msrp_twd": 13490,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 5290,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 2,
-        "read_speed_mbps": 7300,
+        "read_speed_mbps": 7400,
         "has_dram": true,
-        "warranty_years": 5
+        "warranty_years": 5,
+        "writeSpeedMBs": 7000,
+        "tbw": 1200,
+        "nandType": "TLC",
+        "controller": "Phison E25"
       },
       "pros": [
         "美光原廠 NAND 顆粒，品質有保障",
@@ -502,18 +460,22 @@
       "name": "SanDisk CREATOR PHONE SSD MagSafe 磁吸外接式 SSD 2TB",
       "tagline": "專為手機創作者設計的 MagSafe 磁吸外接固態硬碟",
       "buyingTip": "適合搭配 iPhone 進行 ProRes 影片直錄與行動辦公的影音創作者。",
-      "msrp_twd": 11688,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 5490,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "外接 USB-C SSD",
         "capacity_tb": 2,
-        "read_speed_mbps": 2000,
-        "has_dram": null,
-        "warranty_years": 3
+        "read_speed_mbps": 1000,
+        "has_dram": false,
+        "warranty_years": 3,
+        "writeSpeedMBs": 950,
+        "tbw": 600,
+        "nandType": "TLC",
+        "controller": "SanDisk / WD USB 3.2 Gen 2"
       },
       "pros": [
         "MagSafe 磁吸設計，完美貼合支援的手機設備",
@@ -538,23 +500,27 @@
     {
       "id": "sandisk-e62m-2tb",
       "categoryId": "ssds",
-      "brand": "SanDisk",
+      "brand": "SanDisk 閃迪",
       "model": "E62M 2TB",
       "name": "SanDisk E62M 2TB PHONE SSD MagSafe 外接式 SSD",
       "tagline": "專為手機創作打造的 MagSafe 磁吸高速外接硬碟",
       "buyingTip": "支援 MagSafe 磁吸設計，非常適合 iPhone 拍片與行動創作者使用。",
-      "msrp_twd": 11688,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 5290,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "外接 USB-C SSD",
         "capacity_tb": 2,
-        "read_speed_mbps": null,
-        "has_dram": null,
-        "warranty_years": null
+        "read_speed_mbps": 1050,
+        "has_dram": false,
+        "warranty_years": 5,
+        "writeSpeedMBs": 1000,
+        "tbw": 600,
+        "nandType": "TLC",
+        "controller": "SanDisk / WD USB 3.2 Gen 2"
       },
       "pros": [
         "支援 MagSafe 磁吸功能，完美搭配 iPhone 使用",
@@ -579,23 +545,27 @@
     {
       "id": "sandisk-creator-phone-ssd-1tb",
       "categoryId": "ssds",
-      "brand": "SanDisk",
+      "brand": "SanDisk 閃迪",
       "model": "Creator Phone SSD 1TB",
       "name": "SanDisk 1TB CREATOR PHONE SSD MagSafe 磁吸外接式 SSD",
       "tagline": "演唱會與手機拍片神器，MagSafe 磁吸帶著走",
       "buyingTip": "1TB 容量適合日常手機 4K 影片拍攝與快速備份。",
-      "msrp_twd": 7088,
-      "priceUpdatedAt": "2026-12-06",
+      "msrp_twd": 3290,
+      "priceUpdatedAt": "2026-12-08",
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "form_factor": "外接 USB-C SSD",
         "capacity_tb": 1,
-        "read_speed_mbps": null,
-        "has_dram": null,
-        "warranty_years": null
+        "read_speed_mbps": 1000,
+        "has_dram": false,
+        "warranty_years": 3,
+        "writeSpeedMBs": 950,
+        "tbw": 300,
+        "nandType": "TLC",
+        "controller": "SanDisk / WD USB 3.2 Gen 2"
       },
       "pros": [
         "MagSafe 磁吸設計方便固定於手機背面",
@@ -615,6 +585,90 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "wd-black-sn850x-1tb",
+      "categoryId": "ssds",
+      "brand": "WD 威騰",
+      "model": "Black SN850X 1TB",
+      "name": "WD 威騰 Black SN850X 1TB M.2 PCIe 4.0 NVMe SSD",
+      "tagline": "高性價比電競與系統碟首選，7300MB/s 讀取與獨立 DRAM 快取。",
+      "buyingTip": "具備 7300MB/s 讀取、6300MB/s 寫入與 600 TBW 壽命（TLC 顆粒＋獨立 DRAM），適合當作主系統碟或 PS5 擴充碟。",
+      "msrp_twd": 2990,
+      "priceUpdatedAt": "2026-12-08",
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": 7300,
+        "writeSpeedMBs": 6300,
+        "tbw": 600,
+        "nandType": "TLC",
+        "controller": "WD Black G2 (20-82-20035-B2)",
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "7300MB/s 連續讀取搭配獨立 DRAM 快取，遊戲載入與隨機讀寫表現優異",
+        "單面顆粒設計，筆電與 PS5 相容性佳"
+      ],
+      "cons": [
+        "未內建散熱片，安裝於 PS5 或高負載桌機建議搭配主機板散熱裝甲"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": null
+      },
+      "sources": [
+        "WD 原廠規格書"
+      ]
+    },
+    {
+      "id": "kingston-kc3000-1tb",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "KC3000 1TB",
+      "name": "Kingston 金士頓 KC3000 1TB M.2 PCIe 4.0 NVMe SSD",
+      "tagline": "Phison E18 旗艦主控與 800 TBW 高耐寫壽命，1TB 級距高 CP 值代表。",
+      "buyingTip": "7000MB/s 讀取、6000MB/s 寫入搭配 800 TBW 高寫入壽命（高於多數同級 1TB 600 TBW），適合重視耐用度與穩定性的裝機族。",
+      "msrp_twd": 2690,
+      "priceUpdatedAt": "2026-12-08",
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": 7000,
+        "writeSpeedMBs": 6000,
+        "tbw": 800,
+        "nandType": "TLC",
+        "controller": "Phison E18",
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "800 TBW 寫入壽命優於多數同容量競品",
+        "內附薄型石墨烯鋁質散熱貼片，筆電亦可安裝"
+      ],
+      "cons": [
+        "連續寫入 6000MB/s 略低於 2TB 版本（7000MB/s）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "official": null
+      },
+      "sources": [
+        "Kingston 原廠規格書"
       ]
     }
   ]
