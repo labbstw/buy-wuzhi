@@ -1,39 +1,39 @@
 {
   "categoryId": "projectors",
-  "lastUpdated": "2026-12-07T12:49:46+08:00",
+  "lastUpdated": "2026-12-08T22:31:12+08:00",
   "products": [
     {
       "id": "benq-gv50",
       "categoryId": "projectors",
       "brand": "BenQ 明基",
       "model": "GV50",
-      "name": "BenQ 1080P Google TV 雷射智慧微型投影機 GV50",
-      "tagline": "內建 Google TV 與雷射光源的智慧微型投影機，適合居家娛樂與露營",
-      "buyingTip": "支援自動對焦與側投，並內建正版 Google TV 與串流影音。",
+      "name": "BenQ GV50 1080P Google TV 雷射智慧微型投影機",
+      "tagline": "天花板靈活投影，結合雷射光源與正版 Google TV 影音",
+      "buyingTip": "適合喜歡在臥室天花板或露營區看影片的使用者，夜間與暗室投影效果絕佳。",
       "msrp_twd": 22900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-07",
+      "priceUpdatedAt": "2026-12-08",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "specs": {
         "resolution": "1080p FHD",
         "brightness_lumens": 500,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
-        "portable_battery": false
+        "portable_battery": true
       },
       "pros": [
-        "內建正版 Google TV，觀看串流極為方便",
-        "具備自動對焦與側投校正功能，擺放彈性高"
+        "內建正版 Google TV 與 Netflix，免外接電視棒即可隨選觀看",
+        "支援全方位多角度旋轉與自動對焦校正，床頭投天花板超便利"
       ],
       "cons": [
-        "亮度在白天或開燈環境下可能略顯不足",
-        "體積雖可攜但未內建大容量便攜電池"
+        "500 流明亮度較低，環境光較強時畫面容易顯白",
+        "內建電池續航約 2.5 小時，長途露營建議搭配行動電源"
       ],
       "links": {
         "shopee": null,
@@ -439,6 +439,276 @@
       "cons": [
         "原生解析度非 Full HD",
         "不具備智慧電視系統，需額外搭配電視棒使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-gv32",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "GV32",
+      "name": "BenQ GV32 1080p Google TV 智慧微型投影機",
+      "tagline": "水滴輕巧外型，支援多角度旋轉與 Google TV 系統",
+      "buyingTip": "預算相對親民的便攜微型投影機，適合租屋族或輕度戶外露營需求。",
+      "msrp_twd": 18500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 300,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": true
+      },
+      "pros": [
+        "機身圓潤輕巧附帶提帶，支援多角度仰角與自動梯形校正",
+        "內建 Google TV 智慧電視系統，語音搜尋與影音串流輕鬆操作"
+      ],
+      "cons": [
+        "300 流明亮度偏弱，需在全遮光良好環境下使用",
+        "音效輸出表現較基本，對震撼音質有要求建議外接喇叭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-tk705sti",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "TK705STi",
+      "name": "BenQ TK705STi 4K 短焦智慧調光投影機",
+      "tagline": "4K 超高畫質搭配 3000 流明，小空間極致電玩劇院",
+      "buyingTip": "若房間或客廳縱深較短，想在三坪空間投出 100 吋 4K 低延遲大畫面者首選。",
+      "msrp_twd": 44900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "短焦鏡頭設計，近距離即可投出百吋大螢幕",
+        "3000 流明高亮度搭配低輸入延遲，打電玩與觀影兼具"
+      ],
+      "cons": [
+        "無內建電池，僅適合固定場所插電使用",
+        "體積與重量較大，不適合隨身攜帶露營"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-tk705i",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "TK705i",
+      "name": "BenQ TK705i 4K 智慧調光投影機",
+      "tagline": "3000 高流明抗光搭配 4K 畫質，客廳級智慧劇院首選",
+      "buyingTip": "適合標準客廳投影距離設置，具備智慧調光與抗光高亮度優勢。",
+      "msrp_twd": 41900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "3000 ANSI 高流明亮度，即使開燈客廳畫面依舊清晰鮮明",
+        "整合正版 Google TV 智慧系統，直接觀賞各類 4K 串流影音"
+      ],
+      "cons": [
+        "非短焦設計，投影百吋畫面需要較深的投射距離",
+        "無內建電池，需固定插電安裝使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-th575c",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "TH575C",
+      "name": "BenQ TH575C 1080p 高亮家庭劇院投影機",
+      "tagline": "3800 流明超高亮度，低延遲高 CP 值家用遊戲首選",
+      "buyingTip": "預算有限且主要搭配外接遊戲主機（PS5/Switch）或電視盒的使用者首選。",
+      "msrp_twd": 16900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 3800,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "3800 流明超高亮度，白天或明亮環境下無須完全遮光",
+        "具備低輸入延遲模式，玩快節奏遊戲體驗順暢無 lag"
+      ],
+      "cons": [
+        "無內建智慧系統，需自行外接電視棒或遊戲機使用",
+        "缺乏自動對焦與側投功能，調整投影畫面角度相對繁瑣"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-tk710",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "TK710",
+      "name": "BenQ 4K HDR 雷射遊戲投影機 TK710",
+      "tagline": "3200 ANSI 流明雷射高亮度與 4.1ms 低延遲，開燈也能享受大螢幕電競體驗",
+      "buyingTip": "適合客廳開燈環境及追求高更新率低延遲的遊戲玩家，需自行外接智慧電視棒。",
+      "msrp_twd": 49900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3200,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "3200 ANSI 流明雷射光源，抗光表現佳，客廳開燈依然清晰",
+        "支援 4K HDR 與 4.1ms 超低輸入延遲（1080p@240Hz），電競遊戲體驗流暢"
+      ],
+      "cons": [
+        "未內建智慧電視系統，需額外外接串流裝置",
+        "無內建電池，需連接電源插座使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-tk710sti",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "TK710STi",
+      "name": "BenQ 4K HDR 雷射短焦遊戲投影機 TK710STi",
+      "tagline": "短焦大螢幕搭配 Google 認證 Android TV，小空間也能打造頂級劇院與遊戲室",
+      "buyingTip": "適合小坪數房間或短距離投影需求者，內建 Android TV 追劇極為便利。",
+      "msrp_twd": 62900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3200,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "短焦設計可在短距離內投出大畫面，極度適合小坪數空間",
+        "內建 Google 認證 Android TV，支援正版串流影音輕鬆播放"
+      ],
+      "cons": [
+        "定價較高，預算門檻提升",
+        "機身無內建電池，僅限室內或有電源插座處使用"
       ],
       "links": {
         "shopee": null,

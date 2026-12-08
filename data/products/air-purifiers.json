@@ -1,6 +1,6 @@
 {
   "categoryId": "air-purifiers",
-  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "lastUpdated": "2026-12-08T22:40:28+08:00",
   "products": [
     {
       "id": "lg-as651dss0",
@@ -11,7 +11,11 @@
       "tagline": "毛孩家庭首選，底部 360° 強力吸毛＋光觸媒除臭濾網",
       "buyingTip": "家裡有養貓狗或重視除異味首選，記得定期清理可水洗毛髮濾網。",
       "msrp_twd": 22900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -42,6 +46,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.lg.com/tw/air-purifiers"
       },
       "sources": [
@@ -58,10 +63,14 @@
       "tagline": "10～14 坪臥室高 CP 值口碑款，15 dB 超靜音睡眠模式",
       "buyingTip": "適合臥室與小家庭客廳，體積精巧且安靜無感。",
       "msrp_twd": 10990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
-      "lifecycleStatus": "active",
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-05",
       "specs": {
         "cadr_m3h": 300,
@@ -89,6 +98,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.philips.com.tw/"
       },
       "sources": [
@@ -105,7 +115,11 @@
       "tagline": "Plasmacluster 25000 高濃度除菌離子＋10 年長效濾網",
       "buyingTip": "主打長效濾網降低耗材支出，日系除臭抑菌口碑佳。",
       "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -136,6 +150,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://tw.sharp/"
       },
       "sources": [
@@ -152,10 +167,14 @@
       "tagline": "500 m³/h 超高 CADR 價格破壞者，米家生態系與平價耗材首選",
       "buyingTip": "6 千元價位帶 CADR 效率無敵，副廠與原廠濾芯都便宜好買。",
       "msrp_twd": 6995,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
-      "lifecycleStatus": "active",
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-05",
       "specs": {
         "cadr_m3h": 500,
@@ -183,6 +202,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.mi.com/tw/"
       },
       "sources": [
@@ -199,7 +219,11 @@
       "tagline": "30 坪大空間王者，催化分解甲醛免換濾網＋長距離氣流投射",
       "buyingTip": "新屋裝潢除甲醛與大坪數豪宅首選，預算頂級但性能與質感兼具。",
       "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -230,6 +254,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.dyson.tw/"
       },
       "sources": [
@@ -246,7 +271,11 @@
       "tagline": "小套房與臥室超靜音北歐美型機，前置布套可拆洗",
       "buyingTip": "適合 6～9 坪小空間，一鍵式極簡操作不複雜。",
       "msrp_twd": 5999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -277,11 +306,420 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.blueair.com/tw/"
       },
       "sources": [
         "Blueair 台灣官網",
         "PTT E-appliance 看板"
+      ]
+    },
+    {
+      "id": "toshiba-caf-a450tw-w",
+      "categoryId": "air-purifiers",
+      "brand": "TOSHIBA 東芝",
+      "model": "CAF-A450TW(W)",
+      "name": "TOSHIBA 東芝 PUREGO HEPA H13級抗敏空氣清淨機 CAF-A450TW(W)",
+      "tagline": "日本品牌 H13 抗敏濾網，小坪數守護清淨",
+      "buyingTip": "適用於 6-10 坪輕巧空間，過敏族群首選基礎防護機型。",
+      "msrp_twd": 4111,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 10,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": null,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "搭載 H13 等級 HEPA 濾網，有效攔截細懸浮微粒與過敏原",
+        "日本知名品牌品質穩定，體積小巧不占空間"
+      ],
+      "cons": [
+        "未標示確切 CADR 數據與運轉噪音分貝",
+        "無智慧 App 遠端操控機能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mp-mp-a3688",
+      "categoryId": "air-purifiers",
+      "brand": "MP",
+      "model": "MP-A3688",
+      "name": "MP MP-A3688 HEPA 香氛負離子空氣清淨機",
+      "tagline": "清淨加上香氛滴入設計，多功能個人隨行淨化器",
+      "buyingTip": "適合車內或個人桌面使用，支援添加香精油營造香氛環境。",
+      "msrp_twd": 2480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": null,
+        "activated_carbon": null,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援添加香氛，兼具空氣淨化與芳香體驗",
+        "結合負離子釋放功能，輔助沉降空氣懸浮粒子"
+      ],
+      "cons": [
+        "淨化風量較小，無法用於中大型居家空間",
+        "未提供詳細濾網等級與 CADR 規格資訊"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sa-sa-ap1",
+      "categoryId": "air-purifiers",
+      "brand": "SA",
+      "model": "SA-AP1",
+      "name": "SA SA-AP1 HEPA空氣清淨機",
+      "tagline": "簡約入門款 HEPA 機型，平價個人空氣淨化選擇",
+      "buyingTip": "極簡入門設計，適合小預算及小型個人空間使用。",
+      "msrp_twd": 2811,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": null,
+        "activated_carbon": null,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "配置基本 HEPA 濾網，提供基礎懸浮微粒過濾機能",
+        "價格平實，極簡按鍵設計操作直覺"
+      ],
+      "cons": [
+        "詳細規格資訊較少，無確切坪數與風量標示",
+        "無 PM2.5 數值顯示與 App 連線管理"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "opure-a2",
+      "categoryId": "air-purifiers",
+      "brand": "Opure 臻淨",
+      "model": "A2",
+      "name": "Opure 臻淨 A2 阿肥機活性碳顆粒加強版醫療級HEPA空氣清淨機",
+      "tagline": "大風量活性碳顆粒加強版，有效淨化大坪數與異味",
+      "buyingTip": "大坪數高 CP 值熱銷選擇，添加沸石與活性碳顆粒適合新裝潢或寵物家庭。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": 357,
+        "applicable_ping": 20,
+        "hepa_filter": true,
+        "hepa_grade": "True HEPA",
+        "activated_carbon": true,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "CADR 值高達 357 m³/h，最高可適用 20 坪空間",
+        "加強型活性碳與沸石顆粒，能強效吸附揮發性有機物與異味"
+      ],
+      "cons": [
+        "機身造型傳統且體積較大",
+        "缺少即時 PM2.5 數字顯示與智慧連線"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "opure-a4",
+      "categoryId": "air-purifiers",
+      "brand": "Opure 臻淨",
+      "model": "A4",
+      "name": "Opure 臻淨 A4 DC節能光觸媒殺菌醫療級HEPA空氣清淨機",
+      "tagline": "DC 省電馬達搭光觸媒殺菌，大坪數低運轉音量選擇",
+      "buyingTip": "大坪數抗敏適用，支援遙控器與液晶顯示，注重省電與殺菌者可考慮。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 20,
+        "hepa_filter": true,
+        "hepa_grade": "True HEPA",
+        "activated_carbon": null,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用 DC 直流節能馬達，運轉安靜且節省 50% 電力",
+        "配置 LCD 液晶面板顯示與耗材壽命提醒，操作方便"
+      ],
+      "cons": [
+        "未標示標準 CADR 潔淨風量數據",
+        "未具備智慧手機 App 遠端操控"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-hepa13-4-5p",
+      "categoryId": "air-purifiers",
+      "brand": "超淨吸",
+      "model": "HEPA13-4-5P",
+      "name": "超淨吸 活性碳+HEPA13空氣清淨機",
+      "tagline": "適用 4-5 坪小房間，結合活性碳與 H13 高效濾網",
+      "buyingTip": "小臥室或租屋小套房平價過濾方案，具備基本異味與 PM2.5 淨化能力。",
+      "msrp_twd": 1970,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 5,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "搭載 H13 級濾網與活性碳，PM2.5 潔淨率達 99.95%",
+        "入手價格親民，極適合小坪數房間"
+      ],
+      "cons": [
+        "適用空間受限於 5 坪以內",
+        "缺特化寵物模式與遠端 App 智慧控制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "renpho-rp-ap089",
+      "categoryId": "air-purifiers",
+      "brand": "RENPHO",
+      "model": "RP-AP089",
+      "name": "RENPHO RP-AP089 H13 HEPA 空氣清淨機",
+      "tagline": "26分貝極靜音運轉，智慧燈號感應自動調節風量",
+      "buyingTip": "注重睡眠品質的使用者推薦，夜間模式僅 26dB，兼具智慧空氣感知與自動風速調節。",
+      "msrp_twd": 4499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": null,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": 26,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "最低運轉噪音僅 26 dB，夜間安靜不打擾睡眠",
+        "配備空氣品質指示燈，能依感測狀態自動切換風壓"
+      ],
+      "cons": [
+        "未標示適用坪數與 CADR 具體數據",
+        "僅以燈號顯示空氣品質，無直接數字顯示 PM2.5"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hyd-d-20",
+      "categoryId": "air-purifiers",
+      "brand": "HYD",
+      "model": "D-20",
+      "name": "HYD D-20 智能HEPA二合一涼風循環空氣清淨機",
+      "tagline": "涼風循環二合一設計，整合負離子與香氛功能",
+      "buyingTip": "適合個人辦公室或車內等緊湊空間，兼具風扇氣流循環與淨化效果。",
+      "msrp_twd": 3980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "結合循環涼風與 H13 HEPA 淨化，一機多用節省空間",
+        "支援香氛擴香與負離子分解異味功能"
+      ],
+      "cons": [
+        "僅適合個人近距離或小範圍使用",
+        "無 Wi-Fi App 控制與精確數字顯示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

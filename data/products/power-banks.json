@@ -1,6 +1,6 @@
 {
   "categoryId": "power-banks",
-  "lastUpdated": "2026-12-06T21:36:43+08:00",
+  "lastUpdated": "2026-12-08T22:26:21+08:00",
   "products": [
     {
       "id": "anker-737-powercore-24k",
@@ -11,7 +11,11 @@
       "tagline": "140W 雙向 PD 3.1 快充＋智慧數位螢幕，可充 MacBook Pro 16 吋",
       "buyingTip": "核心規格具備 電池標稱容量 24000mAh、單孔最高輸出瓦數 140W、機身重量 630g（參考定價 NT$ 4,690）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 4690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -48,32 +52,35 @@
       "id": "xiaomi-powerbank-10000-33w",
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
-      "model": "自帶線行動電源 10000 33W",
-      "name": "小米自帶線行動電源 10000 33W",
-      "tagline": "高CP值之選，內建充電線並支援 33W 快速充電",
-      "buyingTip": "追求高性價比、喜歡內建線材且需要 33W 快充的小米手機或一般用戶首選。",
-      "msrp_twd": 699,
-      "priceUpdatedAt": "2026-12-06",
+      "model": "磁吸自帶線行動電源 10000 33W",
+      "name": "小米 Xiaomi 磁吸自帶線行動電源 10000 33W",
+      "tagline": "磁吸無線與自帶快充線雙結合，全方位充電解答",
+      "buyingTip": "兼具磁吸無線充電與有線 33W 快充需求的全能型買家",
+      "msrp_twd": 799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "capacity_mah": 10000,
         "max_output_w": 33,
-        "qi2_magsafe": false,
+        "qi2_magsafe": true,
         "built_in_cable": true,
         "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "具備高性價比價格優勢",
-        "內建充電線使用方便",
-        "支援 33W 快速充電"
+        "同時支援 MagSafe 磁吸無線充與自帶實體線快充",
+        "10000mAh 大容量搭配 33W 高輸出，實用性極佳"
       ],
       "cons": [
-        "外型設計較為大眾化",
-        "質感與細節處理中規中矩"
+        "功能全面導致體積與重量較純磁吸款稍大",
+        "無自帶 AC 插頭"
       ],
       "links": {
         "shopee": null,
@@ -96,7 +103,11 @@
       "tagline": "Qi2 15W 真無線快充＋摺疊支架＋電量螢幕，iPhone 磁吸首選",
       "buyingTip": "核心規格具備 電池標稱容量 10000mAh、單孔最高輸出瓦數 27W、機身重量 250g，並支援 磁吸無線充電 (MagSafe/Qi2)（參考定價 NT$ 2,690）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 2690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -138,7 +149,11 @@
       "tagline": "支援 Qi2 磁吸快充與 30W 功率的超薄 10000mAh 行動電源",
       "buyingTip": "支援最新的 Qi2 磁吸充電標準，適合追求極致輕薄與高功率的 iPhone 與相容手機用戶。",
       "msrp_twd": 1890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -181,7 +196,11 @@
       "tagline": "10000mAh 容量搭配 45W 強悍輸出與自帶伸縮線設計",
       "buyingTip": "內建實用伸縮線並支援 45W 快充，能滿足多數平板與手機的快速補電需求。",
       "msrp_twd": 1590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -224,7 +243,11 @@
       "tagline": "高達 25000mAh 容量與 165W 極致功率的行動電源怪獸",
       "buyingTip": "適合需要同時幫筆電、平板與手機充電的商務出差族與重度 3C 使用者。",
       "msrp_twd": 2790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -267,7 +290,11 @@
       "tagline": "輕巧便攜的直插式設計，隨插即用免接線",
       "buyingTip": "適合不想帶著長線逛街、追求極致輕便與應急充電的族群。",
       "msrp_twd": 690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -310,7 +337,11 @@
       "tagline": "內建自帶線與 30W 輸出功率的實用 10000mAh 行動電源",
       "buyingTip": "整合自帶線與雙向快充，日常通勤與輕旅行的平衡之選。",
       "msrp_twd": 1290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -353,7 +384,11 @@
       "tagline": "極致超薄 0.86cm 搭配 Qi2 磁吸快充的 5000mAh 行動電源",
       "buyingTip": "極薄機身設計，磁吸充電不擋鏡頭，最適合 iPhone 輕量日常吸附使用。",
       "msrp_twd": 1390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -391,31 +426,35 @@
       "id": "xiaomi-10000",
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
-      "model": "磁吸自帶線行動電源 10000",
-      "name": "小米 Xiaomi 磁吸自帶線行動電源 10000 33W",
-      "tagline": "結合磁吸、大容量與自帶線的高效能行動電源。",
-      "buyingTip": "支援 33W 快充並內建充電線，兼顧無線與有線充電的多功能需求。",
-      "msrp_twd": 799,
-      "priceUpdatedAt": "2026-12-06",
-      "releaseYear": null,
+      "model": "自帶線行動電源 10000 口袋版",
+      "name": "小米 Xiaomi 自帶線行動電源 10000 口袋版",
+      "tagline": "輕巧便利好收納，隨插即充的日常補電神隊友",
+      "buyingTip": "適合對重量敏感、希望行動電源極致輕巧放口袋的人群",
+      "msrp_twd": 549,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "capacity_mah": 10000,
-        "max_output_w": 33,
-        "qi2_magsafe": true,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
         "built_in_cable": true,
         "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "10000 mAh 容量充足，滿足整日電力所需",
-        "內建充電線與磁吸設計，出門不用另外帶線"
+        "體積小巧易收納，輕鬆放置於口袋或小包",
+        "整合式線材設計，便利性佳"
       ],
       "cons": [
-        "因容量與內建線材設計，重量會比單純超薄款重",
-        "長時間快充時需注意機身發熱情況"
+        "輸出功率較低，無法為筆電提供高速快充",
+        "未配備磁吸無線充電功能"
       ],
       "links": {
         "shopee": null,
@@ -434,15 +473,19 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "自帶線行動電源 10000 165W",
-      "name": "小米自帶線行動電源 10000 165W",
-      "tagline": "擁有 165W 狂暴輸出的 10000mAh 頂規自帶線行動電源",
-      "buyingTip": "適合需要極致快充速度、擁有高效能筆電或特定高功率快充手機的小米生態系用戶。",
+      "name": "小米 Xiaomi 自帶線行動電源 10000 165W",
+      "tagline": "強悍大功率輸出，專為筆電與旗艦手機打造的極速快充站",
+      "buyingTip": "適合需隨身為高效能筆電或手機進行極速快充的使用者",
       "msrp_twd": 1199,
-      "priceUpdatedAt": "2026-12-06",
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-08",
       "specs": {
         "capacity_mah": 10000,
         "max_output_w": 165,
@@ -452,13 +495,12 @@
         "weight_g": null
       },
       "pros": [
-        "支援高達 165W 的頂級單/總輸出功率",
-        "內建充電線設計，整合度高",
-        "以 10000mAh 容量級距提供極高輸出"
+        "最高 165W 大功率輸出，可為多數支援快充筆電供電",
+        "自帶線設計，出外不必額外準備高功率快充線"
       ],
       "cons": [
-        "10000mAh 容量消耗速度在 165W 高功率下會非常快",
-        "高功率運作時須注意發熱情況"
+        "10000mAh 容量對於筆電高負載使用下續航次數較有限",
+        "無 MagSafe 磁吸充電功能"
       ],
       "links": {
         "shopee": null,
@@ -481,7 +523,11 @@
       "tagline": "極致輕薄的磁吸無線充電選擇，專為日常隨身攜帶設計。",
       "buyingTip": "適合輕度外出、追求極致輕薄與 iPhone 磁吸便利性的使用者。",
       "msrp_twd": 499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -501,6 +547,282 @@
       "cons": [
         "容量僅 5000 mAh，無法完整充滿大容量手機",
         "無線充電最高輸出僅 7.5W"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-5000-15w",
+      "categoryId": "power-banks",
+      "brand": "Xiaomi 小米",
+      "model": "纖薄磁吸行動電源 5000 15W",
+      "name": "小米 Xiaomi 纖薄磁吸行動電源 5000 15W",
+      "tagline": "極致纖薄美型，吸附即充的質感無線補電神器",
+      "buyingTip": "iPhone 或支援 MagSafe/Qi2 無線充電用戶的便攜首選",
+      "msrp_twd": 1299,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": 15,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "機身極致纖薄，磁吸貼合手機拿握手感極佳",
+        "支援 15W 磁吸無線快充，擺脫線材束縛"
+      ],
+      "cons": [
+        "5000mAh 容量僅夠手機緊急補電約一次",
+        "無自帶充電線設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-5000-7-5w",
+      "categoryId": "power-banks",
+      "brand": "Xiaomi 小米",
+      "model": "磁吸超薄行動電源 5000 7.5W",
+      "name": "小米 Xiaomi 磁吸超薄行動電源 5000 7.5W",
+      "tagline": "超高 CP 值入門磁吸行動電源，輕巧無負擔",
+      "buyingTip": "預算有限、需要基本磁吸補電功能的使用者首選",
+      "msrp_twd": 499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": 7.5,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "價格平易近人，入手門檻低",
+        "超薄便攜，隨手一貼即可開始無線充電"
+      ],
+      "cons": [
+        "無線充電速度僅 7.5W，充電時間較長",
+        "電池容量較小，適合短期應急使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-20000-22-5w",
+      "categoryId": "power-banks",
+      "brand": "Xiaomi 小米",
+      "model": "自帶線行動電源 20000 22.5W",
+      "name": "小米 Xiaomi 自帶線行動電源 20000 22.5W",
+      "tagline": "20000mAh 超大電量搭配自帶線，長途旅行不斷電",
+      "buyingTip": "適合多天露營、出國旅遊或需頻繁為多設備補電的人",
+      "msrp_twd": 649,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "capacity_mah": 20000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "20000mAh 超大電量，可多次為手機充滿電",
+        "自帶充電線且性價比極高"
+      ],
+      "cons": [
+        "20000mAh 帶來較明顯的機身重量與厚度",
+        "22.5W 輸出對大容量行動電源而言充電時間較長"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-20000-67w",
+      "categoryId": "power-banks",
+      "brand": "Xiaomi 小米",
+      "model": "自帶線行動電源 20000 67W",
+      "name": "小米 Xiaomi 自帶線行動電源 20000 67W",
+      "tagline": "大容量與 67W 閃速快充兼備，行動工作者的電量基站",
+      "buyingTip": "適合需要同時滿足筆電快充與長續航需求的出差商務族",
+      "msrp_twd": 1099,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "capacity_mah": 20000,
+        "max_output_w": 67,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "67W 高功率輸出，支援輕薄筆電與旗艦手機高速快充",
+        "20000mAh 超高電量續航力強"
+      ],
+      "cons": [
+        "機身較厚重，適合放入背包而非隨身口袋",
+        "不支援磁吸無線充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-25000-212w",
+      "categoryId": "power-banks",
+      "brand": "Xiaomi 小米",
+      "model": "25000 212W",
+      "name": "Xiaomi 行動電源 25000 212W",
+      "tagline": "212W 超大總功率輸出與 25000mAh 容量，多裝置與筆電快充神兵",
+      "buyingTip": "單孔最高支援 140W PD 3.1 快充，適合需要為 MacBook Pro 或高效能手機同時供電的使用者",
+      "msrp_twd": 2799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "capacity_mah": 25000,
+        "max_output_w": 140,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": 580
+      },
+      "pros": [
+        "單孔最高可達 140W 快充，多孔同時輸出總瓦數高達 212W",
+        "25000mAh 大容量可攜帶上飛機，滿足長途出差與筆電續航需求"
+      ],
+      "cons": [
+        "重量約 580g 較具份量感，不適合口袋日常隨身攜帶",
+        "未自帶充電線與插頭，需額外搭配高規格快充線與充電頭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-10000-22-5w-lite",
+      "categoryId": "power-banks",
+      "brand": "Xiaomi 小米",
+      "model": "10000 22.5W Lite",
+      "name": "Xiaomi 行動電源 10000 22.5W Lite",
+      "tagline": "極致高 CP 值入手首選，輕巧隨身雙向 22.5W 快充",
+      "buyingTip": "價格極其親民，非常適合日常手機備用補電與日常通勤攜帶",
+      "msrp_twd": 365,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-08",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-08",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": 227
+      },
+      "pros": [
+        "價格極具 CP 值，無負擔即可購入百元優質行動電源",
+        "支援最高 22.5W 快充與 Type-C 雙向快充輸入/輸出"
+      ],
+      "cons": [
+        "輸出瓦數較低，無法為筆記型電腦供電",
+        "未配備磁吸無線充電或自帶線功能"
       ],
       "links": {
         "shopee": null,

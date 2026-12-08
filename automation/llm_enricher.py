@@ -163,16 +163,18 @@ class LLMEnricher:
         self.provider = os.getenv("LLM_PROVIDER", "gemini").strip().lower()
         primary = os.getenv(
             "LLM_MODEL",
-            "gemini-2.5-flash-lite" if self.provider == "gemini" else "gpt-4o-mini",
+            "gemini-3.5-flash-lite" if self.provider == "gemini" else "gpt-4o-mini",
         )
         if self.provider == "gemini":
-            # Automatic fallback between Flash Lite and Flash for higher effective quota
-            fallback = (
-                "gemini-2.5-flash"
-                if primary == "gemini-2.5-flash-lite"
-                else "gemini-2.5-flash-lite"
-            )
-            self.gemini_models = [primary, fallback]
+            # Multi-model automatic failover chain for deprecation (404) & quota (429) resilience
+            default_chain = [
+                primary,
+                "gemini-3.5-flash-lite",
+                "gemini-3.5-flash",
+                "gemini-2.5-flash-lite",
+                "gemini-2.5-flash",
+            ]
+            self.gemini_models = list(dict.fromkeys(m for m in default_chain if m))
         else:
             self.gemini_models = [primary]
         self.model = primary
@@ -276,6 +278,10 @@ class LLMEnricher:
                     msg = str(exc)
                     if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
                         logger.warning("Model %s hit 429 quota; trying fallback...", model_name)
+                        break
+                    if "404" in msg or "NOT_FOUND" in msg:
+                        logger.warning("Model %s unavailable (404); trying fallback...", model_name)
+                        all_quota_exhausted = False
                         break
                     all_quota_exhausted = False
                     if ("503" in msg or "UNAVAILABLE" in msg) and attempt < 2:
