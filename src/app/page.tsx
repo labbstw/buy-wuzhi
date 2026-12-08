@@ -11,6 +11,7 @@ import { getAllProducts, getCategoriesCatalog } from "@/lib/data";
 import { SEO_GUIDES } from "@/lib/seo";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { GlobalSearch } from "@/components/GlobalSearch";
+import { AiRecommender } from "@/components/AiRecommender";
 import { JsonLd } from "@/components/JsonLd";
 import { formatCurrencyTwd } from "@/lib/format";
 import {
@@ -94,6 +95,11 @@ export default function HomePage() {
             </span>
           </div>
         </div>
+      </section>
+
+      {/* AI 跨品類智慧選（緊湊不壓迫版面） */}
+      <section className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 lg:px-8">
+        <AiRecommender mode="home" />
       </section>
 
       {/* 品類總覽（主力品類大卡 + 全站 40 大品類精簡導覽，控制首頁 HTML < 100KB） */}

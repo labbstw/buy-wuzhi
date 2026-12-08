@@ -23,6 +23,8 @@ import {
 } from "@/lib/format";
 import { useCompare } from "./CompareContext";
 import { ProductVisualCard } from "./ProductVisualCard";
+import { AiRecommender } from "./AiRecommender";
+import type { AiAppliedFilters } from "@/lib/ai-recommender";
 
 interface RangeState {
   min?: number;
@@ -313,6 +315,45 @@ export function CategoryExplorer({
       booleans: {},
       multiselects: {},
       sort: schema.defaultSort,
+    });
+  };
+
+  const applyAiFilters = (applied: AiAppliedFilters) => {
+    setFilters((prev) => {
+      const nextRanges = { ...prev.ranges };
+      const nextBooleans = { ...prev.booleans };
+      const validFieldIds = new Set(schema.fields.map((f) => f.id));
+
+      if (applied.noiseMax && validFieldIds.has("noise_db_min")) {
+        nextRanges.noise_db_min = {
+          ...(nextRanges.noise_db_min ?? {}),
+          max: applied.noiseMax,
+        };
+      }
+      if (applied.pingMin && validFieldIds.has("applicable_ping")) {
+        nextRanges.applicable_ping = {
+          ...(nextRanges.applicable_ping ?? {}),
+          min: applied.pingMin,
+        };
+      }
+      if (applied.booleans) {
+        for (const [k, v] of Object.entries(applied.booleans)) {
+          if (v && validFieldIds.has(k)) {
+            nextBooleans[k] = true;
+          }
+        }
+      }
+
+      return {
+        ...prev,
+        tier: undefined,
+        price: {
+          min: applied.priceMin ?? prev.price.min,
+          max: applied.priceMax ?? prev.price.max,
+        },
+        ranges: nextRanges,
+        booleans: nextBooleans,
+      };
     });
   };
 
@@ -756,6 +797,16 @@ export function CategoryExplorer({
 
         {/* Product List */}
         <div>
+          {/* AI 條件智慧選（支援白話篩選與熱門情境秒選） */}
+          <div className="mb-5">
+            <AiRecommender
+              mode="category"
+              categoryId={schema.categoryId}
+              categoryName={schema.name}
+              onApplyFilters={applyAiFilters}
+            />
+          </div>
+
           {/* 預算分級快速切換列（商品數 >= 10 時顯示，預設全部商品不傷 SEO） */}
           {priceTiers && (
             <div
