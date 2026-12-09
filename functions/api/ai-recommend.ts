@@ -325,7 +325,7 @@ async function callGeminiWithTimeout(
         contents: [{ role: "user", parts: [{ text: promptText }] }],
         generationConfig: {
           temperature: 0.65,
-          maxOutputTokens: 700,
+          maxOutputTokens: 2048,
           responseMimeType: "application/json",
         },
       }),
@@ -507,7 +507,12 @@ ${JSON.stringify(compactList)}`;
       }
 
       try {
-        const parsed = JSON.parse(attempt.rawText || "") as {
+        const cleanedText = (attempt.rawText || "")
+          .replace(/^```json\s*/i, "")
+          .replace(/^```\s*/i, "")
+          .replace(/```\s*$/i, "")
+          .trim();
+        const parsed = JSON.parse(cleanedText) as {
           summary?: string;
           appliedFilters?: AiAppliedFilters;
           recommendations?: Array<{ category?: string; id?: string; reason?: string }>;
@@ -565,12 +570,19 @@ ${JSON.stringify(compactList)}`;
     }
   }
 
-  // 8. 終極保底備援：當所有雲端模型停用或額度皆滿時，無縫降級至本地規則引擎（永不中斷）
-  const fallback = runRuleBasedRecommend(catalog, {
-    query,
-    mode,
-    categoryId,
-    source: "rule_fallback",
-  });
+  // 8. 終極保底備援：當所有雲端模型停用或額度皆滿時，無縫降級至本地規則引擎（同樣尊重 excludeIds 確保每次換新組合）
+  const fallbackPool =
+    excludeSet.size > 0
+      ? catalog.filter((c) => !excludeSet.has(c.id))
+      : catalog;
+  const fallback = runRuleBasedRecommend(
+    fallbackPool.length >= 6 ? fallbackPool : catalog,
+    {
+      query,
+      mode,
+      categoryId,
+      source: "rule_fallback",
+    }
+  );
   return jsonResponse(fallback, 200, { "X-AI-Fallback": "rule-engine" });
 }

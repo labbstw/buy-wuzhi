@@ -135,23 +135,38 @@ export function AiRecommender({
     return () => script.removeEventListener("load", mountWidget);
   }, [expanded]);
 
-  // 點擊預設「熱門情境膠囊」：0 API 成本，直接本地秒算真實站內商品
+  // 點擊預設「熱門情境膠囊」：0 API 成本，直接本地秒算真實站內商品（重複點擊自動排除已出現商品換新組合）
   const handlePresetClick = async (preset: AiPresetScenario) => {
+    const trimmed = preset.query.trim();
+    if (trimmed !== lastQueryRef.current) {
+      lastQueryRef.current = trimmed;
+      shownIdsRef.current = [];
+    }
     setQuery(preset.query);
     setError(null);
     setAppliedNotice(false);
     setLoading(true);
     try {
       const catalog = await loadAiCatalog();
-      const computed = runRuleBasedRecommend(catalog, {
-        query: preset.query,
-        mode,
-        categoryId,
-        source: "preset_cache",
-      });
+      const filtered =
+        shownIdsRef.current.length > 0
+          ? catalog.filter((c) => !shownIdsRef.current.includes(c.id))
+          : catalog;
+      const computed = runRuleBasedRecommend(
+        filtered.length >= 6 ? filtered : catalog,
+        {
+          query: preset.query,
+          mode,
+          categoryId,
+          source: "preset_cache",
+        }
+      );
       setResult(computed);
-      lastQueryRef.current = preset.query.trim();
-      shownIdsRef.current = computed.recommendations.map((r) => r.id);
+      const nextShown = Array.from(
+        new Set([...shownIdsRef.current, ...computed.recommendations.map((r) => r.id)])
+      );
+      shownIdsRef.current =
+        nextShown.length >= 18 ? computed.recommendations.map((r) => r.id) : nextShown;
     } catch {
       setError("暫時無法載入商品目錄，請稍後再試。");
     } finally {
