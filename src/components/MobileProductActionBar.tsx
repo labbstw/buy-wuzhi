@@ -16,7 +16,7 @@ export function MobileProductActionBar({ product }: { product: Product }) {
     <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 px-4 py-2.5 shadow-2xl backdrop-blur-md md:hidden">
       <div className="mx-auto flex max-w-lg items-center justify-between gap-2.5">
         <div className="min-w-0">
-          <span className="block text-[10px] font-medium text-slate-400">
+          <span className="block text-[11px] font-medium text-slate-600">
             官方參考定價
           </span>
           <span className="block truncate font-mono text-sm font-extrabold text-slate-900">

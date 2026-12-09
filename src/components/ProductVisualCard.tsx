@@ -67,27 +67,27 @@ export function ProductVisualCard({
     ? "from-sky-50 via-brand-50/70 to-white text-slate-900"
     : "from-slate-50 via-brand-50/40 to-white text-slate-900";
 
-  const subTextClass = isMonitor ? "text-slate-300" : "text-slate-500";
+  const subTextClass = isMonitor ? "text-slate-300" : "text-slate-600";
   const badgeClass = isMonitor
     ? "bg-white/10 text-blue-200 border border-white/15"
     : "bg-white text-brand-700 border border-brand-100 shadow-sm";
 
   return (
     <div
-      className={`relative overflow-hidden rounded-xl border border-slate-200/80 bg-gradient-to-br ${gradientBg} ${
+      className={`relative overflow-hidden rounded-xl bg-gradient-to-br ${gradientBg} ${
         variant === "hero" ? "p-5" : "px-3.5 py-3"
       }`}
       aria-label={`${product.brand} ${product.model} 核心規格視覺預覽`}
     >
       <div className="flex items-center justify-between gap-2">
         <span
-          className={`text-[10px] font-bold uppercase tracking-wider ${subTextClass}`}
+          className={`text-[11px] font-bold uppercase tracking-wider ${subTextClass}`}
         >
           {product.brand.split(" ")[0]} · {schema.name}
         </span>
         {product.releaseYear && (
           <span
-            className={`rounded-md px-1.5 py-0.5 font-mono text-[10px] font-bold ${badgeClass}`}
+            className={`rounded-md px-1.5 py-0.5 font-mono text-[11px] font-bold ${badgeClass}`}
           >
             {product.releaseYear}
           </span>
@@ -120,7 +120,7 @@ export function ProductVisualCard({
           {highlights.map((h) => (
             <span
               key={h.label}
-              className={`inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[10px] font-semibold ${badgeClass}`}
+              className={`inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[11px] font-semibold ${badgeClass}`}
             >
               <span className="opacity-70">{h.label}</span>
               <span className="font-mono font-bold">{h.value}</span>

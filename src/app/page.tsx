@@ -142,7 +142,7 @@ export default function HomePage() {
                   </p>
                 </div>
                 <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs">
-                  <span className="text-slate-400">更新於 {cat.lastUpdated}</span>
+                  <span className="text-slate-600">更新於 {cat.lastUpdated}</span>
                   <span className="font-semibold text-brand-600">
                     進入深度篩選 →
                   </span>
@@ -168,7 +168,7 @@ export default function HomePage() {
                     <h3 className="text-sm font-extrabold text-slate-900">
                       {groupName}
                     </h3>
-                    <span className="font-mono text-[11px] text-slate-400">
+                    <span className="font-mono text-[11px] text-slate-600">
                       {groupCats.length}
                     </span>
                   </div>
@@ -182,11 +182,11 @@ export default function HomePage() {
                           <span className="truncate">{cat.shortName}</span>
                           <span className="ml-auto flex shrink-0 items-center gap-1.5">
                             {cat.productCount < MIN_PRODUCTS_FOR_INDEX && (
-                              <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-400">
+                              <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-600">
                                 收錄中
                               </span>
                             )}
-                            <span className="font-mono text-[11px] text-slate-400">
+                            <span className="font-mono text-[11px] text-slate-600">
                               {cat.productCount}
                             </span>
                           </span>
@@ -265,7 +265,7 @@ export default function HomePage() {
                   <span className="text-brand-600">
                     {categoryNameMap.get(p.categoryId)}
                   </span>
-                  <span className="font-mono text-slate-400">{p.priceUpdatedAt}</span>
+                  <span className="font-mono text-slate-600">{p.priceUpdatedAt}</span>
                 </div>
                 <p className="mt-1.5 text-xs font-medium text-slate-500">{p.brand}</p>
                 <h3 className="text-base font-bold text-slate-900 group-hover:text-brand-700">
@@ -276,7 +276,7 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="mt-4 flex items-baseline justify-between border-t border-slate-100 pt-3">
-                <span className="text-[11px] text-slate-400">參考定價</span>
+                <span className="text-[11px] text-slate-600">參考定價</span>
                 <span className="font-mono text-sm font-bold text-slate-900">
                   {formatCurrencyTwd(p.msrp_twd)}
                 </span>

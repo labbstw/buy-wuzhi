@@ -91,7 +91,7 @@ export function SiteFooter({ categories }: { categories: NavCategoryItem[] }) {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-slate-200 pt-6 text-xs text-slate-400">
+        <div className="mt-10 border-t border-slate-200 pt-6 text-xs text-slate-600">
           © {new Date().getFullYear()} BUY物誌 · Static Schema-Driven 3C Spec Database
         </div>
       </div>
