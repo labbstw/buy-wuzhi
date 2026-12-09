@@ -30,10 +30,10 @@ interface PagesContext {
 
 const MAX_BODY_BYTES = 4096;
 const MAX_QUERY_LEN = 150;
-const BURST_WINDOW_MS = 5000; // 同 IP 5 秒內最多 1 次，防腳本連發
-const PER_MINUTE_LIMIT = 3;
-const PER_DAY_LIMIT = 10;
-const STRIKE_BAN_THRESHOLD = 3; // 10 分鐘內超限 3 次即鎖定 30 分鐘
+const BURST_WINDOW_MS = 1500; // 同 IP 1.5 秒防腳本連發
+const PER_MINUTE_LIMIT = 30;
+const PER_DAY_LIMIT = 100;
+const STRIKE_BAN_THRESHOLD = 5; // 10 分鐘內超限 5 次即鎖定 30 分鐘
 const BAN_DURATION_MS = 30 * 60 * 1000;
 const MODEL_404_COOLDOWN_MS = 6 * 60 * 60 * 1000; // 停用模型跳過 6 小時
 const MODEL_429_COOLDOWN_MS = 10 * 60 * 1000; // 額度滿模型冷卻 10 分鐘
@@ -139,8 +139,8 @@ async function checkRateLimit(
     }
     return {
       allowed: false,
-      retryAfterSec: 5,
-      message: "查詢速度過快，請間隔 5 秒後再送出，或直接點擊上方熱門情境膠囊！",
+      retryAfterSec: 2,
+      message: "查詢速度過快，請稍候 2 秒後再送出，或直接點擊上方熱門情境膠囊！",
     };
   }
   memoryBurstMap.set(ip, now);
@@ -159,14 +159,14 @@ async function checkRateLimit(
       return {
         allowed: false,
         retryAfterSec: 60,
-        message: "操作過於頻繁（每分鐘上限 3 次），請稍候片刻再試，或直接點擊上方熱門情境膠囊！",
+        message: "操作過於頻繁（每分鐘上限 30 次），請稍候片刻再試，或直接點擊上方熱門情境膠囊！",
       };
     }
     if (dayCount >= PER_DAY_LIMIT) {
       return {
         allowed: false,
         retryAfterSec: 3600,
-        message: "今日免費體驗次數已達上限（每日 10 次），請先使用上方熱門情境膠囊或篩選器，明天再來體驗！",
+        message: "今日免費體驗次數已達上限（每日 100 次），請先使用上方熱門情境膠囊或篩選器，明天再來體驗！",
       };
     }
 
@@ -184,7 +184,7 @@ async function checkRateLimit(
       return {
         allowed: false,
         retryAfterSec: Math.ceil((mRec.resetAt - now) / 1000),
-        message: "操作過於頻繁（每分鐘上限 3 次），請稍候片刻再試，或直接點擊上方熱門情境膠囊！",
+        message: "操作過於頻繁（每分鐘上限 30 次），請稍候片刻再試，或直接點擊上方熱門情境膠囊！",
       };
     }
     mRec.count += 1;
@@ -198,7 +198,7 @@ async function checkRateLimit(
       return {
         allowed: false,
         retryAfterSec: 3600,
-        message: "今日免費體驗次數已達上限（每日 10 次），請先使用上方熱門情境膠囊或篩選器，明天再來體驗！",
+        message: "今日免費體驗次數已達上限（每日 100 次），請先使用上方熱門情境膠囊或篩選器，明天再來體驗！",
       };
     }
     dRec.count += 1;
@@ -324,7 +324,7 @@ async function callGeminiWithTimeout(
       body: JSON.stringify({
         contents: [{ role: "user", parts: [{ text: promptText }] }],
         generationConfig: {
-          temperature: 0.2,
+          temperature: 0.65,
           maxOutputTokens: 700,
           responseMimeType: "application/json",
         },
@@ -403,11 +403,13 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
     }
   }
 
-  // 3. 相同查詢 5 分鐘快取命中（有指定 excludeIds 換一組時不命中舊快取）
-  const cacheKey = `${mode}::${categoryId || ""}::${query.toLowerCase()}::${excludeIds.join(",")}`;
-  const cached = responseCacheMap.get(cacheKey);
-  if (cached && cached.expiresAt > Date.now()) {
-    return jsonResponse(cached.data, 200, { "X-AI-Cache": "HIT" });
+  // 3. 若未帶 excludeIds 才使用 5 分鐘快取；有帶 excludeIds 代表使用者重複點擊「智慧推薦」想看新組合
+  const cacheKey = `${mode}::${categoryId || ""}::${query.toLowerCase()}`;
+  if (excludeIds.length === 0) {
+    const cached = responseCacheMap.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+      return jsonResponse(cached.data, 200, { "X-AI-Cache": "HIT" });
+    }
   }
 
   // 4. 多層同 IP 防惡意耗流限流（5 秒防連發 / 分鐘 3 次 / 每日 10 次 / 違規 3 次封鎖 30 分鐘）
@@ -544,15 +546,17 @@ ${JSON.stringify(compactList)}`;
           source: "gemini",
         };
 
-        // 寫入 5 分鐘查詢快取（最多保留 100 筆避免記憶體膨脹）
-        if (responseCacheMap.size > 100) {
-          const oldestKey = responseCacheMap.keys().next().value;
-          if (oldestKey) responseCacheMap.delete(oldestKey);
+        // 若本次未帶排除清單才寫入快取（避免覆蓋首次基準結果）
+        if (excludeIds.length === 0) {
+          if (responseCacheMap.size > 100) {
+            const oldestKey = responseCacheMap.keys().next().value;
+            if (oldestKey) responseCacheMap.delete(oldestKey);
+          }
+          responseCacheMap.set(cacheKey, {
+            expiresAt: Date.now() + QUERY_CACHE_TTL_MS,
+            data: responseBody,
+          });
         }
-        responseCacheMap.set(cacheKey, {
-          expiresAt: Date.now() + QUERY_CACHE_TTL_MS,
-          data: responseBody,
-        });
 
         return jsonResponse(responseBody, 200, { "X-AI-Model": modelName });
       } catch {
