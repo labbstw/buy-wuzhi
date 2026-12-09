@@ -1,6 +1,6 @@
 {
   "categoryId": "dishwashers",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:40:44+08:00",
   "products": [
     {
       "id": "bosch-sms6zaw00x",
@@ -11,7 +11,11 @@
       "tagline": "台灣洗碗機口碑天花板：獨家 Zeolith 沸石烘乾連塑膠盒都能烘到全乾",
       "buyingTip": "核心規格具備 安裝型態 獨立式 (60cm/45cm)、可洗碗盤人份 13 人份、烘乾技術 沸石烘乾 (Zeolith)（參考定價 NT$ 49,500）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 49500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -51,7 +55,11 @@
       "tagline": "租屋族與小廚房救星！免改櫥櫃放流理台即用＋80°C 高溫洗＋獨立熱風烘乾",
       "buyingTip": "核心規格具備 安裝型態 桌上型（免改廚櫃）、可洗碗盤人份 6 人份、烘乾技術 獨立熱風烘乾（參考定價 NT$ 21,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 21900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -91,7 +99,11 @@
       "tagline": "十字四翼噴臂＋TrueSteam 蒸氣除水漬＋洗畢自動開門散濕",
       "buyingTip": "核心規格具備 安裝型態 獨立式 (60cm/45cm)、可洗碗盤人份 14 人份、烘乾技術 自動開門餘溫烘乾，並支援 洗畢自動開門透氣（參考定價 NT$ 42,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 42900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -120,6 +132,842 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT E-appliance 看板討論"
+      ]
+    },
+    {
+      "id": "bosch-sps4imw00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SPS4IMW00X",
+      "name": "BOSCH 博世 10人份 獨立式洗碗機 (SPS4IMW00X)",
+      "tagline": "45公分窄版設計，中小家庭完美適用的高效獨立式洗碗機",
+      "buyingTip": "廚房空間有限但需要洗碗機的家庭之優質選擇。",
+      "msrp_twd": 38500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 10,
+        "drying_tech": "冷凝餘溫烘乾",
+        "auto_door_open": false
+      },
+      "pros": [
+        "45公分寬度適合空間受限的台灣廚房",
+        "10人份容量滿足小家庭日常需求"
+      ],
+      "cons": [
+        "不支援自動開門透氣功能",
+        "價格相較桌上型稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms8zci00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS8ZCI00X",
+      "name": "BOSCH 博世 14人份 獨立式沸石洗碗機 (SMS8ZCI00X)",
+      "tagline": "旗艦級沸石烘乾技術，提供極致乾燥與大容量的獨立式洗碗機",
+      "buyingTip": "追求頂級烘乾效果與大容量的多口家庭首選。",
+      "msrp_twd": 72900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 14,
+        "drying_tech": "沸石烘乾 (Zeolith)",
+        "auto_door_open": true
+      },
+      "pros": [
+        "搭載沸石烘乾技術，塑料餐具也能完美乾燥",
+        "14人份超大容量，鍋碗瓢盆一次搞定"
+      ],
+      "cons": [
+        "價格帶偏高，預算需較充足",
+        "機身尺寸較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms2iti06x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS2ITI06X",
+      "name": "BOSCH 博世 12人份 獨立式洗碗機 (SMS2ITI06X)",
+      "tagline": "高CP值的入門大容量選擇，輕鬆解放雙手",
+      "buyingTip": "預算有限但希望購入標準尺寸洗碗機的家庭首選。",
+      "msrp_twd": 30900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 12,
+        "drying_tech": "冷凝餘溫烘乾",
+        "auto_door_open": false
+      },
+      "pros": [
+        "12人份標準大容量，洗滌彈性高",
+        "價格親民，入門門檻相對較低"
+      ],
+      "cons": [
+        "未搭載進階沸石或自動開門烘乾",
+        "外觀設計較為基本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms6haw10x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS6HAW10X",
+      "name": "BOSCH 博世 13人份 獨立式洗碗機 (SMS6HAW10X)",
+      "tagline": "13人份實用大容量，智慧洗滌科技讓清潔更省心",
+      "buyingTip": "適合四至六人家庭，兼顧洗淨力與烘乾效能。",
+      "msrp_twd": 38000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 13,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "具備洗畢自動開門透氣功能，提升烘乾效率",
+        "13人份大容量設計，碗盤鍋具好擺放"
+      ],
+      "cons": [
+        "獨立式機身需注意廚房擺放深度",
+        "無沸石技術加持"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms6haw00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS6HAW00X",
+      "name": "BOSCH 博世 13人份 獨立式洗碗機 (SMS6HAW00X)",
+      "tagline": "兼具大容量與自動開門設計的熱銷獨立式洗碗機",
+      "buyingTip": "日常洗碗量大的家庭推薦，自動開門能有效減少水氣殘留。",
+      "msrp_twd": 39000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 13,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "13人份大容量空間配置靈活",
+        "自動開門透氣設計使烘乾效果更顯著"
+      ],
+      "cons": [
+        "需預留足夠的獨立擺放空間",
+        "運作時需注意周邊櫃體防潮"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-smi6ecs00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMI6ECS00X",
+      "name": "BOSCH 博世 14人份 自動開門半嵌式洗碗機 (SMI6ECS00X)",
+      "tagline": "完美融入廚具風格的14人份半嵌式洗碗機，搭配自動開門超乾爽",
+      "buyingTip": "重視廚具整體美觀且有系統櫃安裝需求的家庭首選。",
+      "msrp_twd": 55620,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": 14,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "半嵌式設計可搭配外露操作面板，兼顧美觀與便利",
+        "14人份大容量與自動開門透氣烘乾"
+      ],
+      "cons": [
+        "需要專業廚具櫃體施工安裝",
+        "價格定位偏中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-smi4has00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMI4HAS00X",
+      "name": "BOSCH 博世 半嵌式洗碗機 (SMI4HAS00X)",
+      "tagline": "系統廚具規劃的實惠之選，半嵌式設計完美搭配櫥櫃線條",
+      "buyingTip": "裝潢新家或重新翻修廚房時的高CP值半嵌式洗碗機選項。",
+      "msrp_twd": 31111,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": null,
+        "drying_tech": "冷凝餘溫烘乾",
+        "auto_door_open": false
+      },
+      "pros": [
+        "半嵌式安裝讓廚房外觀更一致簡潔",
+        "含標準安裝服務省去後顧之憂"
+      ],
+      "cons": [
+        "不含外觀門板需另行搭配廚具商訂製",
+        "未搭載自動開門或進階烘乾技術"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-smv6zax00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMV6ZAX00X",
+      "name": "BOSCH 博世 13人份 全嵌式沸石洗碗機 (SMV6ZAX00X)",
+      "tagline": "頂級全嵌式設計結合沸石烘乾，隱形於廚櫃中的旗艦洗碗機",
+      "buyingTip": "追求極致極簡美學與顶级烘乾效能的高端裝潢首選。",
+      "msrp_twd": 62000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": 13,
+        "drying_tech": "沸石烘乾 (Zeolith)",
+        "auto_door_open": true
+      },
+      "pros": [
+        "全嵌式隱藏面板，與高級廚具完美融為一體",
+        "沸石烘乾技術帶來卓越的乾燥表現與節能效果"
+      ],
+      "cons": [
+        "總價預算高且需客製化門板",
+        "全嵌操作需透過投射燈或開門確認狀態"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-smv4ecx00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMV4ECX00X",
+      "name": "BOSCH 博世 14人份 自動開門全嵌式洗碗機 (SMV4ECX00X)",
+      "tagline": "14人份全嵌式大容量，自動開門透氣設計兼顧美型與实用",
+      "buyingTip": "希望洗碗機完全隱藏於櫥櫃內，同時又在意烘乾效率的家庭。",
+      "msrp_twd": 46620,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": 14,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "全嵌式設計維持廚房極簡一致的視覺風格",
+        "自動開門功能有效提升烘乾表現"
+      ],
+      "cons": [
+        "安裝前須確認廚具櫃體尺寸與門板訂製事宜",
+        "無沸石烘乾科技"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-smi4ecs00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMI4ECS00X",
+      "name": "BOSCH 博世 14人份 自動開門半嵌式洗碗機 SMI4ECS00X",
+      "tagline": "14人份大容量與洗畢自動開門透氣，半嵌設計完美融入廚櫃美學。",
+      "buyingTip": "半嵌式安裝需預留面板搭配，購買前請與廚具廠商確認尺寸與門板規格。",
+      "msrp_twd": 46620,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": 14,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "具備14人份大容量，輕鬆應付家庭聚餐洗滌需求",
+        "洗畢自動開門透氣，有效提升烘乾效果並減少水氣殘留"
+      ],
+      "cons": [
+        "半嵌式設計需要訂製專用門板",
+        "價格相對桌上型或小容量機型較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-smi6has00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMI6HAS00X",
+      "name": "BOSCH 博世 13人份 半嵌式洗碗機 SMI6HAS00X",
+      "tagline": "13人份半嵌式洗碗機，兼具智慧洗程與廚具整合美學。",
+      "buyingTip": "半嵌款式需考量廚具整體造型，選購前務必確認櫥櫃開孔與門板搭配。",
+      "msrp_twd": 48500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": 13,
+        "drying_tech": "冷凝餘溫烘乾",
+        "auto_door_open": false
+      },
+      "pros": [
+        "13人份靈活容量，適合中大型家庭使用",
+        "半嵌式安裝讓操作面板外露，直覺操作更便利"
+      ],
+      "cons": [
+        "無自動開門功能，需依賴冷凝餘溫烘乾",
+        "安裝前需確認櫥櫃尺寸是否吻合"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms6zcc00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS6ZCC00X",
+      "name": "BOSCH 博世 14人份 獨立式沸石洗碗機 SMS6ZCC00X",
+      "tagline": "搭載專利沸石烘乾技術，14人份獨立式大容量極致乾爽。",
+      "buyingTip": "獨立式安裝彈性高，但仍需確認擺放位置附近有獨立給排水與插座。",
+      "msrp_twd": 66900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 14,
+        "drying_tech": "沸石烘乾 (Zeolith)",
+        "auto_door_open": false
+      },
+      "pros": [
+        "頂級沸石烘乾技術，塑料碗盤也能徹底乾燥",
+        "14人份大容量，鍋碗瓢盆一次洗淨"
+      ],
+      "cons": [
+        "機身單價與定位偏高",
+        "體積較大，需預留足夠的廚房空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms4ecw00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS4ECW00X",
+      "name": "BOSCH 博世 14人份 自動開門獨立式洗碗機 SMS4ECW00X",
+      "tagline": "14人份獨立式設計結合自動開門透氣，高CP值的便利洗碗選擇。",
+      "buyingTip": "獨立式機型可彈性放置於廚房或工作陽台，注意進排水管長度限制。",
+      "msrp_twd": 42500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 14,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "配備洗畢自動開門功能，烘乾效果顯著提升",
+        "14人份超大容量，鍋具碗盤輕鬆放入"
+      ],
+      "cons": [
+        "獨立式白色機身需注意與周邊廚具顏色的搭配",
+        "運作時需預留前方自動開門的空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms6ecw01x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS6ECW01X",
+      "name": "BOSCH 博世 14人份 自動開門獨立式洗碗機 SMS6ECW01X",
+      "tagline": "高階14人份獨立式洗碗機，自動開門搭配多重洗程護理。",
+      "buyingTip": "適合重視洗程多樣性與烘乾效率、不想動廚具櫃體的大容量家庭。",
+      "msrp_twd": 54900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 14,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "14人份超大容量，鍋具與碗盤同時搞定",
+        "自動開門透氣設計，有效降低殘留水氣"
+      ],
+      "cons": [
+        "體積寬度為標準60公分，需確保擺放空間足夠",
+        "價格屬中高階定位"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sju4ekw00w",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SJU4EKW00W",
+      "name": "BOSCH 博世 15人份 自動開門嵌櫃式洗碗機 SJU4EKW00W",
+      "tagline": "15人份超大容量嵌櫃式設計，自動開門帶來極佳烘乾表現。",
+      "buyingTip": "嵌櫃式安裝需請專業人員確認廚櫃尺寸與承重結構，確保完美嵌入。",
+      "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": 15,
+        "drying_tech": "自動開門餘溫烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "高達15人份的超大洗滌容量，適合大家庭或經常聚會者",
+        "自動開門設計讓烘乾更全面且性價比高"
+      ],
+      "cons": [
+        "嵌入式安裝工法較複雜，需預留專業水電與木作",
+        "機身尺寸特殊，購買前務必精準測量櫃體"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms8zci02x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS8ZCI02X",
+      "name": "BOSCH 博世 14人份 獨立式沸石洗碗機 SMS8ZCI02X",
+      "tagline": "旗艦級14人份獨立式洗碗機，結合沸石烘乾與頂級智慧科技。",
+      "buyingTip": "頂級旗艦款式功能齊全，適合對洗碗及烘乾品質有極高要求的消費者。",
+      "msrp_twd": 73900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 14,
+        "drying_tech": "沸石烘乾 (Zeolith)",
+        "auto_door_open": false
+      },
+      "pros": [
+        "搭載沸石烘乾，提供極致省電與乾燥效果",
+        "高階旗艦機種，洗程與智慧連線功能豐富"
+      ],
+      "cons": [
+        "售價較高，入手門檻大",
+        "獨立式機身占用空間較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-smv8zcx00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMV8ZCX00X",
+      "name": "BOSCH 博世 14人份 全嵌式沸石洗碗機 SMV8ZCX00X",
+      "tagline": "隱藏式全嵌設計搭配頂級沸石烘乾，極致美學與高效洗淨的完美結合。",
+      "buyingTip": "全嵌式洗碗機操作面板位於門頂端，且外觀需完全用廚具門板包覆，訂製前務必確認細節。",
+      "msrp_twd": 84500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "嵌入式／半嵌式",
+        "place_settings": 14,
+        "drying_tech": "沸石烘乾 (Zeolith)",
+        "auto_door_open": false
+      },
+      "pros": [
+        "全嵌式完美隱身於廚具之中，維持極致簡約風格",
+        "頂級沸石烘乾技術，免開門也能達到完美乾燥"
+      ],
+      "cons": [
+        "產品單價為系列中最高",
+        "安裝要求嚴格，必須由專業廚具團隊配合施工"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sps2iki06x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SPS2IKI06X",
+      "name": "BOSCH 博世 9人份 獨立式洗碗機 SPS2IKI06X",
+      "tagline": "精巧9人份獨立式設計，小家庭或廚房空間有限的最佳洗碗救星。",
+      "buyingTip": "45公分寬度的窄身設計，非常適合空間受限但仍想安裝獨立式洗碗機的家庭。",
+      "msrp_twd": 24900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 9,
+        "drying_tech": "冷凝餘溫烘乾",
+        "auto_door_open": false
+      },
+      "pros": [
+        "45公分窄身獨立式設計，空間適應力強",
+        "9人份容量足夠小家庭日常餐具使用，價格相對親民"
+      ],
+      "cons": [
+        "容量較小，大型鍋具可能較難完整放入",
+        "無自動開門或沸石烘乾，烘乾表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-sms6zcw00x",
+      "categoryId": "dishwashers",
+      "brand": "Bosch 博世",
+      "model": "SMS6ZCW00X",
+      "name": "BOSCH 博世 14人份 獨立式洗碗機 SMS6ZCW00X",
+      "tagline": "14人份獨立式大容量，搭載沸石烘乾提供卓越的乾爽潔淨體驗。",
+      "buyingTip": "獨立式沸石機種中極具代表性的一款，購買前請確認擺放空間之水電配置。",
+      "msrp_twd": 60000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 14,
+        "drying_tech": "沸石烘乾 (Zeolith)",
+        "auto_door_open": false
+      },
+      "pros": [
+        "沸石烘乾技術表現優異，碗盤取出即可收納",
+        "14人份大容量空間，滿足多口之家需求"
+      ],
+      "cons": [
+        "體積偏大且價格較高",
+        "白色獨立式外型需考量廚房整體搭配"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

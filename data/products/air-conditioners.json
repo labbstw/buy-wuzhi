@@ -1,6 +1,6 @@
 {
   "categoryId": "air-conditioners",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:34:11+08:00",
   "products": [
     {
       "id": "panasonic-cs-ux36ba2",
@@ -11,7 +11,11 @@
       "tagline": "CSPF 超高省電標竿＋nanoe X 防霉淨化＋內建 IoT Wi-Fi，5～6 坪首選",
       "buyingTip": "核心規格具備 額定冷房能力 3.6 kW、建議適用坪數 6 坪、CSPF 能源效率值 7.72 kWh/kWh，並支援 冷暖雙效（含暖氣）、內建 Wi-Fi App 控制（參考定價 NT$ 42,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 42900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -52,7 +56,11 @@
       "tagline": "台灣製凍結洗淨科技＋極靜音運轉，妥善率與後勤服務深受好評",
       "buyingTip": "核心規格具備 額定冷房能力 3.6 kW、建議適用坪數 6 坪、CSPF 能源效率值 7.55 kWh/kWh，並支援 冷暖雙效（含暖氣）、內建 Wi-Fi App 控制（參考定價 NT$ 43,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 43900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "溫濕雙控 Hybrid Cooling 舒適不乾燥＋閃流放電抑菌＋壓縮機 10 年保固",
       "buyingTip": "核心規格具備 額定冷房能力 3.6 kW、建議適用坪數 6 坪、CSPF 能源效率值 7.45 kWh/kWh，並支援 冷暖雙效（含暖氣）、內建 Wi-Fi App 控制（參考定價 NT$ 45,800）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 45800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,906 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT E-appliance 看板討論"
+      ]
+    },
+    {
+      "id": "hitachi-ra-25hr",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RA-25HR",
+      "name": "HITACHI 日立 3-4坪 1級變頻冷暖左吹式窗型冷氣 RA-25HR",
+      "tagline": "左吹式變頻冷暖窗型冷氣，省電高效一級能效",
+      "buyingTip": "購買前請先確認安裝視窗尺寸與左吹風向是否符合房間格局",
+      "msrp_twd": 27890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 2.5,
+        "applicable_ping": 4,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "符合台灣一級能源效率標準，省電效益佳",
+        "冷暖雙效功能，四季皆能維持舒適室溫"
+      ],
+      "cons": [
+        "窗型機種運轉噪音相較分離式略明顯",
+        "左吹式風向需注意房間佈局是否受限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-90np-ras-90ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-90NP/RAS-90NTB",
+      "name": "HITACHI 日立 尊榮系列 15坪變頻冷暖分離式冷氣 RAC-90NP/RAS-90NTB",
+      "tagline": "15坪大坪數尊榮旗艦級變頻冷暖，高效強勁舒適",
+      "buyingTip": "大坪數或客餐廳開放空間首選，請確認供電迴路與安裝空間",
+      "msrp_twd": 95290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 9.0,
+        "applicable_ping": 15,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "9.0kW 大冷房能力，迅速冷卻大坪數空間",
+        "尊榮旗艦等級搭載智慧與健康空氣淨化技術"
+      ],
+      "cons": [
+        "產品單價較高，適合預算充足消費者",
+        "室外機體積與重量較大，需注意安裝架強度"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-36np-ras-36ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-36NP/RAS-36NTB",
+      "name": "HITACHI 日立 尊榮系列 6坪變頻冷暖分離式冷氣 RAC-36NP/RAS-36NTB",
+      "tagline": "標準主臥室首選，尊榮旗艦級冷暖靜音舒適",
+      "buyingTip": "適合6坪左右的主臥室或獨立書房，頂樓西曬建議選大一級",
+      "msrp_twd": 53290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 3.6,
+        "applicable_ping": 6,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "溫濕雙控與極致靜音設計，提升睡眠品質",
+        "支援 App 智慧遠端控制，預先開啟好方便"
+      ],
+      "cons": [
+        "相比國產品牌同坪數產品價格較貴",
+        "需定期清洗濾網與保養以維護最佳效能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-81np-ras-81ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-81NP/RAS-81NTB",
+      "name": "HITACHI 日立 尊榮系列 14坪變頻冷暖分離式冷氣 RAC-81NP/RAS-81NTB",
+      "tagline": "大坪數客餐廳首選，尊榮旗艦變頻冷暖高省電",
+      "buyingTip": "適合14坪左右大客廳或商用空間，安裝前需確認電源線徑與電壓",
+      "msrp_twd": 88890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 8.1,
+        "applicable_ping": 14,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "8.1kW 超大冷房能力，強勁速冷且溫差穩定",
+        "配備尊榮級空氣清淨與自潔技術"
+      ],
+      "cons": [
+        "機器單價與安裝工程費用較高",
+        "機體較重，需專業安裝團隊規劃室外機位置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-28np-ras-28ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-28NP/RAS-28NTB",
+      "name": "HITACHI 日立 尊榮系列 5坪變頻冷暖分離式冷氣 RAC-28NP/RAS-28NTB",
+      "tagline": "小客廳與大臥室熱門選擇，極致省電尊榮享受",
+      "buyingTip": "適用 4-5 坪空間，節能效率極佳，全天開機也不傷荷包",
+      "msrp_twd": 43990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 2.8,
+        "applicable_ping": 5,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "冷暖雙效兼具溫濕度控制，體感格外舒服",
+        "支援 App 智慧連網，可隨時操控冷氣狀態"
+      ],
+      "cons": [
+        "初次購置成本比一般標準型高",
+        "若房間有嚴重西曬建議提升至 3.6kW 機種"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-71np-ras-71ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-71NP/RAS-71NTB",
+      "name": "HITACHI 日立 尊榮系列 12坪變頻冷暖分離式冷氣 RAC-71NP/RAS-71NTB",
+      "tagline": "12坪中大坪數專用，尊榮級強勁大風量冷暖",
+      "buyingTip": "建議用於11-12坪開放式客餐廳，確保冷氣能均勻分布",
+      "msrp_twd": 80690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 7.1,
+        "applicable_ping": 12,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "7.1kW 額定能力，冷房與暖房速度皆非常迅速",
+        "尊榮系列旗艦級抑菌防霉與淨化功能"
+      ],
+      "cons": [
+        "購買定價較高，適合重視品質與效能的用戶",
+        "運轉時所需最大瓦數較高，需確保電路安全"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-40np-ras-40ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-40NP/RAS-40NTB",
+      "name": "HITACHI 日立 尊榮系列 7坪變頻冷暖分離式冷氣 RAC-40NP/RAS-40NTB",
+      "tagline": "7坪大臥室與標準客廳黃金機種，恆溫又省電",
+      "buyingTip": "7坪左右客廳或帶西曬的5-6坪房間最佳解答",
+      "msrp_twd": 58190,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 4.0,
+        "applicable_ping": 7,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "4.0kW 適中出力，滿足多數家庭客廳與主臥需求",
+        "內建 App 智慧遠端控制，智慧生活便利度高"
+      ],
+      "cons": [
+        "價格屬中高階區間，考量 CP 值需衡量預算",
+        "室內機尺寸較廣，安裝牆面空間需充足"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-22np-ras-22ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-22NP/RAS-22NTB",
+      "name": "HITACHI 日立 尊榮系列 4坪變頻冷暖分離式冷氣 RAC-22NP/RAS-22NTB",
+      "tagline": "4坪小臥室頂級之選，極靜音高節能尊榮款",
+      "buyingTip": "適合小臥室、次臥或書房，運轉極靜不打擾睡眠",
+      "msrp_twd": 39390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 2.2,
+        "applicable_ping": 4,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "低運轉分貝非常安靜，極適合注重睡眠質量的使用者",
+        "具備冷暖與智慧操控，一年四季皆舒適"
+      ],
+      "cons": [
+        "冷房能力僅 2.2kW，不適合超過 4 坪或熱源高的空間",
+        "尊榮系列價格高於入門級 2.2kW 機種"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-50np-ras-50ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-50NP/RAS-50NTB",
+      "name": "HITACHI 日立 尊榮系列 8坪變頻冷暖分離式冷氣 RAC-50NP/RAS-50NTB",
+      "tagline": "8坪標準客廳首選，5.0kW強效冷暖尊榮旗艦",
+      "buyingTip": "廣泛適用於 7-8 坪家庭客廳，冷房速度快且省電效果卓越",
+      "msrp_twd": 66090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 5.0,
+        "applicable_ping": 8,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "5.0kW 強效輸出，迅速搞定中大型空間溫濕度",
+        "頂級自潔與凍結洗淨技術，維持機內清潔無異味"
+      ],
+      "cons": [
+        "定價突破 6 萬，適合對生活品質有極高要求的家庭",
+        "保養與清洗費用相對普通機種略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-rac-63np-ras-63ntb",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAC-63NP/RAS-63NTB",
+      "name": "HITACHI 日立 尊榮系列 10坪變頻冷暖分離式冷氣 RAC-63NP/RAS-63NTB",
+      "tagline": "10坪大空間最佳拍檔，6.3kW強勁冷房尊榮體驗",
+      "buyingTip": "適用 9-10 坪客餐廳，若為開放式格局連同廚房建議評估加大",
+      "msrp_twd": 75490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": 6.3,
+        "applicable_ping": 10,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "6.3kW 卓越冷房能力，大空間也能迅速達到設定溫度",
+        "尊榮旗艦智慧溫控與 App 連網功能一應俱全"
+      ],
+      "cons": [
+        "主機與安裝費用較高，需做足預算規劃",
+        "室外機體積與散熱空間需求較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-63hqp1-rac-63hp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-63HQP1 / RAC-63HP",
+      "name": "HITACHI日立 10坪內旗艦變頻冷暖分離式冷氣 RAC-63HP/RAS-63HQP1",
+      "tagline": "日立旗艦系列冷暖氣，大空間的高效冷房與舒適體驗",
+      "buyingTip": "適用10坪內大空間客廳或主臥，購買前請先評估室外機安裝空間與電源配置。",
+      "msrp_twd": 62181,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 10,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "具備冷暖雙效功能，四季皆宜",
+        "日立旗艦系列，品質穩定且效能出色"
+      ],
+      "cons": [
+        "價格相對較高",
+        "大坪數機體較重，需專業評估安裝環境"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-40hqp1-rac-40hp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-40HQP1 / RAC-40HP",
+      "name": "HITACHI日立 7坪內旗艦變頻冷暖分離式冷氣 RAC-40HP/RAS-40HQP1",
+      "tagline": "旗艦級變頻冷暖，給您7坪空間的舒適恆溫",
+      "buyingTip": "適合中大型房間或一般客廳，具備冷暖功能省去另外購買暖氣機的空間。",
+      "msrp_twd": 46611,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 7,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "7坪適用範圍廣，適合主臥或客廳",
+        "旗艦系列運作安靜且溫控精準"
+      ],
+      "cons": [
+        "預算需求較中階款式高",
+        "標準安裝外若有額外施工需另計費"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-28ysp1-rac-28yp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-28YSP1 / RAC-28YP",
+      "name": "HITACHI日立 4坪內精品變頻冷暖分離式冷氣 RAC-28YP/RAS-28YSP1",
+      "tagline": "精品系列小空間首選，省電舒適兼具",
+      "buyingTip": "適用4坪內臥室或書房，精品系列性價比高。",
+      "msrp_twd": 30321,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 4,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "適用小坪數，價格合理親民",
+        "冷暖雙效全年適用"
+      ],
+      "cons": [
+        "坪數限制4坪內，大空間不敷使用",
+        "部分智慧功能可能需額外選購配件"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-71hqp1-rac-71hp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-71HQP1 / RAC-71HP",
+      "name": "HITACHI日立 12坪內旗艦變頻冷暖分離式冷氣 RAC-71HP/RAS-71HQP1",
+      "tagline": "大坪數旗艦冷暖，大空間也能迅速涼爽",
+      "buyingTip": "專為12坪內大客廳或開放式空間設計，冷房能力強勁。",
+      "msrp_twd": 67311,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 12,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "大坪數高效冷房",
+        "旗艦系列品質保證"
+      ],
+      "cons": [
+        "單價較高",
+        "耗電功率較大，需注意家中用電迴路"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-40ysp1-rac-40yp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-40YSP1 / RAC-40YP",
+      "name": "HITACHI日立 7坪內精品變頻冷暖分離式冷氣 RAC-40YP/RAS-40YSP1",
+      "tagline": "精品系列7坪冷暖，兼顧預算與舒適冷房",
+      "buyingTip": "若預算考量無法入手旗艦款，7坪精品系列是極佳的折衷選擇。",
+      "msrp_twd": 42021,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 7,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "7坪適用性高，性價比優於旗艦款",
+        "具備冷暖功能"
+      ],
+      "cons": [
+        "功能配置比旗艦款精簡",
+        "運轉音量可能略高於旗艦系列"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-36ysp1-rac-36yp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-36YSP1 / RAC-36YP",
+      "name": "HITACHI日立 6坪內精品變頻冷暖分離式冷氣 RAC-36YP/RAS-36YSP1",
+      "tagline": "6坪精品冷暖，打造舒適居家微氣候",
+      "buyingTip": "適合一般標準臥室，6坪容量剛好不浪費電力。",
+      "msrp_twd": 38241,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 6,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "6坪空間對應精準",
+        "精品系列價格實惠"
+      ],
+      "cons": [
+        "無進階旗艦特有功能",
+        "若房間西曬需考慮升級噸數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-28hqp1-rac-28hp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-28HQP1 / RAC-28HP",
+      "name": "HITACHI日立 4坪內旗艦變頻冷暖分離式冷氣 RAC-28HP/RAS-28HQP1",
+      "tagline": "4坪旗艦頂級享受，極致靜音與高效率",
+      "buyingTip": "適合重視睡眠品質的小房間或書房，旗艦款運轉安靜。",
+      "msrp_twd": 34461,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 4,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "4坪旗艦規格，溫控極為細膩",
+        "運轉安靜適合臥室安裝"
+      ],
+      "cons": [
+        "同級4坪中價格偏高",
+        "坪數較小者可能覺得性價比不如精品款"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-36hqp1-rac-36hp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-36HQP1 / RAC-36HP",
+      "name": "HITACHI日立 6坪內旗艦變頻冷暖分離式冷氣 RAC-36HP/RAS-36HQP1",
+      "tagline": "6坪旗艦冷暖，給您最高水準的舒適體驗",
+      "buyingTip": "適合6坪以內的主臥室，旗艦系列提供更優異的溫濕度控制。",
+      "msrp_twd": 42831,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 6,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "旗艦級6坪冷暖空調",
+        "省電與舒適度兼顧"
+      ],
+      "cons": [
+        "價格比同級精品系列高出一截",
+        "安裝施工費用另計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-63ysp1-rac-63yp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-63YSP1 / RAC-63YP",
+      "name": "HITACHI日立 10坪內精品變頻冷暖分離式冷氣 RAC-63YP/RAS-63YSP1",
+      "tagline": "10坪大空間精品冷暖，經濟實惠的大能力選擇",
+      "buyingTip": "適合預算有限但需要10坪大冷房能力的家庭。",
+      "msrp_twd": 54991,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 10,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "10坪大容量具備較親民價格",
+        "冷暖雙效四季適用"
+      ],
+      "cons": [
+        "非旗艦款，功能配置較基本",
+        "大空間運轉時音量可能略顯明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-ras-50ysp1-rac-50yp",
+      "categoryId": "air-conditioners",
+      "brand": "Hitachi 日立",
+      "model": "RAS-50YSP1 / RAC-50YP",
+      "name": "HITACHI日立 8坪內精品變頻冷暖分離式冷氣 RAC-50YP/RAS-50YSP1",
+      "tagline": "8坪精品冷暖，中大型空間的高CP值首選",
+      "buyingTip": "適合8坪左右的中大型臥室或客廳，兼具效能與預算考量。",
+      "msrp_twd": 47961,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "cooling_kw": null,
+        "applicable_ping": 8,
+        "cspf_value": null,
+        "heating_mode": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "8坪適用範圍實用性高",
+        "精品系列價格相對好入手"
+      ],
+      "cons": [
+        "缺少旗艦款的頂級細節配置",
+        "標準安裝外材料費另計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

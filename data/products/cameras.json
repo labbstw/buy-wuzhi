@@ -1,35 +1,39 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:31:27+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
       "categoryId": "cameras",
       "brand": "Sony 索尼",
-      "model": "Alpha 7C II (ILCE-7CM2)",
-      "name": "Sony 索尼 Alpha 7C II (ILCE-7CM2) 微單眼相機",
-      "tagline": "514g 超輕巧全片幅旅遊神機，3300 萬畫素＋AI 對焦＋7 級五軸防手震",
-      "buyingTip": "核心規格具備 感光元件片幅 全片幅 (Full-Frame)、有效畫素 3300 萬、機身重量（含電池） 514g，並支援 機身五軸防手震 (IBIS)、支援 4K 60fps 錄影（參考定價 NT$ 59,980）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 59980,
-      "priceUpdatedAt": "2026-12-06",
+      "model": "A7C II",
+      "name": "SONY A7C II A7C2 小型全片幅相機 單機身 ILCE-7CM2 (公司貨)",
+      "tagline": "輕巧隨行的小型全片幅相機，兼具優異畫質與AI智慧對焦性能。",
+      "buyingTip": "適合追求輕量化與全片幅畫質的Vlogger及日常記錄使用者。",
+      "msrp_twd": 54980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-09",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 3300,
+        "megapixels": 33,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 514
       },
       "pros": [
-        "514g 超輕巧全片幅旅遊神機，3300 萬畫素＋AI 對焦＋7 級五軸防手震",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "搭載 AI 處理單元，主體辨識對焦極為精準",
+        "機身輕巧且具備機身五軸防手震"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "單記憶卡槽設計",
+        "長時間 4K 60p 錄影可能會有過熱疑慮"
       ],
       "links": {
         "shopee": null,
@@ -39,8 +43,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT DSLR 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -52,7 +56,11 @@
       "tagline": "專屬軟片模擬轉盤＋4020 萬畫素＋機身防手震，直出色彩文青最愛",
       "buyingTip": "核心規格具備 感光元件片幅 APS-C、有效畫素 4020 萬、機身重量（含電池） 438g，並支援 機身五軸防手震 (IBIS)、支援 4K 60fps 錄影（參考定價 NT$ 44,500）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 44500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "461g 輕量入門全片幅，直上 R6 II 同級感光元件與 4K 60p 錄影",
       "buyingTip": "核心規格具備 感光元件片幅 全片幅 (Full-Frame)、有效畫素 2420 萬、機身重量（含電池） 461g，並支援 支援 4K 60fps 錄影（參考定價 NT$ 43,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 43900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,51 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT DSLR 看板討論"
+      ]
+    },
+    {
+      "id": "sony-zv-e10-ii",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ZV-E10 II",
+      "name": "Sony ZV-E10 II 二代 數位單眼相機 變焦鏡組 (公司貨)",
+      "tagline": "專為Vlog創作者打造的APS-C無反微單眼相機，支援強悍4K 60p錄影",
+      "buyingTip": "推薦選購含16-50mm電動變焦鏡的KIT組，日常拍攝與Vlog影音一步到位。",
+      "msrp_twd": 32980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 2600,
+        "ibis_stabilization": false,
+        "video_4k60": true,
+        "weight_g": 377
+      },
+      "pros": [
+        "升級APS-C 2600萬畫素與最新BIONZ XR影像處理器",
+        "支援 4K 60p 高畫質錄影，滿足專業影音創作需求"
+      ],
+      "cons": [
+        "機身本身無內建機械防手震（IBIS），主要依賴電子防手震",
+        "微單眼無電子觀景窗，強光下拍攝需適應螢幕構圖"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

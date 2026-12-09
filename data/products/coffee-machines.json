@@ -1,6 +1,6 @@
 {
   "categoryId": "coffee-machines",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:35:49+08:00",
   "products": [
     {
       "id": "philips-ep3246",
@@ -11,7 +11,11 @@
       "tagline": "無管線 LatteGo 奶泡壺 15 秒沖洗完畢，上班族早上最懶人拿鐵神器",
       "buyingTip": "核心規格具備 咖啡機型態 全自動義式、幫浦壓力 15 Bar、水箱容量 1.8L，並支援 內建磨豆機、一鍵自動拿鐵／奶泡系統（參考定價 NT$ 24,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 24900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -52,7 +56,11 @@
       "tagline": "義大利原裝長銷神機，耐用度極高、手動蒸氣打奶泡拉花彈性大",
       "buyingTip": "核心規格具備 咖啡機型態 全自動義式、幫浦壓力 15 Bar、水箱容量 1.8L，並支援 內建磨豆機（參考定價 NT$ 26,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 26900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -93,7 +101,11 @@
       "tagline": "家用半自動義式入門標竿，內建錐刀磨豆機＋PID 溫控，玩拉花首選",
       "buyingTip": "核心規格具備 咖啡機型態 半自動義式、幫浦壓力 15 Bar、水箱容量 2L，並支援 內建磨豆機（參考定價 NT$ 25,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 25900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -123,6 +135,411 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Coffee 看板討論"
+      ]
+    },
+    {
+      "id": "de-ecam290-43-sb",
+      "categoryId": "coffee-machines",
+      "brand": "De'Longhi 迪朗奇",
+      "model": "ECAM290.43.SB",
+      "name": "De'Longhi ECAM290.43.SB 全自動義式咖啡機",
+      "tagline": "義大利經典工藝，一鍵輕鬆享受新鮮研磨義式咖啡。",
+      "buyingTip": "適合追求操作直覺與高性價比的義式咖啡愛好者。",
+      "msrp_twd": 23900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": 1.8
+      },
+      "pros": [
+        "內建錐形鋼質研磨器，新鮮現磨風味佳",
+        "具備簡易奶泡系統，滿足拿鐵製作需求"
+      ],
+      "cons": [
+        "機身寬度需考量擺放空間",
+        "奶泡系統非全自動一鍵拿鐵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "de-ecam290-84-sb",
+      "categoryId": "coffee-machines",
+      "brand": "De'Longhi 迪朗奇",
+      "model": "ECAM290.84.SB",
+      "name": "De'Longhi ECAM290.84.SB 全自動義式咖啡機",
+      "tagline": "EVO 系列時尚美型，一鍵自動製作完美拿鐵與卡布奇諾。",
+      "buyingTip": "喜歡花式牛奶咖啡、重視面板直覺操作的買家首選。",
+      "msrp_twd": 33900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": 1.8
+      },
+      "pros": [
+        "搭載 LatteCreta 自動奶泡科技",
+        "觸控面板直覺美觀，清潔保養簡便"
+      ],
+      "cons": [
+        "價格定位較基礎款高",
+        "奶箱配件需定期徹底清洗"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "de-ecam45-760-w",
+      "categoryId": "coffee-machines",
+      "brand": "De'Longhi 迪朗奇",
+      "model": "ECAM45.760.W",
+      "name": "De'Longhi ECAM45.760.W 御白型全自動咖啡機",
+      "tagline": "尊爵御白質感，頂級全自動義式與綿密奶泡享受。",
+      "buyingTip": "適合重視家居美學、預算充足且追求頂級咖啡體驗的品味人士。",
+      "msrp_twd": 49800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": 2.0
+      },
+      "pros": [
+        "純白時尚外型，極具現代裝潢質感",
+        "多樣化客製化咖啡與奶泡設定選項"
+      ],
+      "cons": [
+        "機身定價較高",
+        "體積偏大需要足夠的廚房檯面空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "de-ecam-350-75-si",
+      "categoryId": "coffee-machines",
+      "brand": "De'Longhi 迪朗奇",
+      "model": "ECAM 350.75.SI",
+      "name": "De'Longhi 迪朗奇 Dinamica ECAM 350.75.SI 全自動義式咖啡機",
+      "tagline": "搭載 LatteCrema 專利全自動奶泡系統與直覺式文字 LCD 顯示面板",
+      "buyingTip": "適合喜愛豐富奶泡咖啡飲品，且追求一鍵直達便利體驗的中高預算家庭",
+      "msrp_twd": 55900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": 1.8
+      },
+      "pros": [
+        "LatteCrema 專利全自動奶泡系統，奶泡綿密細緻",
+        "直覺式 LCD 螢幕選單，提供多款一鍵特調咖啡選項"
+      ],
+      "cons": [
+        "產品單價較高",
+        "機身體積較大，需預留較充裕的桌面空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ep3326-94",
+      "categoryId": "coffee-machines",
+      "brand": "Philips 飛利浦",
+      "model": "EP3326/94",
+      "name": "Philips 飛利浦 3300 系列雙溫萃取全自動義式咖啡機 EP3326/94",
+      "tagline": "支援低溫萃取冰咖啡與經典手動蒸氣奶泡管",
+      "buyingTip": "適合偏好手動打奶泡調整口感，同時希望夏天能輕鬆製作冰萃咖啡的使用者",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": 1.8
+      },
+      "pros": [
+        "獨家雙溫萃取技術，可沖煮風味流暢的冰咖啡",
+        "採用 100% 陶瓷研磨器，耐用且不燙傷豆香"
+      ],
+      "cons": [
+        "無自動奶泡壺，調製拿鐵需自行手動打發奶泡",
+        "手動奶泡管需要時間練習技巧"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ep3347-64",
+      "categoryId": "coffee-machines",
+      "brand": "Philips 飛利浦",
+      "model": "EP3347/64",
+      "name": "Philips 飛利浦 LatteGo 3300 系列雙溫萃取全自動義式咖啡機 EP3347/64",
+      "tagline": "無管線 LatteGo 奶泡系統與低溫萃取冰咖功能雙重進化",
+      "buyingTip": "對奶泡清洗極度在意、希望 15 秒快速洗淨奶壺的拿鐵愛好者首選",
+      "msrp_twd": 23900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": 1.8
+      },
+      "pros": [
+        "LatteGo 無管線兩件式奶泡壺，沖洗乾淨極度便利",
+        "SilentBrew 靜音技術有效減低研磨噪音"
+      ],
+      "cons": [
+        "奶泡綿密度無法自訂微調",
+        "LatteGo 奶壺容量相對偏小，連續製作多杯需補奶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ep2224-10",
+      "categoryId": "coffee-machines",
+      "brand": "Philips 飛利浦",
+      "model": "EP2224/10",
+      "name": "Philips 飛利浦 2200 系列全自動義式咖啡機 EP2224/10",
+      "tagline": "高 CP 值入門首選，直覺觸控面板與 100% 陶瓷研磨器",
+      "buyingTip": "適合預算有限、追求穩定義式濃縮與美式咖啡大廠品質的入門買家",
+      "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": 1.8
+      },
+      "pros": [
+        "價格親民入手門檻低",
+        "直覺式觸控操作面板，操作簡單明瞭"
+      ],
+      "cons": [
+        "僅配備傳統蒸氣奶泡管，無自動奶泡功能",
+        "內建預設飲品種類較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ep5547-90",
+      "categoryId": "coffee-machines",
+      "brand": "Philips 飛利浦",
+      "model": "EP5547/90",
+      "name": "Philips 飛利浦 LatteGo 5500 系列雙溫萃取全自動義式咖啡機 EP5547/90",
+      "tagline": "全彩顯示螢幕，提供多達 20 種咖啡飲品預設的旗艦機型",
+      "buyingTip": "適合預算充裕，追求多元飲品選擇與便利彩色螢幕介面的家庭使用者",
+      "msrp_twd": 33900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": 1.8
+      },
+      "pros": [
+        "全彩 TFT 液晶螢幕，擁有高達 20 種咖啡飲品模式",
+        "SilentBrew 靜音研磨技術，運轉分貝顯著降低"
+      ],
+      "cons": [
+        "售價較同品牌 3300 系列高出一截",
+        "外觀塑料質感細節仍有精進空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "quality",
+      "categoryId": "coffee-machines",
+      "brand": "Quality 聚家",
+      "model": "家用小型意式咖啡機",
+      "name": "Quality 聚家 家用小型半自動義式咖啡機",
+      "tagline": "超小型精緻機身，專為小戶型打造的入門半自動咖啡機",
+      "buyingTip": "適合個人套房、預算極低且僅需簡單沖煮美式或濃縮咖啡的新手",
+      "msrp_twd": 3999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "machine_type": "半自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": 0.24
+      },
+      "pros": [
+        "體積非常小巧，不佔用桌層空間",
+        "入手價格相當便宜"
+      ],
+      "cons": [
+        "水箱容量僅 240ml，沖煮兩杯即需重新加水",
+        "溫控與幫浦萃取穩定度不及大廠牌"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,35 +1,39 @@
 {
   "categoryId": "speakers",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:36:53+08:00",
   "products": [
     {
       "id": "marshall-emberton-iii",
       "categoryId": "speakers",
       "brand": "Marshall",
-      "model": "Emberton III 攜帶式藍牙喇叭",
-      "name": "Marshall Emberton III 攜帶式藍牙喇叭 藍牙喇叭／桌上型音響",
-      "tagline": "經典搖滾外型＋IP67 防水防塵＋32 小時超長續航與內建通話麥克風",
-      "buyingTip": "核心規格具備 喇叭型態 攜帶式藍牙喇叭、總輸出功率 20W、電池續航時間 32 小時（參考定價 NT$ 6,490）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
+      "model": "Emberton III",
+      "name": "Marshall Emberton III 攜帶式藍牙喇叭",
+      "tagline": "IP67防塵防水與32小時超長續航，強悍轟鳴隨身帶著走",
+      "buyingTip": "熱愛戶外活動且追求高續航與防塵防水小體積喇叭的首選",
       "msrp_twd": 6490,
-      "priceUpdatedAt": "2026-12-06",
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-09",
       "specs": {
         "speaker_type": "攜帶式藍牙喇叭",
-        "output_power_w": 20,
+        "output_power_w": null,
         "battery_hrs": 32,
         "water_dust_rating": "IP67",
-        "weight_kg": 0.67
+        "weight_kg": null
       },
       "pros": [
-        "經典搖滾外型＋IP67 防水防塵＋32 小時超長續航與內建通話麥克風",
-        "台灣主流電商通路（PChome 24h／momo／酷澎）供貨與售後完整"
+        "具備 IP67 高規格防塵防水能力",
+        "擁有長達 32 小時的跨夜狂歡續航力"
       ],
       "cons": [
-        "各通路促銷價差較大，下單前建議多方比價",
-        "選購前請確認擺放空間尺寸與電壓／耗材需求"
+        "低音表現受限於小巧機身尺碼",
+        "重量規格未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -39,8 +43,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT Audiophile 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -52,7 +56,11 @@
       "tagline": "3 千元級電腦桌面音質霸主，平直監聽調音＋TRS/RCA 雙輸入",
       "buyingTip": "核心規格具備 喇叭型態 桌上型 2.0 主動書架喇叭、總輸出功率 42W、電池續航時間 0 小時（參考定價 NT$ 3,490）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "戶外露營神機：40W 澎湃低音＋IP67 防水＋可當行動電源幫手機充電",
       "buyingTip": "核心規格具備 喇叭型態 攜帶式藍牙喇叭、總輸出功率 40W、電池續航時間 20 小時（參考定價 NT$ 5,800）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 5800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -123,6 +135,321 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Audiophile 看板討論"
+      ]
+    },
+    {
+      "id": "marshall-kilburn-iii",
+      "categoryId": "speakers",
+      "brand": "Marshall",
+      "model": "Kilburn III",
+      "name": "Marshall Kilburn III 攜帶式藍牙喇叭",
+      "tagline": "經典搖滾外型結合強悍動態續航，隨時隨地享受震撼原音",
+      "buyingTip": "適合重視復古美學與戶外攜帶大音量需求的消費者",
+      "msrp_twd": 13900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": null,
+        "weight_kg": null
+      },
+      "pros": [
+        "標誌性復古搖滾外觀，極具辨識度",
+        "支援藍牙無線連接，便於攜帶外出"
+      ],
+      "cons": [
+        "官方詳細瓦數與重量規格尚未全面公開",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-willen-ii",
+      "categoryId": "speakers",
+      "brand": "Marshall",
+      "model": "Willen II",
+      "name": "Marshall Willen II 攜帶式藍牙喇叭",
+      "tagline": "極致輕巧便攜，隨身掛載享受Marshall標誌性音效",
+      "buyingTip": "適合極度重視攜帶便利性與輕量化隨身聽音樂的族群",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": null,
+        "weight_kg": null
+      },
+      "pros": [
+        "體積小巧，便於隨身攜帶或固定在背包上",
+        "入手價格相對親民好入手"
+      ],
+      "cons": [
+        "單體尺寸有限，大音量下動態表現一般",
+        "電池與重量規格需參照官方完整說明"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-woburn-iii",
+      "categoryId": "speakers",
+      "brand": "Marshall",
+      "model": "Woburn III",
+      "name": "Marshall Woburn III 3代 藍牙喇叭",
+      "tagline": "旗艦級家用音響，擁有強大輸出功率與廣闊聲場",
+      "buyingTip": "適合大坪數客廳放置，支援 HDMI ARC 可同步作為電視音響使用。",
+      "msrp_twd": 19900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": 150,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": 7.45
+      },
+      "pros": [
+        "提供 150W 強大聲場與三音路系統震撼低音",
+        "配備 HDMI ARC、RCA 與 3.5mm 多元連線介面"
+      ],
+      "cons": [
+        "無內建電池，必須固定插電使用",
+        "體積龐大且重量達 7.45kg 不利移動"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-acton-iii",
+      "categoryId": "speakers",
+      "brand": "Marshall",
+      "model": "Acton III",
+      "name": "Marshall Acton III 藍牙喇叭",
+      "tagline": "精巧於行狂放於心，新一代藍牙5.2技術與更廣聲場表現",
+      "buyingTip": "最推薦給想入手Marshall家用插電喇叭、空間有限但講究品味的樂迷",
+      "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "搭載新一代藍牙 5.2 技術，連線穩定",
+        "雙向驅動單元讓聲音更加均衡且擁有更廣聲場"
+      ],
+      "cons": [
+        "插電式設計不具備行動攜帶能力",
+        "低頻下潛受限於較小的音箱容積"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-middleton-ii",
+      "categoryId": "speakers",
+      "brand": "Marshall",
+      "model": "Middleton II",
+      "name": "Marshall Middleton II 攜帶式藍牙喇叭",
+      "tagline": "重低音四單元配置，全天候動態震撼戶外喇叭",
+      "buyingTip": "適合對低音與音量有較高需求的戶外露營或派對場景。",
+      "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": 60,
+        "battery_hrs": 20,
+        "water_dust_rating": "IP67",
+        "weight_kg": 1.8
+      },
+      "pros": [
+        "具備 IP67 高級防塵防水，專為嚴苛環境打造",
+        "支援反向充電，可作為行動電源使用"
+      ],
+      "cons": [
+        "1.8 公斤重量單手拿取負擔較重",
+        "單機售價較為昂貴"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-middleton",
+      "categoryId": "speakers",
+      "brand": "Marshall",
+      "model": "Middleton",
+      "name": "Marshall Middleton 便攜式藍牙喇叭",
+      "tagline": "重量級隨身震撼，帶來頂級的立體聲場與強悍低音",
+      "buyingTip": "適合需要中大型便攜喇叭、重視音場飽滿度的戶外與室內玩家",
+      "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": null,
+        "weight_kg": null
+      },
+      "pros": [
+        "音場開闊，低音表現優異",
+        "質感扎實，兼顧戶外便攜與居家擺設"
+      ],
+      "cons": [
+        "體積與重量在便攜喇叭中相對較重",
+        "價格帶偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-stanmore-iii",
+      "categoryId": "speakers",
+      "brand": "Marshall",
+      "model": "Stanmore III",
+      "name": "Marshall Stanmore III Bluetooth 三代藍牙喇叭",
+      "tagline": "家用藍牙喇叭經典代表，音質細膩且完美融入居家美學",
+      "buyingTip": "適合放置於客廳或房間，追求高質感居家裝潢與扎實音質的藍牙喇叭買家",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "經典黃銅控制旋鈕，工藝質感頂尖",
+        "聲場寬廣，適合中大型室內空間聆聽"
+      ],
+      "cons": [
+        "需插電使用，無法攜帶外出",
+        "體積較大且重量不輕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

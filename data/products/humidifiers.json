@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:42:00+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -11,7 +11,11 @@
       "tagline": "冷氣房必備三合一：UV-C 殺菌無霧加濕＋HEPA 清淨＋永久除甲醛",
       "buyingTip": "核心規格具備 加濕原理 氣化無霧蒸發式（不留白粉）、水箱容量 5L、最低運轉噪音 24dB，並支援 UV 紫外線／銀離子抑菌（參考定價 NT$ 29,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -51,7 +55,11 @@
       "tagline": "兩千元內無霧蒸發式不打濕地板與桌面＋4L 水箱＋銀離子抑菌",
       "buyingTip": "核心規格具備 加濕原理 氣化無霧蒸發式（不留白粉）、水箱容量 4L、最低運轉噪音 32dB，並支援 UV 紫外線／銀離子抑菌（參考定價 NT$ 1,995）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 1995,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -91,7 +99,11 @@
       "tagline": "NanoCloud 奈米蒸發減少 99% 細菌散播，睡眠模式僅 22 dB",
       "buyingTip": "核心規格具備 加濕原理 氣化無霧蒸發式（不留白粉）、水箱容量 2L、最低運轉噪音 22dB，並支援 UV 紫外線／銀離子抑菌（參考定價 NT$ 3,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -120,6 +132,141 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT E-appliance 看板討論"
+      ]
+    },
+    {
+      "id": "xiaomi-2",
+      "categoryId": "humidifiers",
+      "brand": "Xiaomi 小米",
+      "model": "加濕器2",
+      "name": "米家加濕器2",
+      "tagline": "4L大容量水箱與銀離子抗菌，輕音低噪不干擾睡眠。",
+      "buyingTip": "大口徑設計便於伸手清潔，運轉聲音不超過38dB，CP值極高。",
+      "msrp_twd": 749,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": 4,
+        "uv_or_antibacterial": true,
+        "noise_db_min": 38
+      },
+      "pros": [
+        "4L大容量搭配水箱分離式設計",
+        "銀離子抗菌材料降低細菌孳生",
+        "運轉噪音低於38dB，夜間使用安靜"
+      ],
+      "cons": [
+        "無智慧APP遠端控制功能",
+        "基礎款式僅具備基本加濕需求"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kyhome",
+      "categoryId": "humidifiers",
+      "brand": "kyhome",
+      "model": "智能數顯無霧加濕器",
+      "name": "kyhome 智能數顯無霧加濕器 2L",
+      "tagline": "冷蒸發式無霧加濕不留白粉，數位顯示掌握即時濕度。",
+      "buyingTip": "採用冷蒸發技術，不會使桌面或地板反潮濕潤，適合精緻家具旁使用。",
+      "msrp_twd": 779,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "humidify_type": "氣化無霧蒸發式（不留白粉）",
+        "tank_capacity_l": 2,
+        "uv_or_antibacterial": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "氣化無霧蒸發式設計，不留白粉且不濕桌面",
+        "具備智慧數顯螢幕，隨時掌握環境狀態",
+        "USB供電設計擺放位置具備高彈性"
+      ],
+      "cons": [
+        "2L容量相對較小需頻繁補水",
+        "未明確標示具備UV或銀離子抗菌規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "quality",
+      "categoryId": "humidifiers",
+      "brand": "Quality 聚家",
+      "model": "無霧加濕器",
+      "name": "Quality 聚家 無霧加濕器 3L",
+      "tagline": "輕音運行搭配三檔濕度調節，藍光離子抑菌守護呼吸道。",
+      "buyingTip": "3L適中容量搭配無霧蒸發技術，兼顧加濕效率與家具保護。",
+      "msrp_twd": 1679,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "humidify_type": "氣化無霧蒸發式（不留白粉）",
+        "tank_capacity_l": 3,
+        "uv_or_antibacterial": true,
+        "noise_db_min": null
+      },
+      "pros": [
+        "三檔濕度調節可依據環境彈性設定",
+        "無霧蒸發不產生白粉殘留",
+        "藍光離子抑菌提升水質衛生"
+      ],
+      "cons": [
+        "價格相較小型USB加濕器略高",
+        "體積因3L容量而稍微占用桌面空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

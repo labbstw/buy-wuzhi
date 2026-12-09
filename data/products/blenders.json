@@ -1,34 +1,38 @@
 {
   "categoryId": "blenders",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:40:14+08:00",
   "products": [
     {
       "id": "vitamix-e320",
       "categoryId": "blenders",
       "brand": "Vitamix",
-      "model": "E320 超跑級調理機",
-      "name": "Vitamix E320 超跑級調理機 調理機／破壁果汁機",
-      "tagline": "綠拿鐵與精力湯界神機：2.2 匹馬力打冰沙堅果絲滑無渣＋7 年全機保固",
-      "buyingTip": "核心規格具備 馬達功率 1380W、容杯容量 2L、原廠保固 7 年（參考定價 NT$ 19,800）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 19800,
-      "priceUpdatedAt": "2026-12-06",
-      "releaseYear": 2021,
+      "model": "E320",
+      "name": "美國Vitamix 全食物調理機E320 Explorian探索者",
+      "tagline": "陳月卿推薦經典家用全食物調理機",
+      "buyingTip": "家用調理機的熱門選擇，破壁能力強且性價比高。",
+      "msrp_twd": 24700,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2020,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-09",
       "specs": {
-        "power_w": 1380,
-        "jar_capacity_l": 2,
+        "power_w": 1200,
+        "jar_capacity_l": 2.0,
         "auto_heating": false,
         "warranty_years": 7
       },
       "pros": [
-        "綠拿鐵與精力湯界神機：2.2 匹馬力打冰沙堅果絲滑無渣＋7 年全機保固",
-        "台灣主流電商通路（PChome 24h／momo／酷澎）供貨與售後完整"
+        "強大破壁能力，保留全食物營養",
+        "原廠優異保固服務"
       ],
       "cons": [
-        "各通路促銷價差較大，下單前建議多方比價",
-        "選購前請確認擺放空間尺寸與電壓／耗材需求"
+        "運轉聲音稍大",
+        "體積較高需注意櫥櫃高度"
       ],
       "links": {
         "shopee": null,
@@ -38,8 +42,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT cookclub 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -51,7 +55,11 @@
       "tagline": "打豆漿、濃湯、副食品自動加熱完成還會自動高溫洗杯，懶人必備",
       "buyingTip": "核心規格具備 馬達功率 1200W、容杯容量 1.2L、原廠保固 1 年，並支援 內建加熱煮湯／豆漿（參考定價 NT$ 6,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -91,7 +99,11 @@
       "tagline": "美系高 CP 值 1400W 強勁碎冰馬力，附 2.1L 大壺與隨行杯雙刀組",
       "buyingTip": "核心規格具備 馬達功率 1400W、容杯容量 2.1L、原廠保固 1 年（參考定價 NT$ 4,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -120,6 +132,272 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT cookclub 看板討論"
+      ]
+    },
+    {
+      "id": "vitamix-vita-prep",
+      "categoryId": "blenders",
+      "brand": "Vitamix",
+      "model": "Vita Prep",
+      "name": "美國Vitamix VITA PREP 2.3匹馬力生機調理機",
+      "tagline": "強悍2.3匹馬力商用等級，輕鬆應付各式冰沙與濃稠食材攪拌。",
+      "buyingTip": "適合需要大馬力、高頻率使用的商用或重度生機飲食需求者。",
+      "msrp_twd": 23980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "power_w": 1200,
+        "jar_capacity_l": 2.0,
+        "auto_heating": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "2.3匹強效馬力",
+        "獨立電源開關設計，操作直覺"
+      ],
+      "cons": [
+        "體積較大需保留擺放空間",
+        "運作音量相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vitamix-a3500i",
+      "categoryId": "blenders",
+      "brand": "Vitamix",
+      "model": "A3500i",
+      "name": "美國Vitamix Ascent領航者 A3500i 全食物調理機 曜石黑",
+      "tagline": "智能觸控與多模式自動調理，頂級全食物調理體驗。",
+      "buyingTip": "預算充足且追求智慧選單與頂級質感的家庭首選。",
+      "msrp_twd": 39800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "power_w": 1200,
+        "jar_capacity_l": 2.0,
+        "auto_heating": false,
+        "warranty_years": 10
+      },
+      "pros": [
+        "內建多種自動調理行程",
+        "智能無線互鎖技術，安全升級"
+      ],
+      "cons": [
+        "價格昂貴",
+        "機身偏重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vitamix-vita-prep-3",
+      "categoryId": "blenders",
+      "brand": "Vitamix",
+      "model": "Vita Prep 3",
+      "name": "美國Vitamix 三匹馬力生機調理機",
+      "tagline": "商用級強效三匹馬力，應付高強度連續攪打",
+      "buyingTip": "專為營業或重度使用者設計，耐操好用。",
+      "msrp_twd": 27500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "power_w": 2238,
+        "jar_capacity_l": 2.0,
+        "auto_heating": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "3匹馬力強勁穩定",
+        "商用等級耐用度高"
+      ],
+      "cons": [
+        "無隔音罩運轉聲音較大",
+        "外型較為工業風"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vitamix-tqo",
+      "categoryId": "blenders",
+      "brand": "Vitamix",
+      "model": "TQO",
+      "name": "美國Vitamix 數位程式隔音罩三匹馬力全方位鈍利雙杯調理機",
+      "tagline": "商用級三匹馬力配備靜音罩，多種程式自動完成",
+      "buyingTip": "適合營業場所或對降噪要求極高的使用者，具備雙杯配置更彈性。",
+      "msrp_twd": 55800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "power_w": 2238,
+        "jar_capacity_l": 1.4,
+        "auto_heating": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "超強3匹馬力處理極快",
+        "附隔音罩大幅降低運轉噪音",
+        "內建多種智慧攪打程式"
+      ],
+      "cons": [
+        "價格非常高昂",
+        "體積較大佔用空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vitamix-the-quiet-one",
+      "categoryId": "blenders",
+      "brand": "Vitamix",
+      "model": "The Quiet One",
+      "name": "美國Vitamix 數位程式隔音罩三匹馬力調理機",
+      "tagline": "頂級靜音罩設計，商用高效能低噪音調理",
+      "buyingTip": "營業用咖啡廳或重視環境音量的營業場所首選。",
+      "msrp_twd": 52000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "power_w": 2238,
+        "jar_capacity_l": 1.4,
+        "auto_heating": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "優異的隔音罩降噪表現",
+        "34個內建程式自動化操作"
+      ],
+      "cons": [
+        "價格昂貴",
+        "機身偏重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vitamix-a2500i",
+      "categoryId": "blenders",
+      "brand": "Vitamix",
+      "model": "A2500i",
+      "name": "美國Vitamix 超跑級全食物調理機Ascent領航者A2500i",
+      "tagline": "智慧觸控與無線偵測技術的旗艦全食物調理機",
+      "buyingTip": "追求智慧聯網與安全解鎖設計的現代家庭推薦。",
+      "msrp_twd": 29600,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "power_w": 1200,
+        "jar_capacity_l": 2.0,
+        "auto_heating": false,
+        "warranty_years": 10
+      },
+      "pros": [
+        "內建無線偵測杯具安全技術",
+        "多種預設智慧程式運作更直覺",
+        "長達十年原廠保固"
+      ],
+      "cons": [
+        "售價偏高",
+        "杯蓋設計較具清洗死角"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

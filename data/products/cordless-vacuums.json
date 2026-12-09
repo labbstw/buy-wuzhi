@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:32:42+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -11,7 +11,11 @@
       "tagline": "2.2kg 輕量機身＋招牌綠光顯塵＋一鍵電源開關＋洗地滾筒吸頭",
       "buyingTip": "核心規格具備 手持全配重量 2.2kg、最長續航時間 60 分鐘，並支援 綠光／LED 顯塵吸頭、可替換式電池（參考定價 NT$ 25,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 25900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -47,30 +51,34 @@
       "id": "lg-a9x-auto",
       "categoryId": "cordless-vacuums",
       "brand": "LG 樂金",
-      "model": "CordZero A9X 清空塔",
-      "name": "LG 樂金 CordZero A9X 清空塔 無線手持吸塵器",
-      "tagline": "附 All-in-One 自動清空集塵塔＋雙電池輪替＋蒸氣濕拖，收納優雅免沾灰",
-      "buyingTip": "核心規格具備 手持全配重量 2.47kg、最長續航時間 60 分鐘，並支援 附自動集塵基座、綠光／LED 顯塵吸頭、可替換式電池（參考定價 NT$ 26,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 26900,
-      "priceUpdatedAt": "2026-12-06",
-      "releaseYear": 2024,
+      "model": "A9X-AUTO",
+      "name": "LG 樂金 CordZero™ A9X 自動集塵無線吸塵器 A9X-AUTO",
+      "tagline": "280W強力吸力結合自動集塵基座，打造零髒污的清潔體驗。",
+      "buyingTip": "追求倒垃圾不沾手、高效吸力與輕量化的使用者首選。",
+      "msrp_twd": 17111,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-09",
       "specs": {
         "weight_kg": 2.47,
         "max_runtime_min": 60,
         "auto_empty_station": true,
-        "green_laser_dust": true,
+        "green_laser_dust": false,
         "removable_battery": true
       },
       "pros": [
-        "附 All-in-One 自動清空集塵塔＋雙電池輪替＋蒸氣濕拖，收納優雅免沾灰",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "具備 All-in-One 自動集塵充電座",
+        "280W 強勁吸力清潔更徹底"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "價格定位偏高",
+        "基座佔用額外空間"
       ],
       "links": {
         "shopee": null,
@@ -80,8 +88,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT E-appliance 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -93,7 +101,11 @@
       "tagline": "僅 1.1kg 羽量級機身搭配綠光 LED 照塵，女生單手舉高清天花板毫不費力",
       "buyingTip": "核心規格具備 手持全配重量 1.1kg、最長續航時間 45 分鐘，並支援 綠光／LED 顯塵吸頭、可替換式電池（參考定價 NT$ 14,900）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,366 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT E-appliance 看板討論"
+      ]
+    },
+    {
+      "id": "dyson-sv57",
+      "categoryId": "cordless-vacuums",
+      "brand": "Dyson 戴森",
+      "model": "SV57",
+      "name": "Dyson SV57 Digital Slim Fluffy 輕量無線吸塵器 銀灰",
+      "tagline": "輕量化設計與強勁吸力兼具，適合亞洲家庭的輕巧無線吸塵器。",
+      "buyingTip": "雙電池組配置提供更長使用彈性，適合中大型坪數清潔。",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": 1.9,
+        "max_runtime_min": 40,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "機身輕巧靈活，單手操作無負擔",
+        "雙電池組合有效延長總續航力"
+      ],
+      "cons": [
+        "集塵筒容量較小需頻繁清理",
+        "售價相對入門款偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dyson-sv47",
+      "categoryId": "cordless-vacuums",
+      "brand": "Dyson 戴森",
+      "model": "SV47",
+      "name": "Dyson V15 Detect Fluffy SV47 智慧無線吸塵器",
+      "tagline": "搭載智慧雷神顯塵與微塵感應，深層清潔看得見。",
+      "buyingTip": "適合有寵物或對過敏原高度要求的家庭使用。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": 2.61,
+        "max_runtime_min": 60,
+        "auto_empty_station": false,
+        "green_laser_dust": true,
+        "removable_battery": true
+      },
+      "pros": [
+        "綠光顯塵技術讓微塵無所遁形",
+        "智慧LCD螢幕即時顯示吸入微塵數據"
+      ],
+      "cons": [
+        "機身重量較重，长时间手持較費力",
+        "價格帶偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dyson-sv55",
+      "categoryId": "cordless-vacuums",
+      "brand": "Dyson 戴森",
+      "model": "SV55",
+      "name": "Dyson V8 Cyclone SV55 無線吸塵器",
+      "tagline": "經典入門首選，兼具穩定續航與高性價比的無線吸塵器。",
+      "buyingTip": "預算有限但想體驗戴森強效吸力的最佳入門款。",
+      "msrp_twd": 10900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": 2.63,
+        "max_runtime_min": 60,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "價格親民，CP值高",
+        "長達60分鐘續航力滿足一般家庭需求"
+      ],
+      "cons": [
+        "無智慧螢幕顯示功能",
+        "吸力技術較新一代機種基本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dyson-hh15",
+      "categoryId": "cordless-vacuums",
+      "brand": "Dyson 戴森",
+      "model": "HH15",
+      "name": "Dyson V8 Focus Mattress origin HH15 強勁無線除塵蟎機",
+      "tagline": "專為床墊與沙發設計的強效除蟎手持吸塵器。",
+      "buyingTip": "家中若有過敏兒或布質家具多，非常推薦購入專用除蟎機。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": 1.63,
+        "max_runtime_min": 40,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "體積小巧，專攻床墊布偶除蟎極佳",
+        "價格實惠好入手"
+      ],
+      "cons": [
+        "配件以手持除蟎為主，不適合大面積地面清潔",
+        "電池不可更換"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-a9k-mop3",
+      "categoryId": "cordless-vacuums",
+      "brand": "LG 樂金",
+      "model": "A9K-MOP3",
+      "name": "LG 樂金 A9K 無線吸塵器附輕薄地板吸頭吸塵器 A9K-MOP3",
+      "tagline": "經典強效吸塵與濕拖合一，滿足日常全方位清潔需求。",
+      "buyingTip": "適合有雙效吸塵與輕度拖地需求的家庭選購。",
+      "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": 2.6,
+        "max_runtime_min": 60,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "支援吸塵與濕拖雙效合一",
+        "雙電池配置提升續航力"
+      ],
+      "cons": [
+        "重量表現中規中矩",
+        "無自動集塵基座"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-a9x-steam",
+      "categoryId": "cordless-vacuums",
+      "brand": "LG 樂金",
+      "model": "A9X-STEAM",
+      "name": "LG 樂金 CordZero™ A9X 蒸氣濕拖自動集塵無線吸塵器 A9X-STEAM",
+      "tagline": "頂級蒸氣濕拖與自動集塵雙效合一，徹底瓦解頑固污漬。",
+      "buyingTip": "適合家中有幼童或寵物、重視高溫殺菌與深層地板清潔的家庭。",
+      "msrp_twd": 27900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": 2.55,
+        "max_runtime_min": 60,
+        "auto_empty_station": true,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "高溫蒸氣濕拖功能殺菌力強",
+        "具備自動集塵充電座免手動倒垃圾"
+      ],
+      "cons": [
+        "機身售價高昂",
+        "蒸氣模式下耗電較快"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-a7-lite",
+      "categoryId": "cordless-vacuums",
+      "brand": "LG 樂金",
+      "model": "A7-LITE",
+      "name": "LG 樂金 CordZero A9 Air快清式無線吸塵器 A7-LITE",
+      "tagline": "輕量化設計主打快清日常，小資族與小坪數空間好幫手。",
+      "buyingTip": "預算有限且著重手持輕巧度與品牌品質者的理想選擇。",
+      "msrp_twd": 7490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": 2.05,
+        "max_runtime_min": 40,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "機身輕巧不費力",
+        "性價比高，入手門檻親民"
+      ],
+      "cons": [
+        "最大續航力較短",
+        "配件相對精簡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hitachi-pv-xhw4p",
+      "categoryId": "cordless-vacuums",
+      "brand": "Hitachi 日立",
+      "model": "PV-XHW4P",
+      "name": "HITACHI 日立 《 六變士 》6 合 1 全能洗地吸塵器 PV-XHW4P",
+      "tagline": "乾吸濕拖一機搞定，多合一全能清潔對應各種髒污。",
+      "buyingTip": "適合想要乾濕分離、洗地與吸塵功能兼具的全功能機型買家。",
+      "msrp_twd": 11868,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": null
+      },
+      "pros": [
+        "6合1多功能對應各種情境",
+        "洗地與吸塵同步完成"
+      ],
+      "cons": [
+        "確切重量與續航數據官方未完全標示",
+        "機身結構較複雜需定期維護清洗"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

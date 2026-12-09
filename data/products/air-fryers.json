@@ -1,6 +1,6 @@
 {
   "categoryId": "air-fryers",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:38:44+08:00",
   "products": [
     {
       "id": "philips-hd9257",
@@ -11,7 +11,11 @@
       "tagline": "招牌專利海星底盤免翻面減油＋大面積透明可視窗，4 人家庭主力",
       "buyingTip": "核心規格具備 炸籃／爐腔容量 5.6L、消耗功率 1500W，並支援 透明可視窗、炸籃可進洗碗機（參考定價 NT$ 5,490）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 5490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -48,29 +52,33 @@
       "categoryId": "air-fryers",
       "brand": "Xiaomi 小米",
       "model": "智慧氣炸鍋 6.5L",
-      "name": "Xiaomi 小米 智慧氣炸鍋 6.5L 氣炸鍋／氣炸烤箱",
-      "tagline": "不到三千元擁有 6.5L 大容量＋最高 220°C＋米家 App 雲端食譜",
-      "buyingTip": "核心規格具備 炸籃／爐腔容量 6.5L、消耗功率 1500W，並支援 炸籃可進洗碗機（參考定價 NT$ 2,995）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 2995,
-      "priceUpdatedAt": "2026-12-06",
-      "releaseYear": 2023,
+      "name": "Xiaomi 智慧氣炸鍋 6.5L",
+      "tagline": "大容量智慧觸控氣炸鍋，滿足全家人的美味需求",
+      "buyingTip": "6.5L實用大容量，兼具質感黑白雙色外觀可供選擇。",
+      "msrp_twd": 2599,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-09",
       "specs": {
         "capacity_l": 6.5,
-        "power_w": 1500,
-        "viewing_window": false,
-        "dishwasher_safe": true,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
         "dual_basket": false
       },
       "pros": [
-        "不到三千元擁有 6.5L 大容量＋最高 220°C＋米家 App 雲端食譜",
-        "台灣主流電商通路（PChome 24h／momo／酷澎）供貨與售後完整"
+        "6.5L大容量空間充裕",
+        "智慧連線與觸控面板操作直覺"
       ],
       "cons": [
-        "各通路促銷價差較大，下單前建議多方比價",
-        "選購前請確認擺放空間尺寸與電壓／耗材需求"
+        "體積較寬廣，廚房收納需考量深度",
+        "配件清潔需手動維護"
       ],
       "links": {
         "shopee": null,
@@ -80,8 +88,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT cookclub 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -93,7 +101,11 @@
       "tagline": "9L 雙籃設計可同時主菜＋配菜不同溫控並同步完成出爐",
       "buyingTip": "核心規格具備 炸籃／爐腔容量 9L、消耗功率 1500W，並支援 炸籃可進洗碗機、雙籃獨立溫控（參考定價 NT$ 7,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,501 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT cookclub 看板討論"
+      ]
+    },
+    {
+      "id": "philips-na221",
+      "categoryId": "air-fryers",
+      "brand": "Philips 飛利浦",
+      "model": "NA221",
+      "name": "PHILIPS 飛利浦 星樂視透視海星氣炸鍋 4.2L (NA221)",
+      "tagline": "大面積透視窗搭配專利海星底盤，烘烤狀態一目瞭然",
+      "buyingTip": "適合小家庭或單身族群，4.2L 容量適中且具備玻璃透視窗方便觀察食材變化。",
+      "msrp_twd": 4290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 4.2,
+        "power_w": 1500,
+        "viewing_window": true,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "前方大面積大視窗設計，免開鍋隨時掌控料理進度",
+        "專利海星底盤熱氣旋技術，氣炸烘烤均勻免翻面"
+      ],
+      "cons": [
+        "4.2L 容量放全雞較為勉強",
+        "不支援蒸氣保濕功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-na341-10",
+      "categoryId": "air-fryers",
+      "brand": "Philips 飛利浦",
+      "model": "NA341/10",
+      "name": "PHILIPS 飛利浦 星視界透視海星氣炸鍋 7.2L (NA341/10)",
+      "tagline": "7.2大容量旗艦氣炸，家庭聚餐料理神器",
+      "buyingTip": "適合 4-6 人以上多人家戶或經常聚會者，大容量可一次烘烤整隻全雞。",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 7.2,
+        "power_w": 2000,
+        "viewing_window": true,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "7.2L 超大容量，可輕鬆放入全雞或大量派對點心",
+        "雙層可視窗搭配內部照明燈，掌握熟度更精準"
+      ],
+      "cons": [
+        "機身體積較大，需預留較充裕的廚房收納空間",
+        "高功率 2000W 需注意獨立插座與用電安全"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-na231",
+      "categoryId": "air-fryers",
+      "brand": "Philips 飛利浦",
+      "model": "NA231",
+      "name": "PHILIPS 飛利浦 星樂視透視海星氣炸鍋 6.2L (NA231)",
+      "tagline": "6.2L 黃金實用大容量，透視窗料理好輕鬆",
+      "buyingTip": "適合 3-5 人一般家庭使用，6.2L 大容量平衡體積與料理量的需求。",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 6.2,
+        "power_w": 1700,
+        "viewing_window": true,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "6.2L 實用容量，兼顧多樣化烹調與餐點份量",
+        "透視窗結合海星底盤熱對流，效率高且易清理"
+      ],
+      "cons": [
+        "機身寬度相較小容量機型較佔檯面空間",
+        "缺乏單獨蒸氣噴射保濕模式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-na110",
+      "categoryId": "air-fryers",
+      "brand": "Philips 飛利浦",
+      "model": "NA110",
+      "name": "PHILIPS 飛利浦 旋鈕式海星氣炸鍋 3.2L (NA110)",
+      "tagline": "經典雙旋鈕簡單直覺，小資與單身料理首選",
+      "buyingTip": "預算有限或廚房空間較小的單身族群首選，直覺旋鈕操作不複雜。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 3.2,
+        "power_w": 1300,
+        "viewing_window": false,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "價格親民入門無負擔，品牌氣旋技術成熟",
+        "機械式雙旋鈕操作簡單，長輩也能迅速上手"
+      ],
+      "cons": [
+        "無透明視窗，無法隨時觀察內部烹調狀況",
+        "3.2L 容量偏小，較不適合多人聚餐"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-na322-00",
+      "categoryId": "air-fryers",
+      "brand": "Philips 飛利浦",
+      "model": "NA322/00",
+      "name": "PHILIPS 飛利浦 透視海星氣炸鍋 4.2L 星視界 (NA322/00)",
+      "tagline": "星視界進階質感，精準溫控與大視野結合",
+      "buyingTip": "適合對質感要求高且需要 4.2L 精緻份量的消費者，提供更優質的控溫感應。",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 4.2,
+        "power_w": 1500,
+        "viewing_window": true,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "進階透視面板質感佳，智慧預設菜單多元",
+        "炸籃配備優質不沾塗層，可卸式清潔便利"
+      ],
+      "cons": [
+        "定價相較同容量 NA221 款式高出不少",
+        "炸籃容量僅 4.2L，無法處理解凍大型食材"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-hd9252-50",
+      "categoryId": "air-fryers",
+      "brand": "Philips 飛利浦",
+      "model": "HD9252/50",
+      "name": "PHILIPS 飛利浦 熱穿透氣旋數位海星氣炸鍋 4.1L (HD9252/50)",
+      "tagline": "經典熱穿透氣旋數位觸控，時尚撞色設計",
+      "buyingTip": "喜愛數位觸控與特殊配色（小綠機）的消費族群，品質穩定的經典中容量款。",
+      "msrp_twd": 3890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 4.1,
+        "power_w": 1400,
+        "viewing_window": false,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "數位觸控螢幕面板，時間溫度調整精準便利",
+        "專利 Rapid Air 熱穿透氣旋，外酥內嫩口感佳"
+      ],
+      "cons": [
+        "無透明觀察窗，需拉出炸籃確認熟度",
+        "4.1L 容量僅適合 2-3 人份量"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-na547-07",
+      "categoryId": "air-fryers",
+      "brand": "Philips 飛利浦",
+      "model": "NA547/07",
+      "name": "PHILIPS 飛利浦 星視界Plus 蒸氣透視海星氣炸鍋 7.2L (NA547/07)",
+      "tagline": "蒸氣氣炸雙合一，外酥內嫩多汁不乾柴",
+      "buyingTip": "追求極致口感的料理愛好者首選，具備蒸氣輔助加熱能讓肉類嫩口不乾柴。",
+      "msrp_twd": 10990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 7.2,
+        "power_w": 2000,
+        "viewing_window": true,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "新增蒸氣輔助功能，補水鎖汁提升肉質軟嫩度",
+        "7.2L 超大容量配合透視窗，滿足高階精細料理需求"
+      ],
+      "cons": [
+        "定價突破萬台幣，購機成本較高",
+        "水箱需要定期補水與保養去水垢"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-4-5l",
+      "categoryId": "air-fryers",
+      "brand": "Xiaomi 小米",
+      "model": "智慧氣炸鍋 4.5L",
+      "name": "小米 Xiaomi 智慧氣炸鍋 4.5L",
+      "tagline": "精巧美型少油炸鍋，滿足小家庭與個人日常烹調需求",
+      "buyingTip": "容量適中，適合1至3人小家庭使用，擺放不佔空間。",
+      "msrp_twd": 1899,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 4.5,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "具備透明可視窗，方便隨時查看食材烹調狀況",
+        "體積小巧不佔空間，外型簡約時尚"
+      ],
+      "cons": [
+        "容量對大家庭或多人聚會較為不足",
+        "功率與高階大容量機種相比稍弱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-5-5l",
+      "categoryId": "air-fryers",
+      "brand": "Xiaomi 小米",
+      "model": "智慧氣炸鍋 5.5L",
+      "name": "小米 Xiaomi 智慧氣炸鍋 5.5L",
+      "tagline": "大容量智慧氣炸鍋，輕鬆搞定多道美味料理",
+      "buyingTip": "升級5.5公升大容量，適合日常烹調全雞或多樣食材。",
+      "msrp_twd": 2799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 5.5,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "5.5L大容量可放入整隻雞",
+        "支援智慧連線與多種烹調模式"
+      ],
+      "cons": [
+        "機身尺寸較大，需預留廚房檯面空間",
+        "不具備雙獨立溫控雙籃設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-7l",
+      "categoryId": "air-fryers",
+      "brand": "Xiaomi 小米",
+      "model": "米家智慧蒸汽氣炸鍋 7L",
+      "name": "小米 米家智慧蒸汽氣炸鍋 7L",
+      "tagline": "蒸氣與氣炸雙效合一，7L大容量滿足豐富料理想像",
+      "buyingTip": "結合蒸氣與氣炸功能，適合喜歡多變烹調風格的使用者。",
+      "msrp_twd": 4199,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": 7.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "具備蒸氣功能，料理外酥內嫩且不易乾柴",
+        "7公升超大容量，聚會或大家庭料理輕鬆上手"
+      ],
+      "cons": [
+        "機身佔用空間較大且需注意水箱清潔",
+        "價格比一般單純氣炸鍋高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-eb2505",
+      "categoryId": "air-fryers",
+      "brand": "小白同學",
+      "model": "EB2505",
+      "name": "小白同學電子觸控氣炸鍋 EB2505",
+      "tagline": "北歐美型設計附50度解凍功能，頂部玻璃液晶面板輕鬆烹調",
+      "buyingTip": "具備50度低溫解凍與1400W火力，適合小家庭美型廚房配置。",
+      "msrp_twd": 1359,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "capacity_l": null,
+        "power_w": 1400,
+        "viewing_window": false,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "具備50度完美解凍功能，鎖住食材風味",
+        "頂部玻璃液晶面板搭配8大內建菜單，直覺好操作"
+      ],
+      "cons": [
+        "未標示明確的公升數容量",
+        "無透明可視窗設計，需拉開炸籃才能看見食材狀態"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:32:08+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -11,7 +11,11 @@
       "tagline": "80Wh 翻倍超大電池＋24GB RAM＋雙 USB-C，目前綜合續航與效能最強 Windows 掌機",
       "buyingTip": "核心規格具備 遊戲平台系統 Windows 11、螢幕尺寸 7 吋、電池容量 80Wh（參考定價 NT$ 25,999）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 25999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -52,7 +56,11 @@
       "tagline": "90Hz HDR OLED＋極度流暢的 SteamOS 睡眠喚醒體驗，Steam 玩家最愛",
       "buyingTip": "核心規格具備 遊戲平台系統 SteamOS、螢幕尺寸 7.4 吋、電池容量 50Wh，並支援 OLED 螢幕（參考定價 NT$ 18,880）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 18880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "薩爾達、瑪利歐與同樂派對獨佔遊戲唯一選擇，420g 輕巧好攜帶",
       "buyingTip": "核心規格具備 遊戲平台系統 Nintendo Switch、螢幕尺寸 7 吋、電池容量 16Wh，並支援 OLED 螢幕（參考定價 NT$ 10,480）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 10480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -123,6 +135,96 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Steam 看板討論"
+      ]
+    },
+    {
+      "id": "asus-ally-rc73xa-0031az2e",
+      "categoryId": "handheld-consoles",
+      "brand": "ASUS 華碩",
+      "model": "ALLY-RC73XA-0031AZ2E",
+      "name": "Xbox Ally X 電競掌機黑色(Ryzen AI Z2 Extreme/24GB/1TB SSD/WIN11)",
+      "tagline": "搭載 Windows 11 與強力處理器的旗艦電競掌機",
+      "buyingTip": "效能強勁但主機重量較重，適合追求高效能的 Windows 遊戲玩家。",
+      "msrp_twd": 32999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 7.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 Windows 11，相容各大遊戲平台",
+        "大容量 24GB 記憶體與 1TB SSD 儲存空間"
+      ],
+      "cons": [
+        "價格較高",
+        "作業系統為 Windows，操作介面較複雜"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ally-rc74xa",
+      "categoryId": "handheld-consoles",
+      "brand": "ASUS 華碩",
+      "model": "ALLY-RC74XA",
+      "name": "XBOX ALLY X20 20周年紀念版電競掌機黑色",
+      "tagline": "20周年紀念版效能怪獸，極致掌上遊戲體驗",
+      "buyingTip": "紀念版收藏價值高，適合預算充足且喜愛獨特外觀的玩家。",
+      "msrp_twd": 44999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 7.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "20周年紀念限定外觀設計",
+        "頂級效能配置，暢玩各類 3A 大作"
+      ],
+      "cons": [
+        "定價昂貴",
+        "重量可能較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "categoryId": "printers",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:37:39+08:00",
   "products": [
     {
       "id": "epson-l3250",
@@ -11,7 +11,11 @@
       "tagline": "台灣家用與學生連續供墨銷量王，墨水瓶便宜＋不易堵頭口碑佳",
       "buyingTip": "核心規格具備 列印技術 原廠連續供墨噴墨、黑白列印速度 10 頁/分，並支援 多功能事務（列印/掃描/影印）、Wi-Fi／AirPrint 手機直印（參考定價 NT$ 5,490）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 5490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -52,7 +56,11 @@
       "tagline": "久久印一次也不怕噴頭乾掉！自動雙面＋每分鐘 34 頁高速雷射",
       "buyingTip": "核心規格具備 列印技術 黑白雷射、黑白列印速度 34 頁/分，並支援 自動雙面列印、Wi-Fi／AirPrint 手機直印（參考定價 NT$ 4,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -93,7 +101,11 @@
       "tagline": "可自行更換維護墨盒設計＋支援 AirPrint 與 5GHz Wi-Fi",
       "buyingTip": "核心規格具備 列印技術 原廠連續供墨噴墨、黑白列印速度 11 頁/分，並支援 多功能事務（列印/掃描/影印）、Wi-Fi／AirPrint 手機直印（參考定價 NT$ 5,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,781 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT Printer_scan 看板討論"
+      ]
+    },
+    {
+      "id": "epson-l3560",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L3560",
+      "name": "EPSON L3560 高速三合一Wi-Fi螢幕智慧遙控連續供墨印表機",
+      "tagline": "內建彩色螢幕與Wi-Fi，高效三合一連續供墨首選",
+      "buyingTip": "適合有影印、掃描及行動列印需求的中小家庭或居家辦公室。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 15
+      },
+      "pros": [
+        "內建彩色液晶螢幕，操作直覺免開電腦",
+        "支援 Smart Panel 手機 App 智慧遙控與 Wi-Fi 直印",
+        "黑色大印量，單張列印成本極低"
+      ],
+      "cons": [
+        "不支援自動雙面列印",
+        "機身寬幅雖小但仍需預留散熱與進出紙空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l121",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L121",
+      "name": "EPSON L121 超值單功能連續供墨印表機",
+      "tagline": "極致省錢的入門款單功能連續供墨印表機",
+      "buyingTip": "僅有純列印需求、預算有限的學生或SOHO族首選。",
+      "msrp_twd": 4610,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 9
+      },
+      "pros": [
+        "價格實惠，入手門檻低",
+        "防呆瓶口設計，補充墨水輕鬆不沾手",
+        "體積輕巧不佔空間"
+      ],
+      "cons": [
+        "不支援掃描與影印功能",
+        "無內建 Wi-Fi 無線列印"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-m1120",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "M1120",
+      "name": "EPSON M1120 單功能黑白高速WIFI連續供墨印表機",
+      "tagline": "專為黑白文件設計的高速Wi-Fi連續供墨印表機",
+      "buyingTip": "適合大量列印黑白文字檔案的個人工作室或小型辦公室。",
+      "msrp_twd": 4790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 15
+      },
+      "pros": [
+        "黑白墨水防水抗暈染，文字清晰銳利",
+        "支援 Wi-Fi 無線列印與行動裝置直印",
+        "單功能專注黑白列印，速度快且穩定"
+      ],
+      "cons": [
+        "無法列印彩色文件",
+        "無內建掃描與影印功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-m2120",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "M2120",
+      "name": "EPSON M2120 黑白高速WiFi三合一連續供墨印表機",
+      "tagline": "集列印、掃描、影印於一身的黑白高速連續供墨複合機",
+      "buyingTip": "適合只需黑白文件處理但需要掃描與影印功能的商務辦公使用。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 15
+      },
+      "pros": [
+        "具備三合一功能（列印、影印、掃描）",
+        "支援 Wi-Fi 無線網路連線",
+        "黑白墨水防水且列印成本低"
+      ],
+      "cons": [
+        "不支援彩色列印",
+        "無自動雙面列印功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-m1170",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "M1170",
+      "name": "EPSON M1170 黑白高速雙網連續供墨印表機",
+      "tagline": "支援有線與無線雙網的高速黑白連續供墨印表機",
+      "buyingTip": "適合需要自動雙面列印及穩定有線/無線網路環境的小型辦公室。",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 20
+      },
+      "pros": [
+        "支援自動雙面列印，省紙又環保",
+        "具備乙太網路與 Wi-Fi 雙網連線能力",
+        "列印速度快，黑白文字品質優異"
+      ],
+      "cons": [
+        "僅支援黑白單色列印",
+        "無內建掃描與影印功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-m2110",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "M2110",
+      "name": "EPSON M2110 黑白高速網路三合一連續供墨印表機",
+      "tagline": "具備有線網路與三合一功能的黑白連續供墨事務機",
+      "buyingTip": "適合需要有線區域網路分享及黑白影印/掃描功能的工作環境。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 15
+      },
+      "pros": [
+        "支援列印、影印、掃描三合一",
+        "內建乙太網路孔，方便多人共享列印",
+        "前置內嵌式供墨系統，填充墨水直覺"
+      ],
+      "cons": [
+        "無內建 Wi-Fi 無線功能",
+        "不支援彩色輸出"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l1310",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L1310",
+      "name": "EPSON L1310 高速單功能經濟款連續供墨印表機",
+      "tagline": "超高性價比的經濟型高速單功能連續供墨印表機",
+      "buyingTip": "推薦給大量列印彩色或黑白文件、不需要掃描影印的個人與學生。",
+      "msrp_twd": 5910,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 10.5
+      },
+      "pros": [
+        "極低單張列印成本，經濟實惠",
+        "同級最小寬幅設計，節省擺放空間",
+        "升級版防呆墨瓶設計，填充不漏墨"
+      ],
+      "cons": [
+        "無 Wi-Fi 無線連接能力",
+        "無掃描與影印功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l3316",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L3316",
+      "name": "EPSON L3316 高速多功能連續供墨複合機",
+      "tagline": "精巧美型的高速多功能彩色連續供墨事務機",
+      "buyingTip": "適合需要彩色複合列印、掃描功能且重視機身美觀的家庭辦公室。",
+      "msrp_twd": 6410,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 10.5
+      },
+      "pros": [
+        "具備列印、掃描、影印三合一功能",
+        "墨水價格經濟，印量超大",
+        "小巧機身不佔桌面空間"
+      ],
+      "cons": [
+        "未內建 Wi-Fi 網路功能",
+        "不支援自動雙面列印"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l3310",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L3310",
+      "name": "EPSON L3310 高速多功能連續供墨複合機",
+      "tagline": "高印量、高速表現的彩色三合一連續供墨事務機",
+      "buyingTip": "推薦給日常文件處理量大、需要影印與掃描功能的精打細算族群。",
+      "msrp_twd": 6410,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 10.5
+      },
+      "pros": [
+        "高容量墨水瓶，大幅降低列印成本",
+        "前置內嵌墨槽設計，隨時掌握墨水水位",
+        "列印品質細緻清晰"
+      ],
+      "cons": [
+        "不支援無線網路列印",
+        "手動雙面列印稍嫌不便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l3550",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L3550",
+      "name": "EPSON L3550 三合一Wi-Fi連續供墨印表機",
+      "tagline": "支援 Wi-Fi 無線列印的高速彩色三合一連續供墨事務機",
+      "buyingTip": "適合需要手機無線列印、掃描及影印的現代家庭與小型辦公室。",
+      "msrp_twd": 5488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 15
+      },
+      "pros": [
+        "支援 Wi-Fi 無線列印與手機 App 操作",
+        "列印速度快、畫質色彩表現佳",
+        "大容量連續供墨大幅節省耗材開銷"
+      ],
+      "cons": [
+        "無自動雙面列印功能",
+        "無實體彩色螢幕面板"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l5590",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L5590",
+      "name": "EPSON L5590 高速雙網傳真連續供墨印表機",
+      "tagline": "具備傳真與雙網連線功能的高速連續供墨複合機",
+      "buyingTip": "支援Wi-Fi Direct與自動進紙器，適合小型辦公室與SOHO族。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 15
+      },
+      "pros": [
+        "支援影印、掃描、列印、傳真四合一功能",
+        "支援Wi-Fi Direct及行動裝置列印"
+      ],
+      "cons": [
+        "無自動雙面列印功能",
+        "標準保固僅一年"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l8050",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L8050",
+      "name": "EPSON L8050 A4 六色連續供墨相片/光碟/ID卡印表機",
+      "tagline": "專為相片與光碟列印打造的六色連續供墨印表機",
+      "buyingTip": "六色墨水呈現更細緻的相片階調，適合攝影愛好者與工作室。",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": null
+      },
+      "pros": [
+        "六色連續供墨，色彩表現優異",
+        "支援光碟表面及ID卡列印"
+      ],
+      "cons": [
+        "為單功能印表機，無掃描與影印功能",
+        "體積較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-l11050",
+      "categoryId": "printers",
+      "brand": "Epson 愛普生",
+      "model": "L11050",
+      "name": "EPSON L11050 A3+ 四色單功能連續供墨印表機",
+      "tagline": "支援A3+大尺寸列印的高印量連續供墨印表機",
+      "buyingTip": "適合需要A3大圖輸出、建築圖面或海報列印的使用者。",
+      "msrp_twd": 15490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 38
+      },
+      "pros": [
+        "支援A3+無邊界列印",
+        "黑墨防水且單瓶印量大"
+      ],
+      "cons": [
+        "僅具備單功能列印",
+        "機身寬大佔用空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-g3730",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "G3730",
+      "name": "Canon PIXMA G3730 高速三合一Wi-Fi相片連續供墨印表機",
+      "tagline": "支援無線列印的高速三合一連續供墨複合機",
+      "buyingTip": "支援Wi-Fi與手機app列印，適合現代家庭多裝置連線使用。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": null
+      },
+      "pros": [
+        "支援Wi-Fi無線及手機直印",
+        "三合一功能滿足日常文件與相片列印"
+      ],
+      "cons": [
+        "無自動雙面列印",
+        "螢幕尺寸較小"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-g4770",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "G4770",
+      "name": "Canon PIXMA G4770 高速四合一Wi-Fi相片連續供墨傳真印表機",
+      "tagline": "具備ADF自動送稿機與傳真的四合一連續供墨複合機",
+      "buyingTip": "附帶自動送稿機，處理多頁文件掃描與傳真更有效率。",
+      "msrp_twd": 8852,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": null
+      },
+      "pros": [
+        "具備四合一功能與自動送稿機(ADF)",
+        "支援Wi-Fi無線與行動列印"
+      ],
+      "cons": [
+        "價格相對一般家用機種偏高",
+        "無自動雙面列印功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-gx1070",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "GX1070",
+      "name": "Canon MAXIFY GX1070 商用四色防水高速三合一雙網連續供墨印表機",
+      "tagline": "採用全顏料防水墨水的商用高速連續供墨複合機",
+      "buyingTip": "全顏料墨水防水抗暈染，適合商務合約與重要文件列印。",
+      "msrp_twd": 9490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": null
+      },
+      "pros": [
+        "四色全顏料防水墨水，文件不易暈染",
+        "支援自動雙面列印與雙網連線"
+      ],
+      "cons": [
+        "機器體積與重量較大",
+        "初期購機成本較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-gx2070",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "GX2070",
+      "name": "Canon MAXIFY GX2070 商用四色防水高速四合一雙網連續供墨傳真印表機",
+      "tagline": "為商務辦公打造的四合一防水高速連續供墨傳真機",
+      "buyingTip": "結合防水墨水、自動雙面列印與傳真功能，是辦公室高效率的好幫手。",
+      "msrp_twd": 10990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": null
+      },
+      "pros": [
+        "具備傳真與自動雙面列印能力",
+        "全顏料防水墨水適合商務檔案保存"
+      ],
+      "cons": [
+        "價格偏高",
+        "體積佔空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

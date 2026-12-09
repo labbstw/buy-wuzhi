@@ -1,46 +1,51 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:31:51+08:00",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 3",
-      "name": "DJI 大疆 Osmo Pocket 3 運動相機／口袋雲台",
-      "tagline": "1 吋大底＋旋轉螢幕＋三軸雲台，全球 Vlog 創作者現象級缺貨神機",
-      "buyingTip": "核心規格具備 機型類型 三軸口袋雲台、最高錄影規格 4K 120fps、裸機防水深度 0 公尺，並支援 三軸機械雲台增穩（參考定價 NT$ 17,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 17990,
-      "priceUpdatedAt": "2026-12-06",
+      "name": "DJI Osmo Pocket 3 手持口袋攝影機",
+      "tagline": "配備 1 吋 CMOS 感光元件的旗艦手持口袋雲台相機",
+      "buyingTip": "若需豐富配件建議選擇全能套裝，畫質與夜拍表現極佳",
+      "msrp_twd": 13990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
       "specs": {
         "camera_type": "三軸口袋雲台",
-        "max_video_res": "4K 120fps",
-        "waterproof_m": 0,
+        "max_video_res": "4K/120fps",
+        "waterproof_m": null,
         "mechanical_gimbal": true,
         "weight_g": 179
       },
       "pros": [
-        "1 吋大底＋旋轉螢幕＋三軸雲台，全球 Vlog 創作者現象級缺貨神機",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "搭載 1 吋大型感光元件，暗光畫質優異",
+        "旋轉螢幕設計橫直拍切換極為便利",
+        "三軸機械雲台帶來出色的防手震效果"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "裸機不防水，需額外加裝防水殼",
+        "熱門機種常面臨供貨緊張或溢價情況"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
-        "official": null
+        "official": "https://www.dji.com/"
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT DC 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -52,7 +57,11 @@
       "tagline": "20 公尺裸機防水＋4 小時超長續航＋超級夜景，潛水與機車紀錄首選",
       "buyingTip": "核心規格具備 機型類型 傳統運動相機、最高錄影規格 4K 120fps、裸機防水深度 20 公尺（參考定價 NT$ 13,290）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 13290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +102,11 @@
       "tagline": "8K 360 度先拍後取景＋隱形自拍棒，滑雪騎車旅遊零死角紀錄",
       "buyingTip": "核心規格具備 機型類型 360度全景相機、最高錄影規格 8K 30fps、裸機防水深度 10 公尺（參考定價 NT$ 16,999）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 16999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +136,51 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT DC 看板討論"
+      ]
+    },
+    {
+      "id": "dji-osmo-pocket-4",
+      "categoryId": "action-cameras",
+      "brand": "DJI 大疆",
+      "model": "Osmo Pocket 4",
+      "name": "DJI Osmo Pocket 4 三軸雲台相機",
+      "tagline": "新一代旗艦手持口袋雲台相機，效能再升級",
+      "buyingTip": "追求最新一代影音拍攝規格與更強大跟隨功能的玩家首選",
+      "msrp_twd": 19990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "camera_type": "三軸口袋雲台",
+        "max_video_res": "4K/120fps",
+        "waterproof_m": null,
+        "mechanical_gimbal": true,
+        "weight_g": null
+      },
+      "pros": [
+        "升級的雲台與智慧跟隨系統",
+        "提供更細緻的畫質與收音表現"
+      ],
+      "cons": [
+        "官方定價較高",
+        "裸機同樣不具備防水能力"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": "https://www.dji.com/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:38:01+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -11,7 +11,11 @@
       "tagline": "1/2 吋大底 4K＋二軸雲台自動追蹤人物＋桌拍白板模式，遠距簡報神器",
       "buyingTip": "核心規格具備 設備類型 4K/1080p 視訊鏡頭、連接介面 USB-C，並支援 AI 追蹤／一鍵靜音功能（參考定價 NT$ 6,699）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 6699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -51,7 +55,11 @@
       "tagline": "Podcast 與實況主標竿：動圈抗環境雜音＋觸控靜音 LED 條＋USB/XLR 雙介面",
       "buyingTip": "核心規格具備 設備類型 USB/XLR 動圈式麥克風、連接介面 USB-C + XLR 雙介面，並支援 AI 追蹤／一鍵靜音功能、3.5mm 零延遲監聽耳機孔（參考定價 NT$ 9,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -91,7 +99,11 @@
       "tagline": "自帶避震架、防噴罩與頂部觸控靜音，四種指向性切換直播高人氣款",
       "buyingTip": "核心規格具備 設備類型 USB 電容式麥克風、連接介面 USB-C，並支援 AI 追蹤／一鍵靜音功能、3.5mm 零延遲監聽耳機孔（參考定價 NT$ 4,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -120,6 +132,314 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT PC_Shopping 看板討論"
+      ]
+    },
+    {
+      "id": "logitech-c270",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "C270",
+      "name": "羅技 C270 HD 網路攝影機",
+      "tagline": "經典入門款 HD 720p 視訊鏡頭，滿足基本視訊通話需求。",
+      "buyingTip": "解析度僅 720p，適合預算有限且僅需基礎網課與通話的使用者。",
+      "msrp_twd": 599,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "device_type": null,
+        "connection": null,
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "價格極具親民優勢",
+        "隨插即用安裝簡單"
+      ],
+      "cons": [
+        "解析度僅支援 720p",
+        "無自動對焦與先進降噪功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-brio-100",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "BRIO 100",
+      "name": "羅技 BRIO 100 網路攝影機",
+      "tagline": "高畫質 1080p 基礎款視訊鏡頭，內建隱私遮蓋確保安全。",
+      "buyingTip": "適合日常線上會議與遠距教學，具備自然色彩提升技術。",
+      "msrp_twd": 1290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": null,
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "支援 1080p 解析度",
+        "內建實體隱私遮板"
+      ],
+      "cons": [
+        "不支援高階自動追蹤",
+        "固定對焦設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-brio-500",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "BRIO 500",
+      "name": "Logitech 羅技 BRIO 500 商務網路攝影機",
+      "tagline": "Full HD 1080p 高畫質與自動光線補正，商務視訊首選",
+      "buyingTip": "內建隱私遮蓋與自動取景功能，適合日常線上會議與遠距教學。",
+      "msrp_twd": 3590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "支援 Full HD 1080p 高畫質輸出",
+        "具備 RightLight 4 自動光線補正技術"
+      ],
+      "cons": [
+        "無 3.5mm 監聽孔",
+        "僅支援 USB-C 單一連接介面"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-brio-300",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "BRIO 300",
+      "name": "羅技 BRIO 300 網路攝影機",
+      "tagline": "USB-C 介面 1080p 高畫質網路攝影機，時尚環保設計。",
+      "buyingTip": "採用環保回收塑料製成，適合追求簡約風格與現代化連接埠的使用者。",
+      "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "USB-C 便利連接",
+        "內建旋轉隱私遮板"
+      ],
+      "cons": [
+        "無自動對焦功能",
+        "低光源表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-mx-brio-ultra-4k",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "MX Brio Ultra 4K",
+      "name": "羅技 MX Brio Ultra 4K 網路攝影機",
+      "tagline": "旗艦級 4K 超高畫質視訊鏡頭，頂級感光元件與專業微調功能。",
+      "buyingTip": "直播主、高階商務人士與內容創作者的首選旗艦設備。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "頂級 4K 畫質與大型感光元件",
+        "支援進階影像微調與智慧降噪"
+      ],
+      "cons": [
+        "價格高昂",
+        "對電腦硬體與傳輸頻寬要求較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-c930e",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "C930e",
+      "name": "羅技 C930e 商務網路攝影機",
+      "tagline": "商務級 1080p 廣角視訊鏡頭，支援 H.264 視訊編碼。",
+      "buyingTip": "企業視訊會議與遠距協作的耐用長青機種。",
+      "msrp_twd": 3899,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": null,
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "90 度超廣角視野",
+        "內建 H.264 UVC 1.5 編碼減輕電腦負擔"
+      ],
+      "cons": [
+        "推出時間較早，介面仍為傳統 USB-A",
+        "定價對一般家用消費者稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-c925e",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "C925e",
+      "name": "Logitech 羅技 C925e 商務網路攝影機",
+      "tagline": "高畫質 1080p 企業級商務視訊鏡頭，穩定可靠",
+      "buyingTip": "支援 H.264 視訊編碼，可減輕電腦系統負擔，適合各類商務軟體。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2016,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "內建雙立體聲麥克風",
+        "附帶實體隱私遮板保障安全"
+      ],
+      "cons": [
+        "上市時間較早，技術規格中規中矩",
+        "無 AI 自動追蹤功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

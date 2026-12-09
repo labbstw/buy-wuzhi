@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-10T03:39:53+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -11,7 +11,11 @@
       "tagline": "5cc 蒸氣烤出外酥內軟神級吐司＋Pro 版新增炙燒模式，質感廚房必備",
       "buyingTip": "核心規格具備 加熱技術 蒸氣＋精準溫控、烤箱容量 10L、最高設定溫度 230°C，並支援 內建蒸氣補水機能（參考定價 NT$ 11,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 11990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -51,7 +55,11 @@
       "tagline": "0.2 秒瞬熱遠紅外線石墨燈管免預熱，附專屬烤盤可做焗烤料理",
       "buyingTip": "核心規格具備 加熱技術 遠紅外線石墨瞬熱、烤箱容量 16L、最高設定溫度 280°C（參考定價 NT$ 6,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -91,7 +99,11 @@
       "tagline": "烘焙入門長青神機：上下火獨立溫控＋發酵功能＋32L 空間可烤全雞與蛋糕",
       "buyingTip": "核心規格具備 加熱技術 傳統上下獨立溫控、烤箱容量 32L、最高設定溫度 230°C（參考定價 NT$ 3,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -120,6 +132,94 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT cookclub 看板討論"
+      ]
+    },
+    {
+      "id": "balmuda-k11c-se",
+      "categoryId": "toaster-ovens",
+      "brand": "BALMUDA 百慕達",
+      "model": "K11C-SE",
+      "name": "BALMUDA 百慕達 The Toaster Pro 蒸氣烤麵包機 專業版",
+      "tagline": "獨家蒸氣技術與全新 salamander 模式，完美還原專業主廚級烘烤口感。",
+      "buyingTip": "具備獨特上火集中加熱的 Salamander 模式，適合喜歡精緻烤物與完美吐司口感的族群。",
+      "msrp_twd": 11990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "heating_tech": "蒸氣＋精準溫控",
+        "capacity_l": null,
+        "steam_function": true,
+        "max_temp_c": 280
+      },
+      "pros": [
+        "新增 Salamander 上火強效模式，表面上色更完美",
+        "獨家蒸氣技術讓吐司外酥內軟"
+      ],
+      "cons": [
+        "價格偏高",
+        "容量有限，不適合大型烘焙"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "balmuda-k11a",
+      "categoryId": "toaster-ovens",
+      "brand": "BALMUDA 百慕達",
+      "model": "K11A",
+      "name": "BALMUDA 百慕達 The Toaster 蒸氣烤麵包機 精準控溫 國際版",
+      "tagline": "經典蒸氣烤麵包機精準溫控升級版，輕鬆烤出令人驚豔的美味吐司。",
+      "buyingTip": "經典百慕達蒸氣烤箱的精準控溫版本，日常製作吐司與簡單加熱的最佳選擇。",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-09",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-09",
+      "specs": {
+        "heating_tech": "蒸氣＋精準溫控",
+        "capacity_l": null,
+        "steam_function": true,
+        "max_temp_c": 280
+      },
+      "pros": [
+        "精準溫控讓烘烤表現更穩定",
+        "外型簡約美觀，極具日系質感"
+      ],
+      "cons": [
+        "容量較小",
+        "價位比一般傳統烤箱高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
