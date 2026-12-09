@@ -270,7 +270,7 @@ function StickyCompareBar({
                       <button
                         type="button"
                         onClick={() => removeItem(item.id)}
-                        className="rounded p-0.5 text-slate-400 hover:bg-slate-200 hover:text-slate-700"
+                        className="rounded p-0.5 text-slate-600 hover:bg-slate-200 hover:text-slate-700"
                         aria-label={`移除 ${item.model}`}
                       >
                         <X className="h-3.5 w-3.5" />

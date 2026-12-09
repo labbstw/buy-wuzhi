@@ -333,7 +333,7 @@ export default async function VsComparePage({
                       {formatCurrencyTwd(p.msrp_twd)}
                     </span>
                     {isBest && (
-                      <span className="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+                      <span className="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800">
                         定價較低
                       </span>
                     )}
@@ -375,12 +375,12 @@ export default async function VsComparePage({
                               支援
                             </span>
                           ) : val === false ? (
-                            <span className="inline-flex items-center gap-1 text-slate-400">
+                            <span className="inline-flex items-center gap-1 text-slate-600">
                               <MinusCircle className="h-4 w-4" />
                               未支援
                             </span>
                           ) : (
-                            <span className="text-slate-400">未標示</span>
+                            <span className="text-slate-600">未標示</span>
                           )
                         ) : (
                           <div className="flex items-center gap-1.5">
@@ -396,7 +396,7 @@ export default async function VsComparePage({
                               {formatSpecValue(val, field)}
                             </span>
                             {isBest && (
-                              <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">
+                              <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[11px] font-bold text-emerald-800">
                                 勝出
                               </span>
                             )}

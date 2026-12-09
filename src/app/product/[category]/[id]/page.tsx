@@ -189,7 +189,7 @@ export default async function ProductDetailPage({
       <JsonLd data={breadcrumbLd} />
       <JsonLd data={productLd} />
       {/* 麵包屑 */}
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
         <div className="flex items-center gap-2">
           <Link href="/" className="hover:text-brand-600">
             首頁
@@ -242,7 +242,7 @@ export default async function ProductDetailPage({
                   長銷熱賣保留款
                 </span>
               )}
-              <span className="inline-flex items-center gap-1 text-xs text-slate-400">
+              <span className="inline-flex items-center gap-1 text-xs text-slate-600">
                 <CalendarClock className="h-3.5 w-3.5" />
                 資料更新：{product.last_updated}
               </span>
@@ -260,7 +260,7 @@ export default async function ProductDetailPage({
           </div>
 
           {/* 價格與比較按鈕區塊 */}
-          <div className="flex shrink-0 flex-col gap-3 rounded-2xl border border-slate-200 bg-slate-50/80 p-5 lg:min-w-[260px]">
+          <div className="flex shrink-0 flex-col gap-3 rounded-xl bg-slate-50 p-5 lg:min-w-[260px]">
             <div>
               <span className="block text-xs font-semibold text-slate-500">
                 官方參考定價
@@ -276,7 +276,7 @@ export default async function ProductDetailPage({
                   </p>
                 )}
               <p className="mt-1.5 flex items-start gap-1 text-[11px] leading-snug text-slate-500">
-                <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
+                <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-600" />
                 <span>
                   價格採集日：{product.priceUpdatedAt || product.last_updated}（實際優惠與庫存以各通路為準）
                 </span>
@@ -295,7 +295,7 @@ export default async function ProductDetailPage({
             return (
               <div
                 key={specId}
-                className="rounded-xl border border-slate-100 bg-slate-50/80 p-3.5"
+                className="rounded-lg bg-slate-50/90 p-3.5"
               >
                 <span className="block text-[11px] font-medium text-slate-500">
                   {field.label}
@@ -317,7 +317,7 @@ export default async function ProductDetailPage({
             <h2 className="text-sm font-bold text-slate-900">
               前往各通路查價與官方資訊
             </h2>
-            <span className="text-[11px] text-slate-400">
+            <span className="text-[11px] text-slate-600">
               點擊開啟新分頁前往通路搜尋最新優惠與庫存
             </span>
           </div>
@@ -338,7 +338,7 @@ export default async function ProductDetailPage({
             {insights.map((ins, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-brand-100 bg-white p-4"
+                className="rounded-lg bg-white/90 p-4"
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-xs font-bold text-slate-600">
@@ -446,7 +446,7 @@ export default async function ProductDetailPage({
                               {field.label}
                             </span>
                             {field.description && (
-                              <span className="block text-[11px] text-slate-400">
+                              <span className="block text-[11px] text-slate-600">
                                 {field.description}
                               </span>
                             )}
@@ -464,7 +464,7 @@ export default async function ProductDetailPage({
                                   未支援
                                 </span>
                               ) : (
-                                <span className="text-xs text-slate-400">未標示</span>
+                                <span className="text-xs text-slate-600">未標示</span>
                               )
                             ) : Array.isArray(val) ? (
                               val.length > 0 ? (
@@ -479,7 +479,7 @@ export default async function ProductDetailPage({
                                   ))}
                                 </div>
                               ) : (
-                                <span className="text-xs text-slate-400">無</span>
+                                <span className="text-xs text-slate-600">無</span>
                               )
                             ) : (
                               <span
@@ -502,7 +502,7 @@ export default async function ProductDetailPage({
         </div>
 
         {product.sources && product.sources.length > 0 && (
-          <div className="mt-8 border-t border-slate-100 pt-4 text-xs text-slate-400">
+          <div className="mt-8 border-t border-slate-100 pt-4 text-xs text-slate-600">
             參考資料來源：{product.sources.join("、")}
           </div>
         )}

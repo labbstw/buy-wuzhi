@@ -114,11 +114,11 @@ export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
                                   <span className="inline-flex items-center gap-1.5 truncate">
                                     <CategoryIcon
                                       name={cat.icon}
-                                      className="h-3.5 w-3.5 shrink-0 text-slate-400"
+                                      className="h-3.5 w-3.5 shrink-0 text-slate-600"
                                     />
                                     <span className="truncate">{cat.shortName}</span>
                                   </span>
-                                  <span className="font-mono text-[10px] text-slate-400">
+                                  <span className="font-mono text-[11px] text-slate-600">
                                     {cat.productCount}
                                   </span>
                                 </Link>
@@ -209,7 +209,7 @@ export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
                         <CategoryIcon name={cat.icon} className="h-3.5 w-3.5 text-brand-600" />
                         <span className="truncate">{cat.shortName}</span>
                       </span>
-                      <span className="font-mono text-[10px] text-slate-400">
+                      <span className="font-mono text-[11px] text-slate-600">
                         {cat.productCount}
                       </span>
                     </Link>

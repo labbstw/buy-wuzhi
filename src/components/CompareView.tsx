@@ -188,7 +188,7 @@ export function CompareView({
         <div className="flex flex-wrap items-center gap-2.5">
           {/* 精簡分組品類下拉選單（支援數百品類不爆版） */}
           <label className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 shadow-sm">
-            <span className="text-slate-400">品類</span>
+            <span className="text-slate-600">品類</span>
             <select
               value={categoryId}
               onChange={(e) => handleCategoryChange(e.target.value)}
@@ -310,7 +310,7 @@ export function CompareView({
                       <button
                         type="button"
                         onClick={() => removeProduct(product.id)}
-                        className="rounded-lg p-1 text-slate-400 hover:bg-slate-200 hover:text-slate-700"
+                        className="rounded-lg p-1 text-slate-600 hover:bg-slate-200 hover:text-slate-700"
                         aria-label={`移除 ${product.model}`}
                       >
                         <X className="h-4 w-4" />
@@ -329,7 +329,7 @@ export function CompareView({
               <tr className="bg-brand-50/30">
                 <th className="sticky left-0 z-10 bg-slate-50 px-4 py-3.5 text-xs font-bold text-slate-800 shadow-[1px_0_0_0_#e2e8f0]">
                   官方參考定價
-                  <span className="block text-[10px] font-normal text-slate-400">
+                  <span className="block text-[11px] font-normal text-slate-600">
                     實際優惠以通路為準
                   </span>
                 </th>
@@ -346,7 +346,7 @@ export function CompareView({
                           {formatCurrencyTwd(p.msrp_twd)}
                         </span>
                         {isBest && (
-                          <span className="inline-flex items-center gap-0.5 rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+                          <span className="inline-flex items-center gap-0.5 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800">
                             <Trophy className="h-3 w-3" />
                             定價最低
                           </span>
@@ -440,7 +440,7 @@ function GroupRows({
             <th className="sticky left-0 z-10 bg-white px-4 py-3 text-xs font-semibold text-slate-700 shadow-[1px_0_0_0_#e2e8f0]">
               {field.label}
               {field.description && (
-                <span className="mt-0.5 block text-[10px] font-normal text-slate-400">
+                <span className="mt-0.5 block text-[11px] font-normal text-slate-600">
                   {field.description}
                 </span>
               )}
@@ -464,12 +464,12 @@ function GroupRows({
                         支援
                       </span>
                     ) : rawVal === false ? (
-                      <span className="inline-flex items-center gap-1 text-slate-400">
+                      <span className="inline-flex items-center gap-1 text-slate-600">
                         <MinusCircle className="h-4 w-4" />
                         未支援
                       </span>
                     ) : (
-                      <span className="text-slate-400">未標示</span>
+                      <span className="text-slate-600">未標示</span>
                     )
                   ) : (
                     <div className="flex flex-wrap items-center gap-1.5">
@@ -485,7 +485,7 @@ function GroupRows({
                         {formatSpecValue(rawVal, field)}
                       </span>
                       {isBest && (
-                        <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">
+                        <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[11px] font-bold text-emerald-800">
                           最佳
                         </span>
                       )}

@@ -22,7 +22,7 @@ export default function PrivacyPage() {
       <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900">
         隱私權政策與聯盟行銷揭露聲明
       </h1>
-      <p className="mt-2 text-xs text-slate-400">最後更新日期：2026-12-06</p>
+      <p className="mt-2 text-xs text-slate-600">最後更新日期：2026-12-06</p>
 
       <div className="mt-8 space-y-6 text-sm leading-relaxed text-slate-700">
         <section className="rounded-2xl border border-slate-200 bg-white p-6">

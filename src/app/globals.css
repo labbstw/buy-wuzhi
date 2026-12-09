@@ -34,6 +34,16 @@
   p {
     text-wrap: pretty;
   }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #64748b;
+    opacity: 1;
+  }
+
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
 }
 
 /* 2. Pure CSS Scroll-Driven Reading Progress Bar (Zero JS, GPU compositor) */

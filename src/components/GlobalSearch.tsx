@@ -56,7 +56,7 @@ export function GlobalSearch({ totalCount }: { totalCount: number }) {
   return (
     <div className="relative mx-auto w-full max-w-2xl">
       <div className="relative flex items-center">
-        <Search className="pointer-events-none absolute left-4 h-5 w-5 text-slate-400" />
+        <Search className="pointer-events-none absolute left-4 h-5 w-5 text-slate-600" />
         <input
           type="text"
           value={query}
@@ -74,7 +74,7 @@ export function GlobalSearch({ totalCount }: { totalCount: number }) {
           }}
           onBlur={() => setTimeout(() => setFocused(false), 200)}
           placeholder={`搜尋全站 ${totalCount} 款品牌、型號或關鍵字（例如：F-Y20JH、QD-OLED、Dell、變頻）...`}
-          className="w-full rounded-2xl border border-slate-200 bg-white py-3.5 pl-12 pr-11 text-sm text-slate-900 shadow-lg shadow-slate-900/5 outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 sm:text-base"
+          className="w-full rounded-2xl border border-slate-200 bg-white py-3.5 pl-12 pr-11 text-sm text-slate-900 shadow-lg shadow-slate-900/5 outline-none transition placeholder:text-slate-500 focus:border-brand-500 focus:ring-4 focus:ring-brand-500/15 sm:text-base"
           aria-label="全站型號即時搜尋"
         />
         {status === "loading" ? (
@@ -84,7 +84,7 @@ export function GlobalSearch({ totalCount }: { totalCount: number }) {
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="absolute right-3.5 rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700"
+              className="absolute right-3.5 rounded-lg p-1 text-slate-600 hover:bg-slate-100 hover:text-slate-700"
               aria-label="清除搜尋"
             >
               <X className="h-4 w-4" />
@@ -133,7 +133,7 @@ export function GlobalSearch({ totalCount }: { totalCount: number }) {
                       <span className="font-mono text-xs font-semibold text-brand-700 sm:text-sm">
                         {formatCurrencyTwd(item.msrp_twd)}
                       </span>
-                      <ArrowUpRight className="h-4 w-4 text-slate-400" />
+                      <ArrowUpRight className="h-4 w-4 text-slate-600" />
                     </div>
                   </Link>
                 </li>

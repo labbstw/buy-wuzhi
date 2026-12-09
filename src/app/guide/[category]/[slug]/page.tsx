@@ -202,7 +202,7 @@ export default async function GuidePage({
                         {p.brand}
                       </span>
                       {p.releaseYear && (
-                        <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-600">
+                        <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-slate-600">
                           {p.releaseYear} 年
                         </span>
                       )}
@@ -217,7 +217,7 @@ export default async function GuidePage({
                     </h3>
                   </div>
                   <div className="text-right">
-                    <span className="block text-[10px] text-slate-400">
+                    <span className="block text-[11px] text-slate-600">
                       官方參考定價
                     </span>
                     <span className="font-mono text-base font-extrabold text-slate-900">
@@ -237,7 +237,7 @@ export default async function GuidePage({
                         key={specId}
                         className="rounded-lg bg-slate-50 px-2.5 py-2"
                       >
-                        <span className="block text-[10px] text-slate-400">
+                        <span className="block text-[11px] text-slate-600">
                           {f.label}
                         </span>
                         <span className="font-mono text-xs font-bold text-slate-800">

@@ -411,7 +411,7 @@ export function CategoryExplorer({
       return (
         <label
           key={field.id}
-          className="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-slate-200/80 bg-white px-3 py-2.5 transition hover:border-brand-300"
+          className="flex cursor-pointer items-center justify-between gap-3 rounded-lg bg-white px-3 py-2 transition hover:border-brand-300"
         >
           <div>
             <span className="block text-xs font-semibold text-slate-800">
@@ -505,7 +505,7 @@ export function CategoryExplorer({
 
           <div className="grid grid-cols-2 gap-2">
             <div>
-              <label className="block text-[10px] text-slate-400">最低</label>
+              <label className="block text-[11px] text-slate-600">最低</label>
               <input
                 type="number"
                 step={step}
@@ -524,7 +524,7 @@ export function CategoryExplorer({
               />
             </div>
             <div>
-              <label className="block text-[10px] text-slate-400">最高</label>
+              <label className="block text-[11px] text-slate-600">最高</label>
               <input
                 type="number"
                 step={step}
@@ -566,7 +566,7 @@ export function CategoryExplorer({
             }}
             aria-label={`${field.label} 快速滑桿`}
           />
-          <div className="flex justify-between text-[10px] text-slate-400">
+          <div className="flex justify-between text-[11px] text-slate-600">
             <span>{isLowerBetter ? `上限 ≦ ${current.max ?? bounds.max}` : `下限 ≧ ${current.min ?? bounds.min}`}</span>
             <span>
               範圍 {bounds.min}–{bounds.max}
@@ -605,7 +605,7 @@ export function CategoryExplorer({
 
       {/* 關鍵字篩選 */}
       <div className="relative">
-        <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+        <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-600" />
         <input
           type="text"
           value={filters.keyword}
@@ -736,7 +736,7 @@ export function CategoryExplorer({
             <Filter className="h-4 w-4 text-brand-600" />
             篩選條件
             {activeFilterCount > 0 && (
-              <span className="rounded-full bg-brand-600 px-1.5 py-0.5 text-[10px] text-white">
+              <span className="rounded-full bg-brand-600 px-1.5 py-0.5 text-[11px] text-white">
                 {activeFilterCount}
               </span>
             )}
@@ -761,7 +761,7 @@ export function CategoryExplorer({
           </button>
 
           <div className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 shadow-sm">
-            <ArrowUpDown className="h-3.5 w-3.5 text-slate-400" />
+            <ArrowUpDown className="h-3.5 w-3.5 text-slate-600" />
             <select
               value={filters.sort}
               onChange={(e) =>
@@ -966,12 +966,12 @@ export function CategoryExplorer({
                               {product.brand}
                             </span>
                             {product.releaseYear && (
-                              <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-600">
+                              <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-slate-600">
                                 {product.releaseYear} 年
                               </span>
                             )}
                             {(product.isEvergreen || product.lifecycleStatus === "evergreen") && (
-                              <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-800">
+                              <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[11px] font-bold text-amber-800">
                                 長銷熱賣
                               </span>
                             )}
@@ -986,7 +986,7 @@ export function CategoryExplorer({
                           </h3>
                         </div>
                         <div className="shrink-0 text-right">
-                          <span className="block text-[10px] font-medium text-slate-400">
+                          <span className="block text-[11px] font-medium text-slate-600">
                             官方參考定價
                           </span>
                           <span className="font-mono text-base font-extrabold text-slate-900">
@@ -1007,9 +1007,9 @@ export function CategoryExplorer({
                           return (
                             <div
                               key={specId}
-                              className="rounded-lg border border-slate-100 bg-slate-50 px-2.5 py-2"
+                              className="rounded-md bg-slate-50/90 px-2.5 py-2"
                             >
-                              <span className="block text-[10px] font-medium text-slate-400">
+                              <span className="block text-[11px] font-medium text-slate-600">
                                 {field.label}
                               </span>
                               <span className="mt-0.5 block font-mono text-xs font-bold text-slate-800">

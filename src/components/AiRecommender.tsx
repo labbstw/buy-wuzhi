@@ -265,7 +265,7 @@ export function AiRecommender({
                   ? "AI 跨品類智慧選"
                   : `AI 條件智慧選（${categoryName || "本品類"}）`}
               </h2>
-              <span className="rounded-full bg-brand-100 px-2 py-0.5 text-[10px] font-bold text-brand-700">
+              <span className="rounded-full bg-brand-100 px-2 py-0.5 text-[11px] font-bold text-brand-700">
                 100% 站內真實型號・零幻覺
               </span>
             </div>
@@ -311,10 +311,10 @@ export function AiRecommender({
                     ? "例：尾牙預算 2 萬，想要購買 6 個品項，推薦適合的組合..."
                     : "例：臥室 8 坪要安靜省電、預算一萬內..."
                 }
-                className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-3.5 pr-14 text-xs text-slate-900 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/15 sm:text-sm"
+                className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-3.5 pr-14 text-xs text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/15 sm:text-sm"
                 aria-label="輸入選購需求"
               />
-              <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 font-mono text-[10px] text-slate-400">
+              <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 font-mono text-[11px] text-slate-600">
                 {query.length}/{MAX_QUERY_LEN}
               </span>
             </div>
@@ -370,11 +370,11 @@ export function AiRecommender({
 
           {/* 推薦結果區塊 */}
           {result && (
-            <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+            <div className="mt-4 mt-4 border-t border-brand-100 pt-4">
               <div className="flex flex-wrap items-start justify-between gap-2 border-b border-slate-100 pb-3">
                 <div className="space-y-1">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700">
+                    <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-bold text-emerald-700">
                       {result.source === "gemini"
                         ? "AI 智慧分析"
                         : result.source === "preset_cache"
@@ -407,7 +407,7 @@ export function AiRecommender({
                 <button
                   type="button"
                   onClick={() => setResult(null)}
-                  className="rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700"
+                  className="rounded-lg p-1 text-slate-600 hover:bg-slate-100 hover:text-slate-700"
                   aria-label="關閉推薦結果"
                 >
                   <X className="h-4 w-4" />
@@ -428,11 +428,11 @@ export function AiRecommender({
                   return (
                     <div
                       key={`${rec.category}-${rec.id}`}
-                      className="flex flex-col justify-between rounded-xl border border-slate-200/90 bg-slate-50/50 p-3.5 transition hover:border-brand-300 hover:bg-white"
+                      className="flex flex-col justify-between rounded-lg bg-slate-50/90 p-3.5 transition hover:border-brand-300 hover:bg-white"
                     >
                       <div>
                         <div className="flex items-center justify-between gap-2">
-                          <span className="rounded bg-brand-50 px-1.5 py-0.5 text-[10px] font-bold text-brand-700">
+                          <span className="rounded bg-brand-50 px-1.5 py-0.5 text-[11px] font-bold text-brand-700">
                             #{idx + 1} {p.categoryName}
                           </span>
                           <span className="font-mono text-xs font-extrabold text-slate-900">
