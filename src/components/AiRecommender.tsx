@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronUp,
   Loader2,
+  RefreshCw,
   Scale,
   SlidersHorizontal,
   Sparkles,
@@ -155,19 +156,8 @@ export function AiRecommender({
     }
   };
 
-  // 使用者自訂輸入送出：呼叫 /api/ai-recommend（後端代理 Gemini + 防幻覺白名單）
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const trimmed = query.trim();
-    if (!trimmed) {
-      setError("請先輸入您的選購需求或直接點擊下方熱門情境。");
-      return;
-    }
-    if (trimmed.length > MAX_QUERY_LEN) {
-      setError(`請將輸入控制在 ${MAX_QUERY_LEN} 字以內。`);
-      return;
-    }
-
+  // 使用者自訂輸入送出（或點「換一組推薦」）：呼叫 /api/ai-recommend（後端代理 Gemini + 防幻覺白名單）
+  const runApiRecommend = async (trimmed: string, excludeIds: string[] = []) => {
     setError(null);
     setAppliedNotice(false);
     setLoading(true);
@@ -180,15 +170,18 @@ export function AiRecommender({
           query: trimmed,
           mode,
           categoryId,
+          excludeIds: excludeIds.length > 0 ? excludeIds : undefined,
           turnstileToken: turnstileToken || undefined,
         }),
       });
 
       if (res.status === 404 || res.status === 405) {
-        // 本地 next dev 無 Cloudflare Pages Functions 時自動降級至本地規則引擎
         const catalog = await loadAiCatalog();
+        const filtered = excludeIds.length
+          ? catalog.filter((c) => !excludeIds.includes(c.id))
+          : catalog;
         setResult(
-          runRuleBasedRecommend(catalog, {
+          runRuleBasedRecommend(filtered, {
             query: trimmed,
             mode,
             categoryId,
@@ -210,11 +203,13 @@ export function AiRecommender({
         setTurnstileToken("");
       }
     } catch {
-      // 網路異常時仍優雅降級至本地規則引擎，確保永不當機
       try {
         const catalog = await loadAiCatalog();
+        const filtered = excludeIds.length
+          ? catalog.filter((c) => !excludeIds.includes(c.id))
+          : catalog;
         setResult(
-          runRuleBasedRecommend(catalog, {
+          runRuleBasedRecommend(filtered, {
             query: trimmed,
             mode,
             categoryId,
@@ -227,6 +222,20 @@ export function AiRecommender({
     } finally {
       setLoading(false);
     }
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmed = query.trim();
+    if (!trimmed) {
+      setError("請先輸入您的選購需求或直接點擊下方熱門情境。");
+      return;
+    }
+    if (trimmed.length > MAX_QUERY_LEN) {
+      setError(`請將輸入控制在 ${MAX_QUERY_LEN} 字以內。`);
+      return;
+    }
+    await runApiRecommend(trimmed);
   };
 
   const hasApplicableFilters = Boolean(
@@ -376,10 +385,10 @@ export function AiRecommender({
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-bold text-emerald-700">
                       {result.source === "gemini"
-                        ? "AI 智慧分析"
+                        ? "Gemini AI 即時推薦"
                         : result.source === "preset_cache"
-                        ? "熱門情境即時運算"
-                        : "規格引擎推薦"}
+                        ? "熱門情境預設組合（0 額度）"
+                        : "規則引擎備援推薦"}
                     </span>
                     {mode === "home" &&
                       typeof result.totalPriceTwd === "number" && (
@@ -404,14 +413,33 @@ export function AiRecommender({
                   </p>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => setResult(null)}
-                  className="rounded-lg p-1 text-slate-600 hover:bg-slate-100 hover:text-slate-700"
-                  aria-label="關閉推薦結果"
-                >
-                  <X className="h-4 w-4" />
-                </button>
+                <div className="flex shrink-0 items-center gap-1.5">
+                  {query.trim() && (
+                    <button
+                      type="button"
+                      disabled={loading}
+                      onClick={() =>
+                        runApiRecommend(
+                          query.trim(),
+                          result.recommendations.map((r) => r.id)
+                        )
+                      }
+                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 transition hover:border-brand-300 hover:text-brand-700 disabled:opacity-50"
+                      title="改由 Gemini AI 換一組不同商品"
+                    >
+                      <RefreshCw className="h-3 w-3" />
+                      換一組推薦
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setResult(null)}
+                    className="rounded-lg p-1 text-slate-600 hover:bg-slate-100 hover:text-slate-700"
+                    aria-label="關閉推薦結果"
+                  >
+                    <X className="h-4 w-4" />
+                  </button>
+                </div>
               </div>
 
               {/* 推薦商品卡片網格 */}

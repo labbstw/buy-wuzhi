@@ -38,7 +38,7 @@ const BAN_DURATION_MS = 30 * 60 * 1000;
 const MODEL_404_COOLDOWN_MS = 6 * 60 * 60 * 1000; // 停用模型跳過 6 小時
 const MODEL_429_COOLDOWN_MS = 10 * 60 * 1000; // 額度滿模型冷卻 10 分鐘
 const QUERY_CACHE_TTL_MS = 5 * 60 * 1000; // 相同查詢快取 5 分鐘省額度
-const GEMINI_TIMEOUT_MS = 8500;
+const GEMINI_TIMEOUT_MS = 12000;
 
 const DEFAULT_MODEL_CHAIN = [
   "gemini-3.5-flash-lite",
@@ -254,10 +254,15 @@ function selectCandidatePool(
   catalog: AiCatalogItem[],
   mode: "home" | "category",
   categoryId: string | undefined,
-  query: string
+  query: string,
+  excludeSet: Set<string>
 ): AiCatalogItem[] {
+  const filteredCatalog = excludeSet.size
+    ? catalog.filter((c) => !excludeSet.has(c.id))
+    : catalog;
+
   if (mode === "category" && categoryId) {
-    const list = catalog.filter((c) => c.categoryId === categoryId);
+    const list = filteredCatalog.filter((c) => c.categoryId === categoryId);
     const budget = parseBudgetTwd(query);
     if (list.length <= 60) return list;
     const sorted = [...list].sort(
@@ -271,16 +276,26 @@ function selectCandidatePool(
   }
 
   const budget = parseBudgetTwd(query);
+  const qLower = query.toLowerCase();
   const byCat = new Map<string, AiCatalogItem[]>();
-  for (const item of catalog) {
+  for (const item of filteredCatalog) {
     if (typeof item.msrp_twd !== "number" || item.msrp_twd <= 0) continue;
     if (budget && item.msrp_twd > budget) continue;
     if (!byCat.has(item.categoryId)) byCat.set(item.categoryId, []);
     byCat.get(item.categoryId)!.push(item);
   }
 
+  // 優先把與使用者輸入關鍵字相關的品類排在最前面，確保 75 款候選池涵蓋使用者提到的品項
+  const sortedEntries = Array.from(byCat.entries()).sort((a, b) => {
+    const aName = (a[1][0]?.categoryName || a[0]).toLowerCase();
+    const bName = (b[1][0]?.categoryName || b[0]).toLowerCase();
+    const aHit = qLower.includes(aName) || qLower.includes(a[0].toLowerCase()) ? 1 : 0;
+    const bHit = qLower.includes(bName) || qLower.includes(b[0].toLowerCase()) ? 1 : 0;
+    return bHit - aHit;
+  });
+
   const picked: AiCatalogItem[] = [];
-  for (const [, list] of byCat.entries()) {
+  for (const [, list] of sortedEntries) {
     list.sort((a, b) => (a.msrp_twd ?? 0) - (b.msrp_twd ?? 0));
     picked.push(list[0]);
     if (list.length >= 3) picked.push(list[Math.floor(list.length / 2)]);
@@ -353,6 +368,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
     mode?: "home" | "category";
     categoryId?: string;
     turnstileToken?: string;
+    excludeIds?: string[];
   };
   try {
     const rawBody = await request.text();
@@ -367,6 +383,10 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
   const query = String(payload.query || "").trim();
   const mode = payload.mode === "category" ? "category" : "home";
   const categoryId = payload.categoryId ? String(payload.categoryId).trim() : undefined;
+  const excludeIds = Array.isArray(payload.excludeIds)
+    ? payload.excludeIds.map((x) => String(x)).slice(0, 12)
+    : [];
+  const excludeSet = new Set(excludeIds);
 
   if (!query || query.length > MAX_QUERY_LEN) {
     return jsonResponse(
@@ -383,8 +403,8 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
     }
   }
 
-  // 3. 相同查詢 5 分鐘快取命中（完全不消耗外部 LLM 額度，也擋掉重複狂點）
-  const cacheKey = `${mode}::${categoryId || ""}::${query.toLowerCase()}`;
+  // 3. 相同查詢 5 分鐘快取命中（有指定 excludeIds 換一組時不命中舊快取）
+  const cacheKey = `${mode}::${categoryId || ""}::${query.toLowerCase()}::${excludeIds.join(",")}`;
   const cached = responseCacheMap.get(cacheKey);
   if (cached && cached.expiresAt > Date.now()) {
     return jsonResponse(cached.data, 200, { "X-AI-Cache": "HIT" });
@@ -427,7 +447,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
     return jsonResponse(fallback, 200);
   }
 
-  const candidates = selectCandidatePool(catalog, mode, categoryId, query);
+  const candidates = selectCandidatePool(catalog, mode, categoryId, query, excludeSet);
   const catalogMap = new Map(catalog.map((c) => [`${c.categoryId}::${c.id}`, c]));
   const compactList = candidates.map((c) => ({
     category: c.categoryId,
