@@ -1,6 +1,6 @@
 {
   "categoryId": "fans",
-  "lastUpdated": "2026-12-10T03:41:34+08:00",
+  "lastUpdated": "2026-12-11T00:27:19+08:00",
   "products": [
     {
       "id": "balmuda-the-greenfan",
@@ -585,6 +585,226 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vornado-795w-tw",
+      "categoryId": "fans",
+      "brand": "VORNADO 沃拿多",
+      "model": "795W-TW",
+      "name": "美國 VORNADO 渦流空氣循環機 795W-TW",
+      "tagline": "強力渦流技術，全室空氣快速循環對流",
+      "buyingTip": "風力強勁適合大坪數空間，運轉聲音可能較大。",
+      "msrp_twd": 8260,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "fan_type": "3D 空氣循環扇",
+        "dc_motor": false,
+        "oscillation_3d": false,
+        "remote_or_app": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "強效渦流推進，風力集中",
+        "有效帶動全室冷暖房氣流"
+      ],
+      "cons": [
+        "無遙控器配置",
+        "高速運轉時噪音較明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "vornado-vfana22",
+      "categoryId": "fans",
+      "brand": "VORNADO 沃拿多",
+      "model": "VFANA22",
+      "name": "美國 VORNADO 奢華鍊金復古扇 VFANA22 綠色",
+      "tagline": "經典復古造型，全金屬打造的奢華美學循環扇",
+      "buyingTip": "外型質感極佳，適合重視居家美學的擺設。",
+      "msrp_twd": 9180,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "fan_type": "3D 空氣循環扇",
+        "dc_motor": false,
+        "oscillation_3d": false,
+        "remote_or_app": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "渾厚鋼質感，復古外型極具收藏價值",
+        "獨家 Vortex 技術提供穩定氣流"
+      ],
+      "cons": [
+        "價格偏高，性價比一般",
+        "體積與重量較重不易隨意搬動"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "vornado-vf20ped",
+      "categoryId": "fans",
+      "brand": "VORNADO 沃拿多",
+      "model": "VF20PED",
+      "name": "美國 VORNADO 經典高腳復古循環扇 VF20PED",
+      "tagline": "高腳立體設計，結合百年工藝與強勁渦流",
+      "buyingTip": "適合 8-12 坪較大空間，高腳造型擺放更大器。",
+      "msrp_twd": 14580,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "fan_type": "3D 空氣循環扇",
+        "dc_motor": false,
+        "oscillation_3d": false,
+        "remote_or_app": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "高度自由調整，適應多種場景",
+        "全金屬打造導流罩，百年工藝質感"
+      ],
+      "cons": [
+        "定價昂貴",
+        "僅三段式旋鈕風量調整"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "vornado-660",
+      "categoryId": "fans",
+      "brand": "VORNADO 沃拿多",
+      "model": "660",
+      "name": "美國 VORNADO 渦流空氣循環機 660 白",
+      "tagline": "經典暢銷款，強效風力與多段風速調節",
+      "buyingTip": "效能與體積平衡度佳的經典循環扇選擇。",
+      "msrp_twd": 4480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "fan_type": "3D 空氣循環扇",
+        "dc_motor": false,
+        "oscillation_3d": false,
+        "remote_or_app": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "風量集中且循環距離長",
+        "多段風速調整，實用性高"
+      ],
+      "cons": [
+        "無自動擺頭功能",
+        "無附遙控器"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "vornado-723dca-tw",
+      "categoryId": "fans",
+      "brand": "VORNADO 沃拿多",
+      "model": "723DCA-TW",
+      "name": "美國 VORNADO 723DCA-TW DC直流-渦流空氣循環機",
+      "tagline": "DC 直流變頻馬達，節能省電與強效渦流兼備",
+      "buyingTip": "追求節能省電同時需要強大循環力的推薦款式。",
+      "msrp_twd": 9690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "fan_type": "3D 空氣循環扇",
+        "dc_motor": true,
+        "oscillation_3d": false,
+        "remote_or_app": true,
+        "noise_db_min": null
+      },
+      "pros": [
+        "搭載 DC 直流變頻馬達，更省電安靜",
+        "具備遠端控制便利性"
+      ],
+      "cons": [
+        "售價較傳統交流馬達款高",
+        "體積較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

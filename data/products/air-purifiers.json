@@ -1,6 +1,6 @@
 {
   "categoryId": "air-purifiers",
-  "lastUpdated": "2026-12-08T22:40:28+08:00",
+  "lastUpdated": "2026-12-11T00:03:22+08:00",
   "products": [
     {
       "id": "lg-as651dss0",
@@ -14,6 +14,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
@@ -117,6 +118,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": "https://tw.sharp/sites/default/files/2019-02/FP-J60T-W_Left-side.png",
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
@@ -154,8 +156,7 @@
       "sources": [
         "夏普台灣官網",
         "PTT E-appliance 看板"
-      ],
-      "image": "https://tw.sharp/sites/default/files/2019-02/FP-J60T-W_Left-side.png"
+      ]
     },
     {
       "id": "xiaomi-air-purifier-4-pro",
@@ -221,6 +222,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
@@ -324,6 +326,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-08",
+      "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
@@ -374,6 +377,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-08",
+      "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
@@ -424,6 +428,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-08",
+      "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
@@ -576,6 +581,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-08",
+      "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
@@ -626,6 +632,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-08",
+      "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
@@ -702,6 +709,159 @@
       "cons": [
         "僅適合個人近距離或小範圍使用",
         "無 Wi-Fi App 控制與精確數字顯示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acerpure-ap535-30w",
+      "categoryId": "air-purifiers",
+      "brand": "Acerpure",
+      "model": "AP535-30W",
+      "name": "Acerpure PRO P5 毛管家 智慧寵物空氣清淨機 AP535-30W",
+      "tagline": "專為寵物家庭設計的智慧抗敏空氣清淨機，高效去除浮毛與異味。",
+      "buyingTip": "適合有養貓狗且重視毛髮與異味過濾的寵物家庭。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": true,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "專屬寵物模式與毛髮過濾設計",
+        "支援智慧 App 遠端操控與數值顯示"
+      ],
+      "cons": [
+        "未明確標示 CADR 與適用坪數",
+        "品牌家電保固期相對較短"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acerpure-ap755-30w",
+      "categoryId": "air-purifiers",
+      "brand": "Acerpure",
+      "model": "AP755-30W",
+      "name": "Acerpure PRO P5 MAX 毛管家 智慧寵物空氣清淨機 AP755-30W",
+      "tagline": "旗艦級毛管家空氣清淨機，強效守護大坪數寵物家庭呼吸健康。",
+      "buyingTip": "若空間較大且有多隻寵物，建議選擇性能更強的 MAX 版本。",
+      "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": true,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "MAX 旗艦規格，提升淨化效率",
+        "具備完整寵物專用防護及 App 控制"
+      ],
+      "cons": [
+        "詳細風量與噪音規格原廠未公開完整數值",
+        "體積相對標準版稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-as101dwt0",
+      "categoryId": "air-purifiers",
+      "brand": "LG 樂金",
+      "model": "AS101DWT0",
+      "name": "LG PuriCare 360°抗敏循環空氣清淨機 寵物功能增加版 二代LITE版 雙層",
+      "tagline": "360度全方位循環清淨，雙層大坪數寵物家庭頂級首選。",
+      "buyingTip": "適合預算充足、客廳空間達 30 坪的大坪數飼主。",
+      "msrp_twd": 28900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 30,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": true,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "雙層立體循環，適用高達 30 坪大空間",
+        "專為寵物升級的淨化功能與 360 度進氣"
+      ],
+      "cons": [
+        "價格昂貴，體積與重量較大",
+        "耗材更換成本相對較高"
       ],
       "links": {
         "shopee": null,

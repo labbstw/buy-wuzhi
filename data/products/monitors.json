@@ -1,6 +1,6 @@
 {
   "categoryId": "monitors",
-  "lastUpdated": "2026-12-05T01:07:34+08:00",
+  "lastUpdated": "2026-12-11T00:01:40+08:00",
   "products": [
     {
       "id": "asus-rog-pg32ucdm",
@@ -11,7 +11,11 @@
       "tagline": "頂級 32 吋 4K 240Hz QD-OLED 旗艦，兼顧 90W Type-C 與 KVM 的全能王者",
       "buyingTip": "支援 Dolby Vision 與客製化石墨烯散熱片，畫質與周邊規格幾乎無短板，唯一門檻是旗艦定價。",
       "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": "https://dlcdnwebimgs.asus.com/gain/B6C7913A-2EF9-4096-9B09-3505E103E5D2",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -54,13 +58,13 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm/"
       },
       "sources": [
         "ASUS ROG 台灣官網",
         "PTT LCD 看板實測討論"
-      ],
-      "image": "https://dlcdnwebimgs.asus.com/gain/B6C7913A-2EF9-4096-9B09-3505E103E5D2"
+      ]
     },
     {
       "id": "msi-mpg-321urx-qd-oled",
@@ -71,7 +75,11 @@
       "tagline": "32 吋 4K 240Hz QD-OLED 高性價比首選，90W Type-C 與 KVM 一次給滿",
       "buyingTip": "採用與旗艦同級的第 3 代 QD-OLED 面板，定價更具侵略性，長期處於台灣市場熱銷缺貨名單。",
       "msrp_twd": 32900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -114,6 +122,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://tw.msi.com/Monitor/MPG-321URX-QD-OLED"
       },
       "sources": [
@@ -130,7 +139,11 @@
       "tagline": "業界首創一鍵切換 4K 240Hz／FHD 480Hz 雙模 WOLED，抗反光霧面與內建喇叭俱全",
       "buyingTip": "適合同時遊玩 3A 大作與競技射擊遊戲的玩家；防眩光霧面塗層在明亮房間表現優於亮面 QD-OLED。",
       "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -174,6 +187,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.lg.com/tw/monitors"
       },
       "sources": [
@@ -190,7 +204,11 @@
       "tagline": "MacBook 與工程師辦公神機，IPS Black 2000:1 高對比＋90W Type-C＋RJ45 網路孔",
       "buyingTip": "內建超完整擴充塢（含實體網路孔與 KVM），一條線就能接好筆電與所有周邊；僅 60Hz 不適合高刷電競。",
       "msrp_twd": 18999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -234,6 +252,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.dell.com/zh-tw"
       },
       "sources": [
@@ -250,7 +269,11 @@
       "tagline": "PS5／Xbox 主機玩家最愛，內建 2.1 聲道 treVolo 喇叭與遙控器",
       "buyingTip": "開箱免額外買喇叭就能享受飽滿音效，還附實體遙控器與光智慧護眼；不支援 Type-C 供電。",
       "msrp_twd": 26900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": "https://image.benq.com/is/image/benqco/ex3210u-right45-3?$ResponsivePreset$",
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -293,13 +316,13 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.benq.com/zh-tw/monitor/gaming/ex3210u.html"
       },
       "sources": [
         "BenQ 台灣官網",
         "PTT LCD 看板討論"
-      ],
-      "image": "https://image.benq.com/is/image/benqco/ex3210u-right45-3?$ResponsivePreset$"
+      ]
     },
     {
       "id": "gigabyte-m32u",
@@ -310,7 +333,11 @@
       "tagline": "32 吋 4K 144Hz 入門價格破壞者，內建 KVM 與喇叭一應俱全",
       "buyingTip": "預算 2 萬內想買 32 吋 4K 144Hz 幾乎繞不開這台；Type-C 供電僅 18W 不足以幫筆電充電。",
       "msrp_twd": 18990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -352,6 +379,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.gigabyte.com/tw/Monitor/M32U"
       },
       "sources": [
@@ -368,7 +396,11 @@
       "tagline": "萬元內真 HDR 體驗神機，336 區 Mini-LED 控光＋1000 nits 峰值亮度",
       "buyingTip": "以親民價格實現 OLED 以外最震撼的 HDR 畫面且無烙印焦慮；VA 面板可視角度較 IPS 略窄。",
       "msrp_twd": 8988,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -412,6 +444,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://tw.aoc.com/"
       },
       "sources": [
@@ -428,7 +461,11 @@
       "tagline": "平面設計與影像剪輯高 CP 值校色螢幕，96W Type-C 單線直連 MacBook",
       "buyingTip": "出廠 Calman Verified 認證 ΔE < 2、99% DCI-P3，定價比同級專業螢幕更親民，非常適合接 Mac。",
       "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": "https://dlcdnwebimgs.asus.com/gain/fb93a041-490f-4686-ac17-0ee6234fd66f/",
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -472,13 +509,13 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.asus.com/tw/displays-desktops/monitors/proart/proart-display-pa279crv/"
       },
       "sources": [
         "ASUS 台灣官網",
         "PTT LCD / Mac 看板討論"
-      ],
-      "image": "https://dlcdnwebimgs.asus.com/gain/fb93a041-490f-4686-ac17-0ee6234fd66f/"
+      ]
     },
     {
       "id": "asus-rog-pg32ucdp",
@@ -489,7 +526,11 @@
       "tagline": "集雙模 480Hz WOLED、霧面抗反光、90W Type-C 與 KVM 於一身的終極旗艦",
       "buyingTip": "喜歡 LG 雙模 480Hz 霧面面板但又想要 90W Type-C、KVM 與 3 年防烙印保固，直接選這台。",
       "msrp_twd": 42900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -531,6 +572,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://rog.asus.com/tw/monitors/"
       },
       "sources": [
@@ -547,7 +589,11 @@
       "tagline": "27 吋 2K 240Hz OLED 經典標竿，客製化散熱片大幅提升 HDR 亮度",
       "buyingTip": "桌面深度不足 70 cm 或偏好 27 吋競技尺寸的玩家首選，不支援 HDMI 2.1 需注意。",
       "msrp_twd": 26900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -590,6 +636,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://rog.asus.com/tw/monitors/"
       },
       "sources": [
@@ -606,7 +653,11 @@
       "tagline": "萬元出頭最強 27 吋 4K 160Hz 黑馬，附手機溝槽底座與 Type-C",
       "buyingTip": "2024 年台灣討論度爆表的高 CP 值 4K 高刷螢幕，唯一小遺憾是 Type-C 供電僅 15W。",
       "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -649,6 +700,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://rog.asus.com/tw/monitors/"
       },
       "sources": [
@@ -665,7 +717,11 @@
       "tagline": "32 吋大視野專業校色螢幕，96W Type-C＋98% DCI-P3 剪片修圖利器",
       "buyingTip": "需要 32 吋大畫面多軌剪輯與 MacBook 單線供電的創作者高 CP 值首選。",
       "msrp_twd": 21900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": "https://www.asus.com/media/Odin/websites/global/ProductLine/20200813114156.png",
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -708,13 +764,13 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.asus.com/tw/displays-desktops/monitors/proart/"
       },
       "sources": [
         "ASUS 台灣官網",
         "PTT Mac / LCD 看板討論"
-      ],
-      "image": "https://www.asus.com/media/Odin/websites/global/ProductLine/20200813114156.png"
+      ]
     },
     {
       "id": "msi-mpg-271qrx-qd-oled",
@@ -725,7 +781,11 @@
       "tagline": "360Hz 極速 QD-OLED 競技王者，還給滿 90W Type-C 與 KVM",
       "buyingTip": "FPS 競技玩家首選，價格比同級 360Hz QD-OLED 更香且配備 90W Type-C。",
       "msrp_twd": 25900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -768,6 +828,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://tw.msi.com/Monitor/MPG-271QRX-QD-OLED"
       },
       "sources": [
@@ -784,7 +845,11 @@
       "tagline": "27 吋 4K 144Hz＋65W Type-C＋KVM 全能中階高 CP 值款",
       "buyingTip": "同時要接 MacBook 辦公（65W 單線）又要玩 PS5／PC 4K 144Hz 的 1.5 萬內最佳解。",
       "msrp_twd": 13900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -827,6 +892,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://tw.msi.com/Monitor/MAG-274UPF"
       },
       "sources": [
@@ -843,7 +909,11 @@
       "tagline": "27 吋 4K 144Hz 面板素質標竿，出廠校色佳＋滿血雙 HDMI 2.1",
       "buyingTip": "單純追求 27 吋 4K 144Hz 優秀色彩與動態調校的玩家首選；不支援 Type-C 與內建喇叭。",
       "msrp_twd": 15900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -885,6 +955,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.lg.com/tw/monitors"
       },
       "sources": [
@@ -901,7 +972,11 @@
       "tagline": "MacBook 用戶長銷人氣美型白機，96W Type-C 單線＋內建喇叭",
       "buyingTip": "純白美型機背加上 96W 供電與內建 5W×2 喇叭，是萬元出頭文書追劇長銷常青款。",
       "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -943,6 +1018,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.lg.com/tw/monitors"
       },
       "sources": [
@@ -959,7 +1035,11 @@
       "tagline": "搭載罕見 ATW 偏光片的頂級 IPS 旗艦，幾乎根除 IPS 漏光與光暈",
       "buyingTip": "害怕 OLED 烙印又想追求頂級 32 吋 4K 144Hz 畫質與 1000 nits 高亮度的絕佳選擇。",
       "msrp_twd": 26900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1001,6 +1081,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.lg.com/tw/monitors"
       },
       "sources": [
@@ -1017,7 +1098,11 @@
       "tagline": "32 吋辦公創作旗艦標竿，IPS Black＋90W Type-C＋RJ45 網路孔＋KVM",
       "buyingTip": "工程師與剪輯師公認的 32 吋生產力神機，一條 Type-C 搞定所有桌面連接。",
       "msrp_twd": 26999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -1059,6 +1144,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.dell.com/zh-tw"
       },
       "sources": [
@@ -1075,7 +1161,11 @@
       "tagline": "全球首款 32 吋 4K 240Hz 1700R 微曲面 QD-OLED，支援 Dolby Vision 與 eARC",
       "buyingTip": "偏好微曲面沉浸感、重視 Dell 三年到府更換含烙印保固的玩家首選；不支援 Type-C。",
       "msrp_twd": 35999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1117,6 +1207,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.dell.com/zh-tw"
       },
       "sources": [
@@ -1133,7 +1224,11 @@
       "tagline": "27 吋 360Hz QD-OLED 競技神兵，Dell 三年烙印到府保固加持",
       "buyingTip": "專攻 VALORANT／Apex／CS2 等高速競技遊戲，色彩準確且保固頂級。",
       "msrp_twd": 27999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1176,6 +1271,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.dell.com/zh-tw"
       },
       "sources": [
@@ -1192,7 +1288,11 @@
       "tagline": "萬元左右 MacBook 單線 4K 長銷神機，內建喇叭＋完整支架＋Dell 保固",
       "buyingTip": "上市多年依然穩居 PTT Mac 版與電商熱銷榜，預算 1 萬內買 4K Type-C 螢幕首選。",
       "msrp_twd": 9999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -1235,6 +1335,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.dell.com/zh-tw"
       },
       "sources": [
@@ -1251,7 +1352,11 @@
       "tagline": "專為 Mac 設計師打造，M-Book 色彩同步＋90W Type-C＋無線智慧旋鈕＋KVM",
       "buyingTip": "附贈實體 Hotkey Puck G2 控制器切訊號與色域超順手，非常適合 Mac + Windows 雙機設計師。",
       "msrp_twd": 17888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": "https://image.benq.com/is/image/benqco/pd2706u-06?$ResponsivePreset$",
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1294,13 +1399,13 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.benq.com/zh-tw/monitor/professional/pd2706u.html"
       },
       "sources": [
         "BenQ 台灣官網",
         "PTT Mac / LCD 看板討論"
-      ],
-      "image": "https://image.benq.com/is/image/benqco/pd2706u-06?$ResponsivePreset$"
+      ]
     },
     {
       "id": "gigabyte-aorus-fo32u2p",
@@ -1311,7 +1416,11 @@
       "tagline": "全球首款滿血 DP 2.1 UHBR20（80Gbps）4K 240Hz QD-OLED，免壓縮直出未來規格",
       "buyingTip": "戰未來 RTX 50 系列顯卡首選，同時內建 65W Type-C、KVM、喇叭與 DP 菊鏈輸出。",
       "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1353,6 +1462,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.gigabyte.com/tw/Monitor/AORUS-FO32U2P"
       },
       "sources": [
@@ -1369,7 +1479,11 @@
       "tagline": "獨家防眩光霧面 QD-OLED＋內建 Tizen 智慧電視系統與遙控器",
       "buyingTip": "想在書房一台螢幕同時打 4K 240Hz 遊戲又直接用遙控器看 Netflix／YouTube 的獨一無二之選。",
       "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": "https://images.samsung.com/is/image/samsung/assets/tw/pcd/monitor/2610/2026-monitor-pcd-og.jpg",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1412,13 +1526,13 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.samsung.com/tw/monitors/"
       },
       "sources": [
         "三星台灣官網",
         "PTT LCD 看板實測"
-      ],
-      "image": "https://images.samsung.com/is/image/samsung/assets/tw/pcd/monitor/2610/2026-monitor-pcd-og.jpg"
+      ]
     },
     {
       "id": "samsung-s32hg802sc",
@@ -1429,7 +1543,11 @@
       "tagline": "32吋 4K QD-OLED 面板，結合 240Hz 超高更新率與極致 0.03ms 反應時間",
       "buyingTip": "OLED 面板畫質與反應速度極佳，適合追求頂級遊戲體驗與影音玩家，但日常高亮度靜態辦公仍建議注意烙印防護。",
       "msrp_twd": 27900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1472,6 +1590,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABW5-A900K1XNY",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -1484,15 +1603,19 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MPG 322UR QD-OLED X24",
-      "name": "MSI MPG 322UR QD-OLED X24 32型 4K 240Hz 平面電競螢幕",
-      "tagline": "新世代量子點 OLED 面板，結合 4K 高畫質與 240Hz 極速更新率的旗艦電競首選",
-      "buyingTip": "支援極速 240Hz 與 0.03ms 反應時間，適合追求頂級畫質與流暢度的 3A 玩家與主機遊戲愛好者。",
-      "msrp_twd": 36900,
-      "priceUpdatedAt": "2026-12-05",
+      "name": "MSI 微星 MPG 322UR QD-OLED X24 32型 4K 240Hz 平面電競螢幕",
+      "tagline": "頂級 QD-OLED 面板結合 4K 240Hz 超高更新率，提供極致流暢與色彩表現。",
+      "buyingTip": "具備 0.03ms 極速反應與 QD-OLED 卓越對比，適合追求頂級畫質的重度玩家。",
+      "msrp_twd": 29888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -1500,14 +1623,14 @@
         "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
-        "color_gamut_dcip3_pct": 99,
-        "hdr_tier": "DisplayHDR True Black 400",
-        "peak_brightness_nits": 1000,
-        "usb_c_pd_watts": 90,
+        "color_gamut_dcip3_pct": null,
+        "hdr_tier": "DisplayHDR 400",
+        "peak_brightness_nits": null,
+        "usb_c_pd_watts": null,
         "hdmi_2_1_ports": 2,
         "displayport_version": "DP 1.4",
         "built_in_speakers": false,
-        "kvm_switch": true,
+        "kvm_switch": false,
         "stand_adjustments": [
           "高度升降",
           "左右旋轉",
@@ -1516,28 +1639,26 @@
         ],
         "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "提供三年原廠保固，包含 OLED 面板烙印保固"
+        "warranty_notes": "提供面板烙印保固"
       },
       "pros": [
-        "採用最新 QD-OLED 面板，色彩飽和度與對比度表現極佳，黑色純粹無漏光",
-        "具備 4K 高解析度與 240Hz 更新率，滿足高階 PC 與次世代家用主機需求",
-        "提供 90W Type-C 反向供電，連接筆電十分便利",
-        "內建 KVM 切換器，多機辦公與遊戲切換流暢"
+        "採用 QD-OLED 面板，色彩飽和且黑階表現極佳",
+        "支援 4K 240Hz 與 0.03ms 極速反應時間"
       ],
       "cons": [
-        "官方定價與售價偏高，入手門檻較大",
-        "在極高亮度畫面下有自動亮度限制（ABL）機制",
-        "QD-OLED 面板在強烈環境光下可能略微影響黑色純度"
+        "價格帶偏高，對預算有限者較具負擔",
+        "OLED 面板需注意長時間固定畫面可能產生的烙印問題"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABT5-A900K0XV5",
+        "coupang": null,
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1549,7 +1670,11 @@
       "tagline": "獨家 4K 240Hz 與 FHD 480Hz 雙模式切換，極致 OLED 電競巔峰",
       "buyingTip": "支援一鍵切換 4K 240Hz 高畫質或 FHD 480Hz 超高更新率，適合追求極致反應速度的競技射擊玩家。",
       "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1593,6 +1718,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABRB-A900IUNJI",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -1609,7 +1735,11 @@
       "tagline": "32吋 4K QD-OLED 雙模電競螢幕，支援 165Hz 高更新率與極速反應時間",
       "buyingTip": "具備雙模切換與 OLED 自發光極致對比，適合追求頂級畫質與流暢度的 3C 玩家，需注意 OLED 日常保養與防烙印功能。",
       "msrp_twd": 19888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1651,6 +1781,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABKB-1900KG12A",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -1664,23 +1795,27 @@
       "brand": "ASUS ROG",
       "model": "XG32UQWMS",
       "name": "ASUS ROG Strix XG32UQWMS 電競螢幕",
-      "tagline": "32吋 4K QD-OLED 電競螢幕，具備 240Hz 超高更新率與 0.03ms 極速反應時間",
-      "buyingTip": "搭載 OLED 面板，擁有極致黑色表現與毫秒級反應速度，適合追求頂級畫質與流暢度的高階玩家，需注意日常使用抗烙印維護。",
+      "tagline": "ROG 信仰加持的 32 吋 4K OLED 電競螢幕，提供沉浸式電競視覺體驗。",
+      "buyingTip": "搭載 240Hz 高更新率與 OLED 零殘影特性，適合 ROG 品牌信仰玩家。",
       "msrp_twd": 22888,
-      "priceUpdatedAt": "2026-12-05",
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
-        "panel_type": "QD-OLED",
+        "panel_type": "OLED",
         "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR 400",
+        "hdr_tier": "DisplayHDR 600",
         "peak_brightness_nits": null,
         "usb_c_pd_watts": null,
         "hdmi_2_1_ports": 2,
@@ -1695,25 +1830,26 @@
         ],
         "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "原廠提供 3 年保固，包含 OLED 面板烙印保固（依原廠官網公告為準）"
+        "warranty_notes": "原廠三年保固"
       },
       "pros": [
-        "32吋大螢幕結合 4K 高解析度與 240Hz 更新率，滿足高階 3A 遊戲與競技需求",
-        "採用 OLED 面板，擁有 0.03ms 極速反應時間與無限對比度，幾乎無動態殘影"
+        "具備 ROG 獨家散熱與電競軟體支援",
+        "以同級 OLED 來看價格相對具競爭力"
       ],
       "cons": [
-        "價格定位較高，對一般預算有限的玩家門檻較高",
-        "OLED 面板在長時間固定畫面下需注意烙印風險，需養成使用習慣"
+        "未配置 Type-C 供電連接埠",
+        "腳架佔用桌面空間較大"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABKB-1900KMQT2",
+        "coupang": null,
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1725,7 +1861,11 @@
       "tagline": "32型 4K QD-OLED 電競螢幕，具備 180Hz 更新率與 0.03ms 極速反應時間",
       "buyingTip": "採用頂級 QD-OLED 面板，擁有極致的對比度與色彩表現，適合追求頂級畫質與流暢度的高階玩家。",
       "msrp_twd": 19888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-04",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1767,6 +1907,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABKB-A900KOTZQ",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -1780,14 +1921,18 @@
       "brand": "ASUS ROG",
       "model": "XG32UQDMS",
       "name": "ASUS ROG Strix XG32UQDMS 電競螢幕",
-      "tagline": "32吋 4K 240Hz QD-OLED 頂級電競螢幕，極致細膩畫質與超低反應時間",
-      "buyingTip": "具備 4K 解析度與 240Hz 高更新率，適合高階 PC 與次世代家用主機玩家，OLED 需注意日常防烙印保養。",
+      "tagline": "極致色彩表現的 QD-OLED 4K 電競顯示器，滿足高端玩家挑剔眼光。",
+      "buyingTip": "結合 QD-OLED 色彩優勢與 240Hz 高更新率，遊戲與影像工作兩相宜。",
       "msrp_twd": 19888,
-      "priceUpdatedAt": "2026-12-05",
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -1809,28 +1954,28 @@
           "前後傾斜",
           "90度垂直樞軸"
         ],
-        "vesa_mount": "100x100mm",
+        "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "原廠提供 3 年保固含 OLED 烙印保固"
+        "warranty_notes": "原廠三年保固"
       },
       "pros": [
-        "採用 QD-OLED 面板，具備極高對比度與色彩表現",
-        "擁有 4K 高解析度搭配 240Hz 超高更新率與 0.03ms 反應時間",
-        "支援 HDMI 2.1 介面，完美對應 PS5 與 Xbox Series X 主機"
+        "240Hz 高更新率搭配 QD-OLED 零殘影",
+        "定價具備強大競爭力"
       ],
       "cons": [
-        "價格定位較高，入手門檻相對高",
-        "OLED 面板長時間固定畫面需注意烙印風險"
+        "HDR 等級僅 DisplayHDR 400",
+        "無內建喇叭與 Type-C 供電"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABKB-1900KMY7T",
+        "coupang": null,
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1838,15 +1983,19 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MAG 321UP QD-OLED X24",
-      "name": "MSI MAG 321UP QD-OLED X24 平面電競螢幕",
-      "tagline": "32吋4K QD-OLED頂級畫質，240Hz超高更新率與0.03ms反應時間",
-      "buyingTip": "搭載QD-OLED自發光面板，擁有極致對比度與色彩表現，適合追求頂級遊戲畫質與影音體驗的玩家。",
+      "name": "MSI 微星 MAG 321UP QD-OLED X24 電競螢幕",
+      "tagline": "主流級 4K 240Hz QD-OLED 電競螢幕，兼顧效能與預算平衡。",
+      "buyingTip": "提供 240Hz 與 4K 高畫質，是追求流暢競技體驗的實惠選擇。",
       "msrp_twd": 25900,
-      "priceUpdatedAt": "2026-12-05",
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -1855,9 +2004,9 @@
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR True Black 400",
+        "hdr_tier": "DisplayHDR 400",
         "peak_brightness_nits": null,
-        "usb_c_pd_watts": 15,
+        "usb_c_pd_watts": null,
         "hdmi_2_1_ports": 2,
         "displayport_version": "DP 1.4",
         "built_in_speakers": false,
@@ -1868,28 +2017,28 @@
           "前後傾斜",
           "90度垂直樞軸"
         ],
-        "vesa_mount": "100x100 mm",
+        "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "提供面板烙印保固"
+        "warranty_notes": "原廠三年保固含面板烙印"
       },
       "pros": [
-        "採用 QD-OLED 面板，黑色純淨且色彩飽和度極高",
-        "具備 4K 解析度與 240Hz 超高更新率，兼顧畫質與流暢度",
-        "0.03ms 極速反應時間，幾乎消除動態殘影"
+        "平衡了 4K 240Hz 旗艦規格與合理售價",
+        "QD-OLED 帶來極佳的色彩層次"
       ],
       "cons": [
-        "OLED 面板在高亮度大面積白色畫面時有 ABL 自動亮度限制",
-        "價格定位較高，對一般文書需求而言性價比相對有限"
+        "周邊連接配置較為基本",
+        "無 USB-C 供電能力"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABPE-1900KMYTK",
+        "coupang": null,
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1901,7 +2050,11 @@
       "tagline": "新一代 QD-OLED 面板，4K 240Hz 曲面極致沉浸與流暢電競體驗",
       "buyingTip": "搭載 QD-OLED 自發光面板與 4K 解析度，具備 240Hz 高更新率及 Type-C 98W 供電，兼顧頂級遊戲與高階生產力，但使用 OLED 螢幕需注意日常防烙印保養。",
       "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -1944,6 +2097,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABPD-A900I4TKG",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -1956,26 +2110,30 @@
       "categoryId": "monitors",
       "brand": "LG 樂金",
       "model": "32GS95UV-B",
-      "name": "LG 樂金 32吋 UltraGear 4K OLED 雙模式專業電競螢幕 32GS95UV-B",
-      "tagline": "32吋 4K OLED 雙模式電競螢幕，提供 240Hz/480Hz 雙重刷新率選擇。",
-      "buyingTip": "此款為高階 OLED 電競螢幕，適合追求極致畫質與反應速度的玩家，選購前請確認個人使用情境是否需要雙模式刷新率。",
-      "msrp_twd": 31900,
-      "priceUpdatedAt": "2026-12-05",
+      "name": "LG UltraGear 32GS95UV-B 4K OLED 雙模式專業電競螢幕",
+      "tagline": "獨家 4K/FHD 雙模式切換，兼顧高解析度畫質與超高更新率競速需求。",
+      "buyingTip": "支援 4K 240Hz 與 FHD 480Hz 雙模式切換，內建高質感喇叭，全方位滿足影音與電競。",
+      "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
         "panel_type": "OLED",
-        "refresh_rate_hz": 480,
+        "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
-        "color_gamut_srgb_pct": 100,
+        "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": 98.5,
         "hdr_tier": "DisplayHDR True Black 400",
-        "peak_brightness_nits": 1000,
-        "usb_c_pd_watts": 90,
+        "peak_brightness_nits": null,
+        "usb_c_pd_watts": null,
         "hdmi_2_1_ports": 2,
         "displayport_version": "DP 1.4",
         "built_in_speakers": true,
@@ -1983,32 +2141,31 @@
         "stand_adjustments": [
           "高度升降",
           "左右旋轉",
-          "前後傾斜"
+          "前後傾斜",
+          "90度垂直樞軸"
         ],
-        "vesa_mount": "100x100mm",
+        "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "OLED 螢幕提供 3 年防烙印保固。"
+        "warranty_notes": "原廠提供三年保固含面板"
       },
       "pros": [
-        "OLED 面板帶來極致對比與純粹黑階。",
-        "支援 240Hz 與 480Hz 雙重刷新率模式，滿足不同遊戲需求。",
-        "內建 KVM 功能，方便連接多台電腦。",
-        "支援 USB-C 90W 供電，可為筆記型電腦充電。"
+        "獨家 4K 240Hz / FHD 480Hz 雙模式一機兩用",
+        "內建 7W 雙喇叭，音效表現優於一般螢幕"
       ],
       "cons": [
-        "OLED 面板長期使用需注意烙印風險，雖有保固但仍需留意。",
-        "峰值亮度 1000 nits 相較於部分 Mini-LED 螢幕可能較低。",
-        "DisplayPort 版本為 DP 1.4，非最新的 DP 2.1。"
+        "官方定價偏高",
+        "切換至 FHD 模式時解析度會下降"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABRB-A900I69D1",
+        "coupang": null,
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2016,15 +2173,19 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MAG 322UP QD-OLED E16",
-      "name": "MSI MAG 322UP QD-OLED E16 平面電競螢幕 (32型/4K/165Hz/0.03ms/QD-OLED/Type-C)",
-      "tagline": "32吋 QD-OLED 4K 165Hz 螢幕，帶來極致色彩與反應速度的電競體驗。",
-      "buyingTip": "此款為 QD-OLED 面板，注意 OLED 防烙印機制與使用環境的亮度。",
-      "msrp_twd": 16900,
-      "priceUpdatedAt": "2026-12-05",
+      "name": "MSI 微星 32型 MAG 322UP QD-OLED E16 165Hz 4K電競螢幕",
+      "tagline": "高性價比的 32 吋 4K QD-OLED 電競螢幕，輕鬆解鎖頂級畫質。",
+      "buyingTip": "預算有限但想體驗 QD-OLED 與 4K 解析度的絕佳入門選擇。",
+      "msrp_twd": 19900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -2033,42 +2194,41 @@
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR True Black 400",
+        "hdr_tier": "DisplayHDR 400",
         "peak_brightness_nits": null,
-        "usb_c_pd_watts": 90,
+        "usb_c_pd_watts": null,
         "hdmi_2_1_ports": 2,
         "displayport_version": "DP 1.4",
-        "built_in_speakers": true,
-        "kvm_switch": true,
+        "built_in_speakers": false,
+        "kvm_switch": false,
         "stand_adjustments": [
           "高度升降",
           "左右旋轉",
-          "前後傾斜"
+          "前後傾斜",
+          "90度垂直樞軸"
         ],
-        "vesa_mount": "100x100mm",
+        "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "OLED 螢幕提供 3 年防烙印保固"
+        "warranty_notes": "原廠三年保固含面板"
       },
       "pros": [
-        "QD-OLED 面板提供極致黑階與鮮豔色彩",
-        "0.03ms 超低反應時間，動態畫面流暢無殘影",
-        "支援 90W Type-C 供電，可為筆電充電",
-        "內建 KVM 切換器，方便多裝置使用"
+        "以萬元尾價格提供 QD-OLED 面板，CP 值極高",
+        "具備 4K 解析度與 0.03ms 極速反應"
       ],
       "cons": [
-        "平面螢幕設計，非曲面沉浸感",
-        "OLED 面板需注意長時間固定畫面烙印問題",
-        "DisplayPort 版本為 DP 1.4，非最新 DP 2.1"
+        "更新率 165Hz 略低於旗艦款的 240Hz",
+        "介面配置相對陽春"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABPE-1900KBBVG",
+        "coupang": null,
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2080,7 +2240,11 @@
       "tagline": "32吋 4K 240Hz OLED 旗艦電競螢幕，極致流暢與色彩表現。",
       "buyingTip": "OLED 面板需注意烙印風險，建議啟用螢幕保護功能並避免長時間顯示固定畫面。",
       "msrp_twd": 18888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -2124,6 +2288,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABAJ-A900IJLIU",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -2139,7 +2304,11 @@
       "tagline": "32 吋 4K 240Hz QD-OLED 旗艦電競螢幕，極致畫質與反應速度。",
       "buyingTip": "確認家中顯示卡能支援 DP 2.1 或 HDMI 2.1 的高刷新率輸出，以發揮此螢幕最大效能。",
       "msrp_twd": 33888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -2183,6 +2352,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSAB03-1900KNEDB",
+        "coupang": null,
         "official": "https://rog.asus.com/tw/monitors/above-31-inches/rog-swift-pg32ucwm-model/"
       },
       "sources": [
@@ -2199,7 +2369,11 @@
       "tagline": "32吋 4K 240Hz QD-OLED 旗艦電競螢幕，極致畫質與反應速度的完美結合。",
       "buyingTip": "此款為高階 QD-OLED 電競螢幕，適合追求極致畫質與反應速度的玩家，選購前請確認您的顯示卡能穩定輸出 4K 240Hz 訊號。",
       "msrp_twd": 27900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -2243,6 +2417,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABSW-A900K8CI0",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -2259,7 +2434,11 @@
       "tagline": "32 吋 4K 240Hz QD-OLED 旗艦再進化，首搭 DP 2.1 介面，提供極致視覺饗宴",
       "buyingTip": "升級至 DP 2.1 介面，並保留 90W Type-C 與 KVM 功能，是追求頂級畫質與連接性的玩家首選，但價格依然是高階定位。",
       "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -2302,6 +2481,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABKB-A900KQGBH",
+        "coupang": null,
         "official": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-pg32ucdm3/"
       },
       "sources": [
@@ -2318,7 +2498,11 @@
       "tagline": "32 吋 4K 240Hz OLED 雙模電競螢幕，極致流暢與色彩表現。",
       "buyingTip": "確認您的顯示卡支援 HDMI 2.1 或 DisplayPort 1.4 以上規格，以發揮此螢幕的完整效能。",
       "msrp_twd": 22618,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -2361,6 +2545,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABKB-A900J73OX",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -2377,7 +2562,11 @@
       "tagline": "32吋 OLED 4K 240Hz 頂級電競螢幕，極致畫質與反應速度。",
       "buyingTip": "OLED螢幕需注意烙印風險，長時間顯示固定畫面建議開啟螢幕保護或適時休息。",
       "msrp_twd": 25888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -2421,6 +2610,7 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABQI-A900HO1IV",
+        "coupang": null,
         "official": null
       },
       "sources": [
@@ -2436,7 +2626,11 @@
       "tagline": "搭載 AI 影像升級與 QD-OLED 面板，提供沉浸式視覺體驗的智慧聯網螢幕。",
       "buyingTip": "此款為高階 QD-OLED 螢幕，適合追求極致畫質與智慧功能的用戶，選購前請確認家中網路環境與空間配置。",
       "msrp_twd": 39990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -2480,10 +2674,74 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/prod/DSABW5-A900KNLX4",
+        "coupang": null,
         "official": null
       },
       "sources": [
         "PChome 24h"
+      ]
+    },
+    {
+      "id": "msi-mpg-322urx-qd-oled",
+      "categoryId": "monitors",
+      "brand": "MSI 微星",
+      "model": "MPG 322URX QD-OLED",
+      "name": "MSI MPG 322URX QD-OLED 平面電競螢幕",
+      "tagline": "旗艦級配置支援 DP 2.1 與 Type-C 供電，次世代主機與高階 PC 絕配。",
+      "buyingTip": "具備完整的高階連接埠（包含 DP 2.1 與 Type-C），適合追求未來擴充性的玩家。",
+      "msrp_twd": 22888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "screen_size_inch": 32,
+        "resolution": "4K UHD (3840x2160)",
+        "panel_type": "QD-OLED",
+        "refresh_rate_hz": 240,
+        "response_time_ms": 0.03,
+        "color_gamut_srgb_pct": null,
+        "color_gamut_dcip3_pct": null,
+        "hdr_tier": "DisplayHDR 400",
+        "peak_brightness_nits": null,
+        "usb_c_pd_watts": 90,
+        "hdmi_2_1_ports": 2,
+        "displayport_version": "DP 2.1",
+        "built_in_speakers": false,
+        "kvm_switch": true,
+        "stand_adjustments": [
+          "高度升降",
+          "左右旋轉",
+          "前後傾斜",
+          "90度垂直樞軸"
+        ],
+        "vesa_mount": "100x100",
+        "warranty_years": 3,
+        "warranty_notes": "原廠三年保固含面板烙印"
+      },
+      "pros": [
+        "支援最新的 DisplayPort 2.1 與 Type-C 90W 反向供電",
+        "內建 KVM 切換器，多機辦公與遊戲切換便利"
+      ],
+      "cons": [
+        "熱門搶手型號，通路經常缺貨",
+        "售價相對一般款式偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-10T20:00:44+08:00",
+  "lastUpdated": "2026-12-11T00:22:21+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -59,6 +59,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-09",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
@@ -283,6 +284,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-09",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
@@ -327,6 +329,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-09",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": false,
@@ -417,6 +420,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-09",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
@@ -544,16 +548,16 @@
       "categoryId": "cordless-vacuums",
       "brand": "Hitachi 日立",
       "model": "PVXH4Q",
-      "name": "HITACHI 日立 多合一全能吸塵器",
-      "tagline": "高效多功能無線吸塵器，滿足日常清潔需求",
-      "buyingTip": "適合尋求日立品牌且預算適中的消費者。",
+      "name": "HITACHI 日立 多合一全能吸塵器 PVXH4Q",
+      "tagline": "日立多合一全能無線吸塵器，滿足全室高效清潔需求",
+      "buyingTip": "尋找日立全能型無線吸塵器的消費者可參考此款",
       "msrp_twd": 8270,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-10",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-10",
@@ -565,12 +569,12 @@
         "removable_battery": null
       },
       "pros": [
-        "多合一吸頭配置，應對多種場景",
-        "性價比平衡"
+        "日立品牌多合一全能設計",
+        "支援無線手持靈活清潔"
       ],
       "cons": [
-        "無自動集塵或智慧顯塵等頂規配置",
-        "具體續航力表現中規中矩"
+        "詳細重量與續航數據不明",
+        "價格定位需衡量功能完整度"
       ],
       "links": {
         "shopee": null,
@@ -580,8 +584,51 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "hitachi-pv-x90p",
+      "categoryId": "cordless-vacuums",
+      "brand": "Hitachi 日立",
+      "model": "PV-X90P",
+      "name": "HITACHI 日立 免紙袋無線型直立吸塵器 PV-X90P",
+      "tagline": "輕量化主機搭配 13500pa 大吸力，附贈除蟎吸頭輕鬆抗敏",
+      "buyingTip": "預算有限又希望擁有除蟎功能的輕量無線吸塵器好選擇",
+      "msrp_twd": 1980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": null
+      },
+      "pros": [
+        "輕量化主機設計減輕手部負擔",
+        "具備 13500pa 大吸力與附贈除蟎吸頭"
+      ],
+      "cons": [
+        "未標示具體續航與重量數據",
+        "電池是否可替換未明"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

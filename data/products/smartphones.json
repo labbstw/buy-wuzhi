@@ -1,55 +1,58 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "lastUpdated": "2026-12-11T00:04:52+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
       "categoryId": "smartphones",
       "brand": "Apple 蘋果",
-      "model": "iPhone 16 Pro (256GB)",
-      "name": "Apple iPhone 16 Pro 256GB 鈦金屬 5G 智慧型手機",
-      "tagline": "A18 Pro 晶片＋5 倍四重反射稜鏡長焦＋4K 120fps 錄影旗艦",
-      "buyingTip": "今年小尺寸 Pro 終於下放 5 倍光學長焦，手感與錄影規格無可挑剔。",
-      "msrp_twd": 40400,
-      "priceUpdatedAt": "2026-12-05",
+      "model": "iPhone 16 Pro",
+      "name": "Apple iPhone 16 Pro 512GB",
+      "tagline": "搭載 A18 Pro 晶片與專業級相機系統的旗艦智慧型手機",
+      "buyingTip": "尋求高效能及頂級影音拍攝體驗使用者的不二之選。",
+      "msrp_twd": 38900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "os": "iOS",
-        "chipset": "Apple A18 Pro",
+        "chipset": "A18 Pro",
         "ram_gb": 8,
-        "storage_gb": 256,
+        "storage_gb": 512,
         "screen_size_inch": 6.3,
         "refresh_rate_hz": 120,
         "telephoto_lens": true,
         "battery_mah": 3582,
-        "fast_charge_w": 27,
+        "fast_charge_w": 25,
         "wireless_charging": true,
         "ip_rating": "IP68",
         "weight_g": 199
       },
       "pros": [
-        "6.3 吋超窄邊框機身同時擁有 5 倍光學長焦鏡頭",
-        "4K 120fps 杜比視界錄影與混音功能業界無對手",
-        "A18 Pro 單核效能與長期 iOS 更新支援度頂尖"
+        "強悍的 A18 Pro 效能表現",
+        "頂級質感鈦金屬機身與卓越相機"
       ],
       "cons": [
-        "有線快充速度仍落後 Android 陣營旗艦",
-        "新增相機控制鍵初次使用需時間適應位置"
+        "官方定價較高",
+        "充電速度仍有提升空間"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.apple.com/tw/iphone-16-pro/"
       },
       "sources": [
-        "Apple 台灣官網",
-        "PTT MobileComm 看板"
-      ],
-      "image": "https://www.apple.com/v/iphone/home/cl/images/meta/iphone__sgu02z38g362_og.png?202611300438"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
     },
     {
       "id": "apple-iphone-16",
@@ -60,7 +63,11 @@
       "tagline": "170g 輕巧手感＋A18 晶片＋動作按鈕，日常最順手的新世代 iPhone",
       "buyingTip": "不執著 120Hz 與長焦鏡頭的果粉首選，重量比 Pro 輕了近 30 克。",
       "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1724710494468",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -92,28 +99,32 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.apple.com/tw/iphone-16/"
       },
       "sources": [
         "Apple 台灣官網",
         "PTT MobileComm 看板"
-      ],
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch?wid=5120&hei=2880&fmt=jpeg&qlt=90&.v=1724710494468"
+      ]
     },
     {
       "id": "samsung-galaxy-s24-ultra",
       "categoryId": "smartphones",
       "brand": "Samsung 三星",
-      "model": "Galaxy S24 Ultra (256GB)",
-      "name": "Samsung 三星 Galaxy S24 Ultra 12GB/256GB 鈦金屬 AI 旗艦手機",
-      "tagline": "演唱會神機＋抗反光平面螢幕＋內建 S Pen＋Galaxy AI 全能機皇",
-      "buyingTip": "愛拍演唱會、常記事或需要雙長焦（3x+5x）的 Android 旗艦不二之選。",
+      "model": "Galaxy S24 Ultra",
+      "name": "Samsung Galaxy S24 Ultra (12GB/256GB)",
+      "tagline": "內建 S Pen 與 AI 功能的全方位頂規旗艦手機",
+      "buyingTip": "商務辦公、行動繪圖與追求頂級拍照畫質者的最佳夥伴。",
       "msrp_twd": 43900,
-      "priceUpdatedAt": "2026-12-05",
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-10",
       "specs": {
         "os": "Android",
         "chipset": "Snapdragon 8 Gen 3 for Galaxy",
@@ -129,23 +140,23 @@
         "weight_g": 232
       },
       "pros": [
-        "獨家 Gorilla Armor 抗反光平面螢幕，大太陽下閱讀清晰度稱王",
-        "雙光學長焦（3x + 5x 5000萬畫素）搭配 S Pen 實用度無可取代",
-        "承諾 7 年系統與安全性更新"
+        "內建 S Pen 實用性高",
+        "豐富且強大的 Galaxy AI 功能"
       ],
       "cons": [
-        "232g 機身偏重且直角邊框單手久握略硌手",
-        "45W 快充速度相較陸系旗艦保守"
+        "機身較為重與大",
+        "售價高昂"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.samsung.com/tw/smartphones/galaxy-s24-ultra/"
       },
       "sources": [
-        "三星台灣官網",
-        "PTT MobileComm 看板"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -157,7 +168,11 @@
       "tagline": "6.3 吋單手尺寸塞入完整 Pro 三鏡頭與 16GB RAM，純淨 Android 拍照標竿",
       "buyingTip": "喜歡小機身單手操作、重視原生 AI 功能與自然人像色彩的最佳選擇。",
       "msrp_twd": 36990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -189,6 +204,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://store.google.com/tw/"
       },
       "sources": [
@@ -205,7 +221,11 @@
       "tagline": "台灣萬元中階機銷量冠軍，金屬邊框＋IP67 防水＋大電量超穩口碑",
       "buyingTip": "孝親機、學生機與日常備用機無腦首選，通訊行與電商特價常破萬元。",
       "msrp_twd": 15990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -237,6 +257,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.samsung.com/tw/smartphones/galaxy-a/"
       },
       "sources": [
@@ -253,7 +274,11 @@
       "tagline": "極罕見保留 3.5mm 耳機孔＋65W 快充＋5500mAh 超大電量＋通話錄音",
       "buyingTip": "需要內建通話錄音、有線耳機孔與兩天一充超強續航的台灣在地旗艦。",
       "msrp_twd": 29990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": "https://dlcdnwebimgs.asus.com/gain/087cd1ad-cdde-4d4e-8065-e539f0cd5658/",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -285,13 +310,65 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.asus.com/tw/mobile-handhelds/phones/zenfone/"
       },
       "sources": [
         "ASUS 台灣官網",
         "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "apple-iphone-16-plus",
+      "categoryId": "smartphones",
+      "brand": "Apple 蘋果",
+      "model": "iPhone 16 Plus",
+      "name": "Apple iPhone 16 Plus 256GB",
+      "tagline": "大螢幕與超長續航力兼具的日常主力智慧型手機",
+      "buyingTip": "喜愛大螢幕視聽娛樂但不需要 Pro 等級極限效能者的理想選擇。",
+      "msrp_twd": 36400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "os": "iOS",
+        "chipset": "A18",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "screen_size_inch": 6.7,
+        "refresh_rate_hz": 60,
+        "telephoto_lens": false,
+        "battery_mah": 4674,
+        "fast_charge_w": 25,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 199
+      },
+      "pros": [
+        "電池續航力極為出色",
+        "大螢幕視野更開闊"
       ],
-      "image": "https://dlcdnwebimgs.asus.com/gain/087cd1ad-cdde-4d4e-8065-e539f0cd5658/"
+      "cons": [
+        "螢幕更新率仍維持 60Hz",
+        "無獨立長焦鏡頭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
     }
   ]
 }

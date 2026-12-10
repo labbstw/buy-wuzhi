@@ -1,6 +1,6 @@
 {
   "categoryId": "keyboards",
-  "lastUpdated": "2026-12-08T22:24:55+08:00",
+  "lastUpdated": "2026-12-11T00:12:47+08:00",
   "products": [
     {
       "id": "logitech-mx-mechanical",
@@ -370,19 +370,19 @@
       "categoryId": "keyboards",
       "brand": "Keychron",
       "model": "Q13 Ultra",
-      "name": "Keychron Q13 Ultra 96% Alice 三模機械鍵盤 含旋鈕 RGB 英文版",
-      "tagline": "符合人體工學的 96% Alice 配列金屬三模機械鍵盤。",
-      "buyingTip": "長時間打字且想改善手腕疲勞的進階鍵盤玩家。",
+      "name": "Keychron Q13 Ultra 96% Alice 三模機械鍵盤 含旋鈕",
+      "tagline": "符合人體工學的 Alice 配列旗艦三模機械鍵盤",
+      "buyingTip": "適合長時間打字、關注手腕健康的專業工作者",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-10",
       "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-Q13-Ultra-8K-Features.jpg?v=1772688212",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-10",
       "specs": {
         "layout": "100% 全尺寸",
         "switch_type": "傳統機械軸",
@@ -391,13 +391,12 @@
         "mac_layout_support": true
       },
       "pros": [
-        "人體工學 Alice 配列減輕手腕負擔",
-        "96% 緊湊設計兼顧數字鍵功能",
-        "頂級金屬質感與 RGB 燈效"
+        "人體工學 Alice 布局減輕手腕負擔",
+        "金屬機身質感卓越並支援 8K 無線"
       ],
       "cons": [
-        "Alice 配列需要時間適應",
-        "售價較高且為英文鍵帽"
+        "特殊配列需要時間適應",
+        "售價較高且重量偏重"
       ],
       "links": {
         "shopee": null,
@@ -552,19 +551,19 @@
       "categoryId": "keyboards",
       "brand": "Keychron",
       "model": "Q6 Ultra",
-      "name": "Keychron Q6 Ultra 100% 8K三模機械鍵盤",
-      "tagline": "頂級全鋁合金機身，支援 8K 回報率與三模連線的 100% 全尺寸機械鍵盤",
-      "buyingTip": "重量較重適合固定桌面使用，追求極致質感與全尺寸數字鍵者的優選。",
+      "name": "Keychron Q6 Ultra 8K 無線機械鍵盤 白色 (紅軸)",
+      "tagline": "極致金屬質感與 8K 無線效能的全尺寸旗艦",
+      "buyingTip": "追求頂級手感與完整數字鍵盤配置的高階玩家首選",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-10",
       "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-Q6-Ultra-8K-Features.jpg?v=1767600682",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-10",
       "specs": {
         "layout": "100% 全尺寸",
         "switch_type": "傳統機械軸",
@@ -573,13 +572,12 @@
         "mac_layout_support": true
       },
       "pros": [
-        "全鋁合金外殼質感極佳",
-        "支援 8K 高回報率與無線三模連線",
-        "支援軸體熱插拔與 Mac 鍵位"
+        "頂級金屬機身與紮實敲擊感",
+        "無線 8K 輪詢率帶來極低延遲"
       ],
       "cons": [
-        "鍵盤本體重量偏重",
-        "價格定位較高"
+        "重量較重不便攜帶",
+        "價格偏高"
       ],
       "links": {
         "shopee": null,
@@ -859,6 +857,321 @@
         "pchome": null,
         "coupang": null,
         "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-v3-ultra",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "V3 Ultra",
+      "name": "Keychron V3 Ultra 8K 無線機械鍵盤 黑色 (紅軸)",
+      "tagline": "支援 8K 極速輪詢率的高效無線機械鍵盤",
+      "buyingTip": "尋求高回報率與無線流暢體驗的 TKL 玩家首選",
+      "msrp_twd": 3790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "支援無線 8K 輪詢率，反應速度極快",
+        "具備三模連線與熱插拔機能"
+      ],
+      "cons": [
+        "TKL 配列無獨立數字鍵",
+        "價格相較標準 V 系列略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-j2",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "J2",
+      "name": "Keychron J2 QMK 無線機械鍵盤 含旋鈕 黑色 (紅軸)",
+      "tagline": "具備旋鈕與三模連線的高性價比機械鍵盤",
+      "buyingTip": "適合預算有限且需要多裝置切換的日常辦公族",
+      "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "親民售價並搭載實用音量旋鈕",
+        "三模連線可輕鬆連接三台設備"
+      ],
+      "cons": [
+        "無高階輪詢率規格",
+        "塑料外殼質感一般"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-v6-ultra",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "V6 Ultra",
+      "name": "Keychron V6 Ultra 8K 無線機械鍵盤 黑色 (紅軸)",
+      "tagline": "全尺寸佈局結合無線 8K 輪詢率的高效鍵盤",
+      "buyingTip": "需要數字鍵區又在意輸入速度的辦公與遊戲玩家",
+      "msrp_twd": 4290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/V6_Ultra_Hybrid-1.png?v=1789473043",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "具備全尺寸數字鍵區與 8K 無線高規格",
+        "支援熱插拔與多模連線"
+      ],
+      "cons": [
+        "體積較大佔用桌面空間",
+        "外殼材質以塑料為主"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.keychron.com/products/keychron-v6-ultra-hybrid-8k-wireless-custom-magnetic-mechanical-keyboard"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-j5",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "J5",
+      "name": "Keychron J5 QMK 無線機械鍵盤 含旋鈕 黑色 (香蕉軸)",
+      "tagline": "三模切換與香蕉軸手感的實用機械鍵盤",
+      "buyingTip": "偏好段落軸手感並尋求高性價比的使用者",
+      "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-J5-QMK-Wireless-Custom-Mechanical-Keyboard-RGB-Backlight-Black-Keychron-Super-Red.jpg?v=1757923582",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "搭載手感獨特的香蕉軸",
+        "三模無線自由切換且價格親民"
+      ],
+      "cons": [
+        "缺少頂級背光或高輪詢率",
+        "塑膠感稍重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.keychron.com/products/keychron-j5-qmk-wireless-mechanical-keyboard"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-v5-ultra",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "V5 Ultra",
+      "name": "Keychron V5 Ultra 96% 8K 三模機械鍵盤 注音版本",
+      "tagline": "精巧 96% 配列結合 8K 輪詢率的實用機械鍵盤",
+      "buyingTip": "想要數字鍵盤但希望桌面更精簡的注音輸入用戶",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-V5-Ultra-8K-Wireless-Custom-Mechanical-Keyboard-Features.jpg?v=1768891024",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "96% 緊湊配列保留數字鍵",
+        "支援無線 8K 輪詢率與熱插拔"
+      ],
+      "cons": [
+        "按鍵緊密排列需要稍微適應",
+        "外殼質感為塑料"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.keychron.com/products/keychron-v5-ultra-8k-wireless-custom-mechanical-keyboard"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-r6",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "R6",
+      "name": "Keychron R6 QMK 無線機械鍵盤 復古色 (香蕉軸)",
+      "tagline": "充滿復古美學與香蕉軸手感的無線機械鍵盤",
+      "buyingTip": "喜愛復古美學風格且追求段落軸打字回饋的玩家",
+      "msrp_twd": 2690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "獨特復古配色外型吸睛",
+        "搭載手感舒適的香蕉軸與巨集自訂"
+      ],
+      "cons": [
+        "無高階 8K 輪詢率",
+        "體積較大佔空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-v1-ultra",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "V1 Ultra",
+      "name": "Keychron V1 Ultra 8K 無線機械鍵盤 復古色 (紅軸)",
+      "tagline": "復古外觀融合 8K 無線高效能的精巧機械鍵盤",
+      "buyingTip": "追求桌面簡潔、復古風格與高效反應速度的玩家",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/V1-Ultra-8K-Features.jpg?v=1768873724",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "復古配色搭配 75% 實用精巧配列",
+        "支援無線 8K 輪詢率與軸體熱插拔"
+      ],
+      "cons": [
+        "無獨立數字鍵區",
+        "塑料外殼質感相對入門"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.keychron.com/products/keychron-v1-ultra-8k-wireless-custom-mechanical-keyboard"
       },
       "sources": [
         "台灣電商公開規格",

@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-10T19:51:50+08:00",
+  "lastUpdated": "2026-12-11T00:20:36+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -14,6 +14,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-09",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
@@ -58,6 +59,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -102,6 +104,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
@@ -139,9 +142,9 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10 II",
-      "name": "Sony ZV-E10 II Vlog相機 單機身",
+      "name": "SONY ZV-E10 II Vlog相機 單機身 (公司貨)",
       "tagline": "專為Vlogger打造的APS-C輕巧可換鏡頭影音相機",
-      "buyingTip": "若無鏡頭群建議直接購買含鏡組，享有更好的拍攝彈性。",
+      "buyingTip": "若需拍攝風景或日常vlog，建議直接選購包含廣角變焦鏡的組別。",
       "msrp_twd": 29080,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -160,12 +163,14 @@
         "weight_g": 377
       },
       "pros": [
-        "搭載 2,600 萬畫素 APS-C 感光元件與最新 BIONZ XR 影像處理器",
-        "支援 4K 60p 高畫質錄影與豐富的 S-Cinetone 電影色調"
+        "升級2600萬畫素與全新選單介面",
+        "支援 4K 60fps 高畫質錄影",
+        "使用高容量 NP-FZ100 電池，續航力大幅提升",
+        "輕巧機身搭配豐富的Vlog專屬拍攝功能"
       ],
       "cons": [
-        "機身本身無內建機械防手震（IBIS），依賴電子防手震",
-        "取消了傳統電子觀景窗（EVF）"
+        "機身本身無內建機械防手震（僅有電子防手震）",
+        "單機身不含鏡頭，初學者需額外購買鏡頭"
       ],
       "links": {
         "shopee": null,
@@ -211,6 +216,51 @@
       "cons": [
         "單記憶卡槽設計",
         "長時間 4K 60p 錄影可能會有過熱疑慮"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-zv-e10k",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ZV-E10K",
+      "name": "Sony ZV-E10K Vlog相機 GP-VPT3手持握把組 公司貨",
+      "tagline": "專為Vlogger打造的輕巧可換鏡頭影音相機",
+      "buyingTip": "附帶手持握把組，非常適合直播與日常Vlog記錄新手",
+      "msrp_twd": 22980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 24.2,
+        "ibis_stabilization": false,
+        "video_4k60": false,
+        "weight_g": 343
+      },
+      "pros": [
+        "可換鏡頭設計，創作彈性高",
+        "側翻式多角度觸控螢幕，方便自拍"
+      ],
+      "cons": [
+        "機身本身無內建五軸防手震",
+        "4K影片有裁切現象"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "soundbars",
-  "lastUpdated": "2026-12-08T22:37:29+08:00",
+  "lastUpdated": "2026-12-11T00:19:18+08:00",
   "products": [
     {
       "id": "samsung-hw-q990d",
@@ -50,35 +50,35 @@
     {
       "id": "sonos-beam-gen2",
       "categoryId": "soundbars",
-      "brand": "Sonos",
-      "model": "Beam (Gen 2)",
-      "name": "Sonos Beam (Gen 2) Soundbar 聲霸音響",
-      "tagline": "小客廳與臥室質感精品，一體式極簡機身＋優異人聲對白清晰度",
-      "buyingTip": "核心規格具備 聲道配置 5.0，並支援 支援 Dolby Atmos 杜比全景聲、支援 HDMI eARC（參考定價 NT$ 18,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 18990,
+      "brand": "SONOS",
+      "model": "Beam Gen 2",
+      "name": "SONOS Beam Gen 2 Soundbar 第二代無線智慧家庭聲霸音箱",
+      "tagline": "精巧身形支援杜比全景聲，為小空間客廳打造震撼劇院音效。",
+      "buyingTip": "適合空間有限但追求精緻環繞音效與智慧串流功能的消費者。",
+      "msrp_twd": 21300,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-10",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
       "specs": {
-        "channels": "5.0",
+        "channels": "3.0",
         "dolby_atmos": true,
         "has_subwoofer": false,
         "has_rear_speakers": false,
         "hdmi_earc": true
       },
       "pros": [
-        "小客廳與臥室質感精品，一體式極簡機身＋優異人聲對白清晰度",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "支援 Dolby Atmos 杜比全景聲",
+        "體積精巧不佔空間，擴充性佳"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "無內附重低音喇叭",
+        "價格相對同級單件式音響偏高"
       ],
       "links": {
         "shopee": null,
@@ -88,8 +88,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT Digitalhome 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -574,6 +574,141 @@
       "cons": [
         "無實體後環繞音箱",
         "價格處於中高階帶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ht-a7100",
+      "categoryId": "soundbars",
+      "brand": "Sony 索尼",
+      "model": "HT-A7100",
+      "name": "SONY HT-A7100 + SA-SW7 + SA-RS9 Bar 7 家庭劇院組",
+      "tagline": "旗艦級聲霸搭配實體重低音與後環繞，帶來極致全景聲包覆感。",
+      "buyingTip": "組合包含重低音與後環繞，適合預算充裕且追求頂級家庭劇院體驗的玩家。",
+      "msrp_twd": 48880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "channels": "7.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "完整包含重低音與後環繞，開箱即享旗艦環繞",
+        "支援 HDMI eARC 與高規格音訊解碼"
+      ],
+      "cons": [
+        "整組價格昂貴，佔用較多擺放空間",
+        "線材與組件較多需妥善走線"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ht-a8000",
+      "categoryId": "soundbars",
+      "brand": "Sony 索尼",
+      "model": "HT-A8000",
+      "name": "SONY HT-A8000 + SA-SW3 + SA-RS9 Bar 8 家庭劇院組",
+      "tagline": "BRAVIA Theatre 劇院組合，兼具沉浸感與靈活配置。",
+      "buyingTip": "搭配中瓦數無線重低音與後環繞，適合中大型客廳的劇院級享受。",
+      "msrp_twd": 54380,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "channels": "5.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "Sony 最新劇院聲学技術加持",
+        "無線重低音與後環繞連接穩定"
+      ],
+      "cons": [
+        "套組總價帶偏高",
+        "空間需要預留後環繞喇叭位置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ht-a9000",
+      "categoryId": "soundbars",
+      "brand": "Sony 索尼",
+      "model": "HT-A9000",
+      "name": "SONY HT-A9000 BRAVIA Theatre Bar 9 旗艦級家庭劇院聲霸",
+      "tagline": "單件式旗艦聲霸音響，展現強大環繞音場與精準音效定位。",
+      "buyingTip": "適合喜歡簡潔單件式外型、但又要求頂級劇院音效的劇院玩家。",
+      "msrp_twd": 40900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "channels": "5.0.2",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "旗艦級單件式設計，擺放美觀不雜亂",
+        "支援 360 Spatial Sound Mapping 空間音效對應"
+      ],
+      "cons": [
+        "單件式低音表現有限，建議未來可加購重低音",
+        "本體定價較高"
       ],
       "links": {
         "shopee": null,

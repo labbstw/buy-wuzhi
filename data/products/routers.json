@@ -1,6 +1,6 @@
 {
   "categoryId": "routers",
-  "lastUpdated": "2026-12-10T19:59:47+08:00",
+  "lastUpdated": "2026-12-11T00:14:31+08:00",
   "products": [
     {
       "id": "asus-rt-be88u",
@@ -547,9 +547,9 @@
       "categoryId": "routers",
       "brand": "ASUS 華碩",
       "model": "RT-BE58 Go",
-      "name": "ASUS RT-BE58 Go 雙頻 WiFi 7 迷你路由器",
-      "tagline": "便攜輕巧的 Wi-Fi 7 迷你路由器，出差與旅遊的網路好夥伴。",
-      "buyingTip": "適合常出差、旅遊或在外租屋需要高效能便攜路由器的使用者。",
+      "name": "ASUS 華碩 RT-BE58 Go 雙頻 WiFi 7 迷你路由器",
+      "tagline": "掌上大小旅遊必備，隨身攜帶的 Wi-Fi 7 高速體驗",
+      "buyingTip": "適合常出差、旅遊或在外需要高效能隨身網路的行動商務族群。",
       "msrp_twd": 3299,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -568,12 +568,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "體積小巧便於攜帶",
-        "支援 2.5G 有線孔與 Wi-Fi 7 速度"
+        "迷你掌上尺寸，便於攜帶旅行",
+        "支援速度高達 3600Mbps 的 Wi-Fi 7"
       ],
       "cons": [
-        "雙頻設計未支援 6GHz",
-        "天線覆蓋範圍受限於機身尺寸"
+        "連接埠數量較少",
+        "散熱空間因體積受限"
       ],
       "links": {
         "shopee": null,
@@ -709,6 +709,141 @@
       "cons": [
         "價格極高，屬於發燒友等級",
         "機身龐大且耗電量較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rt-be3600s",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "RT-BE3600S",
+      "name": "ASUS 華碩 RT-BE3600S 雙頻 WiFi 7 無線路由器",
+      "tagline": "入門級 Wi-Fi 7 雙頻無線路由器，輕鬆升級高速網路",
+      "buyingTip": "適合預算有限但想體驗 Wi-Fi 7 高速傳輸的日常家庭與小空間使用。",
+      "msrp_twd": 2712,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援最新 Wi-Fi 7 標準",
+        "支援可擴充式 Mesh 網狀組網"
+      ],
+      "cons": [
+        "僅為雙頻設計未包含 6GHz 頻段",
+        "有線孔速率規格有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rt-be86u",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "RT-BE86U",
+      "name": "ASUS 華碩 RT-BE86U BE6800 WiFi 7 無線 Gigabit 雙頻電競路由器",
+      "tagline": "高效能 BE6800 電競路由器，滿足極速低延遲需求",
+      "buyingTip": "適合重視遊戲低延遲、家中有大量聯網裝置的高階玩家與大坪數家庭。",
+      "msrp_twd": 7999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具備高速有線連接能力與多重電競優化",
+        "BE6800 高頻寬提供穩定無線連線"
+      ],
+      "cons": [
+        "機身與價格定位較高",
+        "體積相對笨重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rt-ax1800hp",
+      "categoryId": "routers",
+      "brand": "ASUS 華碩",
+      "model": "RT-AX1800HP",
+      "name": "ASUS 華碩 RT-AX1800HP 四天線雙頻 Wi-Fi 6 無線路由器",
+      "tagline": "高功率四天線 Wi-Fi 6 入門首選，訊號覆蓋更全面",
+      "buyingTip": "適合預算有限且需要強大無線訊號穿透力的標準家庭使用。",
+      "msrp_twd": 2299,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "配備四支超大天線與 HighPower 技術，訊號涵蓋廣",
+        "支援 MU-MIMO 與 OFDMA，多裝置連線更順暢"
+      ],
+      "cons": [
+        "僅支援 Wi-Fi 6 世代",
+        "有線網路孔最高僅支援 1Gbps"
       ],
       "links": {
         "shopee": null,

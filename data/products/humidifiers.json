@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-10T19:55:47+08:00",
+  "lastUpdated": "2026-12-11T00:27:35+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -137,35 +137,34 @@
     {
       "id": "xiaomi-2",
       "categoryId": "humidifiers",
-      "brand": "Xiaomi 小米",
-      "model": "加濕器2",
-      "name": "米家加濕器2",
-      "tagline": "4L大容量水箱與銀離子抗菌，輕音低噪不干擾睡眠。",
-      "buyingTip": "大口徑設計便於伸手清潔，運轉聲音不超過38dB，CP值極高。",
-      "msrp_twd": 749,
+      "brand": "小米",
+      "model": "加濕器 2",
+      "name": "米家加濕器 2",
+      "tagline": "4L大容量與大口徑設計，清洗容易且運轉安靜不擾眠。",
+      "buyingTip": "預算有限且重視好清洗與低噪音表現的入坑首選。",
+      "msrp_twd": 738,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
+      "priceUpdatedAt": "2026-12-10",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2021,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 4,
+        "tank_capacity_l": 4.0,
         "uv_or_antibacterial": true,
-        "noise_db_min": 38
+        "noise_db_min": 38.0
       },
       "pros": [
-        "4L大容量搭配水箱分離式設計",
-        "銀離子抗菌材料降低細菌孳生",
+        "大口徑水箱設計伸手進去更好清洗",
         "運轉噪音低於38dB，夜間使用安靜"
       ],
       "cons": [
-        "無智慧APP遠端控制功能",
-        "基礎款式僅具備基本加濕需求"
+        "基礎款缺少進階智慧連網功能",
+        "水霧式長時間使用需注意周遭地板濕氣"
       ],
       "links": {
         "shopee": null,
@@ -185,15 +184,15 @@
       "brand": "kyhome",
       "model": "智能數顯無霧加濕器",
       "name": "智能數顯無霧加濕器 2L大容量冷蒸發式加濕器",
-      "tagline": "冷蒸發式無霧加濕設計，告別惱人白粉與桌面濕漉",
-      "buyingTip": "適合擺放於臥室或辦公桌，不挑水質且加濕均勻",
+      "tagline": "冷蒸發式無霧加濕設計，不留白粉且配備數位顯示更直覺。",
+      "buyingTip": "在意家具表面累積白色粉末或呼吸道較敏感的使用者建議選擇無霧款式。",
       "msrp_twd": 779,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-10",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-10",
@@ -204,12 +203,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "冷蒸發式加濕不留白粉，保護呼吸道健康",
-        "內建智能數顯螢幕，運作狀態一目了然"
+        "氣化蒸發式運作不會產生白色粉末",
+        "具備智慧數顯掌控當前濕度狀況"
       ],
       "cons": [
-        "2L水容量相對較小，需頻繁補水",
-        "無標示最低運轉噪音分貝數"
+        "2L水箱容量偏小，需較常補充水分",
+        "蒸發式加濕速度相對水霧式溫和"
       ],
       "links": {
         "shopee": null,
@@ -229,15 +228,15 @@
       "brand": "Quality 聚家",
       "model": "無霧加濕器",
       "name": "【Quality 聚家】無霧加濕器 抗菌加濕器",
-      "tagline": "輕音運行搭配三檔濕度調節，3L水箱與藍光離子守護居家空氣",
-      "buyingTip": "三檔濕度可調，能依據環境需求精準控制加濕量",
+      "tagline": "三檔濕度調節與藍光離子抑菌，3L無霧加濕守護居家好空氣。",
+      "buyingTip": "追求無霧健康加濕且需要多段濕度調整的家庭適用。",
       "msrp_twd": 1679,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-10",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-10",
@@ -248,12 +247,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "無霧蒸發設計，使用時家具不易受潮或積水白粉",
-        "具備藍光離子抗菌與三檔濕度調節功能"
+        "無霧加濕原理不濕地板不留白粉",
+        "具備藍光離子抑菌與三檔濕度調節"
       ],
       "cons": [
-        "價格相較一般超音波水霧機稍高",
-        "詳細運轉噪音規格未提供"
+        "價格比一般小型水霧機稍高",
+        "濾網或蒸發網需要定期清理維護"
       ],
       "links": {
         "shopee": null,
@@ -298,6 +297,50 @@
       "cons": [
         "超音波水霧式長時間使用周邊可能略有水氣",
         "部分功能需配合米家App陸版設定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item",
+      "categoryId": "humidifiers",
+      "brand": "浦拓",
+      "model": "氛圍燈加濕器",
+      "name": "浦拓ProTap氛圍燈加濕器",
+      "tagline": "結合七彩氛圍燈與小型霧化水氧機，打造療癒的桌面小空間。",
+      "buyingTip": "適合辦公桌或小型臥室使用，兼具小夜燈與加濕雙重功能。",
+      "msrp_twd": 571,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": null,
+        "uv_or_antibacterial": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "體積小巧不佔桌面空間",
+        "附帶七彩氛圍燈具備裝飾效果"
+      ],
+      "cons": [
+        "加濕範圍較小，僅適合個人近距離使用",
+        "水箱容量未標示詳細規格"
       ],
       "links": {
         "shopee": null,

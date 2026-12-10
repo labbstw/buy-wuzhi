@@ -1,6 +1,6 @@
 {
   "categoryId": "printers",
-  "lastUpdated": "2026-12-10T03:37:39+08:00",
+  "lastUpdated": "2026-12-11T00:25:46+08:00",
   "products": [
     {
       "id": "epson-l3250",
@@ -899,6 +899,236 @@
       "cons": [
         "價格偏高",
         "體積佔空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-hl-1210w",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "HL-1210W",
+      "name": "Brother HL-1210W 無線黑白雷射印表機",
+      "tagline": "極致輕巧且支援無線網路的平價黑白雷射印表機",
+      "buyingTip": "適合僅需基本黑白檔案列印且希望支援無線連接的個人或 SOHO 族。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 20
+      },
+      "pros": [
+        "體積小巧不佔空間",
+        "支援無線網路列印",
+        "入手價格親民實惠"
+      ],
+      "cons": [
+        "不支援自動雙面列印",
+        "僅具備單純列印功能無掃描影印"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-hl-l2460dw",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "HL-L2460DW",
+      "name": "Brother HL-L2460DW 無線黑白雷射自動雙面印表機",
+      "tagline": "高效能自動雙面列印，支援無線與行動列印",
+      "buyingTip": "具備自動雙面列印與無線功能，適合需大量列印文件的辦公室或居家使用。",
+      "msrp_twd": 7680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": false,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": null
+      },
+      "pros": [
+        "支援自動雙面列印節省紙張",
+        "具備 Wi-Fi 與行動列印功能",
+        "列印速度快效率高"
+      ],
+      "cons": [
+        "機身相對單功能陽春機型稍大",
+        "僅支援黑白列印"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-hl-1110",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "HL-1110",
+      "name": "Brother HL-1110 黑白雷射印表機",
+      "tagline": "極致輕巧入門首選，專為基本黑白列印設計",
+      "buyingTip": "預算極度有限且不需無線網路連接的學生與基本文書首選。",
+      "msrp_twd": 2590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 20
+      },
+      "pros": [
+        "價格極具競爭力",
+        "體積小巧極省空間",
+        "操作簡單直覺"
+      ],
+      "cons": [
+        "無內建 Wi-Fi 網路功能",
+        "不支援自動雙面列印"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-dcp-l2540dw",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "DCP-L2540DW",
+      "name": "Brother DCP-L2540DW 無線雙面多功能雷射複合機",
+      "tagline": "列印、掃描、影印三合一，支援自動雙面與無線列印",
+      "buyingTip": "兼顧列印、掃描與影印需求的小型辦公室或SOHO族實用機型。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": null
+      },
+      "pros": [
+        "具備列印、掃描、影印多功能事務",
+        "支援自動雙面列印",
+        "內建 Wi-Fi 無線連接"
+      ],
+      "cons": [
+        "體積較單功能機型厚重",
+        "僅支援黑白列印"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-mfc-l2700d",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "MFC-L2700D",
+      "name": "Brother MFC-L2700D 高速雙面多功能雷射傳真複合機",
+      "tagline": "整合列印、掃描、影印與傳真的全方位高速雷射複合機",
+      "buyingTip": "適合需要傳真功能且習慣使用有線網路或USB連接的辦公環境。",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": false,
+        "ppm_black": null
+      },
+      "pros": [
+        "具備完整的列印、掃描、影印與傳真功能",
+        "支援自動雙面列印",
+        "高速輸出適合文件量較大的環境"
+      ],
+      "cons": [
+        "未內建 Wi-Fi 無線網路功能",
+        "體積相對較大"
       ],
       "links": {
         "shopee": null,
