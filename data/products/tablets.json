@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-05T12:00:00+08:00",
+  "lastUpdated": "2026-12-10T19:55:24+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -11,7 +11,11 @@
       "tagline": "學生筆記與日常主力最均衡 iPad，M2 晶片＋支援 Apple Pencil Pro",
       "buyingTip": "多數人買平板的黃金甜蜜點，128GB 起跳不再捉襟見肘。",
       "msrp_twd": 19900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -40,6 +44,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.apple.com/tw/ipad-air/"
       },
       "sources": [
@@ -56,7 +61,11 @@
       "tagline": "5.3mm 史上最薄機身＋雙層串聯式 120Hz OLED 螢幕，平板界絕對天花板",
       "buyingTip": "專業插畫、影音剪輯與極致螢幕控唯一首選，444g 甚至比 iPad Air 還輕。",
       "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -85,6 +94,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.apple.com/tw/ipad-pro/"
       },
       "sources": [
@@ -101,10 +111,14 @@
       "tagline": "萬元出頭入門蘋果平板，追劇、看 PDF 與長輩視訊長銷首選",
       "buyingTip": "預算一萬出頭純追劇與輕度上網非常夠用；若要裝大量遊戲建議選 256GB。",
       "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
-      "lifecycleStatus": "active",
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-05",
       "specs": {
         "os": "iPadOS",
@@ -130,6 +144,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.apple.com/tw/ipad-10.9/"
       },
       "sources": [
@@ -146,7 +161,11 @@
       "tagline": "盒裝直接送 S Pen＋IP68 全機防水＋120Hz AMOLED，Android 旗艦首選",
       "buyingTip": "不用額外花四千塊買筆，16:10 比例看 Netflix 與漫畫比 iPad 黑邊更少。",
       "msrp_twd": 23990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -175,6 +194,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.samsung.com/tw/tablets/galaxy-tab-s/"
       },
       "sources": [
@@ -191,7 +211,11 @@
       "tagline": "1.3 萬級學生筆記神機：附贈 S Pen＋IP68 防水＋可插記憶卡",
       "buyingTip": "預算 1.3 萬左右想買來上課做筆記與看講義，免額外買筆 CP 值極高。",
       "msrp_twd": 13900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -220,6 +244,7 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.samsung.com/tw/tablets/galaxy-tab-s/"
       },
       "sources": [
@@ -236,10 +261,14 @@
       "tagline": "萬元內追劇遊戲無敵神機：2.8K 144Hz 螢幕＋Snapdragon 870＋四喇叭",
       "buyingTip": "預算萬元內純追劇、打手遊、看漫畫 CP 值第一名。",
       "msrp_twd": 10999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
-      "lifecycleStatus": "active",
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-05",
       "specs": {
         "os": "Android",
@@ -265,11 +294,62 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
         "official": "https://www.mi.com/tw/"
       },
       "sources": [
         "小米台灣官網",
         "PTT MobileComm 看板"
+      ]
+    },
+    {
+      "id": "apple-ipad-air-11-m2-5g",
+      "categoryId": "tablets",
+      "brand": "Apple 蘋果",
+      "model": "iPad Air 11吋 (M2) 5G",
+      "name": "Apple iPad Air 11吋 (M2) 5G 1TB 星光色",
+      "tagline": "搭載強悍 M2 晶片的 11 吋輕巧高效平板，支援 5G 行動網路",
+      "buyingTip": "適合需要大容量與隨時隨地連線需求的行動辦公與創作族群",
+      "msrp_twd": 35990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "os": "iPadOS",
+        "screen_size_inch": 11,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": "Apple M2",
+        "storage_gb": null,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "搭載效能強大的 M2 晶片",
+        "支援 5G 行動網路，隨時隨地保持連線",
+        "1TB 超大儲存空間，滿足大量檔案存放需求"
+      ],
+      "cons": [
+        "官方售價相對較高",
+        "螢幕更新率維持 60Hz"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

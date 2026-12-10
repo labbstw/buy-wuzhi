@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-10T03:31:27+08:00",
+  "lastUpdated": "2026-12-10T19:51:50+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -142,19 +142,19 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10 II",
-      "name": "Sony ZV-E10 II 二代 數位單眼相機 變焦鏡組 (公司貨)",
-      "tagline": "專為Vlog創作者打造的APS-C無反微單眼相機，支援強悍4K 60p錄影",
-      "buyingTip": "推薦選購含16-50mm電動變焦鏡的KIT組，日常拍攝與Vlog影音一步到位。",
-      "msrp_twd": 32980,
+      "name": "Sony ZV-E10 II Vlog相機 單機身",
+      "tagline": "專為Vlogger打造的APS-C輕巧可換鏡頭影音相機",
+      "buyingTip": "若無鏡頭群建議直接購買含鏡組，享有更好的拍攝彈性。",
+      "msrp_twd": 29080,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
-      "image": "https://cs-a.ecimg.tw/items/DGCM5GA900HO13L/000001_1721193048.jpg",
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "specs": {
         "sensor_size": "APS-C",
         "megapixels": 2600,
@@ -163,17 +163,62 @@
         "weight_g": 377
       },
       "pros": [
-        "升級APS-C 2600萬畫素與最新BIONZ XR影像處理器",
-        "支援 4K 60p 高畫質錄影，滿足專業影音創作需求"
+        "搭載 2,600 萬畫素 APS-C 感光元件與最新 BIONZ XR 影像處理器",
+        "支援 4K 60p 高畫質錄影與豐富的 S-Cinetone 電影色調"
       ],
       "cons": [
-        "機身本身無內建機械防手震（IBIS），主要依賴電子防手震",
-        "微單眼無電子觀景窗，強光下拍攝需適應螢幕構圖"
+        "機身本身無內建機械防手震（IBIS），依賴電子防手震",
+        "取消了傳統電子觀景窗（EVF）"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": "https://www.sony.com.tw/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ilce-7cm2",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ILCE-7CM2",
+      "name": "SONY A7C II 小型全片幅相機 單機身 (公司貨)",
+      "tagline": "輕巧便攜的全片幅微單眼，兼具優異畫質與先進AI對焦功能",
+      "buyingTip": "追求輕量化全片幅畫質與強大錄影功能的進階攝影愛好者首選。",
+      "msrp_twd": 54980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 33,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 514
+      },
+      "pros": [
+        "搭載 AI 智能自動對焦晶片，追焦精準穩定",
+        "機身輕巧且具備強大的五軸防手震"
+      ],
+      "cons": [
+        "單記憶卡槽設計",
+        "長時間 4K 60p 錄影可能會有過熱疑慮"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
         "coupang": null,
         "official": null
       },

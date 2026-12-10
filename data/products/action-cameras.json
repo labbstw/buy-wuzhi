@@ -1,6 +1,6 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-10T03:31:51+08:00",
+  "lastUpdated": "2026-12-10T19:52:09+08:00",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
@@ -8,18 +8,18 @@
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 3",
       "name": "DJI Osmo Pocket 3 手持口袋攝影機",
-      "tagline": "配備 1 吋 CMOS 感光元件的旗艦手持口袋雲台相機",
-      "buyingTip": "若需豐富配件建議選擇全能套裝，畫質與夜拍表現極佳",
+      "tagline": "配備 1 吋 CMOS 感光元件與旋轉螢幕的旗艦三軸口袋雲台。",
+      "buyingTip": "若需長時間拍攝與收音，建議直接選購配件齊全的全能套裝。",
       "msrp_twd": 13990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
-      "image": "https://cs-a.ecimg.tw/items/DGCF41A900IKZG2/000001_1794799916.jpg",
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "specs": {
         "camera_type": "三軸口袋雲台",
         "max_video_res": "4K/120fps",
@@ -28,13 +28,12 @@
         "weight_g": 179
       },
       "pros": [
-        "搭載 1 吋大型感光元件，暗光畫質優異",
-        "旋轉螢幕設計橫直拍切換極為便利",
-        "三軸機械雲台帶來出色的防手震效果"
+        "1 吋大型感光元件，夜拍表現極佳",
+        "支援橫直拍無縫切換的旋轉螢幕"
       ],
       "cons": [
-        "裸機不防水，需額外加裝防水殼",
-        "熱門機種常面臨供貨緊張或溢價情況"
+        "裸機本身無防水能力",
+        "熱門搶手常有缺貨或溢價情況"
       ],
       "links": {
         "shopee": null,
@@ -143,33 +142,33 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 4",
-      "name": "DJI Osmo Pocket 4 三軸雲台相機",
-      "tagline": "新一代旗艦手持口袋雲台相機，效能再升級",
-      "buyingTip": "追求最新一代影音拍攝規格與更強大跟隨功能的玩家首選",
+      "name": "DJI Osmo Pocket 4 全能套裝",
+      "tagline": "新一代三軸口袋雲台相機，帶來更強悍的動態拍攝體驗。",
+      "buyingTip": "追求最新一代影像科技與全面升級效能使用者的首選。",
       "msrp_twd": 19990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
-      "image": "https://cs-a.ecimg.tw/items/DGCI9GA900KPCSV/000001_1794806755.jpg",
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "specs": {
         "camera_type": "三軸口袋雲台",
-        "max_video_res": "4K/120fps",
+        "max_video_res": "4K",
         "waterproof_m": null,
         "mechanical_gimbal": true,
         "weight_g": null
       },
       "pros": [
-        "升級的雲台與智慧跟隨系統",
-        "提供更細緻的畫質與收音表現"
+        "新一代三軸機械增穩流暢穩定",
+        "全能套裝配件豐富一次到位"
       ],
       "cons": [
         "官方定價較高",
-        "裸機同樣不具備防水能力"
+        "裸機同樣不具備裸機防水能力"
       ],
       "links": {
         "shopee": null,
@@ -177,6 +176,51 @@
         "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": "https://www.dji.com/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dji-osmo-pocket-4-pro",
+      "categoryId": "action-cameras",
+      "brand": "DJI 大疆",
+      "model": "Osmo Pocket 4 Pro",
+      "name": "DJI 大疆 OSMO POCKET 4P 標準套裝",
+      "tagline": "旗艦級口袋攝影機標準套裝，滿足專業創作者的高規格需求。",
+      "buyingTip": "適合已有部分周邊配件、專注於機身專業效能升級的進階玩家。",
+      "msrp_twd": 23880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "camera_type": "三軸口袋雲台",
+        "max_video_res": "4K",
+        "waterproof_m": null,
+        "mechanical_gimbal": true,
+        "weight_g": null
+      },
+      "pros": [
+        "專業級影音規格與旗艦拍攝表現",
+        "內含大容量記憶卡組合方便即刻開拍"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "體積與重量較一般口袋相機略重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
       },
       "sources": [
         "台灣電商公開規格",

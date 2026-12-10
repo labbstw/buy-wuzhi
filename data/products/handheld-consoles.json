@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-10T03:32:08+08:00",
+  "lastUpdated": "2026-12-10T19:52:28+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -214,6 +214,96 @@
       "cons": [
         "定價昂貴",
         "重量可能較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xbox-ally-x",
+      "categoryId": "handheld-consoles",
+      "brand": "Xbox",
+      "model": "Ally X",
+      "name": "Xbox Ally X 電競掌機黑色",
+      "tagline": "搭載 Windows 11 與強力處理器的旗艦電競掌機",
+      "buyingTip": "適合想要隨時隨地暢玩 Windows 平台大作的玩家",
+      "msrp_twd": 32999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": null,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載高效能處理器",
+        "內建 24GB 記憶體與 1TB SSD"
+      ],
+      "cons": [
+        "價格偏高",
+        "Windows 系統在掌機上的操作介面仍有優化空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xbox-ally-x20",
+      "categoryId": "handheld-consoles",
+      "brand": "Xbox",
+      "model": "Ally X20",
+      "name": "XBOX ALLY X20 20周年紀念版電競掌機黑色",
+      "tagline": "20周年紀念限定版本，極具收藏價值的頂級電競掌機",
+      "buyingTip": "限量發售，適合追求獨特外觀與頂級效能的鐵粉收藏",
+      "msrp_twd": 44999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": null,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "20周年紀念限定外觀",
+        "頂規處理器與大容量配置"
+      ],
+      "cons": [
+        "售價高昂",
+        "數量有限較難入手"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-10T03:39:53+08:00",
+  "lastUpdated": "2026-12-10T19:52:42+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -209,6 +209,94 @@
       "cons": [
         "容量較小",
         "價位比一般傳統烤箱高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "balmuda-k11c",
+      "categoryId": "toaster-ovens",
+      "brand": "BALMUDA 百慕達",
+      "model": "K11C",
+      "name": "百慕達 K11C The Toaster Pro 蒸氣烤麵包機 專業版",
+      "tagline": "全新增設 Salamander 炙烤模式，讓吐司與料理表面金黃酥脆。",
+      "buyingTip": "適合追求極致口感與美學外觀的品味玩家，但容量較小且價格偏高。",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "heating_tech": "蒸氣＋精準溫控",
+        "capacity_l": null,
+        "steam_function": true,
+        "max_temp_c": 280
+      },
+      "pros": [
+        "獨家蒸氣技術讓吐司外酥內軟",
+        "新增 Salamander 炙烤模式提升料理變化"
+      ],
+      "cons": [
+        "機身容量偏小，不適合大型烘焙",
+        "官方定價較高，入手門檻大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "aladdin-aet-g13t",
+      "categoryId": "toaster-ovens",
+      "brand": "Aladdin 阿拉丁",
+      "model": "AET-G13T",
+      "name": "日本千石阿拉丁 4枚燒復古多用途烤箱 AET-G13T",
+      "tagline": "專利0.2秒瞬熱技術，外酥內軟完美烤吐司神機",
+      "buyingTip": "容量較大可一次烤4片吐司，適合小家庭與追求快速早餐的族群。",
+      "msrp_twd": 5712,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-10",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-10",
+      "specs": {
+        "heating_tech": "遠紅外線石墨瞬熱",
+        "capacity_l": null,
+        "steam_function": false,
+        "max_temp_c": 280
+      },
+      "pros": [
+        "0.2秒極速升溫，免預熱省時",
+        "復古高顏值外型，擺設質感極佳"
+      ],
+      "cons": [
+        "價格相對一般小烤箱高",
+        "無內建蒸氣補水機能"
       ],
       "links": {
         "shopee": null,
