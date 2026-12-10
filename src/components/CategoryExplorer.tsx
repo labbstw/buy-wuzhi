@@ -999,7 +999,7 @@ export function CategoryExplorer({
                 return (
                   <article
                     key={product.id}
-                    className={`group flex flex-col justify-between rounded-2xl border bg-white p-5 transition ${
+                    className={`group flex flex-col justify-between rounded-2xl border bg-white p-4 transition ${
                       idx >= 4 ? "product-card-deferred" : ""
                     } ${
                       selected
@@ -1008,13 +1008,12 @@ export function CategoryExplorer({
                     }`}
                   >
                     <div>
-                      <div className="mb-3.5">
-                        <ProductImage
-                          product={product}
-                          schema={schema}
-                          variant="card"
-                        />
-                      </div>
+                      <ProductImage
+                        product={product}
+                        schema={schema}
+                        variant="card"
+                        fallbackMode="none"
+                      />
                       {/* 頂部品牌與參考定價 */}
                       <div className="flex items-start justify-between gap-3">
                         <div className="min-w-0">
@@ -1056,15 +1055,15 @@ export function CategoryExplorer({
                         {product.tagline}
                       </p>
 
-                      {/* 4~5 個關鍵規格標籤 */}
-                      <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+                      {/* 4~5 個關鍵規格標籤（緊湊單次呈現） */}
+                      <div className="mt-3 grid grid-cols-2 gap-1.5 sm:grid-cols-3">
                         {schema.cardSpecIds.map((specId) => {
                           const field = fieldMap.get(specId);
                           if (!field) return null;
                           return (
                             <div
                               key={specId}
-                              className="rounded-md bg-slate-50/90 px-2.5 py-2"
+                              className="rounded-md bg-slate-50/90 px-2.5 py-1.5"
                             >
                               <span className="block text-[11px] font-medium text-slate-600">
                                 {field.label}
@@ -1078,14 +1077,14 @@ export function CategoryExplorer({
                       </div>
 
                       {/* 1 句選購建議／注意點 */}
-                      <div className="mt-4 rounded-xl bg-brand-50/60 px-3 py-2.5 text-xs leading-relaxed text-slate-700">
+                      <div className="mt-3 rounded-lg bg-brand-50/60 px-3 py-2 text-xs leading-relaxed text-slate-700">
                         <span className="font-bold text-brand-700">選購重點：</span>
                         {product.buyingTip}
                       </div>
                     </div>
 
                     {/* 底部操作列 */}
-                    <div className="mt-5 flex items-center justify-between gap-2 border-t border-slate-100 pt-4">
+                    <div className="mt-3.5 flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
                       <button
                         type="button"
                         onClick={() =>

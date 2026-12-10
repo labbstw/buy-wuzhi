@@ -216,13 +216,12 @@ export default async function ProductDetailPage({
 
       {/* 頂部總覽卡片 */}
       <section className="mt-5 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-        <div className="mb-6">
-          <ProductImage
-            product={product}
-            schema={schema}
-            variant="hero"
-          />
-        </div>
+        <ProductImage
+          product={product}
+          schema={schema}
+          variant="hero"
+          fallbackMode="none"
+        />
         <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
           <div className="max-w-3xl">
             <div className="flex flex-wrap items-center gap-2">
