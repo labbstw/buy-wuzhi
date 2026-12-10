@@ -54,8 +54,13 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-b from-slate-50 via-white to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.15]">
-              <span className="text-brand-600">BUY物誌幫您用精準規格，挑對每一台 3C 家電</span>
+            <h1 className="font-extrabold tracking-tight text-slate-900">
+              <span className="block bg-gradient-to-r from-brand-800 via-brand-600 to-sky-500 bg-clip-text text-4xl font-black tracking-tight text-transparent drop-shadow-[0_2px_10px_rgba(37,99,235,0.18)] sm:text-6xl sm:leading-[1.15]">
+                BUY物誌
+              </span>
+              <span className="mt-2 block text-2xl font-extrabold text-slate-900 sm:text-4xl sm:leading-[1.2]">
+                幫您用精準規格，挑對每一台 3C 家電
+              </span>
             </h1>
 
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
