@@ -88,44 +88,46 @@ export default function HomePage() {
         <AiRecommender mode="home" />
       </section>
 
-      {/* 選品庫 */}
-      <section className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
+      {/* 熱門選品庫 */}
+      <section className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-            選品庫
+            熱門選品庫
           </h2>
         </div>
 
-        {/* 主力深度收錄品類（大卡展示） */}
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
+        {/* 熱門主力品類（一行 4 格、精選前 8 大熱門項目，剛好 2 排滿版） */}
+        <div className="mt-5 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
           {catalog.categories
-            .filter((c) => c.productCount >= 15)
+            .filter((c) => c.productCount >= MIN_PRODUCTS_FOR_INDEX)
+            .toSorted((a, b) => b.productCount - a.productCount)
+            .slice(0, 8)
             .map((cat) => (
               <Link
                 key={cat.id}
                 href={`/category/${cat.id}/`}
-                className="group flex flex-col justify-between rounded-2xl border border-brand-200/80 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-400 hover:shadow-lg"
+                className="group flex flex-col justify-between rounded-2xl border border-brand-200/80 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-400 hover:shadow-md"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-600 group-hover:text-white">
-                      <CategoryIcon name={cat.icon} className="h-5 w-5" />
+                    <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-600 group-hover:text-white">
+                      <CategoryIcon name={cat.icon} className="h-4 w-4" />
                     </div>
-                    <span className="rounded-full bg-brand-50 px-3 py-1 font-mono text-xs font-bold text-brand-700">
-                      已收錄 {cat.productCount} 款
+                    <span className="rounded-full bg-brand-50 px-2.5 py-0.5 font-mono text-[11px] font-bold text-brand-700">
+                      {cat.productCount} 款
                     </span>
                   </div>
-                  <h3 className="mt-3.5 text-lg font-extrabold text-slate-900 group-hover:text-brand-700">
+                  <h3 className="mt-3 text-base font-extrabold text-slate-900 group-hover:text-brand-700">
                     {cat.name}
                   </h3>
-                  <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                  <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-600">
                     {cat.description}
                   </p>
                 </div>
-                <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs">
-                  <span className="text-slate-600">更新於 {cat.lastUpdated}</span>
+                <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5 text-[11px]">
+                  <span className="font-mono text-slate-600">{cat.lastUpdated}</span>
                   <span className="font-semibold text-brand-600">
-                    進入深度篩選 →
+                    進入篩選 →
                   </span>
                 </div>
               </Link>
