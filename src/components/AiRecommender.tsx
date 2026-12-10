@@ -17,7 +17,7 @@ import {
   X,
 } from "lucide-react";
 import {
-  getCategoryAiPresets,
+  getCategoryAiMeta,
   HOME_AI_PRESETS,
   runRuleBasedRecommend,
   type AiAppliedFilters,
@@ -94,10 +94,13 @@ export function AiRecommender({
   const lastQueryRef = useRef<string>("");
   const shownIdsRef = useRef<string[]>([]);
 
+  const categoryMeta =
+    mode === "category"
+      ? getCategoryAiMeta(categoryId || "", categoryName)
+      : null;
+
   const presets: AiPresetScenario[] =
-    mode === "home"
-      ? HOME_AI_PRESETS
-      : getCategoryAiPresets(categoryId || "");
+    mode === "home" ? HOME_AI_PRESETS : categoryMeta?.presets ?? [];
 
   // 首頁支援透過 ?bundle=id1,id2,id3 直接還原別人分享的 AI 推薦組合
   useEffect(() => {
@@ -425,10 +428,10 @@ export function AiRecommender({
                   : `AI 條件智慧選（${categoryName || "本品類"}）`}
               </h2>
             </div>
-            <p className="text-[11px] text-slate-500 sm:text-xs">
+            <p className="text-[11px] text-slate-600 sm:text-xs">
               {mode === "home"
                 ? "輸入預算與品項數（如尾牙抽獎、租屋必買），自動規劃跨品類真實商品組合。"
-                : "用白話描述坪數、預算或重視功能，快速挑出最適合的站內機型並一鍵套用篩選。"}
+                : categoryMeta?.subtitle}
             </p>
           </div>
         </div>
@@ -465,7 +468,7 @@ export function AiRecommender({
                 placeholder={
                   mode === "home"
                     ? "例：尾牙預算 2 萬，想要購買 6 個品項，推薦適合的組合..."
-                    : "例：臥室 8 坪要安靜省電、預算一萬內..."
+                    : categoryMeta?.placeholder || "輸入您的預算與重視條件..."
                 }
                 className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-3.5 pr-14 text-xs text-slate-900 shadow-sm outline-none transition placeholder:text-slate-500 focus:border-brand-500 focus:ring-2 focus:ring-brand-500/15 sm:text-sm"
                 aria-label="輸入選購需求"

@@ -842,7 +842,7 @@ export function CategoryExplorer({
           <div
             id="category-filter-sidebar"
             tabIndex={-1}
-            className={`sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-slate-50/70 p-5 outline-none focus:ring-2 focus:ring-brand-400/50 ${
+            className={`no-scrollbar sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-slate-50/70 p-5 outline-none focus:ring-2 focus:ring-brand-400/50 ${
               hasVisibleBar && !collapsed ? "pb-28" : ""
             }`}
           >
@@ -862,10 +862,10 @@ export function CategoryExplorer({
             />
           </div>
 
-          {/* 預算分級快速切換列（商品數 >= 10 時顯示，預設全部商品不傷 SEO） */}
+          {/* 預算分級快速切換列（自動換行零捲軸，商品數 >= 10 時顯示） */}
           {priceTiers && (
             <div
-              className="mb-5 flex items-center gap-2 overflow-x-auto pb-1.5"
+              className="mb-5 flex flex-wrap items-center gap-2"
               role="tablist"
               aria-label="預算分級快速切換"
             >

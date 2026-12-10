@@ -65,81 +65,153 @@ export const HOME_AI_PRESETS: AiPresetScenario[] = [
   },
 ];
 
-export function getCategoryAiPresets(categoryId: string): AiPresetScenario[] {
+export interface CategoryAiMeta {
+  subtitle: string;
+  placeholder: string;
+  presets: AiPresetScenario[];
+}
+
+export function getCategoryAiMeta(
+  categoryId: string,
+  categoryName?: string
+): CategoryAiMeta {
+  const name = categoryName || "本品類";
   switch (categoryId) {
     case "dehumidifiers":
-      return [
-        {
-          id: "dehum-quiet-10k",
-          label: "萬元內臥室極靜音",
-          query: "臥室 8 坪要安靜省電、預算一萬內",
-        },
-        {
-          id: "dehum-clothes-tank",
-          label: "梅雨季烘衣大水箱",
-          query: "梅雨季要乾衣模式、大水箱、預算 1.5 萬內",
-        },
-        {
-          id: "dehum-large-grade1",
-          label: "大坪數客廳一級能效",
-          query: "大坪數 16 坪以上客廳用、一級能效變頻省電",
-        },
-      ];
+      return {
+        subtitle: "描述房間坪數、靜音需求、乾衣或預算，快速挑出最適合的除濕機並套用篩選。",
+        placeholder: "例：臥室 8 坪要安靜省電、預算一萬內...",
+        presets: [
+          { id: "dehum-quiet-10k", label: "萬元內臥室極靜音", query: "臥室 8 坪要安靜省電、預算一萬內" },
+          { id: "dehum-clothes-tank", label: "梅雨季烘衣大水箱", query: "梅雨季要乾衣模式、大水箱、預算 1.5 萬內" },
+          { id: "dehum-large-grade1", label: "大坪數客廳一級能效", query: "大坪數 16 坪以上客廳用、一級能效變頻省電" },
+        ],
+      };
     case "monitors":
-      return [
-        {
-          id: "mon-4k-office-20k",
-          label: "2 萬內護眼辦公 4K",
-          query: "2 萬內辦公文書 4K 螢幕、支援 USB-C 充電",
-        },
-        {
-          id: "mon-oled-gaming",
-          label: "高刷電競 OLED 螢幕",
-          query: "電競遊戲高更新率 OLED 螢幕、預算 3 萬內",
-        },
-        {
-          id: "mon-kvm-dual",
-          label: "KVM 雙機工作遊戲",
-          query: "需要 KVM 切換器兼顧筆電工作與桌機遊戲",
-        },
-      ];
+      return {
+        subtitle: "描述螢幕尺寸、4K／OLED 面板、Type-C 充電或遊戲更新率，秒篩理想螢幕。",
+        placeholder: "例：27 吋 4K 辦公螢幕、要支援 MacBook 65W Type-C 充電...",
+        presets: [
+          { id: "mon-4k-office-20k", label: "2 萬內護眼辦公 4K", query: "2 萬內辦公文書 4K 螢幕、支援 USB-C 充電" },
+          { id: "mon-oled-gaming", label: "高刷電競 OLED 螢幕", query: "電競遊戲高更新率 OLED 螢幕、預算 3 萬內" },
+          { id: "mon-kvm-dual", label: "KVM 雙機工作遊戲", query: "需要 KVM 切換器兼顧筆電工作與桌機遊戲" },
+        ],
+      };
     case "ssds":
-      return [
-        {
-          id: "ssd-2tb-5k",
-          label: "5 千內高速 2TB 系統碟",
-          query: "預算 5000 內、2TB 高速 PCIe 4.0 系統碟",
-        },
-        {
-          id: "ssd-ps5-cp",
-          label: "PS5 擴充高 CP 值首選",
-          query: "PS5 擴充用、預算 6500 內高速 2TB 獨立快取",
-        },
-        {
-          id: "ssd-4tb-tbw",
-          label: "創作者 4TB 高壽命 TBW",
-          query: "剪輯備份用 4TB 大容量高寫入壽命",
-        },
-      ];
+      return {
+        subtitle: "描述儲存容量（1TB/2TB/4TB）、PS5 擴充、讀寫速度或 TBW 壽命需求。",
+        placeholder: "例：PS5 擴充 2TB PCIe 4.0、TLC 顆粒＋獨立 DRAM、預算 5500 內...",
+        presets: [
+          { id: "ssd-2tb-5k", label: "5 千內高速 2TB 系統碟", query: "預算 5000 內、2TB 高速 PCIe 4.0 系統碟" },
+          { id: "ssd-ps5-cp", label: "PS5 擴充高 CP 值首選", query: "PS5 擴充用、預算 6500 內高速 2TB 獨立快取" },
+          { id: "ssd-4tb-tbw", label: "創作者 4TB 高壽命 TBW", query: "剪輯備份用 4TB 大容量高寫入壽命" },
+        ],
+      };
+    case "power-banks":
+      return {
+        subtitle: "描述電池容量、快充瓦數、是否要可上飛機、Qi2 磁吸或自帶線。",
+        placeholder: "例：出國可上飛機 10000mAh、要 Qi2 磁吸或自帶線、預算 1500 內...",
+        presets: [
+          { id: "pb-flight-10k", label: "可上飛機 10000mAh 輕巧", query: "出國可上飛機 10000mAh、輕巧好帶、預算 1500 內" },
+          { id: "pb-qi2-magsafe", label: "Qi2 磁吸無線快充", query: "支援 Qi2 MagSafe 磁吸無線充電、iPhone 專用" },
+          { id: "pb-laptop-100w", label: "筆電用 100W+ 高瓦數", query: "可充筆電 100W 以上高輸出、20000mAh 以上大容量" },
+        ],
+      };
+    case "dishwashers":
+      return {
+        subtitle: "描述安裝方式（桌上型免改廚櫃／獨立式）、家庭人份與烘乾需求。",
+        placeholder: "例：租屋免改廚櫃桌上型、6 人份以上、要有熱風烘乾...",
+        presets: [
+          { id: "dw-countertop", label: "租屋免安裝桌上型", query: "租屋免改廚櫃桌上型洗碗機、預算 2.5 萬內" },
+          { id: "dw-family-12", label: "4 人家庭大容量獨立式", query: "獨立式 12 人份以上、適合小家庭洗鍋具" },
+          { id: "dw-dry-zeolith", label: "沸石／自動開門強烘乾", query: "重視烘乾效果、沸石烘乾或自動開門排濕" },
+        ],
+      };
+    case "air-conditioners":
+      return {
+        subtitle: "描述空間坪數、冷暖變頻、一級能效 CSPF 省電或智慧聯網需求。",
+        placeholder: "例：6 坪臥室一級能效冷暖變頻、CSPF 高省電、預算 4 萬內...",
+        presets: [
+          { id: "ac-bedroom-6p", label: "4～6 坪臥室省電冷暖", query: "5 坪臥室一級能效冷暖變頻、預算 4 萬內" },
+          { id: "ac-living-large", label: "客廳大坪數高冷房", query: "10 坪以上客廳用高冷房 kW 變頻冷氣" },
+          { id: "ac-wifi-app", label: "支援手機 App 遠端控制", query: "支援 Wi-Fi App 遠端開機、高 CSPF 省電款" },
+        ],
+      };
+    case "air-purifiers":
+      return {
+        subtitle: "描述適用坪數、CADR 清淨效率、過敏 HEPA 濾網或夜間靜音需求。",
+        placeholder: "例：過敏族臥室 8 坪、HEPA 濾網要安靜、預算 1.2 萬內...",
+        presets: [
+          { id: "ap-allergy-quiet", label: "過敏臥室極靜音 HEPA", query: "過敏臥室用、安靜低噪音 HEPA 清淨機" },
+          { id: "ap-pet-odor", label: "養毛孩除臭大坪數", query: "客廳大坪數除臭、高 CADR 清淨機" },
+          { id: "ap-budget-10k", label: "萬元內高 CP 值入門", query: "預算一萬內高 CP 值空氣清淨機" },
+        ],
+      };
+    case "tvs":
+      return {
+        subtitle: "描述電視尺寸（55/65 吋）、Mini-LED／OLED 面板、120Hz 遊戲或預算。",
+        placeholder: "例：65 吋 4K Mini-LED、支援 HDMI 2.1 玩 PS5、預算 4 萬內...",
+        presets: [
+          { id: "tv-ps5-120hz", label: "PS5 4K 120Hz 遊戲電視", query: "65 吋支援 120Hz 與 HDMI 2.1 玩 PS5" },
+          { id: "tv-miniled-oled", label: "高對比 Mini-LED／OLED", query: "追劇看電影首選 Mini-LED 或 OLED 高畫質" },
+          { id: "tv-budget-30k", label: "3 萬內高 CP 值大螢幕", query: "預算 3 萬內 55～65 吋 Google TV" },
+        ],
+      };
+    case "keyboards":
+      return {
+        subtitle: "描述配列（75%/100%）、無線三模、靜音軸體、熱插拔或 Mac 相容需求。",
+        placeholder: "例：辦公室用無線三模、支援 Mac 配列、安靜好打、預算 4000 內...",
+        presets: [
+          { id: "kb-office-mac", label: "Mac 無線三模靜音辦公", query: "支援 Mac 配列、無線三模安靜打字辦公" },
+          { id: "kb-hotswap-75", label: "75% 精簡熱插拔機械軸", query: "75% 精簡配列、支援熱插拔機械軸鍵盤" },
+          { id: "kb-budget-3k", label: "3 千內高 CP 值機械鍵盤", query: "預算 3000 內高 CP 值無線機械鍵盤" },
+        ],
+      };
+    case "smartwatches":
+      return {
+        subtitle: "描述手機系統（iOS/Android）、運動 GPS 續航天數、重量或健康監測需求。",
+        placeholder: "例：跑馬拉松長續航 GPS、重量輕、預算 1.5 萬內...",
+        presets: [
+          { id: "sw-run-gps", label: "長續航運動 GPS 跑錶", query: "跑步運動用、長續航精準 GPS 智慧手錶" },
+          { id: "sw-daily-light", label: "輕量日常通知＋健康監測", query: "日常配戴輕巧、心率睡眠監測與行動支付" },
+          { id: "sw-budget-10k", label: "萬元內高 CP 值首選", query: "預算一萬內高 CP 值智慧手錶" },
+        ],
+      };
+    case "nas":
+      return {
+        subtitle: "描述硬碟槽數（2-Bay/4-Bay）、2.5G 網速、照片備份或影音剪輯需求。",
+        placeholder: "例：家庭照片備份 2-Bay、操作簡單、預算 1.5 萬內...",
+        presets: [
+          { id: "nas-home-2bay", label: "家庭照片備份入門 2-Bay", query: "家庭手機照片備份、2-Bay 入門預算 1.5 萬內" },
+          { id: "nas-4bay-25g", label: "進階 4-Bay 高速 2.5G", query: "4-Bay 大容量擴充、支援 2.5GbE 高速傳輸" },
+          { id: "nas-flagship", label: "工作室高擴充旗艦 NAS", query: "多人協作剪輯、高效能擴充旗艦 NAS" },
+        ],
+      };
+    case "projectors":
+      return {
+        subtitle: "描述亮度流明、4K 解析度、自動對焦梯修、內建 Google TV 或露營攜帶需求。",
+        placeholder: "例：租屋房間投影、自動對焦＋內建 Google TV、預算 2.5 萬內...",
+        presets: [
+          { id: "proj-renter-tv", label: "租屋免接盒 Google TV", query: "租屋房間用、自動對焦＋內建 Google TV" },
+          { id: "proj-4k-bright", label: "客廳高亮度 4K 劇院", query: "客廳開燈也能看的高流明 4K 投影機" },
+          { id: "proj-portable", label: "露營攜帶內建電池", query: "露營戶外用、輕巧內建電池投影機" },
+        ],
+      };
     default:
-      return [
-        {
-          id: "gen-budget",
-          label: "高 CP 值入門首選",
-          query: "預算親民、高 CP 值入門推薦",
-        },
-        {
-          id: "gen-mainstream",
-          label: "主流規格均衡推薦",
-          query: "主流價位規格均衡耐用推薦",
-        },
-        {
-          id: "gen-flagship",
-          label: "頂規旗艦一次到位",
-          query: "不限預算、規格最完整的旗艦款推薦",
-        },
-      ];
+      return {
+        subtitle: `用白話描述您的預算、使用情境或重視的 ${name} 規格，快速篩出最適合的站內機型。`,
+        placeholder: `例：預算內高 CP 值 ${name}、重視耐用與保固...`,
+        presets: [
+          { id: "gen-budget", label: `高 CP 值入門 ${name}`, query: `預算親民、高 CP 值入門 ${name} 推薦` },
+          { id: "gen-mainstream", label: "主流規格均衡推薦", query: `主流價位規格均衡耐用的 ${name} 推薦` },
+          { id: "gen-flagship", label: "頂規旗艦一次到位", query: `不限預算、規格最完整的旗艦 ${name} 推薦` },
+        ],
+      };
   }
+}
+
+export function getCategoryAiPresets(categoryId: string): AiPresetScenario[] {
+  return getCategoryAiMeta(categoryId).presets;
 }
 
 export function parseBudgetTwd(query: string): number | null {

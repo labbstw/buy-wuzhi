@@ -131,3 +131,12 @@ dialog.modern-dialog[open]::backdrop {
 input[type="range"].spec-slider {
   @apply h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-slate-200 accent-brand-600;
 }
+
+/* 隱藏原生系統捲軸但保留平滑捲動 */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
