@@ -31,6 +31,10 @@ permissions:
   contents: write
   deployments: write
 
+concurrency:
+  group: catalog-auto-expand
+  cancel-in-progress: false
+
 jobs:
   daily-expand:
     runs-on: ubuntu-latest
