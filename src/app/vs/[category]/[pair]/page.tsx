@@ -19,9 +19,14 @@ import {
   formatSpecValue,
 } from "@/lib/format";
 import { getTopVsPairs } from "@/lib/seo";
-import { MIN_PRODUCTS_FOR_INDEX, SITE_NAME, SITE_URL } from "@config/site";
+import {
+  MAX_INDEXED_VS_PAIRS,
+  MIN_PRODUCTS_FOR_INDEX,
+  SITE_NAME,
+  SITE_URL,
+} from "@config/site";
 import { AffiliateButtons } from "@/components/AffiliateButtons";
-import { ProductVisualCard } from "@/components/ProductVisualCard";
+import { ProductImage } from "@/components/ProductImage";
 import { JsonLd } from "@/components/JsonLd";
 
 export function generateStaticParams() {
@@ -54,10 +59,15 @@ export async function generateMetadata({
     const found = resolvePair(category, pair);
     if (!found) return { title: "找不到比較組合" };
     const { a, b } = found;
-    const isIndexed = allInCat.length >= MIN_PRODUCTS_FOR_INDEX;
-    const ogImg = isIndexed
-      ? `${SITE_URL}/og/vs-${category}-${pair}.png`
-      : `${SITE_URL}/og/home.png`;
+    const topIndexedSlugs = new Set(
+      getTopVsPairs(category, allInCat, MAX_INDEXED_VS_PAIRS).map((p) => p.slug)
+    );
+    const isIndexed =
+      allInCat.length >= MIN_PRODUCTS_FOR_INDEX && topIndexedSlugs.has(pair);
+    const ogImg =
+      allInCat.length >= MIN_PRODUCTS_FOR_INDEX
+        ? `${SITE_URL}/og/vs-${category}-${pair}.png`
+        : `${SITE_URL}/og/home.png`;
     const title = `${a.brand.split(" ")[0]} ${a.model} vs ${b.brand.split(" ")[0]} ${b.model} 規格差異比較｜哪台值得買？（2026）`;
     const description = `深入比較 ${a.brand} ${a.model}（${formatCurrencyTwd(
       a.msrp_twd
@@ -239,7 +249,7 @@ export default async function VsComparePage({
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           <div className="rounded-2xl border border-brand-200/80 bg-brand-50/40 p-5">
             <div className="mb-3.5">
-              <ProductVisualCard product={a} schema={schema} variant="card" />
+              <ProductImage product={a} schema={schema} variant="card" />
             </div>
             <h2 className="text-sm font-extrabold text-brand-900">
               什麼時候選 {a.brand.split(" ")[0]} {a.model}？
@@ -266,7 +276,7 @@ export default async function VsComparePage({
 
           <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
             <div className="mb-3.5">
-              <ProductVisualCard product={b} schema={schema} variant="card" />
+              <ProductImage product={b} schema={schema} variant="card" />
             </div>
             <h2 className="text-sm font-extrabold text-slate-900">
               什麼時候選 {b.brand.split(" ")[0]} {b.model}？

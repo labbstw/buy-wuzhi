@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Mail, MessageSquareWarning } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "資料勘誤與聯絡我們｜BUY物誌",
+  title: "資料勘誤與聯絡我們",
   description:
     "發現商品規格誤植、缺漏新型號或有商業合作需求？歡迎透過本頁與 BUY物誌團隊聯繫。",
   alternates: { canonical: "/contact/" },

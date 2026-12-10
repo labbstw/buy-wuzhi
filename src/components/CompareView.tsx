@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import {
   Check,
   CheckCircle2,
+  Loader2,
   MinusCircle,
   Plus,
   Scale,
@@ -13,12 +13,7 @@ import {
   Trophy,
   X,
 } from "lucide-react";
-import type {
-  CategorySchema,
-  CategorySummary,
-  Product,
-  SchemaField,
-} from "@/types/catalog";
+import type { CategorySchema, Product, SchemaField } from "@/types/catalog";
 import {
   findBestProductIds,
   formatCurrencyTwd,
@@ -26,69 +21,119 @@ import {
 } from "@/lib/format";
 import { useCompare } from "./CompareContext";
 
+export interface CompareCategoryOption {
+  id: string;
+  name: string;
+  shortName: string;
+  group?: string;
+  productCount: number;
+}
+
+interface CategoryBundle {
+  schema: CategorySchema;
+  products: Product[];
+}
+
 export function CompareView({
   categories,
-  schemas,
-  productsByCategory,
 }: {
-  categories: CategorySummary[];
-  schemas: Record<string, CategorySchema>;
-  productsByCategory: Record<string, Product[]>;
+  categories: CompareCategoryOption[];
 }) {
-  const searchParams = useSearchParams();
   const { items: ctxItems, activeCategoryId: ctxCategoryId } = useCompare();
 
-  const urlCat = searchParams.get("category");
-  const urlIds = searchParams.get("ids");
+  const validCatIds = useMemo(
+    () => new Set(categories.map((c) => c.id)),
+    [categories]
+  );
 
-  const defaultCat =
-    (urlCat && schemas[urlCat] ? urlCat : null) ??
-    (ctxCategoryId && schemas[ctxCategoryId] ? ctxCategoryId : null) ??
-    categories[0]?.id ??
-    "";
-
-  const [categoryId, setCategoryId] = useState<string>(defaultCat);
-  const [selectedIds, setSelectedIds] = useState<string[]>(() => {
-    if (urlCat && urlIds && productsByCategory[urlCat]) {
-      const validSet = new Set(productsByCategory[urlCat].map((p) => p.id));
-      const parsed = urlIds
-        .split(",")
-        .filter((id) => validSet.has(id))
-        .slice(0, 4);
-      if (parsed.length > 0) return parsed;
-    }
-    if (ctxItems.length > 0 && ctxCategoryId === defaultCat) {
-      return ctxItems.map((i) => i.id).slice(0, 4);
-    }
-    // 預設帶入前 3 款示範，讓使用者一進來就看得到豐富比較表
-    return (productsByCategory[defaultCat] ?? []).slice(0, 3).map((p) => p.id);
-  });
-
+  const [categoryId, setCategoryId] = useState<string>(
+    categories[0]?.id ?? "dehumidifiers"
+  );
+  const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [bundle, setBundle] = useState<CategoryBundle | null>(null);
+  const [loading, setLoading] = useState<boolean>(true);
   const [onlyDifferences, setOnlyDifferences] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  // 若透過 URL 跳轉進來，同步狀態
-  const searchKey = searchParams.toString();
+  const cacheRef = useRef<Map<string, CategoryBundle>>(new Map());
+  const pendingUrlIdsRef = useRef<string[] | null>(null);
+  const hydratedRef = useRef(false);
+
+  // Client 掛載時讀取 URL Query 或跨頁比較清單（不依賴 useSearchParams，保留靜態 H1 與 <50KB HTML）
   useEffect(() => {
-    const sp = new URLSearchParams(searchKey);
-    const c = sp.get("category");
-    const ids = sp.get("ids");
-    if (c && schemas[c]) {
-      setCategoryId(c);
-      if (ids && productsByCategory[c]) {
-        const validSet = new Set(productsByCategory[c].map((p) => p.id));
-        const parsed = ids
-          .split(",")
-          .filter((id) => validSet.has(id))
-          .slice(0, 4);
-        if (parsed.length > 0) setSelectedIds(parsed);
+    const sp = new URLSearchParams(window.location.search);
+    const urlCat = sp.get("category");
+    const urlIds = sp.get("ids");
+
+    let nextCat = categories[0]?.id ?? "dehumidifiers";
+    if (urlCat && validCatIds.has(urlCat)) {
+      nextCat = urlCat;
+      if (urlIds) {
+        pendingUrlIdsRef.current = urlIds.split(",").filter(Boolean).slice(0, 4);
+      }
+    } else if (ctxCategoryId && validCatIds.has(ctxCategoryId)) {
+      nextCat = ctxCategoryId;
+      if (ctxItems.length > 0) {
+        pendingUrlIdsRef.current = ctxItems.map((i) => i.id).slice(0, 4);
       }
     }
-  }, [searchKey, schemas, productsByCategory]);
+    hydratedRef.current = true;
+    setCategoryId(nextCat);
+  }, [categories, validCatIds, ctxCategoryId, ctxItems]);
+
+  // 依目前選中品類動態載入精簡 JSON（/data/categories/[slug].json）
+  useEffect(() => {
+    if (!categoryId) return;
+    let cancelled = false;
+
+    const applyBundle = (data: CategoryBundle) => {
+      setBundle(data);
+      setLoading(false);
+      const validSet = new Set(data.products.map((p) => p.id));
+      if (pendingUrlIdsRef.current) {
+        const matched = pendingUrlIdsRef.current
+          .filter((id) => validSet.has(id))
+          .slice(0, 4);
+        pendingUrlIdsRef.current = null;
+        if (matched.length > 0) {
+          setSelectedIds(matched);
+          return;
+        }
+      }
+      setSelectedIds(data.products.slice(0, 3).map((p) => p.id));
+    };
+
+    const cached = cacheRef.current.get(categoryId);
+    if (cached) {
+      applyBundle(cached);
+      return;
+    }
+
+    setLoading(true);
+    fetch(`/data/categories/${encodeURIComponent(categoryId)}.json`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<CategoryBundle>;
+      })
+      .then((data) => {
+        cacheRef.current.set(categoryId, data);
+        if (!cancelled) applyBundle(data);
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setBundle(null);
+          setLoading(false);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [categoryId]);
 
   // 同步 URL Query 方便分享比較表
   useEffect(() => {
-    if (!categoryId || selectedIds.length === 0) return;
+    if (!hydratedRef.current || !categoryId || selectedIds.length === 0) return;
     const params = new URLSearchParams();
     params.set("category", categoryId);
     params.set("ids", selectedIds.join(","));
@@ -99,8 +144,8 @@ export function CompareView({
     );
   }, [categoryId, selectedIds]);
 
-  const schema = schemas[categoryId];
-  const allInCat = productsByCategory[categoryId] ?? [];
+  const schema = bundle?.schema ?? null;
+  const allInCat = bundle?.products ?? [];
 
   const comparedProducts = useMemo(() => {
     const map = new Map(allInCat.map((p) => [p.id, p]));
@@ -115,9 +160,8 @@ export function CompareView({
   );
 
   const handleCategoryChange = (nextCat: string) => {
+    pendingUrlIdsRef.current = null;
     setCategoryId(nextCat);
-    const nextProducts = productsByCategory[nextCat] ?? [];
-    setSelectedIds(nextProducts.slice(0, 3).map((p) => p.id));
   };
 
   const removeProduct = (id: string) => {
@@ -142,14 +186,6 @@ export function CompareView({
     }
   };
 
-  if (!schema) {
-    return (
-      <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-slate-500">
-        找不到可用的品類資料。
-      </div>
-    );
-  }
-
   const bestPriceIds = findBestProductIds(
     comparedProducts,
     (p) => p.msrp_twd,
@@ -166,7 +202,7 @@ export function CompareView({
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-      {/* 標題與控制列 */}
+      {/* 標題與控制列（靜態 HTML 直接渲染 H1） */}
       <div className="flex flex-col gap-4 border-b border-slate-200 pb-6 md:flex-row md:items-end md:justify-between">
         <div>
           <div className="flex items-center gap-2 text-xs text-slate-500">
@@ -178,7 +214,7 @@ export function CompareView({
           </div>
           <h1 className="mt-2 flex items-center gap-2.5 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
             <Scale className="h-7 w-7 text-brand-600" />
-            橫向規格並排比較
+            跨商品並排規格比較器
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">
             最多同時比較 4 款同品類商品，系統將自動標示各數值欄位的最佳表現。
@@ -186,7 +222,6 @@ export function CompareView({
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
-          {/* 精簡分組品類下拉選單（支援數百品類不爆版） */}
           <label className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-600 shadow-sm">
             <span className="text-slate-600">品類</span>
             <select
@@ -211,7 +246,6 @@ export function CompareView({
             </select>
           </label>
 
-          {/* 僅顯示差異欄位開關 */}
           <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 shadow-sm">
             <input
               type="checkbox"
@@ -243,7 +277,7 @@ export function CompareView({
       </div>
 
       {/* 新增比較型號工具列 */}
-      {selectedIds.length < 4 && availableToAdd.length > 0 && (
+      {!loading && selectedIds.length < 4 && availableToAdd.length > 0 && (
         <div className="mt-5 flex flex-wrap items-center gap-3 rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3">
           <span className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700">
             <Plus className="h-4 w-4 text-brand-600" />
@@ -270,7 +304,12 @@ export function CompareView({
         </div>
       )}
 
-      {comparedProducts.length === 0 ? (
+      {loading ? (
+        <div className="mt-8 flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white py-16 text-sm font-medium text-slate-600">
+          <Loader2 className="h-4 w-4 animate-spin text-brand-600" />
+          正在載入該品類規格資料...
+        </div>
+      ) : !schema || comparedProducts.length === 0 ? (
         <div className="mt-8 rounded-2xl border border-dashed border-slate-300 py-16 text-center">
           <p className="text-sm font-semibold text-slate-700">
             尚未選擇要比較的商品
@@ -279,7 +318,7 @@ export function CompareView({
             href={`/category/${categoryId}/`}
             className="mt-4 inline-flex items-center rounded-xl bg-brand-600 px-4 py-2 text-xs font-semibold text-white hover:bg-brand-700"
           >
-            前往 {schema.name} 挑選型號
+            前往 {schema?.name || "商品列表"} 挑選型號
           </Link>
         </div>
       ) : (
@@ -287,7 +326,7 @@ export function CompareView({
           <table className="w-full min-w-[680px] border-collapse text-left">
             <thead>
               <tr className="border-b border-slate-200 bg-slate-50/90">
-                <th className="sticky left-0 z-10 w-48 bg-slate-50/95 p-4 align-bottom text-xs font-bold text-slate-500 shadow-[1px_0_0_0_#e2e8f0]">
+                <th className="sticky left-0 z-10 w-48 bg-slate-50/95 p-4 align-bottom text-xs font-bold text-slate-600 shadow-[1px_0_0_0_#e2e8f0]">
                   規格項目
                 </th>
                 {comparedProducts.map((product) => (
@@ -316,7 +355,7 @@ export function CompareView({
                         <X className="h-4 w-4" />
                       </button>
                     </div>
-                    <p className="mt-1.5 line-clamp-2 text-[11px] font-normal leading-relaxed text-slate-500">
+                    <p className="mt-1.5 line-clamp-2 text-[11px] font-normal leading-relaxed text-slate-600">
                       {product.tagline}
                     </p>
                   </th>
@@ -325,7 +364,6 @@ export function CompareView({
             </thead>
 
             <tbody className="divide-y divide-slate-100 text-sm">
-              {/* 官方參考定價列 */}
               <tr className="bg-brand-50/30">
                 <th className="sticky left-0 z-10 bg-slate-50 px-4 py-3.5 text-xs font-bold text-slate-800 shadow-[1px_0_0_0_#e2e8f0]">
                   官方參考定價
@@ -357,7 +395,6 @@ export function CompareView({
                 })}
               </tr>
 
-              {/* 依 Schema 分組渲染所有規格列 */}
               {schema.groups.map((group) => {
                 const groupFields = schema.fields.filter(
                   (f) => f.group === group.id
@@ -378,7 +415,6 @@ export function CompareView({
                 );
               })}
 
-              {/* 底部詳情頁連結列 */}
               <tr className="bg-slate-50/70">
                 <th className="sticky left-0 z-10 bg-slate-50 px-4 py-4 text-xs font-bold text-slate-600 shadow-[1px_0_0_0_#e2e8f0]">
                   詳細評析與查價

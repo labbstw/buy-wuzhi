@@ -4,8 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
+  Check,
   ChevronDown,
   ChevronUp,
+  Copy,
+  Link2,
   Loader2,
   Scale,
   SlidersHorizontal,
@@ -82,6 +85,8 @@ export function AiRecommender({
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<AiRecommendResponse | null>(null);
   const [appliedNotice, setAppliedNotice] = useState(false);
+  const [copiedLink, setCopiedLink] = useState(false);
+  const [copiedText, setCopiedText] = useState(false);
 
   const [turnstileToken, setTurnstileToken] = useState<string>("");
   const turnstileRef = useRef<HTMLDivElement | null>(null);
@@ -93,6 +98,56 @@ export function AiRecommender({
     mode === "home"
       ? HOME_AI_PRESETS
       : getCategoryAiPresets(categoryId || "");
+
+  // 首頁支援透過 ?bundle=id1,id2,id3 直接還原別人分享的 AI 推薦組合
+  useEffect(() => {
+    if (mode !== "home") return;
+    const sp = new URLSearchParams(window.location.search);
+    const rawBundle = sp.get("bundle");
+    if (!rawBundle) return;
+    const ids = rawBundle
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean)
+      .slice(0, 10);
+    if (ids.length === 0) return;
+
+    let cancelled = false;
+    setLoading(true);
+    loadAiCatalog()
+      .then((catalog) => {
+        if (cancelled) return;
+        const map = new Map(catalog.map((c) => [c.id, c]));
+        const matched = ids
+          .map((id) => map.get(id))
+          .filter((item): item is AiCatalogItem => Boolean(item));
+        if (matched.length === 0) return;
+        const total = matched.reduce((sum, p) => sum + (p.msrp_twd ?? 0), 0);
+        setResult({
+          summary: `已還原分享的 ${matched.length} 款跨品類精選組合，合計參考定價 ${formatCurrencyTwd(
+            total
+          )}。`,
+          totalPriceTwd: total,
+          recommendations: matched.map((p) => ({
+            category: p.categoryId,
+            id: p.id,
+            reason: p.tagline,
+            product: p,
+          })),
+          source: "preset_cache",
+        });
+      })
+      .catch(() => {
+        // ignore invalid bundle
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [mode]);
 
   // 僅在設定 NEXT_PUBLIC_TURNSTILE_SITE_KEY 時按需載入 Turnstile
   useEffect(() => {
@@ -274,6 +329,74 @@ export function AiRecommender({
         (result.appliedFilters.booleans &&
           Object.values(result.appliedFilters.booleans).some(Boolean)))
   );
+
+  const buildBundleShareUrl = () => {
+    if (!result || result.recommendations.length === 0) return "";
+    const ids = result.recommendations.map((r) => r.id).join(",");
+    const origin =
+      typeof window !== "undefined"
+        ? window.location.origin
+        : "https://buywho.pages.dev";
+    return `${origin}/?bundle=${encodeURIComponent(ids)}`;
+  };
+
+  const handleCopyShareLink = async () => {
+    const url = buildBundleShareUrl();
+    if (!url) return;
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopiedLink(true);
+      setTimeout(() => setCopiedLink(false), 2200);
+    } catch {
+      // ignore
+    }
+  };
+
+  const handleCopyPlainText = async () => {
+    if (!result || result.recommendations.length === 0) return;
+    const shareUrl = buildBundleShareUrl();
+    const totalLine =
+      typeof result.totalPriceTwd === "number"
+        ? `💰 總參考預算：${formatCurrencyTwd(result.totalPriceTwd)}${
+            typeof result.budgetTwd === "number" &&
+            result.budgetTwd >= result.totalPriceTwd
+              ? `（預算 ${formatCurrencyTwd(result.budgetTwd)}，省下 ${formatCurrencyTwd(
+                  result.budgetTwd - result.totalPriceTwd
+                )}）`
+              : ""
+          }`
+        : "";
+    const itemLines = result.recommendations
+      .map((rec, i) => {
+        const p = rec.product;
+        if (!p) return null;
+        return `${i + 1}. 【${p.categoryName}】${p.brand} ${p.model}｜${formatCurrencyTwd(
+          p.msrp_twd
+        )}\n   亮點：${rec.reason}`;
+      })
+      .filter(Boolean)
+      .join("\n");
+
+    const text = [
+      `【BUY物誌 AI 智慧選推薦清單】`,
+      result.summary,
+      totalLine,
+      "",
+      itemLines,
+      "",
+      `🔗 完整規格與查價連結：${shareUrl}`,
+    ]
+      .filter((line) => line !== "")
+      .join("\n");
+
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedText(true);
+      setTimeout(() => setCopiedText(false), 2200);
+    } catch {
+      // ignore
+    }
+  };
 
   const compareUrl =
     mode === "category" && categoryId && result && result.recommendations.length >= 2
@@ -503,9 +626,51 @@ export function AiRecommender({
                 })}
               </div>
 
-              {/* 底部高轉換 CTA 列 */}
-              {(compareUrl || (onApplyFilters && hasApplicableFilters)) && (
+              {/* 底部高轉換 CTA 與社群分享列 */}
+              {(mode === "home" ||
+                compareUrl ||
+                (onApplyFilters && hasApplicableFilters)) && (
                 <div className="mt-4 flex flex-wrap items-center gap-2.5 border-t border-slate-100 pt-3.5">
+                  {mode === "home" && result.recommendations.length > 0 && (
+                    <>
+                      <button
+                        type="button"
+                        onClick={handleCopyShareLink}
+                        className="inline-flex items-center gap-1.5 rounded-xl border border-brand-200 bg-brand-50 px-3.5 py-2 text-xs font-bold text-brand-700 transition hover:bg-brand-100"
+                      >
+                        {copiedLink ? (
+                          <>
+                            <Check className="h-3.5 w-3.5 text-emerald-600" />
+                            已複製結果連結
+                          </>
+                        ) : (
+                          <>
+                            <Link2 className="h-3.5 w-3.5" />
+                            複製結果連結
+                          </>
+                        )}
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={handleCopyPlainText}
+                        className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 transition hover:border-brand-300 hover:text-brand-700"
+                      >
+                        {copiedText ? (
+                          <>
+                            <Check className="h-3.5 w-3.5 text-emerald-600" />
+                            已複製純文字清單
+                          </>
+                        ) : (
+                          <>
+                            <Copy className="h-3.5 w-3.5" />
+                            複製純文字清單（PTT / Dcard / Threads）
+                          </>
+                        )}
+                      </button>
+                    </>
+                  )}
+
                   {compareUrl && (
                     <Link
                       href={compareUrl}

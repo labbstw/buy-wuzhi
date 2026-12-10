@@ -7,6 +7,10 @@ import {
   getCategorySchema,
   getProductsByCategory,
 } from "@/lib/data";
+import {
+  computePriceTiers,
+  getNumericBounds,
+} from "@/lib/format";
 import { getGuidesByCategory, getTopVsPairs } from "@/lib/seo";
 import { MIN_PRODUCTS_FOR_INDEX, SITE_URL } from "@config/site";
 import { CategoryExplorer } from "@/components/CategoryExplorer";
@@ -115,12 +119,75 @@ export default async function CategoryPage({
     numberOfItems: products.length,
   };
 
+  const neededSpecIds = new Set<string>([
+    ...schema.cardSpecIds,
+    ...schema.fields.filter((f) => f.filterable).map((f) => f.id),
+    ...schema.sortOptions
+      .filter((s) => s.field.startsWith("specs."))
+      .map((s) => s.field.slice(6)),
+  ]);
+
+  // 精簡並僅傳入首屏前 16 款至 Client Component（其餘機型於互動篩選或載入更多時由 /data/categories/[slug].json 非同步載入），將 HTML 壓低至 < 200 KB
+  const initialProducts = products.slice(0, 16).map((p) => {
+    const slimSpecs: typeof p.specs = {};
+    for (const key of neededSpecIds) {
+      if (p.specs[key] !== undefined && p.specs[key] !== null) {
+        slimSpecs[key] = p.specs[key];
+      }
+    }
+    return {
+      id: p.id,
+      categoryId: p.categoryId,
+      brand: p.brand,
+      model: p.model,
+      name: p.name,
+      tagline: p.tagline,
+      buyingTip: p.buyingTip,
+      msrp_twd: p.msrp_twd,
+      priceUpdatedAt: "",
+      releaseYear: p.releaseYear,
+      isEvergreen: p.isEvergreen,
+      lifecycleStatus: p.lifecycleStatus,
+      last_updated: "",
+      image: p.image,
+      imageAlt: p.imageAlt,
+      specs: slimSpecs,
+      pros: [],
+      cons: [],
+      links: {},
+    };
+  });
+
+  const allBrands = Array.from(new Set(products.map((p) => p.brand))).sort();
+  const prices = products
+    .map((p) => p.msrp_twd)
+    .filter((v): v is number => typeof v === "number");
+  const initialPriceBounds =
+    prices.length > 0
+      ? { min: Math.min(...prices), max: Math.max(...prices) }
+      : { min: 0, max: 50000 };
+  const initialFieldBounds: Record<string, { min: number; max: number }> = {};
+  for (const field of schema.fields) {
+    if (field.filterable && field.filterType === "range") {
+      initialFieldBounds[field.id] = getNumericBounds(products, field.id);
+    }
+  }
+  const initialPriceTiers = computePriceTiers(products);
+
   return (
     <>
       <JsonLd data={breadcrumbLd} />
       <JsonLd data={collectionLd} />
       <JsonLd data={itemListLd} />
-      <CategoryExplorer schema={schema} products={products} />
+      <CategoryExplorer
+        schema={schema}
+        products={initialProducts}
+        totalProductCount={products.length}
+        initialBrands={allBrands}
+        initialPriceBounds={initialPriceBounds}
+        initialFieldBounds={initialFieldBounds}
+        initialPriceTiers={initialPriceTiers}
+      />
 
       {/* SEO 內部連結區：選購情境指南 + 熱門 A vs B 靜態對比 */}
       <section className="mx-auto mt-12 max-w-7xl space-y-10 border-t border-slate-200 px-4 pt-10 sm:px-6 lg:px-8">

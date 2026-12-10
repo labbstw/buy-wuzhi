@@ -13,6 +13,7 @@ import { formatCurrencyTwd, formatSpecValue } from "@/lib/format";
 import { getGuideBySlug, SEO_GUIDES } from "@/lib/seo";
 import { SITE_NAME, SITE_URL } from "@config/site";
 import { JsonLd } from "@/components/JsonLd";
+import { ProductImage } from "@/components/ProductImage";
 
 export function generateStaticParams() {
   return SEO_GUIDES.map((g) => ({
@@ -195,6 +196,9 @@ export default async function GuidePage({
               className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-brand-300 hover:shadow-md"
             >
               <div>
+                <div className="mb-3.5">
+                  <ProductImage product={p} schema={schema} variant="card" />
+                </div>
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <div className="flex items-center gap-1.5">

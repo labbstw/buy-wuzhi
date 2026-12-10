@@ -20,9 +20,10 @@ import {
   formatSpecValue,
   getNumericBounds,
   type PriceTierKey,
+  type PriceTiersInfo,
 } from "@/lib/format";
 import { useCompare } from "./CompareContext";
-import { ProductVisualCard } from "./ProductVisualCard";
+import { ProductImage } from "./ProductImage";
 import { AiRecommender } from "./AiRecommender";
 import type { AiAppliedFilters } from "@/lib/ai-recommender";
 
@@ -114,27 +115,72 @@ function parseInitialFilters(
 
 export function CategoryExplorer({
   schema,
-  products,
+  products: initialProducts,
+  totalProductCount,
+  initialBrands,
+  initialPriceBounds,
+  initialFieldBounds,
+  initialPriceTiers,
 }: {
   schema: CategorySchema;
   products: Product[];
+  totalProductCount?: number;
+  initialBrands?: string[];
+  initialPriceBounds?: { min: number; max: number };
+  initialFieldBounds?: Record<string, { min: number; max: number }>;
+  initialPriceTiers?: PriceTiersInfo | null;
 }) {
   const { isSelected, toggleItem, hasVisibleBar, collapsed } = useCompare();
-  const priceTiers = useMemo(() => computePriceTiers(products), [products]);
+  const [products, setProducts] = useState<Product[]>(initialProducts);
+  const fullLoadedRef = useRef(
+    !totalProductCount || initialProducts.length >= totalProductCount
+  );
+  const fullLoadingRef = useRef(false);
+
+  const ensureFullProductsLoaded = () => {
+    if (fullLoadedRef.current || fullLoadingRef.current) return;
+    fullLoadingRef.current = true;
+    fetch(`/data/categories/${encodeURIComponent(schema.categoryId)}.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { products?: Product[] } | null) => {
+        if (data?.products && data.products.length > 0) {
+          setProducts(data.products);
+          fullLoadedRef.current = true;
+        }
+      })
+      .catch(() => {
+        // ignore
+      })
+      .finally(() => {
+        fullLoadingRef.current = false;
+      });
+  };
+
+  const priceTiers = useMemo(
+    () =>
+      fullLoadedRef.current
+        ? computePriceTiers(products)
+        : initialPriceTiers ?? computePriceTiers(products),
+    [products, initialPriceTiers]
+  );
 
   const [filters, setFilters] = useState<FilterState>(() =>
     parseInitialFilters(new URLSearchParams(), schema)
   );
   const urlHydratedRef = useRef(false);
+  const INITIAL_VISIBLE = 16;
+  const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE);
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  // 於 client 掛載時從瀏覽器 URL Query 還原篩選條件（不依賴 useSearchParams，確保靜態 HTML 完整預渲染商品列表）
+  // 於 client 掛載時從瀏覽器 URL Query 還原篩選條件（若有篩選參數立即非同步補齊完整品類資料）
   useEffect(() => {
     const syncFromUrl = () => {
-      setFilters(
-        parseInitialFilters(new URLSearchParams(window.location.search), schema)
-      );
+      const sp = new URLSearchParams(window.location.search);
+      if (sp.toString().length > 0) {
+        ensureFullProductsLoaded();
+      }
+      setFilters(parseInitialFilters(sp, schema));
       urlHydratedRef.current = true;
     };
     syncFromUrl();
@@ -142,8 +188,9 @@ export function CategoryExplorer({
     return () => window.removeEventListener("popstate", syncFromUrl);
   }, [schema]);
 
-  // 篩選條件變動時同步回瀏覽器 URL Query
+  // 篩選條件變動時重置顯示筆數、按需載入全量品類資料，並同步回瀏覽器 URL Query
   useEffect(() => {
+    setVisibleCount(INITIAL_VISIBLE);
     if (!urlHydratedRef.current) return;
     const params = new URLSearchParams();
     if (filters.keyword.trim()) params.set("q", filters.keyword.trim());
@@ -167,6 +214,9 @@ export function CategoryExplorer({
     }
 
     const qs = params.toString();
+    if (qs.length > 0) {
+      ensureFullProductsLoaded();
+    }
     const newUrl = qs
       ? `${window.location.pathname}?${qs}`
       : window.location.pathname;
@@ -174,20 +224,25 @@ export function CategoryExplorer({
   }, [filters, schema.defaultSort]);
 
   const allBrands = useMemo(
-    () => Array.from(new Set(products.map((p) => p.brand))).sort(),
-    [products]
+    () =>
+      fullLoadedRef.current || !initialBrands
+        ? Array.from(new Set(products.map((p) => p.brand))).sort()
+        : initialBrands,
+    [products, initialBrands]
   );
 
   const priceBounds = useMemo(() => {
+    if (!fullLoadedRef.current && initialPriceBounds) return initialPriceBounds;
     const prices = products
       .map((p) => p.msrp_twd)
       .filter((v): v is number => typeof v === "number");
     return prices.length > 0
       ? { min: Math.min(...prices), max: Math.max(...prices) }
       : { min: 0, max: 50000 };
-  }, [products]);
+  }, [products, initialPriceBounds]);
 
   const fieldBoundsMap = useMemo(() => {
+    if (!fullLoadedRef.current && initialFieldBounds) return initialFieldBounds;
     const map: Record<string, { min: number; max: number }> = {};
     for (const field of schema.fields) {
       if (field.filterable && field.filterType === "range") {
@@ -195,7 +250,7 @@ export function CategoryExplorer({
       }
     }
     return map;
-  }, [schema.fields, products]);
+  }, [schema.fields, products, initialFieldBounds]);
 
   const fieldMap = useMemo(
     () => new Map(schema.fields.map((f) => [f.id, f])),
@@ -909,9 +964,11 @@ export function CategoryExplorer({
             <span>
               共顯示{" "}
               <strong className="font-mono text-sm text-slate-900">
-                {filteredProducts.length}
+                {activeFilterCount > 0 || fullLoadedRef.current
+                  ? filteredProducts.length
+                  : totalProductCount ?? filteredProducts.length}
               </strong>{" "}
-              / {products.length} 款型號
+              / {totalProductCount ?? products.length} 款型號
             </span>
             <span className="hidden sm:inline">
               勾選 2～4 款即可啟動底部浮動並排比較器
@@ -937,7 +994,7 @@ export function CategoryExplorer({
             </div>
           ) : (
             <div className="grid gap-4 md:grid-cols-2">
-              {filteredProducts.map((product, idx) => {
+              {filteredProducts.slice(0, visibleCount).map((product, idx) => {
                 const selected = isSelected(product.id);
                 return (
                   <article
@@ -952,7 +1009,7 @@ export function CategoryExplorer({
                   >
                     <div>
                       <div className="mb-3.5">
-                        <ProductVisualCard
+                        <ProductImage
                           product={product}
                           schema={schema}
                           variant="card"
@@ -1061,6 +1118,41 @@ export function CategoryExplorer({
                   </article>
                 );
               })}
+            </div>
+          )}
+
+          {(filteredProducts.length > visibleCount ||
+            (!fullLoadedRef.current &&
+              (totalProductCount ?? products.length) > visibleCount)) && (
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => {
+                  ensureFullProductsLoaded();
+                  setVisibleCount((c) => c + 24);
+                }}
+                className="inline-flex items-center gap-2 rounded-xl border border-brand-200 bg-brand-50 px-5 py-2.5 text-xs font-bold text-brand-700 transition hover:bg-brand-100"
+              >
+                載入更多（尚有{" "}
+                {(fullLoadedRef.current
+                  ? filteredProducts.length
+                  : totalProductCount ?? filteredProducts.length) - visibleCount}{" "}
+                款）
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  ensureFullProductsLoaded();
+                  setVisibleCount(totalProductCount ?? filteredProducts.length);
+                }}
+                className="inline-flex items-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-50"
+              >
+                顯示全部{" "}
+                {fullLoadedRef.current
+                  ? filteredProducts.length
+                  : totalProductCount ?? filteredProducts.length}{" "}
+                款
+              </button>
             </div>
           )}
         </div>

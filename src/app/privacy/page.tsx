@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "隱私權政策與聯盟行銷聲明｜BUY物誌",
+  title: "隱私權政策與聯盟行銷聲明",
   description:
     "BUY物誌隱私權保護政策、Cookie／LocalStorage 使用說明與電商聯盟行銷（Affiliate）揭露聲明。",
   alternates: { canonical: "/privacy/" },

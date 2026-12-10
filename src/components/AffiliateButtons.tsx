@@ -49,7 +49,11 @@ export function AffiliateButtons({
             key={platform}
             href={url}
             target="_blank"
-            rel="sponsored noopener noreferrer"
+            rel={
+              platform === "official"
+                ? "noopener noreferrer"
+                : "sponsored noopener noreferrer"
+            }
             onClick={() =>
               trackAffiliateClick({
                 categoryId: product.categoryId,

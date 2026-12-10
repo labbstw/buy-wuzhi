@@ -22,6 +22,16 @@ export function trackAffiliateClick(payload: AffiliateClickPayload): void {
 
   // 1. GA4 custom event hook (if gtag is loaded)
   if (typeof window.gtag === "function") {
+    if (payload.platform !== "official") {
+      window.gtag("event", "outbound_click", {
+        merchant: payload.platform,
+        category: payload.categoryId,
+        product_id: payload.productId,
+        brand: payload.brand,
+        model: payload.model,
+        source_page: payload.sourcePage,
+      });
+    }
     window.gtag("event", "affiliate_click", {
       category_id: payload.categoryId,
       product_id: payload.productId,

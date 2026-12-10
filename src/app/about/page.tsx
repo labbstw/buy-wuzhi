@@ -4,7 +4,7 @@ import { Database, RefreshCw, Scale, ShieldCheck } from "lucide-react";
 import { getAllProducts, getCategoriesCatalog } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "關於 BUY物誌｜台灣 3C 與家電深度規格資料庫",
+  title: "關於我們 — 台灣 3C 與家電深度規格資料庫",
   description:
     "了解 BUY物誌的創立初衷、資料更新頻率與透明客觀的 3C 家電規格整理原則。",
   alternates: { canonical: "/about/" },

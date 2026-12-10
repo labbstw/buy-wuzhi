@@ -8,8 +8,9 @@ const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://buywho.pages.dev"
 ).replace(/\/+$/, "");
 
-// Must match MIN_PRODUCTS_FOR_INDEX in config/site.ts
+// Must match MIN_PRODUCTS_FOR_INDEX and MAX_INDEXED_VS_PAIRS in config/site.ts
 const MIN_PRODUCTS_FOR_INDEX = 15;
+const MAX_INDEXED_VS_PAIRS = 6;
 
 const GUIDE_ROUTES = [
   "/guide/dehumidifiers/quiet-grade-1/",
@@ -20,6 +21,10 @@ const GUIDE_ROUTES = [
   "/guide/monitors/oled-240hz-gaming/",
   "/guide/monitors/ps5-hdmi21-4k/",
   "/guide/monitors/kvm-work-gaming/",
+  "/guide/power-banks/flight-safe/",
+  "/guide/dishwashers/countertop-renter/",
+  "/guide/ssds/ps5-pcie4/",
+  "/guide/air-conditioners/grade-1-inverter/",
 ];
 
 const TRUST_ROUTES = [
@@ -85,7 +90,6 @@ function main() {
 
   const urls = [
     { loc: `${SITE_URL}/`, lastmod: today, changefreq: "daily", priority: "1.0" },
-    { loc: `${SITE_URL}/compare/`, lastmod: today, changefreq: "weekly", priority: "0.7" },
   ];
 
   for (const t of TRUST_ROUTES) {
@@ -137,7 +141,7 @@ function main() {
       priority: "0.9",
     });
 
-    for (const vsSlug of getTopVsSlugs(activeProducts, 20)) {
+    for (const vsSlug of getTopVsSlugs(activeProducts, MAX_INDEXED_VS_PAIRS)) {
       indexedVsCount++;
       urls.push({
         loc: `${SITE_URL}/vs/${catId}/${vsSlug}/`,

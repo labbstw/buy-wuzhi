@@ -9,3 +9,6 @@ export const SITE_DESCRIPTION =
 
 /** 品類收錄索引門檻：未達門檻的品類前台可正常瀏覽，但標記 noindex, follow 且不寫入 sitemap.xml */
 export const MIN_PRODUCTS_FOR_INDEX = 15;
+
+/** 每個主力品類納入 Google 索引與 sitemap.xml 的熱門雙機 PK 組合數上限（防 Scaled Content） */
+export const MAX_INDEXED_VS_PAIRS = 6;

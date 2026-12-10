@@ -26,7 +26,7 @@ import {
 import { MIN_PRODUCTS_FOR_INDEX, SITE_URL } from "@config/site";
 import { AffiliateButtons } from "@/components/AffiliateButtons";
 import { ProductCompareButton } from "@/components/ProductCompareButton";
-import { ProductVisualCard } from "@/components/ProductVisualCard";
+import { ProductImage } from "@/components/ProductImage";
 import { MobileProductActionBar } from "@/components/MobileProductActionBar";
 import { JsonLd } from "@/components/JsonLd";
 
@@ -217,7 +217,7 @@ export default async function ProductDetailPage({
       {/* 頂部總覽卡片 */}
       <section className="mt-5 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
         <div className="mb-6">
-          <ProductVisualCard
+          <ProductImage
             product={product}
             schema={schema}
             variant="hero"

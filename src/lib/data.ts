@@ -9,6 +9,21 @@ import type {
 } from "@/types/catalog";
 
 const DATA_ROOT = path.join(process.cwd(), "data");
+const PUBLIC_PRODUCT_IMAGES_ROOT = path.join(
+  process.cwd(),
+  "public",
+  "images",
+  "products"
+);
+
+function resolveLocalProductImage(categoryId: string, productId: string, existing?: string | null): string | undefined {
+  if (existing && existing.startsWith("/")) return existing;
+  const localFile = path.join(PUBLIC_PRODUCT_IMAGES_ROOT, categoryId, `${productId}.webp`);
+  if (fs.existsSync(localFile)) {
+    return `/images/products/${categoryId}/${productId}.webp`;
+  }
+  return undefined;
+}
 
 function readJson<T>(relativePath: string): T {
   const fullPath = path.join(DATA_ROOT, relativePath);
@@ -59,9 +74,12 @@ export function getProductDataset(categoryId: string): ProductDataset {
 }
 
 export function getProductsByCategory(categoryId: string): Product[] {
-  return getProductDataset(categoryId).products.filter(
-    (p) => p.lifecycleStatus !== "archived"
-  );
+  return getProductDataset(categoryId).products
+    .filter((p) => p.lifecycleStatus !== "archived")
+    .map((p) => {
+      const localImg = resolveLocalProductImage(categoryId, p.id, p.image);
+      return localImg ? { ...p, image: localImg } : p;
+    });
 }
 
 export function getAllProducts(): Product[] {

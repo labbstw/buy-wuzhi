@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "評比與資料收錄方法論｜BUY物誌",
+  title: "評比與資料收錄方法論",
   description:
     "公開透明說明 BUY物誌的規格收集來源、同品類排名百分位計算公式、近 5 年收錄政策與社群避雷重點整理原則。",
   alternates: { canonical: "/methodology/" },
