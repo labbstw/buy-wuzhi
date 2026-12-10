@@ -9,7 +9,6 @@
     "build:compare-data": "node scripts/build-compare-data.mjs",
     "build:seo": "node scripts/build-seo-files.mjs",
     "build:og": "node scripts/build-og-images.mjs",
-    "images:todo": "node scripts/list-priority-images.mjs",
     "predev": "node scripts/validate-data.mjs && node scripts/build-search-index.mjs && node scripts/build-ai-catalog.mjs && node scripts/build-compare-data.mjs && node scripts/build-seo-files.mjs",
     "dev": "next dev",
     "prebuild": "node scripts/validate-data.mjs && node scripts/build-search-index.mjs && node scripts/build-ai-catalog.mjs && node scripts/build-compare-data.mjs && node scripts/build-seo-files.mjs && node scripts/build-og-images.mjs",

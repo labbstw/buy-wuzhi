@@ -76,6 +76,7 @@ jobs:
             ARGS="${ARGS} --dry-run"
           fi
           python automation/run_update.py ${ARGS}
+          python automation/backfill_images.py
 
       - name: Strictly validate all JSON datasets against schemas
         run: python automation/run_update.py --validate-only
