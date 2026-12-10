@@ -10,9 +10,12 @@ import type {
 
 const DATA_ROOT = path.join(process.cwd(), "data");
 
+const BLOCKED_PROMO_IMG_RE = /(ecimg\.tw|pchome\.com\.tw|momoshop\.com\.tw|shopee\.|susercontent\.com|coupang)/i;
+
 function resolveProductImage(existing?: string | null): string | undefined {
   if (!existing) return undefined;
   const trimmed = existing.trim();
+  if (BLOCKED_PROMO_IMG_RE.test(trimmed)) return undefined;
   if (trimmed.startsWith("https://") || trimmed.startsWith("/")) {
     return trimmed;
   }

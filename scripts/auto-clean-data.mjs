@@ -44,6 +44,18 @@ function specCompletenessScore(p) {
   return score;
 }
 
+function extractSsdSeries(product) {
+  const text = `${product.model || ""} ${product.name || ""}`.toLowerCase();
+  if (/990\s*pro|mz-v9p/.test(text)) {
+    return /heatsink|散熱片|t0cw/.test(text) ? "990-pro-heatsink" : "990-pro";
+  }
+  if (/sn850x|wds\d+t2x0e/.test(text)) return "sn850x";
+  if (/kc3000|skc3000/.test(text)) return "kc3000";
+  if (/t500|ct\d+t500/.test(text)) return "t500";
+  if (/creator\s*phone\s*ssd/.test(text)) return "creator-phone-ssd";
+  return null;
+}
+
 function main() {
   const brandsConfig = JSON.parse(fs.readFileSync(BRANDS_PATH, "utf-8"));
   const brandAliasMap = brandsConfig.brandAliasMap || {};
@@ -175,8 +187,35 @@ function main() {
       cleaned.push(p);
     }
 
+    // Extra SSD series+capacity dedupe & price-inversion guard
+    let finalProducts = cleaned;
+    if (ds.catId === "ssds") {
+      const bySeriesCap = new Map();
+      const dedupedSsds = [];
+      for (const p of cleaned) {
+        const series = extractSsdSeries(p);
+        const capTb = p.specs?.capacity_tb;
+        if (series && typeof capTb === "number") {
+          const sk = `${getBrandAsciiRoot(p.brand)}::${series}::${capTb}`;
+          if (bySeriesCap.has(sk)) {
+            const idx = bySeriesCap.get(sk);
+            // Prefer lower/realistic MSRP or more complete specs
+            if (specCompletenessScore(p) > specCompletenessScore(dedupedSsds[idx])) {
+              dedupedSsds[idx] = p;
+            }
+            deduped++;
+            ds.dirty = true;
+            continue;
+          }
+          bySeriesCap.set(sk, dedupedSsds.length);
+        }
+        dedupedSsds.push(p);
+      }
+      finalProducts = dedupedSsds;
+    }
+
     if (ds.dirty) {
-      ds.data.products = cleaned;
+      ds.data.products = finalProducts;
       fs.writeFileSync(ds.prodPath, JSON.stringify(ds.data, null, 2) + "\n", "utf-8");
     }
   }

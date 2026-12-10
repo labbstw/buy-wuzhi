@@ -253,7 +253,7 @@ export default async function VsComparePage({
                 product={a}
                 schema={schema}
                 variant="card"
-                fallbackMode="visual-card"
+                fallbackMode="none"
               />
             </div>
             <h2 className="text-sm font-extrabold text-brand-900">
@@ -285,7 +285,7 @@ export default async function VsComparePage({
                 product={b}
                 schema={schema}
                 variant="card"
-                fallbackMode="visual-card"
+                fallbackMode="none"
               />
             </div>
             <h2 className="text-sm font-extrabold text-slate-900">
