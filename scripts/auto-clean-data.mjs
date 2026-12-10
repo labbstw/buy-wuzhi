@@ -72,12 +72,14 @@ function main() {
     datasets.push({ catId: cat.id, prodPath, data, dirty: false });
   }
 
-  // Pass 1: Build canonical brand map by ASCII root (respecting existing brandAliasMap first)
+  // Pass 1: Build canonical brand map by ASCII root (locking existing brandAliasMap entries first)
   const canonicalByAscii = new Map();
+  const lockedRoots = new Set();
   for (const canonical of Object.values(brandAliasMap)) {
     const root = getBrandAsciiRoot(canonical);
     if (root.length >= 2 && !canonicalByAscii.has(root)) {
       canonicalByAscii.set(root, canonical);
+      lockedRoots.add(root);
     }
   }
 
@@ -94,7 +96,7 @@ function main() {
         const existing = canonicalByAscii.get(root);
         if (!existing) {
           canonicalByAscii.set(root, brand);
-        } else if (existing !== brand) {
+        } else if (existing !== brand && !lockedRoots.has(root)) {
           canonicalByAscii.set(root, pickPreferredBrand(existing, brand));
         }
       }
@@ -210,6 +212,32 @@ function main() {
           bySeriesCap.set(sk, dedupedSsds.length);
         }
         dedupedSsds.push(p);
+      }
+      // Sanitize SSD price inversions within same brand+series (e.g. inflated bundle MSRP on 2TB > 4TB)
+      const bySeries = new Map();
+      for (const p of dedupedSsds) {
+        const series = extractSsdSeries(p);
+        const capTb = p.specs?.capacity_tb;
+        if (!series || typeof capTb !== "number" || capTb <= 0 || typeof p.msrp_twd !== "number" || p.msrp_twd <= 0) {
+          continue;
+        }
+        const sk = `${getBrandAsciiRoot(p.brand)}::${series}`;
+        if (!bySeries.has(sk)) bySeries.set(sk, []);
+        bySeries.get(sk).push(p);
+      }
+      for (const list of bySeries.values()) {
+        list.sort((a, b) => a.specs.capacity_tb - b.specs.capacity_tb);
+        // Walk from largest capacity down so smaller capacities never exceed larger ones
+        for (let i = list.length - 2; i >= 0; i--) {
+          const smaller = list[i];
+          const larger = list[i + 1];
+          if (smaller.specs.capacity_tb < larger.specs.capacity_tb && smaller.msrp_twd > larger.msrp_twd) {
+            const ratio = smaller.specs.capacity_tb / larger.specs.capacity_tb;
+            const estimated = Math.max(990, Math.round((larger.msrp_twd * Math.min(0.85, ratio * 1.15)) / 100) * 100);
+            smaller.msrp_twd = Math.min(estimated, larger.msrp_twd - 100);
+            ds.dirty = true;
+          }
+        }
       }
       finalProducts = dedupedSsds;
     }
