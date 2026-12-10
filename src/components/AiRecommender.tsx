@@ -424,9 +424,6 @@ export function AiRecommender({
                   ? "AI 跨品類智慧選"
                   : `AI 條件智慧選（${categoryName || "本品類"}）`}
               </h2>
-              <span className="rounded-full bg-brand-100 px-2 py-0.5 text-[11px] font-bold text-brand-700">
-                100% 站內真實型號・零幻覺
-              </span>
             </div>
             <p className="text-[11px] text-slate-500 sm:text-xs">
               {mode === "home"

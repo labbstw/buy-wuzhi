@@ -1,12 +1,5 @@
 import Link from "next/link";
-import {
-  ArrowRight,
-  CheckCircle2,
-  Database,
-  Scale,
-  SlidersHorizontal,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, Sparkles } from "lucide-react";
 import { getAllProducts, getCategoriesCatalog } from "@/lib/data";
 import { SEO_GUIDES } from "@/lib/seo";
 import { CategoryIcon } from "@/components/CategoryIcon";
@@ -59,16 +52,10 @@ export default function HomePage() {
       <JsonLd data={orgLd} />
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-b from-slate-50 via-white to-white">
-        <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-3.5 py-1 text-xs font-semibold text-brand-700">
-              <Database className="h-3.5 w-3.5" />
-              <span>已收錄 {allProducts.length} 款台灣市售代表型號 · Schema 驅動深度規格</span>
-            </div>
-
-            <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.15]">
-              不再被雜亂電商文案淹沒
-              <span className="mt-1 block text-brand-600">用精準規格，挑對每一台 3C 家電</span>
+            <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.15]">
+              <span className="text-brand-600">BUY物誌幫您用精準規格，挑對每一台 3C 家電</span>
             </h1>
 
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
@@ -79,21 +66,6 @@ export default function HomePage() {
           <div className="mt-8">
             <GlobalSearch totalCount={allProducts.length} />
           </div>
-
-          <div className="mx-auto mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-slate-500">
-            <span className="inline-flex items-center gap-1.5">
-              <SlidersHorizontal className="h-3.5 w-3.5 text-brand-600" />
-              多維度數值與功能開關篩選
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <Scale className="h-3.5 w-3.5 text-brand-600" />
-              最多 4 款並排比較＋自動標示最佳值
-            </span>
-            <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="h-3.5 w-3.5 text-brand-600" />
-              官方參考定價＋社群評價避雷彙整
-            </span>
-          </div>
         </div>
       </section>
 
@@ -102,17 +74,12 @@ export default function HomePage() {
         <AiRecommender mode="home" />
       </section>
 
-      {/* 品類總覽（主力品類大卡 + 全站 40 大品類精簡導覽，控制首頁 HTML < 100KB） */}
+      {/* 選品庫 */}
       <section className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-              主力深度規格庫與全站 {catalog.categories.length} 大 3C 品類
-            </h2>
-            <p className="mt-1 text-sm text-slate-500">
-              涵蓋行動穿戴、電腦周邊、影音攝影、生活家電與廚房家電，每日持續自動擴充台灣近 5 年市售機型。
-            </p>
-          </div>
+          <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+            選品庫
+          </h2>
         </div>
 
         {/* 主力深度收錄品類（大卡展示） */}
