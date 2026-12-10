@@ -2,9 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Grid2X2, Menu, Scale, SlidersHorizontal, X } from "lucide-react";
+import { ChevronDown, Grid2X2, Menu, SlidersHorizontal, X } from "lucide-react";
 import { useMemo, useState } from "react";
-import { useCompare } from "./CompareContext";
 import { CategoryIcon } from "./CategoryIcon";
 import { CommandSearchDialog } from "./CommandSearchDialog";
 
@@ -20,7 +19,6 @@ const GROUP_ORDER = ["行動穿戴", "電腦周邊", "影音攝影", "生活家�
 
 export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
   const pathname = usePathname();
-  const { items, activeCategoryId } = useCompare();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
 
@@ -46,13 +44,6 @@ export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
     () => categories.reduce((sum, c) => sum + c.productCount, 0),
     [categories]
   );
-
-  const compareHref =
-    activeCategoryId && items.length >= 2
-      ? `/compare/?category=${encodeURIComponent(activeCategoryId)}&ids=${encodeURIComponent(
-          items.map((i) => i.id).join(",")
-        )}`
-      : "/compare/";
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
@@ -158,18 +149,6 @@ export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
             categoryCount={categories.length}
             totalCount={totalProductCount}
           />
-          <Link
-            href={compareHref}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700"
-          >
-            <Scale className="h-4 w-4" />
-            <span className="hidden sm:inline">規格比較</span>
-            {items.length > 0 && (
-              <span className="inline-flex h-5 min-w-[20px] items-center justify-center rounded-full bg-brand-600 px-1.5 text-xs font-bold text-white">
-                {items.length}
-              </span>
-            )}
-          </Link>
 
           <button
             type="button"
