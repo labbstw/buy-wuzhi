@@ -75,7 +75,7 @@ jobs:
           MAX_ITEMS="${MAX_ITEMS:-$AUTO_MAX_ITEMS}"
           BATCH_CATS="${BATCH_CATS:-$AUTO_BATCH_CATS}"
           echo "Running expansion: category=${CATEGORY}, batch_categories=${BATCH_CATS}, max_items=${MAX_ITEMS}"
-          ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --batch-categories ${BATCH_CATS} --workers 3"
+          ARGS="--category ${CATEGORY} --full-catalog --max-items ${MAX_ITEMS} --batch-categories ${BATCH_CATS} --workers 4"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             ARGS="${ARGS} --dry-run"
           fi

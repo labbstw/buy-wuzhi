@@ -1,34 +1,36 @@
 """Continuously discover official brand product pages & clean, text-free images.
 
 Strategy (100% clean official brand images only — ZERO e-commerce promo banners):
-1. Tier 1 (Direct Official Brand APIs, zero-key):
+1. Persistent 7-day failure cooldown (`data/image-backfill-state.json`) +
+   40-category round-robin scheduling so every 4h cloud run advances through
+   fresh products instead of getting stuck retrying blocked brand sites.
+2. Tier 1 (Direct Official Brand APIs, zero-key):
    - ASUS / ASUS ROG official Odin Search API (`ProductImage` + `ProductURL`)
    - Official Shopify brand stores (`/search/suggest.json`: Keychron, Roborock,
-     BOOX, UGREEN, Shokz, etc.)
-2. Tier 2 (Official Brand XML Sitemaps, zero-key, cached once per run):
-   - BenQ TW, Sharp TW, Garmin TW, Hitachi Home Appliances TW
-   - Matches normalized model slug against sitemap `<loc>` URLs, fetches the
-     official product page, and extracts Schema.org `Product.image` / `og:image`.
-3. Tier 3 (Existing specific `links.official` product pages):
-   - Skips generic brand homepages/category listing URLs, fetches specific
-     product pages, and extracts clean official images.
-4. Tier 4 (Gemini API with Google Search Grounding — active in every 4h cloud run):
-   - When `GEMINI_API_KEY` is set, calls `gemini-3.5-flash-lite` (failover to
-     `gemini-3.5-flash`) with `tools: [{"google_search": {}}]` to discover the
-     exact official brand product page URL for remaining missing-image products,
-     verifies the official domain, extracts the clean studio image, and saves
-     both `image` and `links.official`.
-5. Strictly rejects all e-commerce marketplace CDNs (PChome ecimg.tw, momo,
+     BOOX, UGREEN, Shokz)
+3. Tier 2 (Official Brand XML Sitemaps, zero-key, cached once per run):
+   - BenQ TW, Sharp TW, Garmin TW, Hitachi Home Appliances TW, Sony Store TW,
+     TP-Link TW, Logitech TW
+4. Tier 3 (Existing specific `links.official` product pages):
+   - Skips generic brand homepages/category listing URLs.
+5. Tier 4 (Gemini API with Google Search Grounding — active in every 4h cloud run):
+   - Uses `gemini-3.5-flash-lite` (failover `gemini-3.5-flash`) with
+     `tools: [{"google_search": {}}]` to discover exact official brand product
+     page URLs, resolves redirect URLs via streaming GET, extracts clean studio
+     images, and logs detailed hit/miss counters.
+6. Strictly rejects all e-commerce marketplace CDNs (PChome ecimg.tw, momo,
    Shopee, Coupang, Yahoo, Rakuten) and generic site logos/default OG images.
 """
 
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import os
 import re
 import time
+from collections import deque
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlparse
@@ -37,6 +39,8 @@ import httpx
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PRODUCTS_DIR = REPO_ROOT / "data" / "products"
+STATE_PATH = REPO_ROOT / "data" / "image-backfill-state.json"
+COOLDOWN_DAYS = 7
 
 BLOCKED_IMAGE_HOSTS = (
     "ecimg.tw",
@@ -68,6 +72,7 @@ BAD_IMAGE_PATTERNS = (
     "global-og-image",
     "meta-tag-preview-image",
     "img_synology",
+    "open_graph_logo",
     "/static/og.jpg",
     "/static/og.png",
 )
@@ -97,7 +102,7 @@ BRAND_OFFICIAL_DOMAINS: dict[str, list[str]] = {
     "benq": ["benq.com"],
     "msi": ["msi.com"],
     "gigabyte": ["gigabyte.com"],
-    "sony": ["sony.com.tw", "sony.com"],
+    "sony": ["store.sony.com.tw", "sony.com.tw", "sony.com"],
     "apple": ["apple.com"],
     "xiaomi": ["mi.com"],
     "anker": ["anker.com", "anker.tw"],
@@ -152,7 +157,6 @@ BRAND_OFFICIAL_DOMAINS: dict[str, list[str]] = {
     "aoc": ["aoc.com"],
 }
 
-# Official Shopify brand stores supporting `/search/suggest.json`
 SHOPIFY_BRAND_STORES: dict[str, str] = {
     "keychron": "https://www.keychron.com",
     "roborock": "https://us.roborock.com",
@@ -161,12 +165,15 @@ SHOPIFY_BRAND_STORES: dict[str, str] = {
     "shokz": "https://shokz.com",
 }
 
-# Official XML sitemaps supporting fast local model-slug lookup
 OFFICIAL_SITEMAPS: dict[str, str] = {
     "benq": "https://www.benq.com/zh-tw/sitemap.xml",
     "sharp": "https://tw.sharp/sitemap.xml",
     "garmin": "https://www.garmin.com.tw/sitemap.xml",
     "hitachi": "https://hitachi-homeappliances.com.tw/sitemap.xml",
+    "sony": "https://store.sony.com.tw/sitemap.xml",
+    "tplink": "https://www.tp-link.com/tw/sitemap.xml",
+    "logitech": "https://www.logitech.com/zh-tw/sitemap.xml",
+    "logitechg": "https://www.logitech.com/zh-tw/sitemap.xml",
 }
 
 
@@ -197,7 +204,6 @@ def is_clean_official_image(url: str) -> bool:
 
 
 def is_specific_official_url(url: str) -> bool:
-    """Return True if URL looks like a specific product page, not a generic homepage/category."""
     if not url.startswith("https://"):
         return False
     parsed = urlparse(url)
@@ -208,9 +214,30 @@ def is_specific_official_url(url: str) -> bool:
     if len(segs) <= 1:
         return False
     last = segs[-1].lower()
-    if last in ("index.html", "zh-tw", "tw", "zh", "dehumidifiers", "dehumidifier.html", "monitors", "products"):
+    if last in ("index.html", "zh-tw", "tw", "zh", "dehumidifiers", "dehumidifier.html", "monitors", "products", "all"):
         return False
     return True
+
+
+def load_cooldown_state() -> dict[str, str]:
+    if not STATE_PATH.exists():
+        return {}
+    try:
+        raw = json.loads(STATE_PATH.read_text(encoding="utf-8"))
+        return raw if isinstance(raw, dict) else {}
+    except Exception:
+        return {}
+
+
+def is_in_cooldown(state: dict[str, str], key: str, today: dt.date) -> bool:
+    last_str = state.get(key)
+    if not last_str:
+        return False
+    try:
+        last_date = dt.date.fromisoformat(last_str)
+        return (today - last_date).days < COOLDOWN_DAYS
+    except Exception:
+        return False
 
 
 def extract_official_image_from_html(html: str, base_url: str) -> str | None:
@@ -273,8 +300,6 @@ def verify_image_reachable(client: httpx.Client, img_url: str) -> bool:
 
 
 def lookup_asus_odin(client: httpx.Client, model: str, is_rog: bool) -> tuple[str | None, str | None]:
-    """Query official ASUS Odin Search API for clean ProductImage + ProductURL."""
-    # Strip parenthetical notes like "(UX3405)" -> try main token too
     queries = [model]
     m_paren = re.search(r"\(([A-Za-z0-9\-]+)\)", model)
     if m_paren:
@@ -319,7 +344,6 @@ def lookup_asus_odin(client: httpx.Client, model: str, is_rog: bool) -> tuple[st
 
 
 def lookup_shopify_store(client: httpx.Client, store_base: str, model: str) -> tuple[str | None, str | None]:
-    """Query official Shopify store `/search/suggest.json` for clean studio product image."""
     try:
         r = client.get(
             f"{store_base}/search/suggest.json",
@@ -356,29 +380,27 @@ class SitemapIndex:
         sm_url = OFFICIAL_SITEMAPS.get(root)
         if not sm_url:
             return None
-        if root not in self.cache:
+        if sm_url not in self.cache:
             try:
                 r = self.client.get(sm_url, timeout=12.0)
                 if r.status_code == 200:
-                    self.cache[root] = re.findall(r"<loc>(https?://[^<]+)</loc>", r.text)
+                    self.cache[sm_url] = re.findall(r"<loc>(https?://[^<]+)</loc>", r.text)
                 else:
-                    self.cache[root] = []
+                    self.cache[sm_url] = []
             except Exception:
-                self.cache[root] = []
-        urls = self.cache[root]
+                self.cache[sm_url] = []
+        urls = self.cache[sm_url]
         if not urls:
             return None
 
-        # Normalize model to tight slug (e.g. "EX2710Q", "Forerunner 265" -> "forerunner-265")
         compact = re.sub(r"[^a-z0-9]", "", model.lower())
         dashed = re.sub(r"[^a-z0-9]+", "-", model.lower()).strip("-")
         if len(compact) < 4:
             return None
 
-        # Prefer exact dashed or compact match in URL path
         for u in urls:
             path_low = (urlparse(u).path or "").lower()
-            if path_low.endswith(".pdf"):
+            if path_low.endswith(".pdf") or not is_specific_official_url(u):
                 continue
             path_compact = re.sub(r"[^a-z0-9]", "", path_low)
             if dashed in path_low or compact in path_compact:
@@ -386,10 +408,19 @@ class SitemapIndex:
         return None
 
 
+def resolve_redirect_url(client: httpx.Client, url: str) -> str:
+    if "vertexaisearch.cloud.google.com" not in url:
+        return url
+    try:
+        with client.stream("GET", url, timeout=8.0) as r:
+            return str(r.url)
+    except Exception:
+        return url
+
+
 def discover_via_gemini_grounding(
     client: httpx.Client, api_key: str, brand: str, model: str, domains: list[str]
 ) -> str | None:
-    """Use official Gemini API Google Search Grounding to find exact official brand product URL."""
     domain_hint = " OR ".join(f"site:{d}" for d in domains[:2])
     prompt = (
         f"Find the exact official product page URL for {brand} {model} on {domain_hint}. "
@@ -415,29 +446,17 @@ def discover_via_gemini_grounding(
                 continue
             cand = candidates[0]
 
-            # 1. Check grounding chunks first (real Google Search verified URLs)
             gm = cand.get("groundingMetadata") or {}
-            for chunk in (gm.get("groundingChunks") or [])[:5]:
+            for chunk in (gm.get("groundingChunks") or [])[:6]:
                 web = chunk.get("web") or {}
                 uri = str(web.get("uri") or "").strip()
-                title = str(web.get("title") or "").lower()
                 if not uri.startswith("https://"):
                     continue
-                # Resolve Vertex AI grounding redirect if needed
-                final_url = uri
-                if "vertexaisearch.cloud.google.com" in uri:
-                    try:
-                        rr = client.head(uri, timeout=8.0)
-                        final_url = str(rr.url)
-                    except Exception:
-                        continue
+                final_url = resolve_redirect_url(client, uri)
                 host = (urlparse(final_url).hostname or "").lower()
                 if any(d in host for d in domains) and is_specific_official_url(final_url) and not final_url.lower().endswith(".pdf"):
                     return final_url
-                if any(d in title for d in domains) and is_specific_official_url(final_url):
-                    return final_url
 
-            # 2. Fallback: parse direct URL from model text if it matches official domains
             text = "".join(
                 p.get("text", "") for p in ((cand.get("content") or {}).get("parts") or [])
             )
@@ -453,21 +472,79 @@ def discover_via_gemini_grounding(
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--max-attempts", type=int, default=80)
-    parser.add_argument("--max-gemini", type=int, default=40)
+    parser.add_argument("--max-attempts", type=int, default=160)
+    parser.add_argument("--max-gemini", type=int, default=60)
     args = parser.parse_args()
 
     api_key = (os.getenv("GEMINI_API_KEY") or "").strip()
+    today = dt.date.today()
+    today_str = today.isoformat()
+    state = load_cooldown_state()
 
-    priority = [
-        "dehumidifiers", "monitors", "ssds", "power-banks", "dishwashers",
-        "air-conditioners", "air-purifiers", "tvs", "keyboards", "smartwatches",
-        "nas", "projectors", "printers", "washing-machines", "robot-vacuums",
-        "mice", "routers", "soundbars", "mini-pcs", "gan-chargers",
-        "laptops", "smartphones", "headphones", "tablets", "action-cameras",
-    ]
+    # Load all datasets into memory so we can schedule round-robin across all 40 categories
     all_files = sorted(PRODUCTS_DIR.glob("*.json"))
-    all_files.sort(key=lambda p: (priority.index(p.stem) if p.stem in priority else 999, p.stem))
+    datasets: dict[str, dict[str, Any]] = {}
+    dirty_cats: set[str] = set()
+    total_purged = 0
+    total_with_img = 0
+    total_products = 0
+
+    # Two round-robin queues:
+    # 1) fast_queues: Tier 1/2 official API & sitemap brands (zero Gemini cost, highest hit rate)
+    # 2) general_queues: remaining brands (Tier 3 existing official URL + Tier 4 Gemini grounding)
+    fast_queues: list[deque[tuple[str, dict[str, Any]]]] = []
+    general_queues: list[deque[tuple[str, dict[str, Any]]]] = []
+
+    for prod_path in all_files:
+        cat = prod_path.stem
+        data = json.loads(prod_path.read_text(encoding="utf-8"))
+        datasets[cat] = {"path": prod_path, "data": data}
+        products = data.get("products") or []
+        total_products += len(products)
+
+        fq: deque[tuple[str, dict[str, Any]]] = deque()
+        gq: deque[tuple[str, dict[str, Any]]] = deque()
+
+        for p in products:
+            existing = p.get("image")
+            if isinstance(existing, str) and not is_clean_official_image(existing):
+                p.pop("image", None)
+                total_purged += 1
+                dirty_cats.add(cat)
+
+            if isinstance(p.get("image"), str) and is_clean_official_image(p["image"]):
+                total_with_img += 1
+                state.pop(f"{cat}/{p.get('id', '')}", None)
+                continue
+
+            key = f"{cat}/{p.get('id', '')}"
+            if is_in_cooldown(state, key, today):
+                continue
+
+            root = brand_root(str(p.get("brand") or ""))
+            if root in ("asus", "asusrog") or root in SHOPIFY_BRAND_STORES or root in OFFICIAL_SITEMAPS:
+                fq.append((cat, p))
+            elif root in BRAND_OFFICIAL_DOMAINS or is_specific_official_url(str((p.get("links") or {}).get("official") or "")):
+                gq.append((cat, p))
+
+        if fq:
+            fast_queues.append(fq)
+        if gq:
+            general_queues.append(gq)
+
+    def drain_round_robin(queues: list[deque[tuple[str, dict[str, Any]]]]) -> list[tuple[str, dict[str, Any]]]:
+        out: list[tuple[str, dict[str, Any]]] = []
+        active = [q for q in queues if q]
+        while active:
+            next_active = []
+            for q in active:
+                out.append(q.popleft())
+                if q:
+                    next_active.append(q)
+            active = next_active
+        return out
+
+    worklist = drain_round_robin(fast_queues) + drain_round_robin(general_queues)
 
     headers = {
         "User-Agent": (
@@ -479,121 +556,128 @@ def main() -> None:
     }
 
     total_added = 0
-    total_purged = 0
     total_checked = 0
     gemini_used = 0
-    total_with_img = 0
-    total_products = 0
+    gemini_found_url = 0
+    gemini_200_html = 0
+    added_by_cat: dict[str, int] = {}
 
     with httpx.Client(headers=headers, timeout=10.0, follow_redirects=True) as client:
         sitemaps = SitemapIndex(client)
 
-        for prod_path in all_files:
-            data = json.loads(prod_path.read_text(encoding="utf-8"))
-            products = data.get("products") or []
-            total_products += len(products)
-            changed = False
-            added = 0
+        for cat, p in worklist:
+            if total_checked >= args.max_attempts:
+                break
 
-            for p in products:
-                existing = p.get("image")
-                if isinstance(existing, str) and not is_clean_official_image(existing):
-                    p.pop("image", None)
-                    total_purged += 1
-                    changed = True
+            brand = str(p.get("brand") or "")
+            model = str(p.get("model") or "")
+            root = brand_root(brand)
+            links = p.get("links") or {}
+            official_url = str(links.get("official") or "").strip()
+            key = f"{cat}/{p.get('id', '')}"
 
-                if isinstance(p.get("image"), str) and is_clean_official_image(p["image"]):
-                    total_with_img += 1
-                    continue
+            img: str | None = None
+            discovered_url: str | None = None
+            attempted = False
 
-                if total_checked >= args.max_attempts:
-                    continue
+            # Tier 1A: ASUS / ASUS ROG Odin Search API
+            if root in ("asus", "asusrog"):
+                attempted = True
+                img, discovered_url = lookup_asus_odin(client, model, is_rog=(root == "asusrog"))
+                time.sleep(0.2)
 
-                brand = str(p.get("brand") or "")
-                model = str(p.get("model") or "")
-                root = brand_root(brand)
-                links = p.get("links") or {}
-                official_url = str(links.get("official") or "").strip()
+            # Tier 1B: Official Shopify Brand Stores
+            elif root in SHOPIFY_BRAND_STORES:
+                attempted = True
+                img, discovered_url = lookup_shopify_store(client, SHOPIFY_BRAND_STORES[root], model)
+                time.sleep(0.2)
 
-                img: str | None = None
-                discovered_url: str | None = None
-
-                # Tier 1A: ASUS / ASUS ROG Odin Search API
-                if root in ("asus", "asusrog"):
-                    total_checked += 1
-                    img, discovered_url = lookup_asus_odin(client, model, is_rog=(root == "asusrog"))
-                    time.sleep(0.25)
-
-                # Tier 1B: Official Shopify Brand Stores
-                elif root in SHOPIFY_BRAND_STORES:
-                    total_checked += 1
-                    img, discovered_url = lookup_shopify_store(client, SHOPIFY_BRAND_STORES[root], model)
-                    time.sleep(0.25)
-
-                # Tier 2: Official Brand XML Sitemaps
-                elif root in OFFICIAL_SITEMAPS:
-                    sm_match = sitemaps.match_url(root, model)
-                    if sm_match:
-                        total_checked += 1
-                        discovered_url = sm_match
-                        try:
-                            resp = client.get(sm_match)
-                            if resp.status_code == 200 and "text/html" in resp.headers.get("content-type", ""):
-                                img = extract_official_image_from_html(resp.text, str(resp.url))
-                        except Exception:
-                            pass
-                        time.sleep(0.3)
-
-                # Tier 3: Existing specific official product URL
-                if not img and is_specific_official_url(official_url):
-                    total_checked += 1
+            # Tier 2: Official Brand XML Sitemaps
+            elif root in OFFICIAL_SITEMAPS:
+                sm_match = sitemaps.match_url(root, model)
+                if sm_match:
+                    attempted = True
+                    discovered_url = sm_match
                     try:
-                        resp = client.get(official_url)
+                        resp = client.get(sm_match)
                         if resp.status_code == 200 and "text/html" in resp.headers.get("content-type", ""):
                             img = extract_official_image_from_html(resp.text, str(resp.url))
                     except Exception:
                         pass
-                    time.sleep(0.3)
+                    time.sleep(0.25)
 
-                # Tier 4: Gemini Google Search Grounding (active when GEMINI_API_KEY is set)
-                if not img and api_key and gemini_used < args.max_gemini and root in BRAND_OFFICIAL_DOMAINS:
-                    total_checked += 1
-                    gemini_used += 1
-                    g_url = discover_via_gemini_grounding(
-                        client, api_key, brand, model, BRAND_OFFICIAL_DOMAINS[root]
-                    )
-                    if g_url:
-                        discovered_url = g_url
-                        try:
-                            resp = client.get(g_url)
-                            if resp.status_code == 200 and "text/html" in resp.headers.get("content-type", ""):
-                                img = extract_official_image_from_html(resp.text, str(resp.url))
-                        except Exception:
-                            pass
-                    time.sleep(0.4)
+            # Tier 3: Existing specific official product URL
+            if not img and is_specific_official_url(official_url):
+                attempted = True
+                try:
+                    resp = client.get(official_url)
+                    if resp.status_code == 200 and "text/html" in resp.headers.get("content-type", ""):
+                        img = extract_official_image_from_html(resp.text, str(resp.url))
+                except Exception:
+                    pass
+                time.sleep(0.25)
 
-                if img and verify_image_reachable(client, img):
-                    p["image"] = img
-                    if discovered_url and not is_specific_official_url(official_url):
-                        links["official"] = discovered_url
-                        p["links"] = links
-                    added += 1
-                    total_added += 1
-                    total_with_img += 1
-                    changed = True
-
-            if changed:
-                prod_path.write_text(
-                    json.dumps(data, ensure_ascii=False, indent=2) + "\n",
-                    encoding="utf-8",
+            # Tier 4: Gemini Google Search Grounding (active when GEMINI_API_KEY is set)
+            if not img and api_key and gemini_used < args.max_gemini and root in BRAND_OFFICIAL_DOMAINS:
+                attempted = True
+                gemini_used += 1
+                g_url = discover_via_gemini_grounding(
+                    client, api_key, brand, model, BRAND_OFFICIAL_DOMAINS[root]
                 )
-                if added > 0:
-                    print(f"[backfill-official-images] {prod_path.stem}: +{added} clean official images", flush=True)
+                if g_url:
+                    gemini_found_url += 1
+                    discovered_url = g_url
+                    try:
+                        resp = client.get(g_url)
+                        if resp.status_code == 200 and "text/html" in resp.headers.get("content-type", ""):
+                            gemini_200_html += 1
+                            img = extract_official_image_from_html(resp.text, str(resp.url))
+                    except Exception:
+                        pass
+                time.sleep(0.35)
+
+            if not attempted:
+                continue
+
+            total_checked += 1
+            if img and verify_image_reachable(client, img):
+                p["image"] = img
+                if discovered_url and not is_specific_official_url(official_url):
+                    links["official"] = discovered_url
+                    p["links"] = links
+                state.pop(key, None)
+                dirty_cats.add(cat)
+                added_by_cat[cat] = added_by_cat.get(cat, 0) + 1
+                total_added += 1
+                total_with_img += 1
+            else:
+                # Put in 7-day cooldown so next runs advance to fresh models
+                state[key] = today_str
+
+    for cat in sorted(dirty_cats):
+        entry = datasets[cat]
+        entry["path"].write_text(
+            json.dumps(entry["data"], ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        if added_by_cat.get(cat, 0) > 0:
+            print(f"[backfill-official-images] {cat}: +{added_by_cat[cat]} clean official images", flush=True)
+
+    # Prune expired cooldown entries (> 30 days) and persist state
+    pruned_state = {
+        k: v for k, v in state.items()
+        if is_in_cooldown({k: v}, k, today)
+    }
+    STATE_PATH.write_text(
+        json.dumps(pruned_state, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
 
     print(
         f"[backfill-official-images] DONE: +{total_added} new clean official images "
-        f"(purged {total_purged} generic, checked {total_checked}, gemini={gemini_used}, "
-        f"total coverage {total_with_img}/{total_products}).",
+        f"(purged {total_purged} generic, checked {total_checked}, "
+        f"gemini={gemini_used}/url={gemini_found_url}/html200={gemini_200_html}, "
+        f"cooldown={len(pruned_state)}, total coverage {total_with_img}/{total_products}).",
         flush=True,
     )
 
