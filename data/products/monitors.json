@@ -1,6 +1,6 @@
 {
   "categoryId": "monitors",
-  "lastUpdated": "2026-12-11T00:01:40+08:00",
+  "lastUpdated": "2026-12-11T20:54:35+08:00",
   "products": [
     {
       "id": "asus-rog-pg32ucdm",
@@ -1539,52 +1539,46 @@
       "categoryId": "monitors",
       "brand": "Samsung 三星",
       "model": "S32HG802SC",
-      "name": "SAMSUNG 三星 S32HG802SC 32吋 4K 240Hz QD-OLED 電競螢幕",
-      "tagline": "32吋 4K QD-OLED 面板，結合 240Hz 超高更新率與極致 0.03ms 反應時間",
-      "buyingTip": "OLED 面板畫質與反應速度極佳，適合追求頂級遊戲體驗與影音玩家，但日常高亮度靜態辦公仍建議注意烙印防護。",
+      "name": "Samsung 三星 Odyssey OLED G8 S32HG802SC 32型 4K QD-OLED 抗眩光真霧面電競螢幕",
+      "tagline": "獨家抗眩光真霧面技術，抗反光兼具震撼色彩的 QD-OLED 顯示器",
+      "buyingTip": "若使用環境採光較強、擔心 OLED 鏡面反光問題，本款霧面處理為絕佳選擇。",
       "msrp_twd": 27900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-05",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
         "panel_type": "QD-OLED",
-        "refresh_rate_hz": 240,
-        "response_time_ms": 0.03,
+        "refresh_rate_hz": null,
+        "response_time_ms": null,
         "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR True Black 400",
+        "hdr_tier": null,
         "peak_brightness_nits": null,
         "usb_c_pd_watts": null,
         "hdmi_2_1_ports": null,
-        "displayport_version": "DP 1.4",
+        "displayport_version": null,
         "built_in_speakers": null,
         "kvm_switch": null,
-        "stand_adjustments": [
-          "高度升降",
-          "左右旋轉",
-          "前後傾斜",
-          "90度垂直樞軸"
-        ],
-        "vesa_mount": "100x100",
+        "stand_adjustments": null,
+        "vesa_mount": null,
         "warranty_years": 3,
-        "warranty_notes": "提供原廠 OLED 相關保固與維護服務"
+        "warranty_notes": null
       },
       "pros": [
-        "具備 32 吋 4K 高解析度與細膩的 QD-OLED 自發光畫質",
-        "擁有 240Hz 超高更新率與 0.03ms 極速反應時間，遊戲動態流暢無殘影",
-        "抗眩光真霧面螢幕塗層，減少反光干擾"
+        "配備真霧面抗眩光塗層，有效抑制明亮環境下的光源反射",
+        "三星特有 Odyssey 系列質感設計與美型背板"
       ],
       "cons": [
-        "價格定位較高，對預算有限的玩家門檻較大",
-        "OLED 長期使用需注意靜態畫面烙印風險"
+        "霧面處理在某些純色背景下可能會微幅影響通透感",
+        "選單系統邏輯需花時間習慣"
       ],
       "links": {
         "shopee": null,
@@ -1594,8 +1588,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1603,19 +1597,19 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MPG 322UR QD-OLED X24",
-      "name": "MSI 微星 MPG 322UR QD-OLED X24 32型 4K 240Hz 平面電競螢幕",
-      "tagline": "頂級 QD-OLED 面板結合 4K 240Hz 超高更新率，提供極致流暢與色彩表現。",
-      "buyingTip": "具備 0.03ms 極速反應與 QD-OLED 卓越對比，適合追求頂級畫質的重度玩家。",
+      "name": "MSI 微星 MPG 322UR QD-OLED X24 32型 4K 240Hz 0.03ms 平面電競螢幕",
+      "tagline": "4K 240Hz 高畫質高張力 QD-OLED 旗艦電競顯示器",
+      "buyingTip": "專為硬核玩家打造，兼具 4K 細緻度與 240Hz 流暢度。",
       "msrp_twd": 29888,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -1624,30 +1618,25 @@
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR 400",
+        "hdr_tier": null,
         "peak_brightness_nits": null,
         "usb_c_pd_watts": null,
-        "hdmi_2_1_ports": 2,
-        "displayport_version": "DP 1.4",
-        "built_in_speakers": false,
-        "kvm_switch": false,
-        "stand_adjustments": [
-          "高度升降",
-          "左右旋轉",
-          "前後傾斜",
-          "90度垂直樞軸"
-        ],
-        "vesa_mount": "100x100",
+        "hdmi_2_1_ports": null,
+        "displayport_version": null,
+        "built_in_speakers": null,
+        "kvm_switch": null,
+        "stand_adjustments": null,
+        "vesa_mount": null,
         "warranty_years": 3,
-        "warranty_notes": "提供面板烙印保固"
+        "warranty_notes": null
       },
       "pros": [
-        "採用 QD-OLED 面板，色彩飽和且黑階表現極佳",
-        "支援 4K 240Hz 與 0.03ms 極速反應時間"
+        "32 吋 4K 解析度搭配 240Hz 更新率，遊戲畫质與動態流暢度兼備",
+        "QD-OLED 帶來無限對比度與純粹黑階演出"
       ],
       "cons": [
-        "價格帶偏高，對預算有限者較具負擔",
-        "OLED 面板需注意長時間固定畫面可能產生的烙印問題"
+        "高階售價門檻較高",
+        "需高規格顯示卡才能完整發揮 4K 240Hz 效能"
       ],
       "links": {
         "shopee": null,
@@ -1792,21 +1781,21 @@
     {
       "id": "asus-xg32uqwms",
       "categoryId": "monitors",
-      "brand": "ASUS ROG",
+      "brand": "ASUS 華碩",
       "model": "XG32UQWMS",
-      "name": "ASUS ROG Strix XG32UQWMS 電競螢幕",
-      "tagline": "ROG 信仰加持的 32 吋 4K OLED 電競螢幕，提供沉浸式電競視覺體驗。",
-      "buyingTip": "搭載 240Hz 高更新率與 OLED 零殘影特性，適合 ROG 品牌信仰玩家。",
+      "name": "ASUS ROG Strix XG32UQWMS 電競螢幕 32型 4K 240Hz OLED",
+      "tagline": "ROG 頂級電競血統，結合 4K 解析度與 OLED 疾速反應。",
+      "buyingTip": "ROG 系列外型信仰十足，且具備優異的散熱設計與遊戲輔助功能。",
       "msrp_twd": 22888,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -1814,31 +1803,30 @@
         "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
-        "color_gamut_dcip3_pct": null,
+        "color_gamut_dcip3_pct": 99,
         "hdr_tier": "DisplayHDR 600",
-        "peak_brightness_nits": null,
-        "usb_c_pd_watts": null,
+        "peak_brightness_nits": 1000,
+        "usb_c_pd_watts": 0,
         "hdmi_2_1_ports": 2,
         "displayport_version": "DP 1.4",
-        "built_in_speakers": false,
+        "built_in_speakers": true,
         "kvm_switch": false,
         "stand_adjustments": [
           "高度升降",
           "左右旋轉",
-          "前後傾斜",
-          "90度垂直樞軸"
+          "前後傾斜"
         ],
         "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "原廠三年保固"
+        "warranty_notes": "原廠三年全機與面板保固"
       },
       "pros": [
-        "具備 ROG 獨家散熱與電競軟體支援",
-        "以同級 OLED 來看價格相對具競爭力"
+        "ROG 品牌信仰與優良散熱系統",
+        "高對比與 240Hz 高更新率"
       ],
       "cons": [
-        "未配置 Type-C 供電連接埠",
-        "腳架佔用桌面空間較大"
+        "支架佔用桌面空間較大",
+        "無 Type-C 連接埠"
       ],
       "links": {
         "shopee": null,
@@ -1918,21 +1906,21 @@
     {
       "id": "asus-xg32uqdms",
       "categoryId": "monitors",
-      "brand": "ASUS ROG",
+      "brand": "ASUS 華碩",
       "model": "XG32UQDMS",
-      "name": "ASUS ROG Strix XG32UQDMS 電競螢幕",
-      "tagline": "極致色彩表現的 QD-OLED 4K 電競顯示器，滿足高端玩家挑剔眼光。",
-      "buyingTip": "結合 QD-OLED 色彩優勢與 240Hz 高更新率，遊戲與影像工作兩相宜。",
+      "name": "ASUS ROG Strix XG32UQDMS 電競螢幕 32型 4K 240Hz QD-OLED",
+      "tagline": "ROG 專業 QD-OLED 電競螢幕，極致色彩與極速動態反應。",
+      "buyingTip": "結合 QD-OLED 色彩優勢與 ROG 電競基因，適合高端遊戲玩家。",
       "msrp_twd": 19888,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -1940,10 +1928,10 @@
         "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
-        "color_gamut_dcip3_pct": null,
+        "color_gamut_dcip3_pct": 99,
         "hdr_tier": "DisplayHDR 400",
-        "peak_brightness_nits": null,
-        "usb_c_pd_watts": null,
+        "peak_brightness_nits": 1000,
+        "usb_c_pd_watts": 0,
         "hdmi_2_1_ports": 2,
         "displayport_version": "DP 1.4",
         "built_in_speakers": false,
@@ -1951,20 +1939,19 @@
         "stand_adjustments": [
           "高度升降",
           "左右旋轉",
-          "前後傾斜",
-          "90度垂直樞軸"
+          "前後傾斜"
         ],
         "vesa_mount": "100x100",
         "warranty_years": 3,
         "warranty_notes": "原廠三年保固"
       },
       "pros": [
-        "240Hz 高更新率搭配 QD-OLED 零殘影",
-        "定價具備強大競爭力"
+        "240Hz 高更新率搭配 QD-OLED 面板",
+        "價格極具競爭力"
       ],
       "cons": [
-        "HDR 等級僅 DisplayHDR 400",
-        "無內建喇叭與 Type-C 供電"
+        "未配置 USB-C 介面",
+        "無內建喇叭"
       ],
       "links": {
         "shopee": null,
@@ -1983,19 +1970,19 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MAG 321UP QD-OLED X24",
-      "name": "MSI 微星 MAG 321UP QD-OLED X24 電競螢幕",
-      "tagline": "主流級 4K 240Hz QD-OLED 電競螢幕，兼顧效能與預算平衡。",
-      "buyingTip": "提供 240Hz 與 4K 高畫質，是追求流暢競技體驗的實惠選擇。",
+      "name": "MSI 微星 MAG 321UP QD-OLED X24 電競螢幕 32型 4K 240Hz",
+      "tagline": "主流級 32 吋 4K 240Hz QD-OLED 平面電競螢幕。",
+      "buyingTip": "提供 240Hz 高流暢度與 QD-OLED 的完美黑色表現，平衡價格與效能。",
       "msrp_twd": 25900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -2003,14 +1990,14 @@
         "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
-        "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR 400",
-        "peak_brightness_nits": null,
-        "usb_c_pd_watts": null,
+        "color_gamut_dcip3_pct": 99,
+        "hdr_tier": "DisplayHDR True Black 400",
+        "peak_brightness_nits": 1000,
+        "usb_c_pd_watts": 15,
         "hdmi_2_1_ports": 2,
         "displayport_version": "DP 1.4",
         "built_in_speakers": false,
-        "kvm_switch": false,
+        "kvm_switch": true,
         "stand_adjustments": [
           "高度升降",
           "左右旋轉",
@@ -2022,12 +2009,12 @@
         "warranty_notes": "原廠三年保固含面板烙印"
       },
       "pros": [
-        "平衡了 4K 240Hz 旗艦規格與合理售價",
-        "QD-OLED 帶來極佳的色彩層次"
+        "4K 解析度搭配 240Hz 與 0.03ms 反應時間",
+        "具備 KVM 切換功能，多機辦公便利"
       ],
       "cons": [
-        "周邊連接配置較為基本",
-        "無 USB-C 供電能力"
+        "Type-C 供電僅 15W，無法為主筆電快速充電",
+        "無內建喇叭"
       ],
       "links": {
         "shopee": null,
@@ -2046,26 +2033,26 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MPG 321CURX QD-OLED",
-      "name": "MSI MPG 321CURX QD-OLED HDR曲面電競螢幕",
-      "tagline": "新一代 QD-OLED 面板，4K 240Hz 曲面極致沉浸與流暢電競體驗",
-      "buyingTip": "搭載 QD-OLED 自發光面板與 4K 解析度，具備 240Hz 高更新率及 Type-C 98W 供電，兼顧頂級遊戲與高階生產力，但使用 OLED 螢幕需注意日常防烙印保養。",
+      "name": "MSI 微星 MPG 321CURX QD-OLED HDR曲面電競螢幕 32型 4K 240Hz",
+      "tagline": "沉浸式曲面 4K QD-OLED 電競螢幕，極致流暢與包覆感。",
+      "buyingTip": "喜愛曲面螢幕帶來的視覺包覆感與沈浸式遊戲體驗的玩家首選。",
       "msrp_twd": 29900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-05",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
         "panel_type": "QD-OLED",
         "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
-        "color_gamut_srgb_pct": 138,
+        "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": 99,
         "hdr_tier": "DisplayHDR True Black 400",
         "peak_brightness_nits": 1000,
@@ -2081,17 +2068,15 @@
         ],
         "vesa_mount": "100x100",
         "warranty_years": 3,
-        "warranty_notes": "提供三年 OLED 面板烙印保固"
+        "warranty_notes": "原廠三年保固含面板烙印"
       },
       "pros": [
-        "採用新一代 QD-OLED 面板，色彩飽和度與對比度表現極佳，黑色純粹無漏光",
-        "具備 4K 解析度與 240Hz 更新率，並擁有 0.03ms 極速反應時間，遊戲動態極度滑順",
-        "支援 98W Type-C 反向供電，方便連接筆電與高階行動裝置",
-        "內建 KVM 切換器，多裝置切換操作便利"
+        "曲面設計增加沈浸感",
+        "支援高達 98W Type-C PD 供電，可為高階筆電充電"
       ],
       "cons": [
-        "曲面設計對於專業平面影像精準編修可能略有曲度影響",
-        "售價較高且為 OLED 面板，仍需注意長時間靜態畫面的烙印風險"
+        "曲面螢幕不適合專業平面繪圖排版",
+        "價格相對平面款式稍高"
       ],
       "links": {
         "shopee": null,
@@ -2101,8 +2086,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2110,51 +2095,46 @@
       "categoryId": "monitors",
       "brand": "LG 樂金",
       "model": "32GS95UV-B",
-      "name": "LG UltraGear 32GS95UV-B 4K OLED 雙模式專業電競螢幕",
-      "tagline": "獨家 4K/FHD 雙模式切換，兼顧高解析度畫質與超高更新率競速需求。",
-      "buyingTip": "支援 4K 240Hz 與 FHD 480Hz 雙模式切換，內建高質感喇叭，全方位滿足影音與電競。",
+      "name": "LG 樂金 UltraGear 32GS95UV-B 32吋 4K OLED 雙模式專業電競螢幕",
+      "tagline": "獨家雙模式切換 4K 240Hz / FHD 480Hz 旗艦神物",
+      "buyingTip": "重度射擊遊戲玩家與 AAA 大作玩家首選，兼具超高刷新率與高解析度。",
       "msrp_twd": 34900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
         "panel_type": "OLED",
         "refresh_rate_hz": 240,
-        "response_time_ms": 0.03,
+        "response_time_ms": null,
         "color_gamut_srgb_pct": null,
-        "color_gamut_dcip3_pct": 98.5,
-        "hdr_tier": "DisplayHDR True Black 400",
+        "color_gamut_dcip3_pct": null,
+        "hdr_tier": null,
         "peak_brightness_nits": null,
         "usb_c_pd_watts": null,
-        "hdmi_2_1_ports": 2,
-        "displayport_version": "DP 1.4",
-        "built_in_speakers": true,
-        "kvm_switch": false,
-        "stand_adjustments": [
-          "高度升降",
-          "左右旋轉",
-          "前後傾斜",
-          "90度垂直樞軸"
-        ],
-        "vesa_mount": "100x100",
-        "warranty_years": 3,
-        "warranty_notes": "原廠提供三年保固含面板"
+        "hdmi_2_1_ports": null,
+        "displayport_version": null,
+        "built_in_speakers": null,
+        "kvm_switch": null,
+        "stand_adjustments": null,
+        "vesa_mount": null,
+        "warranty_years": 2,
+        "warranty_notes": null
       },
       "pros": [
-        "獨家 4K 240Hz / FHD 480Hz 雙模式一機兩用",
-        "內建 7W 雙喇叭，音效表現優於一般螢幕"
+        "創新雙模式切換（4K 240Hz / FHD 480Hz），同時滿足 FPS 與畫質遊戲",
+        "LG 頂級 UltraGear OLED 面板技術，反應時間極快且無殘影"
       ],
       "cons": [
-        "官方定價偏高",
-        "切換至 FHD 模式時解析度會下降"
+        "定價為同級市場中最頂級，入手成本高",
+        "FHD 模式下在 32 吋畫面上畫面細緻度會明顯下降"
       ],
       "links": {
         "shopee": null,
@@ -2173,19 +2153,19 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MAG 322UP QD-OLED E16",
-      "name": "MSI 微星 32型 MAG 322UP QD-OLED E16 165Hz 4K電競螢幕",
-      "tagline": "高性價比的 32 吋 4K QD-OLED 電競螢幕，輕鬆解鎖頂級畫質。",
-      "buyingTip": "預算有限但想體驗 QD-OLED 與 4K 解析度的絕佳入門選擇。",
-      "msrp_twd": 19900,
+      "name": "MSI 微星 MAG 322UP QD-OLED E16 32型 4K 165Hz 0.03ms 平面電競螢幕",
+      "tagline": "超高 CP 值 4K 165Hz QD-OLED 電競入門首選",
+      "buyingTip": "適合想要體驗 QD-OLED 面板純黑與廣色域，但預算有限無需到達 240Hz 的玩家。",
+      "msrp_twd": 17990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -2194,30 +2174,25 @@
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR 400",
+        "hdr_tier": null,
         "peak_brightness_nits": null,
         "usb_c_pd_watts": null,
-        "hdmi_2_1_ports": 2,
-        "displayport_version": "DP 1.4",
-        "built_in_speakers": false,
-        "kvm_switch": false,
-        "stand_adjustments": [
-          "高度升降",
-          "左右旋轉",
-          "前後傾斜",
-          "90度垂直樞軸"
-        ],
-        "vesa_mount": "100x100",
+        "hdmi_2_1_ports": null,
+        "displayport_version": null,
+        "built_in_speakers": null,
+        "kvm_switch": null,
+        "stand_adjustments": null,
+        "vesa_mount": null,
         "warranty_years": 3,
-        "warranty_notes": "原廠三年保固含面板"
+        "warranty_notes": null
       },
       "pros": [
-        "以萬元尾價格提供 QD-OLED 面板，CP 值極高",
-        "具備 4K 解析度與 0.03ms 極速反應"
+        "不到 2 萬台幣即可入手 32 吋 4K QD-OLED 面板，性價比極高",
+        "配備 Type-C 影像輸入介面，擴充性佳"
       ],
       "cons": [
-        "更新率 165Hz 略低於旗艦款的 240Hz",
-        "介面配置相對陽春"
+        "更新率為 165Hz，略低於同級旗艦的 240Hz",
+        "OLED 面板需留心防烙印機制維護"
       ],
       "links": {
         "shopee": null,
@@ -2558,23 +2533,23 @@
       "categoryId": "monitors",
       "brand": "Philips 飛利浦",
       "model": "32M2N8900",
-      "name": "PHILIPS 32M2N8900 OLED電競螢幕",
-      "tagline": "32吋 OLED 4K 240Hz 頂級電競螢幕，極致畫質與反應速度。",
-      "buyingTip": "OLED螢幕需注意烙印風險，長時間顯示固定畫面建議開啟螢幕保護或適時休息。",
+      "name": "PHILIPS 飛利浦 32M2N8900 32型 4K 240Hz 0.03ms QD-OLED 電競螢幕",
+      "tagline": "整合 Type-C 與內建喇叭的全方位 QD-OLED 電競螢幕",
+      "buyingTip": "適合同時有娛樂、PC 遊戲與筆電工作需求的全方位使用者。",
       "msrp_twd": 25888,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-05",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
-        "panel_type": "OLED",
+        "panel_type": "QD-OLED",
         "refresh_rate_hz": 240,
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
@@ -2586,25 +2561,18 @@
         "displayport_version": null,
         "built_in_speakers": true,
         "kvm_switch": null,
-        "stand_adjustments": [
-          "高度升降",
-          "左右旋轉",
-          "前後傾斜"
-        ],
-        "vesa_mount": "100x100mm",
+        "stand_adjustments": null,
+        "vesa_mount": null,
         "warranty_years": 3,
-        "warranty_notes": "OLED螢幕提供3年保固，包含烙印保固。"
+        "warranty_notes": null
       },
       "pros": [
-        "OLED面板提供極致對比與純粹黑階表現",
-        "240Hz 高更新率與 0.03ms 極速反應時間，遊戲畫面流暢無殘影",
-        "支援 4K 解析度，影像細膩度與細節豐富",
-        "內建喇叭，提供基本音效輸出"
+        "內建揚聲器與 Type-C 連接介面，無需外接喇叭即可享受優質音效",
+        "4K 240Hz QD-OLED 面板色彩飽和度高，過渡流暢"
       ],
       "cons": [
-        "OLED 面板長期顯示固定圖像有烙印風險",
-        "峰值亮度與色域覆蓋數據未明確標示，影響 HDR 體驗評估",
-        "HDMI 2.1 介面數量與 DP 版本資訊不明，影響高幀率連接彈性"
+        "機身重量較重，壁掛前需確認支架承載力",
+        "內建喇叭表現僅適合一般日常，影音玩家仍建議外接音響"
       ],
       "links": {
         "shopee": null,
@@ -2614,7 +2582,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2686,19 +2655,19 @@
       "categoryId": "monitors",
       "brand": "MSI 微星",
       "model": "MPG 322URX QD-OLED",
-      "name": "MSI MPG 322URX QD-OLED 平面電競螢幕",
-      "tagline": "旗艦級配置支援 DP 2.1 與 Type-C 供電，次世代主機與高階 PC 絕配。",
-      "buyingTip": "具備完整的高階連接埠（包含 DP 2.1 與 Type-C），適合追求未來擴充性的玩家。",
-      "msrp_twd": 22888,
+      "name": "MSI 微星 MPG 322URX QD-OLED 32型 4K 240Hz 0.03ms 平面電競螢幕",
+      "tagline": "新一代 4K 240Hz QD-OLED 極速反應極致畫質電競螢幕",
+      "buyingTip": "適合追求極致色域與高更新率的頂級遊戲玩家，需確認顯示卡有支援 4K 240Hz 輸出。",
+      "msrp_twd": 26888,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "screen_size_inch": 32,
         "resolution": "4K UHD (3840x2160)",
@@ -2707,30 +2676,201 @@
         "response_time_ms": 0.03,
         "color_gamut_srgb_pct": null,
         "color_gamut_dcip3_pct": null,
-        "hdr_tier": "DisplayHDR 400",
+        "hdr_tier": null,
         "peak_brightness_nits": null,
-        "usb_c_pd_watts": 90,
-        "hdmi_2_1_ports": 2,
-        "displayport_version": "DP 2.1",
-        "built_in_speakers": false,
-        "kvm_switch": true,
-        "stand_adjustments": [
-          "高度升降",
-          "左右旋轉",
-          "前後傾斜",
-          "90度垂直樞軸"
-        ],
-        "vesa_mount": "100x100",
+        "usb_c_pd_watts": null,
+        "hdmi_2_1_ports": null,
+        "displayport_version": null,
+        "built_in_speakers": null,
+        "kvm_switch": null,
+        "stand_adjustments": null,
+        "vesa_mount": null,
         "warranty_years": 3,
-        "warranty_notes": "原廠三年保固含面板烙印"
+        "warranty_notes": null
       },
       "pros": [
-        "支援最新的 DisplayPort 2.1 與 Type-C 90W 反向供電",
-        "內建 KVM 切換器，多機辦公與遊戲切換便利"
+        "採用新一代 QD-OLED 面板，具備 0.03ms 超快灰階反應時間",
+        "支援 Type-C 介面方便筆電單線影像傳輸"
       ],
       "cons": [
-        "熱門搶手型號，通路經常缺貨",
-        "售價相對一般款式偏高"
+        "OLED 面板長時間使用需注意螢幕烙印風險",
+        "價格相較傳統 LCD 螢幕偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-predator-x32-x2",
+      "categoryId": "monitors",
+      "brand": "Acer 宏碁",
+      "model": "Predator X32 X2",
+      "name": "Acer 宏碁 Predator X32 X2 32型 4K 240Hz 0.03ms OLED 電競螢幕",
+      "tagline": "極速 0.03ms 響應與 HDMI 2.1 次世代主機玩家首選",
+      "buyingTip": "非常適合 PS5 / Xbox Series X 與高階 PC 雙棲遊戲玩家使用。",
+      "msrp_twd": 18888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "screen_size_inch": 32,
+        "resolution": "4K UHD (3840x2160)",
+        "panel_type": "OLED",
+        "refresh_rate_hz": 240,
+        "response_time_ms": 0.03,
+        "color_gamut_srgb_pct": null,
+        "color_gamut_dcip3_pct": null,
+        "hdr_tier": null,
+        "peak_brightness_nits": null,
+        "usb_c_pd_watts": null,
+        "hdmi_2_1_ports": null,
+        "displayport_version": null,
+        "built_in_speakers": null,
+        "kvm_switch": null,
+        "stand_adjustments": null,
+        "vesa_mount": null,
+        "warranty_years": 3,
+        "warranty_notes": null
+      },
+      "pros": [
+        "價位極具震撼力，兩萬以內即可享有 4K 240Hz OLED 面板",
+        "支援 HDMI 2.1 傳輸介面，完美相容次世代家機"
+      ],
+      "cons": [
+        "機身外觀電競風格較重，視個人偏好而定",
+        "OLED 面板文書使用時要注意像素偏移等保護機制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-predator-x32-v2",
+      "categoryId": "monitors",
+      "brand": "Acer 宏碁",
+      "model": "Predator X32 V2",
+      "name": "Acer 宏碁 Predator X32 V2 32型 4K 165Hz OLED 電競螢幕",
+      "tagline": "精準細緻 4K 畫質與 165Hz 高對比 OLED 電競螢幕",
+      "buyingTip": "主打 4K 165Hz，適合預算有限且著重單機大作與影音體驗的玩家。",
+      "msrp_twd": 17290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "screen_size_inch": 32,
+        "resolution": "4K UHD (3840x2160)",
+        "panel_type": "OLED",
+        "refresh_rate_hz": 165,
+        "response_time_ms": null,
+        "color_gamut_srgb_pct": null,
+        "color_gamut_dcip3_pct": null,
+        "hdr_tier": null,
+        "peak_brightness_nits": null,
+        "usb_c_pd_watts": null,
+        "hdmi_2_1_ports": null,
+        "displayport_version": null,
+        "built_in_speakers": null,
+        "kvm_switch": null,
+        "stand_adjustments": null,
+        "vesa_mount": null,
+        "warranty_years": 3,
+        "warranty_notes": null
+      },
+      "pros": [
+        "價格平實，極具競爭力的 4K OLED 入手方案",
+        "提供高對比度與純黑表現，非常適合影音與 3A 遊戲"
+      ],
+      "cons": [
+        "更新率為 165Hz，較不適合追求極致 240Hz 競技的玩家",
+        "腳座占用桌面深度較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "aoc-agon-pro-ag326uzd",
+      "categoryId": "monitors",
+      "brand": "AOC",
+      "model": "AGON Pro AG326UZD",
+      "name": "AOC AGON Pro AG326UZD 32型 4K 240Hz 0.03ms DP2.1 QD-OLED 可升降柔光版電競螢幕",
+      "tagline": "首批搭載 DisplayPort 2.1 介面與 QD-OLED 柔光技術高階顯示器",
+      "buyingTip": "適合擁有最新顯卡並希望使用 DP 2.1 傳輸頻寬的極致硬體玩家。",
+      "msrp_twd": 22888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "screen_size_inch": 32,
+        "resolution": "4K UHD (3840x2160)",
+        "panel_type": "QD-OLED",
+        "refresh_rate_hz": 240,
+        "response_time_ms": 0.03,
+        "color_gamut_srgb_pct": null,
+        "color_gamut_dcip3_pct": null,
+        "hdr_tier": null,
+        "peak_brightness_nits": null,
+        "usb_c_pd_watts": null,
+        "hdmi_2_1_ports": null,
+        "displayport_version": "DP 2.1",
+        "built_in_speakers": null,
+        "kvm_switch": null,
+        "stand_adjustments": [
+          "高度升降"
+        ],
+        "vesa_mount": null,
+        "warranty_years": 3,
+        "warranty_notes": null
+      },
+      "pros": [
+        "率先搭載 DP 2.1 介面，未來規格相容性高",
+        "2 萬出頭即可享有 4K 240Hz QD-OLED 與人體工學升降支架"
+      ],
+      "cons": [
+        "DP 2.1 需搭配支援該規範的新款顯示卡才能完整發揮效能",
+        "品牌軟體設定介面尚有優化空間"
       ],
       "links": {
         "shopee": null,

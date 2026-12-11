@@ -1,6 +1,6 @@
 {
   "categoryId": "printers",
-  "lastUpdated": "2026-12-11T00:25:46+08:00",
+  "lastUpdated": "2026-12-11T21:23:36+08:00",
   "products": [
     {
       "id": "epson-l3250",
@@ -782,33 +782,33 @@
       "categoryId": "printers",
       "brand": "Canon 佳能",
       "model": "G4770",
-      "name": "Canon PIXMA G4770 高速四合一Wi-Fi相片連續供墨傳真印表機",
-      "tagline": "具備ADF自動送稿機與傳真的四合一連續供墨複合機",
-      "buyingTip": "附帶自動送稿機，處理多頁文件掃描與傳真更有效率。",
-      "msrp_twd": 8852,
+      "name": "Canon PIXMA G4770 高速三合一Wi-Fi自動進稿相片連續供墨印表機",
+      "tagline": "具備自動進稿器與Wi-Fi的便利連續供墨複合機",
+      "buyingTip": "適合需要自動送稿進行多页影印與掃描的辦公與居家環境",
+      "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-11",
       "specs": {
         "print_tech": "原廠連續供墨噴墨",
         "multifunction": true,
         "auto_duplex": false,
         "wifi_mobile_print": true,
-        "ppm_black": null
+        "ppm_black": 11.0
       },
       "pros": [
-        "具備四合一功能與自動送稿機(ADF)",
-        "支援Wi-Fi無線與行動列印"
+        "內建自動送稿器（ADF）",
+        "支援Wi-Fi與行動列印"
       ],
       "cons": [
-        "價格相對一般家用機種偏高",
-        "無自動雙面列印功能"
+        "不支援自動雙面列印",
+        "體積因進稿器設計較高"
       ],
       "links": {
         "shopee": null,
@@ -918,18 +918,18 @@
       "brand": "Brother 兄弟",
       "model": "HL-1210W",
       "name": "Brother HL-1210W 無線黑白雷射印表機",
-      "tagline": "極致輕巧且支援無線網路的平價黑白雷射印表機",
-      "buyingTip": "適合僅需基本黑白檔案列印且希望支援無線連接的個人或 SOHO 族。",
+      "tagline": "極致輕巧高CP值，支援無線網路的高效黑白雷射印表機。",
+      "buyingTip": "僅具備單面列印與純列印功能，適合僅需基本文件輸出且有無線列印需求的個人或SOHO族。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "print_tech": "黑白雷射",
         "multifunction": false,
@@ -939,12 +939,12 @@
       },
       "pros": [
         "體積小巧不佔空間",
-        "支援無線網路列印",
-        "入手價格親民實惠"
+        "支援Wi-Fi無線列印功能",
+        "入手價格親民，耗材取得容易"
       ],
       "cons": [
         "不支援自動雙面列印",
-        "僅具備單純列印功能無掃描影印"
+        "僅為純列印機型，無掃描影印功能"
       ],
       "links": {
         "shopee": null,
@@ -964,33 +964,32 @@
       "brand": "Brother 兄弟",
       "model": "HL-L2460DW",
       "name": "Brother HL-L2460DW 無線黑白雷射自動雙面印表機",
-      "tagline": "高效能自動雙面列印，支援無線與行動列印",
-      "buyingTip": "具備自動雙面列印與無線功能，適合需大量列印文件的辦公室或居家使用。",
-      "msrp_twd": 7680,
+      "tagline": "高效能黑白雷射印表機，支援無線網路與自動雙面列印功能。",
+      "buyingTip": "適合純黑白文件列印需求的辦公室或居家書房。",
+      "msrp_twd": 11770,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "print_tech": "黑白雷射",
         "multifunction": false,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": null
+        "ppm_black": 34
       },
       "pros": [
-        "支援自動雙面列印節省紙張",
-        "具備 Wi-Fi 與行動列印功能",
-        "列印速度快效率高"
+        "列印速度快且支援自動雙面列印",
+        "支援Wi-Fi無線連接與行動列印"
       ],
       "cons": [
-        "機身相對單功能陽春機型稍大",
-        "僅支援黑白列印"
+        "無掃描、影印與傳真功能",
+        "不支援彩色文件輸出"
       ],
       "links": {
         "shopee": null,
@@ -1010,18 +1009,18 @@
       "brand": "Brother 兄弟",
       "model": "HL-1110",
       "name": "Brother HL-1110 黑白雷射印表機",
-      "tagline": "極致輕巧入門首選，專為基本黑白列印設計",
-      "buyingTip": "預算極度有限且不需無線網路連接的學生與基本文書首選。",
+      "tagline": "日本設計極致輕巧，經濟實惠的黑白雷射首選。",
+      "buyingTip": "適合預算有限、無無線網路需求且空間狹小的純文件列印使用者。",
       "msrp_twd": 2590,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "print_tech": "黑白雷射",
         "multifunction": false,
@@ -1030,12 +1029,12 @@
         "ppm_black": 20
       },
       "pros": [
-        "價格極具競爭力",
-        "體積小巧極省空間",
-        "操作簡單直覺"
+        "價格平實，入手門檻低",
+        "極致輕巧設計，不佔桌面空間",
+        "列印速度穩定可靠"
       ],
       "cons": [
-        "無內建 Wi-Fi 網路功能",
+        "無內建Wi-Fi無線列印功能",
         "不支援自動雙面列印"
       ],
       "links": {
@@ -1056,18 +1055,18 @@
       "brand": "Brother 兄弟",
       "model": "DCP-L2540DW",
       "name": "Brother DCP-L2540DW 無線雙面多功能雷射複合機",
-      "tagline": "列印、掃描、影印三合一，支援自動雙面與無線列印",
-      "buyingTip": "兼顧列印、掃描與影印需求的小型辦公室或SOHO族實用機型。",
+      "tagline": "列印、掃描、影印三機一體，支援自動雙面與無線網路。",
+      "buyingTip": "集結列印、掃描、影印於一身的多功能複合機，辦公室或居家文件處理一次搞定。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "print_tech": "黑白雷射",
         "multifunction": true,
@@ -1076,13 +1075,13 @@
         "ppm_black": null
       },
       "pros": [
-        "具備列印、掃描、影印多功能事務",
+        "具備列印、掃描、影印多功能事務處理",
         "支援自動雙面列印",
-        "內建 Wi-Fi 無線連接"
+        "內建Wi-Fi無線連線便利"
       ],
       "cons": [
-        "體積較單功能機型厚重",
-        "僅支援黑白列印"
+        "體積較純列印機稍大",
+        "無傳真功能"
       ],
       "links": {
         "shopee": null,
@@ -1102,18 +1101,18 @@
       "brand": "Brother 兄弟",
       "model": "MFC-L2700D",
       "name": "Brother MFC-L2700D 高速雙面多功能雷射傳真複合機",
-      "tagline": "整合列印、掃描、影印與傳真的全方位高速雷射複合機",
-      "buyingTip": "適合需要傳真功能且習慣使用有線網路或USB連接的辦公環境。",
+      "tagline": "四機一體高速傳真複合機，滿足商務辦公所有需求。",
+      "buyingTip": "具備列印、掃描、影印與傳真功能，適合有傳真需求的中小型辦公室環境。",
       "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "print_tech": "黑白雷射",
         "multifunction": true,
@@ -1122,13 +1121,643 @@
         "ppm_black": null
       },
       "pros": [
-        "具備完整的列印、掃描、影印與傳真功能",
+        "整合列印、掃描、影印、傳真四合一功能",
         "支援自動雙面列印",
-        "高速輸出適合文件量較大的環境"
+        "高速輸出適合高印量辦公"
       ],
       "cons": [
-        "未內建 Wi-Fi 無線網路功能",
-        "體積相對較大"
+        "不支援Wi-Fi無線列印功能",
+        "體積較重較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-g2010",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "G2010",
+      "name": "Canon PIXMA G2010 高速三合一連續供墨印表機",
+      "tagline": "超高印量大容量墨水，滿足日常列印、影印與掃描需求",
+      "buyingTip": "支援三合一功能，適合印量大的家庭或學生使用，無內建Wi-Fi",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 8.8
+      },
+      "pros": [
+        "超高印量黑白6000頁、彩色7000頁",
+        "具備列印、影印、掃描三合一功能"
+      ],
+      "cons": [
+        "無支援Wi-Fi無線列印",
+        "不支援自動雙面列印"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-g1010",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "G1010",
+      "name": "Canon PIXMA G1010 單功能連續供墨印表機",
+      "tagline": "高印量單功能連續供墨印表機，經濟實惠首選",
+      "buyingTip": "專注純列印功能，適合僅需基本文件輸出的使用者",
+      "msrp_twd": 2590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": false,
+        "wifi_mobile_print": false,
+        "ppm_black": 8.8
+      },
+      "pros": [
+        "單功能設計，價格親民",
+        "高印量連續供墨系統降低列印成本"
+      ],
+      "cons": [
+        "無掃描與影印功能",
+        "無無線網路連接"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-gm2070",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "GM2070",
+      "name": "Canon PIXMA GM2070 商用連供黑白噴墨印表機",
+      "tagline": "商用黑白連供印表機，支援Wi-Fi列印與超高黑白印量",
+      "buyingTip": "專攻大量黑白文件列印的商用環境，支援無線與有線網路",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": false,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 13.0
+      },
+      "pros": [
+        "黑白超高印量達8300頁",
+        "支援Wi-Fi無線列印與自動雙面列印"
+      ],
+      "cons": [
+        "僅支援黑白列印，無彩色輸出",
+        "作業系統支援有限制需先確認"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-g3770",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "G3770",
+      "name": "Canon PIXMA G3770 高速三合一Wi-Fi螢幕相片連續供墨印表機",
+      "tagline": "搭載螢幕與Wi-Fi的便利三合一連續供墨複合機",
+      "buyingTip": "具備彩色螢幕與無線連線，適合家用與SOHO族多工需求",
+      "msrp_twd": 5690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": false,
+        "wifi_mobile_print": true,
+        "ppm_black": 11.0
+      },
+      "pros": [
+        "支援Wi-Fi與行動裝置直印",
+        "配備操作螢幕提升便利性"
+      ],
+      "cons": [
+        "不支援自動雙面列印",
+        "價格略高於入門款"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-gx4070",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "GX4070",
+      "name": "Canon MAXIFY GX4070 商用四色防水高速四合一雙網連續供墨傳真印表機",
+      "tagline": "旗艦商用四合一防水連供，支援傳真與雙網連線",
+      "buyingTip": "適合有大量商用文件、防水需求及傳真功能的中小企業辦公室",
+      "msrp_twd": 18582,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 18.0
+      },
+      "pros": [
+        "四色全防水墨水，文件保存更持久",
+        "支援自動雙面列印與傳真四合一功能"
+      ],
+      "cons": [
+        "機身售價較高",
+        "體積相對龐大占空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-g3780",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "G3780",
+      "name": "Canon PIXMA G3780 高速三合一Wi-Fi自動雙面列印相片連續供墨印表機",
+      "tagline": "支援自動雙面列印的Wi-Fi高速連續供墨複合機",
+      "buyingTip": "兼具自動雙面列印與無線功能，環保省紙又實用",
+      "msrp_twd": 6290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 11.0
+      },
+      "pros": [
+        "支援自動雙面列印",
+        "具備Wi-Fi與行動列印功能"
+      ],
+      "cons": [
+        "無自動進稿器設計",
+        "彩色文件列印速度中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-g4780",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "G4780",
+      "name": "Canon PIXMA G4780 高速三合一Wi-Fi自動進稿雙面列印相片連續供墨印表機",
+      "tagline": "集自動進稿、自動雙面與Wi-Fi於一身的高階連續供墨機",
+      "buyingTip": "功能齊全，適合多合一高效率需求的SOHO工作室",
+      "msrp_twd": 7490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 11.0
+      },
+      "pros": [
+        "同時具備自動雙面列印與自動送稿器",
+        "支援無線智慧裝置列印"
+      ],
+      "cons": [
+        "機型單價稍高",
+        "連續供墨日常需注意墨水狀態"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-gx7170",
+      "categoryId": "printers",
+      "brand": "Canon 佳能",
+      "model": "GX7170",
+      "name": "Canon MAXIFY GX7170 旗艦商用四色防水高速四合一雙網連續供墨傳真印表機",
+      "tagline": "頂級旗艦商用連供，雙面自動進稿與全防水高速輸出",
+      "buyingTip": "適合企業級辦公室大量列印、傳真及掃描影印的高階首選",
+      "msrp_twd": 22990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "原廠連續供墨噴墨",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 24.0
+      },
+      "pros": [
+        "極速黑白列印達每分鐘24頁",
+        "雙面自動進稿與四色防水墨水"
+      ],
+      "cons": [
+        "設備投資成本較高",
+        "體積較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-hl-l2320d",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "HL-L2320D",
+      "name": "Brother HL-L2320D 高速黑白雷射自動雙面印表機",
+      "tagline": "高效可靠的黑白雷射印表機，支援自動雙面列印",
+      "buyingTip": "適合僅需黑白文字快速列印、不常列印怕噴墨塞頭的使用者",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": false,
+        "auto_duplex": true,
+        "wifi_mobile_print": false,
+        "ppm_black": 30.0
+      },
+      "pros": [
+        "列印速度快達每分鐘30頁",
+        "支援自動雙面列印，節省紙張"
+      ],
+      "cons": [
+        "僅支援黑白單功能，無掃描影印",
+        "無內建Wi-Fi無線列印功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-mfc-l2805dw",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "MFC-L2805DW",
+      "name": "Brother MFC-L2805DW 無線雙面多功能雷射傳真複合機",
+      "tagline": "具備傳真與自動雙面列印的黑白雷射事務機，滿足SOHO族日常商務所需。",
+      "buyingTip": "組合包經常包含額外碳粉匣，若列印量大可優先考慮超值組合。",
+      "msrp_twd": 11680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 34
+      },
+      "pros": [
+        "支援自動雙面列印與多功能掃描影印",
+        "內建Wi-Fi與行動列印，方便手機直接輸出"
+      ],
+      "cons": [
+        "僅支援黑白列印，無法印出彩色文件",
+        "體積稍大，需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-hl-l3280cdw",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "HL-L3280CDW",
+      "name": "Brother HL-L3280CDW 超值商務彩色雷射印表機",
+      "tagline": "高性價比商務彩色雷射印表機，色彩鮮明且支援無線列印。",
+      "buyingTip": "有彩色文件與簡报輸出需求的辦公室絕佳選擇。",
+      "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "彩色雷射",
+        "multifunction": false,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 26
+      },
+      "pros": [
+        "支援高品質彩色雷射列印",
+        "具備自動雙面列印與無線連線功能"
+      ],
+      "cons": [
+        "單機無掃描與影印功能",
+        "耗材替換成本相對噴墨稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-mfc-l2770dw",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "MFC-L2770DW",
+      "name": "Brother MFC-L2770DW 無線黑白雷射全自動雙面複合機",
+      "tagline": "整合列印、掃描、影印、傳真於一體的全功能黑白雷射事務機。",
+      "buyingTip": "辦公室文件處理的多功能全能幫手。",
+      "msrp_twd": 11940,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 34
+      },
+      "pros": [
+        "列印、掃描、影印、傳真四機一體",
+        "每分鐘34頁高速列印並支援自動雙面"
+      ],
+      "cons": [
+        "僅支援黑白列印",
+        "體積較大需考量放置空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-mfc-l2885dw",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "MFC-L2885DW",
+      "name": "Brother MFC-L2885DW 無線雙面多功能雷射傳真複合機",
+      "tagline": "高效智慧無線黑白雷射複合機，提供極佳的辦公室文件處理效率。",
+      "buyingTip": "商務傳真與大量文件處理的優質機型。",
+      "msrp_twd": 12680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "黑白雷射",
+        "multifunction": true,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 34
+      },
+      "pros": [
+        "具備自動雙面列印與多功能傳真複合能力",
+        "高速列印與豐富的無線連線支援"
+      ],
+      "cons": [
+        "不支援彩色輸出",
+        "機身重量較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "brother-hl-l8360cdw",
+      "categoryId": "printers",
+      "brand": "Brother 兄弟",
+      "model": "HL-L8360CDW",
+      "name": "Brother HL-L8360CDW 高速無線彩色雷射印表機",
+      "tagline": "企業級高速彩色雷射印表機，兼具優異色彩表現與高印量負荷。",
+      "buyingTip": "適合中大型辦公室或對彩色輸出速度有高度要求的環境。",
+      "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "print_tech": "彩色雷射",
+        "multifunction": false,
+        "auto_duplex": true,
+        "wifi_mobile_print": true,
+        "ppm_black": 31
+      },
+      "pros": [
+        "極佳的黑白與彩色列印速度",
+        "支援高印量碳粉匣與完整網路連接功能"
+      ],
+      "cons": [
+        "單功能印表機不含掃描影印",
+        "機身尺寸與重量偏大"
       ],
       "links": {
         "shopee": null,

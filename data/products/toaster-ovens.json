@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-10T19:52:42+08:00",
+  "lastUpdated": "2026-12-11T21:25:09+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -272,18 +272,18 @@
       "brand": "Aladdin 阿拉丁",
       "model": "AET-G13T",
       "name": "日本千石阿拉丁 4枚燒復古多用途烤箱 AET-G13T",
-      "tagline": "專利0.2秒瞬熱技術，外酥內軟完美烤吐司神機",
-      "buyingTip": "容量較大可一次烤4片吐司，適合小家庭與追求快速早餐的族群。",
+      "tagline": "專利0.2秒極速瞬熱，外酥內軟完美烤吐司神機",
+      "buyingTip": "容量適合一般家庭，4枚燒可同時烤四片吐司，為追求效率與口感的絕佳選擇。",
       "msrp_twd": 5712,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "heating_tech": "遠紅外線石墨瞬熱",
         "capacity_l": null,
@@ -291,12 +291,232 @@
         "max_temp_c": 280
       },
       "pros": [
-        "0.2秒極速升溫，免預熱省時",
-        "復古高顏值外型，擺設質感極佳"
+        "0.2秒極速加熱免預熱，節省等待時間",
+        "獨家石墨燈管技術鎖住水分，外酥內軟"
       ],
       "cons": [
-        "價格相對一般小烤箱高",
-        "無內建蒸氣補水機能"
+        "機身較為復古佔用部分桌面空間",
+        "價格相較一般傳統小烤箱偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "aladdin-aet-gs13t",
+      "categoryId": "toaster-ovens",
+      "brand": "Aladdin 阿拉丁",
+      "model": "AET-GS13T",
+      "name": "日本千石阿拉丁 專利0.2秒瞬熱 2枚燒復古多用途烤箱 AET-GS13T",
+      "tagline": "日本超人氣專利0.2秒瞬熱技術，外酥內軟完美口感隨手可得",
+      "buyingTip": "此型號為2枚燒（雙片吐司容量），適合小家庭或單身族日常快速烘烤使用。",
+      "msrp_twd": 11970,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "heating_tech": "遠紅外線石墨瞬熱",
+        "capacity_l": null,
+        "steam_function": false,
+        "max_temp_c": 280
+      },
+      "pros": [
+        "專利石墨管0.2秒瞬間發熱，無需預熱省時方便",
+        "復古外型美觀，擺放在廚房質感加分"
+      ],
+      "cons": [
+        "容量較小（2枚燒），無法放入大型食材",
+        "價格定位偏高，入手門檻較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-nb-h2001",
+      "categoryId": "toaster-ovens",
+      "brand": "Panasonic 國際牌",
+      "model": "NB-H2001",
+      "name": "Panasonic 國際牌 20L電烤箱 NB-H2001",
+      "tagline": "20公升實用大容量，多段溫控滿足多樣化烘焙需求",
+      "buyingTip": "具備基礎獨立溫控與實用容量，是烘焙新手的入門好選擇。",
+      "msrp_twd": 2190,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 20,
+        "steam_function": false,
+        "max_temp_c": 250
+      },
+      "pros": [
+        "20公升容量適中，日常烘烤料理皆宜",
+        "價格親民，CP值高"
+      ],
+      "cons": [
+        "無蒸氣補水與先進瞬熱機能",
+        "機械式控溫精準度較數位控溫略低"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-nb-f3200",
+      "categoryId": "toaster-ovens",
+      "brand": "Panasonic 國際牌",
+      "model": "NB-F3200",
+      "name": "Panasonic國際牌 32L雙液脹式溫控電烤箱 NB-F3200",
+      "tagline": "32公升大容量雙液脹式溫控，烘焙料理一次到位",
+      "buyingTip": "適合經常烘焙糕點、烤全雞或大家庭日常料理的進階使用者。",
+      "msrp_twd": 3591,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 32,
+        "steam_function": false,
+        "max_temp_c": 250
+      },
+      "pros": [
+        "32公升大容量，可放置多層或大型食材",
+        "雙液脹式溫控讓溫度控制更穩定"
+      ],
+      "cons": [
+        "體積較大，購買前需確認廚房擺放空間",
+        "無蒸氣輔助烘焙功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-nt-h900",
+      "categoryId": "toaster-ovens",
+      "brand": "Panasonic 國際牌",
+      "model": "NT-H900",
+      "name": "Panasonic國際牌 9公升電烤箱 NT-H900",
+      "tagline": "小巧美型9公升電烤箱，單身與小資族必備",
+      "buyingTip": "適合空間有限、僅需簡單加熱吐司或少量食材的租屋族。",
+      "msrp_twd": 1251,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 9,
+        "steam_function": false,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "機身輕巧不佔空間",
+        "入手價格極低，輕鬆無負擔"
+      ],
+      "cons": [
+        "容量較小，僅適合少量烘烤",
+        "功能較為陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-nt-d700",
+      "categoryId": "toaster-ovens",
+      "brand": "Panasonic 國際牌",
+      "model": "NT-D700",
+      "name": "Panasonic 國際牌 9L 智能小烤箱 NT-D700",
+      "tagline": "搭載智慧控溫與蒸氣機能，極致烘烤口感的科技小烤箱",
+      "buyingTip": "追求完美吐司口感與智慧選單功能的高品味消費者首選。",
+      "msrp_twd": 5111,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "heating_tech": "蒸氣＋精準溫控",
+        "capacity_l": 9,
+        "steam_function": true,
+        "max_temp_c": 250
+      },
+      "pros": [
+        "具備蒸氣補水機能，吐司外酥內軟不乾柴",
+        "智能自動選單，操作直覺簡易"
+      ],
+      "cons": [
+        "內部容量僅9L，大份量食材無法放入",
+        "單價較一般傳統小烤箱高"
       ],
       "links": {
         "shopee": null,

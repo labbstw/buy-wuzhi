@@ -1,6 +1,6 @@
 {
   "categoryId": "coffee-machines",
-  "lastUpdated": "2026-12-11T00:25:07+08:00",
+  "lastUpdated": "2026-12-11T21:22:04+08:00",
   "products": [
     {
       "id": "philips-ep3246",
@@ -143,32 +143,32 @@
       "brand": "De'Longhi 迪朗奇",
       "model": "ECAM290.43.SB",
       "name": "De'Longhi ECAM290.43.SB 全自動義式咖啡機",
-      "tagline": "義大利經典工藝，一鍵輕鬆享受新鮮研磨義式咖啡。",
-      "buyingTip": "適合追求操作直覺與高性價比的義式咖啡愛好者。",
+      "tagline": "義大利經典工藝，一鍵輕鬆享受香醇咖啡",
+      "buyingTip": "適合小家庭與追求高CP值的使用者，操作直覺好上手。",
       "msrp_twd": 23900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
         "built_in_grinder": true,
-        "auto_milk_frother": true,
+        "auto_milk_frother": false,
         "water_tank_l": 1.8
       },
       "pros": [
-        "內建錐形鋼質研磨器，新鮮現磨風味佳",
-        "具備簡易奶泡系統，滿足拿鐵製作需求"
+        "內建錐形研磨器，新鮮現磨口感佳",
+        "面板直覺，操作簡單無負擔"
       ],
       "cons": [
-        "機身寬度需考量擺放空間",
-        "奶泡系統非全自動一鍵拿鐵"
+        "未搭載一鍵自動奶泡系統",
+        "機身寬度需考量擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -187,19 +187,19 @@
       "categoryId": "coffee-machines",
       "brand": "De'Longhi 迪朗奇",
       "model": "ECAM290.84.SB",
-      "name": "De'Longhi ECAM290.84.SB 全自動義式咖啡機",
-      "tagline": "EVO 系列時尚美型，一鍵自動製作完美拿鐵與卡布奇諾。",
-      "buyingTip": "喜歡花式牛奶咖啡、重視面板直覺操作的買家首選。",
+      "name": "De'Longhi ECAM 290.84.SB 全自動義式咖啡機",
+      "tagline": "EVO 系列時尚升級，智慧觸控與完美奶泡系統",
+      "buyingTip": "喜歡拿鐵與卡布奇諾且重視外型設計的買家首選。",
       "msrp_twd": 33900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
@@ -208,12 +208,12 @@
         "water_tank_l": 1.8
       },
       "pros": [
-        "搭載 LatteCreta 自動奶泡科技",
-        "觸控面板直覺美觀，清潔保養簡便"
+        "具備一鍵自動拿鐵奶泡功能",
+        "EVO系列時尚外觀，極具現代感"
       ],
       "cons": [
-        "價格定位較基礎款高",
-        "奶箱配件需定期徹底清洗"
+        "價格定位較中階機型稍高",
+        "奶泡系統需定期徹底清洗"
       ],
       "links": {
         "shopee": null,
@@ -232,33 +232,33 @@
       "categoryId": "coffee-machines",
       "brand": "De'Longhi 迪朗奇",
       "model": "ECAM45.760.W",
-      "name": "De'Longhi ECAM45.760.W 御白型全自動咖啡機",
-      "tagline": "尊爵御白質感，頂級全自動義式與綿密奶泡享受。",
-      "buyingTip": "適合重視家居美學、預算充足且追求頂級咖啡體驗的品味人士。",
+      "name": "De'Longhi ECAM 45.760.W 御白型全自動義式咖啡機",
+      "tagline": "尊爵御白質感，頂級全自動咖啡饗宴",
+      "buyingTip": "適合預算充足、重視居家美學與多樣化咖啡飲品的品味人士。",
       "msrp_twd": 49800,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-09",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
         "built_in_grinder": true,
         "auto_milk_frother": true,
-        "water_tank_l": 2
+        "water_tank_l": 2.0
       },
       "pros": [
-        "純白時尚外型，極具現代裝潢質感",
-        "多樣化客製化咖啡與奶泡設定選項"
+        "典雅御白配色，極致美學工藝",
+        "豐富的客製化咖啡與奶泡設定選項"
       ],
       "cons": [
-        "機身定價較高",
-        "體積偏大需要足夠的廚房檯面空間"
+        "體積較大且重量較重",
+        "單價高，適合重度咖啡愛好者"
       ],
       "links": {
         "shopee": null,
@@ -276,20 +276,20 @@
       "id": "de-ecam-350-75-si",
       "categoryId": "coffee-machines",
       "brand": "De'Longhi 迪朗奇",
-      "model": "ECAM 350.75.SI",
-      "name": "Delonghi 迪朗奇 ECAM 350.75.SI 全自動義式咖啡機",
-      "tagline": "一鍵解鎖多款經典義式咖啡，搭載 LatteCrema 奶泡系統",
-      "buyingTip": "適合追求豐富奶泡口感與一鍵製作拿鐵咖啡的家庭與辦公室使用。",
+      "model": "ECAM350.75.SI",
+      "name": "De'Longhi ECAM 350.75.SI 全自動義式咖啡機",
+      "tagline": "金屬銀冷冽質感，滿足專業咖啡口感需求",
+      "buyingTip": "適合商辦空間或對咖啡風味有極高要求的居家環境。",
       "msrp_twd": 55900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
@@ -298,13 +298,12 @@
         "water_tank_l": 1.8
       },
       "pros": [
-        "搭載先進 LatteCrema 自動奶泡系統",
-        "直覺化觸控面板與多種飲品選擇",
-        "內建錐形鋼質磨豆機，研磨均勻"
+        "金屬外殼極具專業感與耐用度",
+        "直覺液晶顯示與多元飲品快捷鍵"
       ],
       "cons": [
-        "機身售價較高，適合預算充足者",
-        "體積偏大需要足夠的廚房檯面空間"
+        "價格帶偏高",
+        "機身占用桌面空間較多"
       ],
       "links": {
         "shopee": null,
@@ -323,19 +322,19 @@
       "categoryId": "coffee-machines",
       "brand": "Philips 飛利浦",
       "model": "EP3326/94",
-      "name": "Philips 飛利浦 雙溫萃取全自動義式咖啡機 經典銀(EP3326/94)",
-      "tagline": "雙溫萃取技術，完美釋放不同咖啡豆風味",
-      "buyingTip": "兼具冷熱萃取機能，適合喜歡多元咖啡風味的日常玩家。",
+      "name": "Philips 飛利浦 雙溫萃取全自動義式咖啡機 經典銀 (EP3326/94)",
+      "tagline": "雙溫萃取技術，在家輕鬆享用香醇義式咖啡",
+      "buyingTip": "適合重視操作便利性與多樣咖啡風味的家庭用戶。",
       "msrp_twd": 14900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
@@ -344,13 +343,12 @@
         "water_tank_l": 1.8
       },
       "pros": [
-        "具備雙溫萃取技術",
-        "價格親民好入手的高 CP 值全自動選擇",
-        "經典銀外型質感出眾"
+        "內建陶瓷磨豆機，保留豆香且耐磨",
+        "具備雙溫萃取功能，完美呈現不同風味"
       ],
       "cons": [
-        "無一鍵自動奶泡系統",
-        "手動打奶泡需要基本技巧"
+        "無一鍵自動奶泡系統，需手動打奶泡",
+        "體積稍大需預留擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -369,19 +367,19 @@
       "categoryId": "coffee-machines",
       "brand": "Philips 飛利浦",
       "model": "EP3347/64",
-      "name": "Philips 飛利浦 LatteGo 雙溫萃取全自動義式咖啡機 (EP3347/64)",
-      "tagline": "極速無管線 LatteGo 奶泡系統，清洗超輕鬆",
-      "buyingTip": "極推薦重視日常清洗便利性、喜愛拿鐵卻怕麻煩的消費者。",
+      "name": "Philips 飛利浦 LatteGo 雙溫萃取全自動義式咖啡機 經典銀 (EP3347/64)",
+      "tagline": "獨家LatteGo無管線奶泡系統，清洗超輕鬆",
+      "buyingTip": "推薦給喜歡拿鐵、卡布奇諾且在意清潔便利性的消費者。",
       "msrp_twd": 23900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
@@ -390,13 +388,12 @@
         "water_tank_l": 1.8
       },
       "pros": [
-        "LatteGo 無管線奶泡杯，10 秒快速清洗",
-        "雙溫萃取滿足不同飲品需求",
-        "直覺化觸控螢幕操作簡單"
+        "LatteGo 奶泡系統無管線設計，秒速清洗",
+        "雙溫萃取技術提升口感層次"
       ],
       "cons": [
-        "運作時磨豆聲音較明顯",
-        "塑料感稍重"
+        "價格相對較高",
+        "運作時磨豆聲音無法完全避免"
       ],
       "links": {
         "shopee": null,
@@ -416,18 +413,18 @@
       "brand": "Philips 飛利浦",
       "model": "EP2224/10",
       "name": "Philips 飛利浦 全自動義式咖啡機 (EP2224/10)",
-      "tagline": "入門首選全自動咖啡機，一鍵享受香醇黑咖啡",
-      "buyingTip": "預算有限又想擺脫手動磨豆壓粉繁瑣步驟的最佳入門款。",
+      "tagline": "入門首選全自動咖啡機，一鍵直出經典義式",
+      "buyingTip": "預算有限但想體驗全自動咖啡機便利性的好選擇。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2021,
+      "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
@@ -436,13 +433,12 @@
         "water_tank_l": 1.8
       },
       "pros": [
-        "價格實惠的全自動咖啡機",
-        "陶瓷刀盤磨豆機耐磨且不易過熱",
-        "零件拆洗方便"
+        "操作介面直覺簡單",
+        "性價比高，入門全自動的好選擇"
       ],
       "cons": [
-        "無自動奶泡系統",
-        "選項較陽春"
+        "無自動奶泡壺設計",
+        "可調整的飲品選項較進階款少"
       ],
       "links": {
         "shopee": null,
@@ -461,19 +457,19 @@
       "categoryId": "coffee-machines",
       "brand": "Philips 飛利浦",
       "model": "EP5547/90",
-      "name": "Philips 飛利浦 LatteGo 全自動義式咖啡機-星光銀 (EP5547/90)",
-      "tagline": "多達多種咖啡飲品選擇，旗艦級 LatteGo 智慧享受",
-      "buyingTip": "適合全家人喜好各異、追求豐富多元咖啡食譜的大眾家庭。",
+      "name": "Philips 飛利浦 LatteGo全自動義式咖啡機 星光銀 (EP5547/90)",
+      "tagline": "多達多種咖啡飲品選擇，旗艦級居家咖啡體驗",
+      "buyingTip": "適合全家人喜好各異、追求頂級功能與質感的居家空間。",
       "msrp_twd": 33900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "machine_type": "全自動義式",
         "pressure_bar": 15,
@@ -482,13 +478,12 @@
         "water_tank_l": 1.8
       },
       "pros": [
-        "豐富的內建咖啡飲品選項",
-        "LatteGo 奶泡系統清洗極速",
-        "質感星光銀外觀設計"
+        "豐富的客製化咖啡與奶香飲品選項",
+        "配備 LatteGo 系統，好拆好洗不費力"
       ],
       "cons": [
         "機身定價較高",
-        "體積偏大"
+        "擺放需要一定的廚房深度與高度"
       ],
       "links": {
         "shopee": null,
@@ -677,6 +672,186 @@
       },
       "sources": [
         "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "gevi",
+      "categoryId": "coffee-machines",
+      "brand": "Gevi 咖啡管家",
+      "model": "三合一半自動咖啡機",
+      "name": "Gevi 咖啡管家 三合一 半自動義式咖啡機 雙加熱塊 研磨 萃取 奶泡",
+      "tagline": "集研磨、萃取與奶泡於一體的雙加熱塊半自動咖啡機",
+      "buyingTip": "適合想要在家享受從豆到杯完整手作樂趣，且重視溫控表現的咖啡愛好者。",
+      "msrp_twd": 12880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "machine_type": "半自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "內建磨豆機，實現從豆到咖啡的一氣呵成",
+        "雙加熱塊設計，萃取與打奶泡可同時進行或快速切換"
+      ],
+      "cons": [
+        "機身相對佔空間",
+        "需要一定的半自動操作與清潔技巧"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "balzano-bz-ccm807",
+      "categoryId": "coffee-machines",
+      "brand": "Balzano",
+      "model": "BZ-CCM807",
+      "name": "Balzano 義式半自動雙膠囊3 in 1咖啡機 BZ-CCM807",
+      "tagline": "支援多種膠囊與咖啡粉的三合一彈性配置咖啡機",
+      "buyingTip": "適合喜愛多變口味、同時使用咖啡粉與多種膠囊規格的居家使用者。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "machine_type": "膠囊咖啡機",
+        "pressure_bar": null,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "三合一設計，相容咖啡粉與多種膠囊",
+        "價格親民，小資族好入手"
+      ],
+      "cons": [
+        "無內建磨豆機",
+        "奶泡系統需手動操作"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "laica-hi8101",
+      "categoryId": "coffee-machines",
+      "brand": "LAICA 萊卡",
+      "model": "HI8101",
+      "name": "LAICA 萊卡 職人義式半自動濃縮咖啡機 HI8101",
+      "tagline": "15 Bar高壓蒸氣與玩家級壓力表的職人半自動咖啡機",
+      "buyingTip": "配備壓力表與不鏽鋼蒸氣管，適合想精進拉花與萃取技巧的入門玩家。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "machine_type": "半自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "15 Bar 高壓氣壓蒸氣萃取",
+        "配備玩家級壓力表，方便掌握萃取狀態"
+      ],
+      "cons": [
+        "無內建磨豆機需另外選購",
+        "奶泡管為手動操作需練習"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "balzano-bz-ccm806",
+      "categoryId": "coffee-machines",
+      "brand": "Balzano",
+      "model": "BZ-CCM806",
+      "name": "Balzano 義式半自動雙膠囊3 in 1咖啡機 BZ-CCM806",
+      "tagline": "35秒快速預熱，兼顧咖啡粉與多規格膠囊的靈活選擇",
+      "buyingTip": "主打快速預熱與多元膠囊相容，適合早晨時間緊湊的咖啡族。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "machine_type": "膠囊咖啡機",
+        "pressure_bar": 15,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "35秒快速預熱",
+        "支援15Bar高壓萃取與多種膠囊格式"
+      ],
+      "cons": [
+        "塑膠感可能較重",
+        "水量與萃取需手動控制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

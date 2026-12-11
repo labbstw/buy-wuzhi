@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-11T00:14:53+08:00",
+  "lastUpdated": "2026-12-11T21:09:35+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -769,6 +769,496 @@
       "cons": [
         "容量僅 500GB，不適合大量影音剪輯",
         "詳細傳輸讀寫規格未完整公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-creator-pro-ssd-2tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "Creator Pro SSD 2TB",
+      "name": "SanDisk Creator Pro SSD 行動固態硬碟 2TB",
+      "tagline": "專業級強固型行動固態硬碟，提供強悍防護力與頂級讀寫速度",
+      "buyingTip": "適合戶外攝影師、剪輯師及對資料安全性有高要求的專業使用者",
+      "msrp_twd": 11888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 2,
+        "read_speed_mbps": 2000,
+        "writeSpeedMBs": 2000,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "具備矽膠防護外殼與良好防摔防塵防潑水設計",
+        "最高 2000 MB/s 讀寫性能，大檔傳輸極為迅速"
+      ],
+      "cons": [
+        "發揮全速需設備支援 USB 3.2 Gen 2x2 規格",
+        "體積比一般無防護型 SSD 略大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-creator-pro-ssd-1tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "Creator Pro SSD 1TB",
+      "name": "SanDisk Creator Pro SSD 行動固態硬碟 1TB",
+      "tagline": "堅固耐用的專業行動儲存裝置，平衡性能與攜帶便利性",
+      "buyingTip": "預算適中且追求耐用防護與高速備份的影音創作者首選",
+      "msrp_twd": 7088,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 2000,
+        "writeSpeedMBs": 2000,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "提供原廠 5 年有限保固，使用更安心",
+        "外殼具備優良保護性，利於戶外工作環境"
+      ],
+      "cons": [
+        "特定舊款電腦接頭可能無法達到上限速度",
+        "性價比相較基本款入門外接碟稍低"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e10-500gb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E10 500GB",
+      "name": "SanDisk E10 Portable Drive 外接固態硬碟 500GB",
+      "tagline": "親民實用的入門外接固態硬碟，日常文件備份輕巧無負擔",
+      "buyingTip": "適合學生族群或一般辦公用途，進行基本資料與照片備份",
+      "msrp_twd": 1999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": null,
+        "read_speed_mbps": 800,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "價格親民入門門檻低，體積輕巧易隨身攜帶",
+        "相較傳統隨身碟擁有更穩定的讀寫表現"
+      ],
+      "cons": [
+        "傳輸速度僅約 800 MB/s，非頂級旗艦速度",
+        "容量為 500GB，不適合大規模影音檔案存儲"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e10-1tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E10 1TB",
+      "name": "SanDisk E10 Portable Drive 外接固態硬碟 1TB",
+      "tagline": "高 CP 值可攜式固態硬碟，1TB 大容量滿足多數個人備份需求",
+      "buyingTip": "尋找兼具品牌保固與平價大容量外接硬碟時的絕佳選擇",
+      "msrp_twd": 3999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 800,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "1TB 儲存空間充裕，價格親民實惠",
+        "造型簡約輕便，隨插即用支援多平台"
+      ],
+      "cons": [
+        "僅提供 3 年保固，比旗艦款的 5 年略短",
+        "防護結構較簡約，需避免劇烈碰撞"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-desk-drive-t40-4tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "Desk Drive T40 4TB",
+      "name": "SanDisk Creator Desk Drive 桌上型 SSD 4TB",
+      "tagline": "桌面專用大容量高速外接 SSD，工作室資料歸檔與剪輯好帮手",
+      "buyingTip": "適合固定桌機創作者，用於備份海量照片庫與大型影音專案檔",
+      "msrp_twd": 13999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 4,
+        "read_speed_mbps": 1000,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "4TB 巨大儲存空間，大幅提升桌面工作站擴充性",
+        "比傳統桌上型 HDD 速度快數倍，大幅縮短讀取時間"
+      ],
+      "cons": [
+        "定位為桌上型裝置，需外接供電不適合隨身攜帶",
+        "保固期為 3 年"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-desk-drive-t40-8tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "Desk Drive T40 8TB",
+      "name": "SanDisk T40 8TB Desk Drive 桌上型 SSD",
+      "tagline": "旗艦級 8TB 巨量桌面型外接固態硬碟，打造極致數位典藏庫",
+      "buyingTip": "專為影音製作公司與頂級專業創作者設計的定點高容量儲存方案",
+      "msrp_twd": 52999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": null,
+        "read_speed_mbps": 1000,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "提供高達 8TB 的外接 SSD 儲存大容量",
+        "兼具固態硬碟的高速傳輸與大容量硬碟的便利性"
+      ],
+      "cons": [
+        "定價相當昂貴，僅適合特定專業市場",
+        "需要連接獨立電源使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-extreme-pro",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "Extreme PRO 雙用",
+      "name": "SanDisk Extreme PRO 雙用固態行動碟 1TB",
+      "tagline": "雙介面高速傳輸，跨裝置存取更便利",
+      "buyingTip": "適合需要在電腦與行動裝置間頻繁傳輸大檔案的使用者。",
+      "msrp_twd": 9799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "具備 USB-C 與 USB-A 雙介面",
+        "堅固耐用便於隨身攜帶"
+      ],
+      "cons": [
+        "價格相對一般隨身碟或外接硬碟高昂",
+        "具體讀寫極速官方未在基本簡介中標註"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e61",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E61",
+      "name": "SanDisk E61 1TB 行動固態硬碟 (夜幕綠)",
+      "tagline": "極速耐用隨身帶著走，防護升級更安心",
+      "buyingTip": "追求戶外防護力與穩定傳輸速度使用者的熱門選擇。",
+      "msrp_twd": 4999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "外型輕巧且具備特殊夜幕綠配色",
+        "具備良好的防摔與防護特性"
+      ],
+      "cons": [
+        "實際速度需搭配支援的連接埠",
+        "長時間高負載可能有溫度上升現象"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e70",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E70",
+      "name": "SanDisk E70 4TB Extreme 行動固態硬碟",
+      "tagline": "海量資料帶著走，4TB 超大容量免煩惱",
+      "buyingTip": "適合需要攜帶龐大備份資料庫或多部高畫質影片的專業人士。",
+      "msrp_twd": 25888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 4,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "4TB 超大儲存空間",
+        "體積相對傳統大容量硬碟極為輕便"
+      ],
+      "cons": [
+        "入手價格昂貴",
+        "需小心保管存放重要資料"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e83",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E83",
+      "name": "SanDisk E83 2TB Extreme PRO 行動固態硬碟",
+      "tagline": "極致專業速度，大容量檔案秒速傳輸",
+      "buyingTip": "適合 4K/8K 影片剪輯師與專業工作高負載需求。",
+      "msrp_twd": 17799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 2,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "2TB 超大容量滿足高階影音需求",
+        "Extreme PRO 頂級效能定位"
+      ],
+      "cons": [
+        "單價偏高",
+        "體積與重量略大於入門款式"
       ],
       "links": {
         "shopee": null,

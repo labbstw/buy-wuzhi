@@ -1,25 +1,25 @@
 {
   "categoryId": "projectors",
-  "lastUpdated": "2026-12-11T00:19:54+08:00",
+  "lastUpdated": "2026-12-11T21:17:58+08:00",
   "products": [
     {
       "id": "benq-gv50",
       "categoryId": "projectors",
       "brand": "BenQ 明基",
       "model": "GV50",
-      "name": "BenQ GV50 1080P Google TV 雷射智慧微型投影機",
-      "tagline": "天花板靈活投影，結合雷射光源與正版 Google TV 影音",
-      "buyingTip": "適合喜歡在臥室天花板或露營區看影片的使用者，夜間與暗室投影效果絕佳。",
-      "msrp_twd": 22900,
+      "name": "BenQ GV50 1080P 雷射智慧微型投影機",
+      "tagline": "多角度雲台設計，躺在床上輕鬆投天花板",
+      "buyingTip": "適合戶外露營或房間卧室躺著看天花板投影的買家",
+      "msrp_twd": 24900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-08",
+      "priceUpdatedAt": "2026-12-11",
       "image": "https://image.benq.com/is/image/benqco/gv50-left45?$ResponsivePreset$",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-11",
       "specs": {
         "resolution": "1080p FHD",
         "brightness_lumens": 500,
@@ -28,12 +28,12 @@
         "portable_battery": true
       },
       "pros": [
-        "內建正版 Google TV 與 Netflix，免外接電視棒即可隨選觀看",
-        "支援全方位多角度旋轉與自動對焦校正，床頭投天花板超便利"
+        "靈活轉轉雲台，輕鬆天花板投影",
+        "內建電池與 Google TV 系統，方便攜帶露營"
       ],
       "cons": [
-        "500 流明亮度較低，環境光較強時畫面容易顯白",
-        "內建電池續航約 2.5 小時，長途露營建議搭配行動電源"
+        "500 流明亮度較適合遮光良好的暗室使用",
+        "解析度為 1080P 非 4K 機型"
       ],
       "links": {
         "shopee": null,
@@ -457,33 +457,33 @@
       "categoryId": "projectors",
       "brand": "BenQ 明基",
       "model": "GV32",
-      "name": "BenQ GV32 1080p Google TV 智慧微型投影機",
-      "tagline": "水滴輕巧外型，支援多角度旋轉與 Google TV 系統",
-      "buyingTip": "預算相對親民的便攜微型投影機，適合租屋族或輕度戶外露營需求。",
+      "name": "BenQ 1080p Google TV 智慧微型投影機 GV32",
+      "tagline": "靈活角度投射，內建豐富串流娛樂體驗",
+      "buyingTip": "適合小空間臥室或客廳靈活擺放。",
       "msrp_twd": 18500,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-08",
+      "priceUpdatedAt": "2026-12-11",
       "image": "https://image.benq.com/is/image/benqco/gv32-left45-1?$ResponsivePreset$",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-11",
       "specs": {
         "resolution": "1080p FHD",
-        "brightness_lumens": 300,
+        "brightness_lumens": 500,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
         "portable_battery": true
       },
       "pros": [
-        "機身圓潤輕巧附帶提帶，支援多角度仰角與自動梯形校正",
-        "內建 Google TV 智慧電視系統，語音搜尋與影音串流輕鬆操作"
+        "搭載 1080p 解析度與 Google TV",
+        "擺放角度彈性高"
       ],
       "cons": [
-        "300 流明亮度偏弱，需在全遮光良好環境下使用",
-        "音效輸出表現較基本，對震撼音質有要求建議外接喇叭"
+        "白日觀看需搭配抗光幕",
+        "體積比口袋型稍大"
       ],
       "links": {
         "shopee": null,
@@ -728,18 +728,18 @@
       "brand": "Epson 愛普生",
       "model": "CO-FH02",
       "name": "Epson CO-FH02 Full HD 高亮彩3LCD智慧投影機",
-      "tagline": "3000流明高亮度搭配Android TV，家庭娛樂與辦公百吋大畫面首選",
-      "buyingTip": "適合需要高亮彩、經常在微光環境觀看串流影音的使用者。",
+      "tagline": "3倍彩色亮度、內建Android TV，家庭娛樂與辦公會議皆宜。",
+      "buyingTip": "搭載Android TV電視棒，適合喜歡追劇與看串流的使用者。",
       "msrp_twd": 21900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-11",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "specs": {
         "resolution": "1080p FHD",
         "brightness_lumens": 3000,
@@ -748,17 +748,242 @@
         "portable_battery": false
       },
       "pros": [
-        "彩色與白色亮度皆達3000流明，不關燈也能有清晰表現",
-        "搭載Google認證Android TV，開機即可觀看多種串流影音"
+        "彩色與白色亮度皆達3000流明，白天也能清晰投影",
+        "內建Google認證Android TV，開機即可觀看串流"
       ],
       "cons": [
-        "不支援自動對焦與側投自動校正",
-        "未內建電池，外出攜帶需連接外接電源"
+        "自動對焦與側投校正功能較為陽春",
+        "未內建電池，外出使用需接電源"
       ],
       "links": {
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-th671st",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "TH671ST",
+      "name": "BenQ TH671ST Full HD 高亮遊戲短焦三坪機",
+      "tagline": "小空間也能享受大螢幕低延遲的遊戲震撼",
+      "buyingTip": "適合房間空間有限且著重低延遲遊戲體驗的使用者",
+      "msrp_twd": 31900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": "https://image.benq.com/is/image/benqco/th671st-right30?$ResponsivePreset$",
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 3000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "低輸入延遲設計，極適合電玩遊戲",
+        "短焦鏡頭可在短距離輕鬆投出大螢幕"
+      ],
+      "cons": [
+        "無內建 Google TV 智慧系統需外接電視棒",
+        "機身非微型便攜設計需插電使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.benq.com/zh-tw/projector/cinema/th671st.html"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-eh700",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "EH700",
+      "name": "BenQ EH700 1080P 雷射智慧無線投影機",
+      "tagline": "高亮度雷射光源與智慧系統，商務娛樂雙用",
+      "buyingTip": "適合需要開燈簡報與家庭娛樂多功能切換的空間",
+      "msrp_twd": 46900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "雷射光源高亮度免經常更換燈泡",
+        "內建智慧系統支援多元無線投影"
+      ],
+      "cons": [
+        "產品售價相對偏高",
+        "機身尺寸較大不適合便攜移動"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-gp520",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "GP520",
+      "name": "BenQ GP520 4K 智慧調光家庭劇院投影機",
+      "tagline": "4K 高畫質結合智慧環境調光，家用劇院首選",
+      "buyingTip": "適合追劇與電影愛好者，能自動適應客廳燈光與牆面色彩",
+      "msrp_twd": 33900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": "https://image.benq.com/is/image/benqco/gp520-right30?$ResponsivePreset$",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 2600,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "2600 流明搭配 4K 高解析度，畫面細緻清晰",
+        "具備智慧環境光與牆面顏色自動校正功能"
+      ],
+      "cons": [
+        "無內建電池，需要固定插電使用",
+        "機身重量較不適合頻繁戶外攜帶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.benq.com/zh-tw/projector/cinema/gp520.html"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-w4100i",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "W4100i",
+      "name": "BenQ W4100i 4K HDR AI 智慧色準導演機",
+      "tagline": "旗艦級影院色準與 AI 影像強化技術",
+      "buyingTip": "適合追求發燒級電影色彩與專業獨立視聽室的高階買家",
+      "msrp_twd": 89900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": "https://image.benq.com/is/image/benqco/w4100i-right30?$ResponsivePreset$",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3200,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "達 100% DCI-P3 廣色域，劇院級精準色彩表現",
+        "支援 4K HDR 及 AI 影像即時優化技術"
+      ],
+      "cons": [
+        "價格定位屬於高階發燒等級",
+        "機身較龐大需預留固定安裝空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.benq.com/zh-tw/projector/cinema/w4100i.html"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-ef-72",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EF-72",
+      "name": "Epson EF-72 4K 迷你智慧投影機",
+      "tagline": "4K超高畫質、1000流明，支援Netflix與Google TV的迷你智慧投影機。",
+      "buyingTip": "支援4K畫質並內建正版Netflix與Google TV，畫質控首選。",
+      "msrp_twd": 36900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-11",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-11",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 1000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援4K UHD高畫質與原生串流影音",
+        "具備自動對焦與側投校正，擺放更彈性"
+      ],
+      "cons": [
+        "1000流明亮度建議在遮光環境下使用最佳",
+        "售價相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
         "coupang": null,
         "official": null
       },
