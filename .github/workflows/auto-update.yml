@@ -70,9 +70,9 @@ jobs:
         run: |
           TOTAL_PRODUCTS=$(python -c "import glob, json; print(sum(len(json.load(open(f, encoding='utf-8')).get('products', [])) for f in glob.glob('data/products/*.json')))")
           echo "Current total products: ${TOTAL_PRODUCTS}"
-          if [ "${TOTAL_PRODUCTS}" -lt 2000 ]; then
-            AUTO_MAX_ITEMS="20"
-            AUTO_BATCH_CATS="20"
+          if [ "${TOTAL_PRODUCTS}" -lt 2500 ]; then
+            AUTO_MAX_ITEMS="25"
+            AUTO_BATCH_CATS="25"
           else
             AUTO_MAX_ITEMS="15"
             AUTO_BATCH_CATS="10"
@@ -88,7 +88,7 @@ jobs:
             ARGS="${ARGS} --dry-run"
           fi
           python automation/run_update.py ${ARGS}
-          python automation/backfill_images.py
+          python automation/backfill_images.py --max-attempts 350 --max-gemini 150
 
       - name: Strictly validate all JSON datasets against schemas
         run: python automation/run_update.py --validate-only

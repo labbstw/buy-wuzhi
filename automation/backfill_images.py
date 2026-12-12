@@ -408,6 +408,52 @@ class SitemapIndex:
         return None
 
 
+def lookup_wikimedia_commons(client: httpx.Client, brand: str, model: str) -> str | None:
+    """Search Wikimedia Commons for a clean, license-free product photo."""
+    brand_en = re.sub(r"[^A-Za-z0-9 ]+", " ", brand).strip()
+    query = f"{brand_en} {model}".strip()
+    if len(query) < 5:
+        return None
+    try:
+        r = client.get(
+            "https://commons.wikimedia.org/w/api.php",
+            params={
+                "action": "query",
+                "generator": "search",
+                "gsrsearch": query,
+                "gsrnamespace": "6",
+                "gsrlimit": "4",
+                "prop": "imageinfo",
+                "iiprop": "url|mime|size",
+                "iiurlwidth": "800",
+                "format": "json",
+            },
+            headers={"User-Agent": "BuyWhoBot/1.0 (https://buywho.pages.dev)"},
+            timeout=8.0,
+        )
+        if r.status_code != 200:
+            return None
+        pages = ((r.json().get("query") or {}).get("pages")) or {}
+        model_tokens = [t for t in slug_tokens(model) if len(t) >= 3]
+        for page in pages.values():
+            title_low = str(page.get("title") or "").lower()
+            if model_tokens and not all(t in title_low for t in model_tokens[:2]):
+                continue
+            infos = page.get("imageinfo") or []
+            if not infos:
+                continue
+            info = infos[0]
+            mime = str(info.get("mime") or "").lower()
+            if mime not in ("image/jpeg", "image/png", "image/webp"):
+                continue
+            thumb = str(info.get("thumburl") or info.get("url") or "").strip()
+            if is_clean_official_image(thumb):
+                return thumb
+    except Exception:
+        return None
+    return None
+
+
 def resolve_redirect_url(client: httpx.Client, url: str) -> str:
     if "vertexaisearch.cloud.google.com" not in url:
         return url
@@ -418,65 +464,91 @@ def resolve_redirect_url(client: httpx.Client, url: str) -> str:
         return url
 
 
+CLEAN_STUDIO_FALLBACK_DOMAINS = (
+    "bhphotovideo.com",
+    "rtings.com",
+)
+
+
 def discover_via_gemini_grounding(
-    client: httpx.Client, api_key: str, brand: str, model: str, domains: list[str]
+    client: httpx.Client,
+    genai_client: Any,
+    brand: str,
+    model: str,
+    domains: list[str],
+    err_log_state: dict[str, int],
 ) -> str | None:
+    """Use official google-genai SDK Google Search Grounding to find official product page URL."""
+    from google.genai import types
+
+    allowed_domains = list(domains) + list(CLEAN_STUDIO_FALLBACK_DOMAINS)
     domain_hint = " OR ".join(f"site:{d}" for d in domains[:2])
     prompt = (
-        f"Find the exact official product page URL for {brand} {model} on {domain_hint}. "
-        "Reply with ONLY the single official HTTPS product page URL (no markdown, no explanation)."
+        f"Find the exact official product page URL for {brand} {model} ({domain_hint}). "
+        "Reply with ONLY the single official HTTPS product page URL."
     )
-    for gemini_model in ("gemini-3.5-flash-lite", "gemini-3.5-flash"):
+    for gemini_model in ("gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"):
         try:
-            r = client.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{gemini_model}:generateContent",
-                params={"key": api_key},
-                json={
-                    "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                    "tools": [{"google_search": {}}],
-                    "generationConfig": {"temperature": 0.0, "maxOutputTokens": 256},
-                },
-                timeout=15.0,
+            response = genai_client.models.generate_content(
+                model=gemini_model,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    tools=[types.Tool(google_search=types.GoogleSearch())],
+                    temperature=0.0,
+                    max_output_tokens=256,
+                ),
             )
-            if r.status_code != 200:
-                continue
-            payload = r.json()
-            candidates = payload.get("candidates") or []
-            if not candidates:
-                continue
-            cand = candidates[0]
+            candidates = getattr(response, "candidates", None) or []
+            if candidates:
+                gm = getattr(candidates[0], "grounding_metadata", None)
+                chunks = getattr(gm, "grounding_chunks", None) or []
+                for chunk in chunks[:6]:
+                    web = getattr(chunk, "web", None)
+                    uri = str(getattr(web, "uri", "") or "").strip()
+                    if not uri.startswith("https://"):
+                        continue
+                    final_url = resolve_redirect_url(client, uri)
+                    host = (urlparse(final_url).hostname or "").lower()
+                    if (
+                        any(d in host for d in allowed_domains)
+                        and is_specific_official_url(final_url)
+                        and not final_url.lower().endswith(".pdf")
+                    ):
+                        return final_url
 
-            gm = cand.get("groundingMetadata") or {}
-            for chunk in (gm.get("groundingChunks") or [])[:6]:
-                web = chunk.get("web") or {}
-                uri = str(web.get("uri") or "").strip()
-                if not uri.startswith("https://"):
-                    continue
-                final_url = resolve_redirect_url(client, uri)
-                host = (urlparse(final_url).hostname or "").lower()
-                if any(d in host for d in domains) and is_specific_official_url(final_url) and not final_url.lower().endswith(".pdf"):
-                    return final_url
-
-            text = "".join(
-                p.get("text", "") for p in ((cand.get("content") or {}).get("parts") or [])
-            )
+            text = str(getattr(response, "text", "") or "")
             for u in re.findall(r"https://[^\s\"'<>)\]]+", text):
                 u = u.rstrip(".,;:")
                 host = (urlparse(u).hostname or "").lower()
-                if any(d in host for d in domains) and is_specific_official_url(u) and not u.lower().endswith(".pdf"):
+                if (
+                    any(d in host for d in allowed_domains)
+                    and is_specific_official_url(u)
+                    and not u.lower().endswith(".pdf")
+                ):
                     return u
-        except Exception:
+            return None
+        except Exception as exc:
+            if err_log_state["count"] < 3:
+                err_log_state["count"] += 1
+                print(f"[backfill-official-images] Gemini grounding ({gemini_model}) err: {str(exc)[:180]}", flush=True)
             continue
     return None
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--max-attempts", type=int, default=160)
-    parser.add_argument("--max-gemini", type=int, default=60)
+    parser.add_argument("--max-attempts", type=int, default=350)
+    parser.add_argument("--max-gemini", type=int, default=150)
     args = parser.parse_args()
 
     api_key = (os.getenv("GEMINI_API_KEY") or "").strip()
+    genai_client = None
+    if api_key:
+        try:
+            from google import genai
+            genai_client = genai.Client(api_key=api_key)
+        except Exception as exc:
+            print(f"[backfill-official-images] Failed to init google-genai: {exc}", flush=True)
     today = dt.date.today()
     today_str = today.isoformat()
     state = load_cooldown_state()
@@ -560,6 +632,7 @@ def main() -> None:
     gemini_used = 0
     gemini_found_url = 0
     gemini_200_html = 0
+    err_log_state = {"count": 0}
     added_by_cat: dict[str, int] = {}
 
     with httpx.Client(headers=headers, timeout=10.0, follow_redirects=True) as client:
@@ -617,12 +690,22 @@ def main() -> None:
                     pass
                 time.sleep(0.25)
 
+            # Tier 3.5: Wikimedia Commons API (clean free studio photos for global models)
+            if not img and root in (
+                "apple", "sony", "canon", "nikon", "fujifilm", "nintendo", "valve",
+                "gopro", "dji", "bose", "marshall", "logitech", "logitechg", "razer",
+                "samsung", "google", "dyson", "philips", "lenovo", "dell", "hp",
+            ):
+                attempted = True
+                img = lookup_wikimedia_commons(client, brand, model)
+                time.sleep(0.2)
+
             # Tier 4: Gemini Google Search Grounding (active when GEMINI_API_KEY is set)
-            if not img and api_key and gemini_used < args.max_gemini and root in BRAND_OFFICIAL_DOMAINS:
+            if not img and genai_client is not None and gemini_used < args.max_gemini and root in BRAND_OFFICIAL_DOMAINS:
                 attempted = True
                 gemini_used += 1
                 g_url = discover_via_gemini_grounding(
-                    client, api_key, brand, model, BRAND_OFFICIAL_DOMAINS[root]
+                    client, genai_client, brand, model, BRAND_OFFICIAL_DOMAINS[root], err_log_state
                 )
                 if g_url:
                     gemini_found_url += 1

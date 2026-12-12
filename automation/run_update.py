@@ -51,13 +51,44 @@ logger = logging.getLogger("buywuzhi.updater")
 TZ_TAIPEI = timezone(timedelta(hours=8))
 
 ACCESSORY_KEYWORDS = (
-    "濾網", "耗材", "排水管", "支架", "壁掛", "保護貼", "線材", "傳輸線",
-    "轉接", "遙控器", "集水盒", "清潔", "防塵套", "福利品", "展示機", "二手",
-    "加購", "配件", "墊", "架", "2入", "二入", "雙入", "兩入", "組合", "超值組",
+    "濾網", "耗材", "排水管", "支架", "壁掛", "保護貼", "玻璃貼", "線材", "傳輸線",
+    "充電線", "轉接", "遙控器", "集水盒", "清潔", "防塵套", "福利品", "展示機", "二手",
+    "加購", "配件", "保護殼", "防摔殼", "手機殼", "平板殼", "皮套", "保護套", "矽膠套",
+    "耳機殼", "收納包", "內膽包", "鍵盤膜", "鏡頭貼", "鏡頭蓋", "背帶", "掛繩", "腳架",
+    "自拍棒", "2入", "二入", "雙入", "兩入", "組合", "超值組",
     "禮盒", "防潮箱", "除濕袋", "除濕盒", "乾燥劑", "除濕棒", "烘鞋機",
-    "筆電", "主機", "顯示卡", "平板", "手機", "電視盒", "延長線", "集線器",
-    "變壓器", "電源線", "保護膜", "抗藍光片", "掛燈", "螢幕燈",
+    "電視盒", "延長線", "集線器", "變壓器", "電源線", "保護膜", "抗藍光片", "掛燈", "螢幕燈",
 )
+
+MIN_PRICE_BY_CATEGORY: dict[str, int] = {
+    "laptops": 12000,
+    "smartphones": 5000,
+    "tablets": 4000,
+    "graphics-cards": 6000,
+    "cameras": 10000,
+    "action-cameras": 4000,
+    "handheld-consoles": 6000,
+    "headphones": 1200,
+    "e-readers": 3000,
+    "speakers": 1200,
+    "toaster-ovens": 1200,
+    "webcams-mics": 800,
+    "monitors": 3000,
+    "tvs": 8000,
+    "dehumidifiers": 3500,
+    "air-conditioners": 12000,
+    "washing-machines": 8000,
+    "refrigerators": 8000,
+    "dishwashers": 8000,
+    "robot-vacuums": 5000,
+    "cordless-vacuums": 3000,
+    "projectors": 4000,
+    "printers": 2000,
+    "nas": 3500,
+    "mini-pcs": 5000,
+    "coffee-machines": 3000,
+    "soundbars": 2500,
+}
 
 MODEL_TOKEN_RE = re.compile(r"\b[A-Za-z]{1,6}[0-9][A-Za-z0-9-]{2,16}\b")
 
@@ -128,7 +159,7 @@ def merge_product(
         cur_norm = re.sub(r"[^a-z0-9]", "", current.model.strip().lower())
         if current.id == incoming.id or (norm_model and cur_norm == norm_model):
             merged_links = current.links.model_copy()
-            for field_name in ("shopee", "momo", "pchome", "official"):
+            for field_name in ("shopee", "momo", "pchome", "coupang", "official"):
                 if not getattr(merged_links, field_name):
                     setattr(
                         merged_links, field_name, getattr(incoming.links, field_name)
@@ -138,6 +169,8 @@ def merge_product(
                 update={
                     "id": current.id,
                     "links": merged_links,
+                    "image": current.image or incoming.image,
+                    "imageAlt": current.imageAlt or incoming.imageAlt,
                     "isEvergreen": current.isEvergreen or incoming.isEvergreen,
                 }
             )
@@ -340,8 +373,12 @@ def process_category(
                 discovered = scraper.discover_across_marketplaces(
                     kw, max_pages=max_pages, per_page=per_page
                 )
+                min_price = MIN_PRICE_BY_CATEGORY.get(cat_id, 0)
                 for d in discovered:
                     if any(acc in d.name for acc in ACCESSORY_KEYWORDS):
+                        continue
+                    item_price = d.origin_price or d.price or 0
+                    if min_price > 0 and item_price > 0 and item_price < min_price:
                         continue
                     sig = extract_model_signature(d.name)
                     if sig:
