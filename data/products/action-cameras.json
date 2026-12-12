@@ -1,6 +1,6 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-12T13:16:00+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
@@ -226,6 +226,457 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gopro-hero13-black",
+      "categoryId": "action-cameras",
+      "brand": "GoPro",
+      "model": "HERO13 Black",
+      "name": "GoPro HERO13 Black 旗艦運動相機",
+      "tagline": "支援 HB 系列自動偵測鏡頭模組與磁吸快拆，5.3K60 旗艦運動首選",
+      "buyingTip": "常換微距、超廣角或 ND 濾鏡的戶外玩家首選，搭配 Enduro 電池續航明顯提升。",
+      "msrp_twd": 15300,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "5.3K 60fps",
+        "waterproof_m": 10,
+        "mechanical_gimbal": false,
+        "weight_g": 154
+      },
+      "pros": [
+        "支援磁吸快拆與自動識別 HB 系列外接鏡頭模組",
+        "HyperSmooth 6.0 防手震與 5.3K60 高畫質錄影"
+      ],
+      "cons": [
+        "低光源夜拍表現仍不如 1/1.3 吋感光元件競品",
+        "新世代 Enduro 電池與前代 HERO12 不相容"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://gopro.com/en/us/shop/cameras/learn/hero13black/CHDHX-131-master.html"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "gopro-hero12-black",
+      "categoryId": "action-cameras",
+      "brand": "GoPro",
+      "model": "HERO12 Black",
+      "name": "GoPro HERO12 Black 運動相機",
+      "tagline": "支援 10-bit GP-Log 與藍牙耳機收音，性價比極高的 5.3K 機型",
+      "buyingTip": "若不需要磁吸快拆與 GPS，HERO12 Black 價差明顯且畫質同樣具備 5.3K60。",
+      "msrp_twd": 11900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "5.3K 60fps",
+        "waterproof_m": 10,
+        "mechanical_gimbal": false,
+        "weight_g": 154
+      },
+      "pros": [
+        "原生 1/4 吋螺牙與支援藍牙耳機無線收音",
+        "支援 8:7 全片幅直橫裁切與 GP-Log 調色"
+      ],
+      "cons": [
+        "移除內建 GPS 模組無法疊加時速儀表",
+        "夜拍噪點抑制較新一代大底運動相機弱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "gopro-hero-4k-2024",
+      "categoryId": "action-cameras",
+      "brand": "GoPro",
+      "model": "HERO (2024)",
+      "name": "GoPro HERO 超輕量 4K 運動相機",
+      "tagline": "僅 86 克極致輕巧入門運動相機，單鍵開錄零學習門檻",
+      "buyingTip": "適合當作安全帽行車紀錄或輕量旅遊副機，不建議重度專業剪輯玩家。",
+      "msrp_twd": 6900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "4K 30fps",
+        "waterproof_m": 5,
+        "mechanical_gimbal": false,
+        "weight_g": 86
+      },
+      "pros": [
+        "86 克羽量機身配掛安全帽或胸掛完全無負擔",
+        "操作介面極簡且裸機具備 5 公尺防水"
+      ],
+      "cons": [
+        "電池採內建不可更換設計，長時間拍攝受限",
+        "防手震需透過 Quik App 後製套用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "insta360-ace-pro-2",
+      "categoryId": "action-cameras",
+      "brand": "Insta360",
+      "model": "Ace Pro 2",
+      "name": "Insta360 Ace Pro 2 徠卡聯名 8K 運動相機",
+      "tagline": "雙 AI 晶片搭配 1/1.3 吋徠卡鏡頭，夜拍純淨度與翻轉螢幕一次到位",
+      "buyingTip": "夜拍與 Vlog 自拍比例高者優先考慮，2.5 吋上翻螢幕構圖非常直覺。",
+      "msrp_twd": 14990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "8K 30fps",
+        "waterproof_m": 12,
+        "mechanical_gimbal": false,
+        "weight_g": 177
+      },
+      "pros": [
+        "1/1.3 吋大底配雙 AI 晶片，PureVideo 夜拍領先同級",
+        "2.5 吋上翻觸控螢幕＋裸機 12 公尺防水"
+      ],
+      "cons": [
+        "機身重量 177 克略重於傳統運動相機",
+        "8K30 錄影對記憶卡寫入速度與散熱要求較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "insta360-ace-pro",
+      "categoryId": "action-cameras",
+      "brand": "Insta360",
+      "model": "Ace Pro",
+      "name": "Insta360 Ace Pro 徠卡廣角運動相機",
+      "tagline": "經典徠卡聯名 1/1.3 吋大底運動相機，翻轉自拍與低光表現兼具",
+      "buyingTip": "預算一萬初想入手大底翻轉螢幕運動相機的實惠選擇。",
+      "msrp_twd": 11500,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "8K 24fps",
+        "waterproof_m": 10,
+        "mechanical_gimbal": false,
+        "weight_g": 180
+      },
+      "pros": [
+        "低光源畫質與 AI 降噪表現優秀",
+        "翻轉大螢幕方便 Vlog 取景與檢視畫面"
+      ],
+      "cons": [
+        "體積與重量偏大，不適合極致輕量需求",
+        "裸機無內建防風罩，高速騎乘風切聲較明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "insta360-go-3s",
+      "categoryId": "action-cameras",
+      "brand": "Insta360",
+      "model": "GO 3S",
+      "name": "Insta360 GO 3S 4K 拇指磁吸運動相機",
+      "tagline": "僅 39 克拇指大小可磁吸胸前第一人稱視角，升級 4K30 畫質",
+      "buyingTip": "親子紀錄、寵物視角或不想手持相機的旅遊 Vlog 唯一解，支援 Apple Find My。",
+      "msrp_twd": 13999,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "4K 30fps",
+        "waterproof_m": 10,
+        "mechanical_gimbal": false,
+        "weight_g": 39
+      },
+      "pros": [
+        "39 克磁吸設計可吸附於胸前衣領或帽沿解放雙手",
+        "搭配 Action Pod 翻轉螢幕充電盒續航可達 140 分鐘"
+      ],
+      "cons": [
+        "單機獨立錄影續航約 38 分鐘且不支援擴充記憶卡",
+        "微光環境畫質不如大底運動相機"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "insta360-x3",
+      "categoryId": "action-cameras",
+      "brand": "Insta360",
+      "model": "X3",
+      "name": "Insta360 X3 5.7K 360度全景運動相機",
+      "tagline": "入門價位享完整 5.7K 360 度隱形自拍棒特效，旅遊滑雪高 CP 值",
+      "buyingTip": "想體驗先拍後構圖但預算壓在萬元出頭，X3 仍是非常成熟的選擇。",
+      "msrp_twd": 10990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "360度全景相機",
+        "max_video_res": "5.7K 30fps",
+        "waterproof_m": 10,
+        "mechanical_gimbal": false,
+        "weight_g": 180
+      },
+      "pros": [
+        "隱形自拍棒第三人稱視角與子彈時間玩法豐富",
+        "2.29 吋大觸控螢幕操作直覺且 App 剪輯強大"
+      ],
+      "cons": [
+        "鏡頭保護鏡採黏貼式不如 X4 旋入式方便",
+        "5.7K 裁切平面 1080p 細節不如 8K 機種"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "insta360-x5",
+      "categoryId": "action-cameras",
+      "brand": "Insta360",
+      "model": "X5",
+      "name": "Insta360 X5 旗艦 8K 360度全景運動相機",
+      "tagline": "雙 1/1.28 吋大底與可自行更換鏡片設計，夜拍 8K 全景全面進化",
+      "buyingTip": "重度機車騎行、滑雪與夜間全景拍攝者首選，鏡片刮傷可自行快換省維修費。",
+      "msrp_twd": 19490,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "360度全景相機",
+        "max_video_res": "8K 30fps",
+        "waterproof_m": 15,
+        "mechanical_gimbal": false,
+        "weight_g": 200
+      },
+      "pros": [
+        "支援使用者自行快速更換鏡片大幅降低摔損焦慮",
+        "1/1.28 吋感光元件大幅強化夜間全景純淨度"
+      ],
+      "cons": [
+        "機身重量達 200 克且單機定價偏高",
+        "8K 全景檔案龐大需搭配高速記憶卡與電腦剪輯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "dji-osmo-action-4",
+      "categoryId": "action-cameras",
+      "brand": "DJI 大疆",
+      "model": "Osmo Action 4",
+      "name": "DJI Osmo Action 4 1/1.3吋大底運動相機",
+      "tagline": "1/1.3 吋感光元件與磁吸快拆，裸機 18 公尺防水＋抗低溫長續航",
+      "buyingTip": "預算萬元內想買大底防手震運動相機，Action 4 的畫質與磁吸生態極具競爭力。",
+      "msrp_twd": 9290,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "4K 120fps",
+        "waterproof_m": 18,
+        "mechanical_gimbal": false,
+        "weight_g": 145
+      },
+      "pros": [
+        "1/1.3 吋大底與 10-bit D-Log M 色彩寬容度高",
+        "裸機 18 公尺防水並支援磁吸橫豎拍快拆"
+      ],
+      "cons": [
+        "無內建儲存空間，忘帶記憶卡無法開拍",
+        "單電池續航與螢幕亮度略遜於 Action 5 Pro"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "dji-osmo-action-3",
+      "categoryId": "action-cameras",
+      "brand": "DJI 大疆",
+      "model": "Osmo Action 3",
+      "name": "DJI Osmo Action 3 運動相機",
+      "tagline": "磁吸快拆與雙觸控螢幕入門長青款，極地抗寒續航表現穩定",
+      "buyingTip": "預算七千元左右、主打白天騎行或潛水紀錄的超高 CP 值入門機。",
+      "msrp_twd": 6990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "4K 120fps",
+        "waterproof_m": 16,
+        "mechanical_gimbal": false,
+        "weight_g": 145
+      },
+      "pros": [
+        "前後雙觸控螢幕＋磁吸快拆，操作與安裝極快",
+        "快充 18 分鐘即可充至 80% 電量"
+      ],
+      "cons": [
+        "1/1.7 吋感光元件夜拍表現普通",
+        "不支援 10-bit D-Log M 專業色彩設定檔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "gopro-hero11-black",
+      "categoryId": "action-cameras",
+      "brand": "GoPro",
+      "model": "HERO11 Black",
+      "name": "GoPro HERO11 Black 5.3K 運動相機",
+      "tagline": "保留內建 GPS 與 8:7 感光元件，適合重度騎行疊加數據儀表",
+      "buyingTip": "特別需要內建 GPS 速度與海拔軌跡疊加、同時想省預算的車友首選。",
+      "msrp_twd": 9900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "傳統運動相機",
+        "max_video_res": "5.3K 60fps",
+        "waterproof_m": 10,
+        "mechanical_gimbal": false,
+        "weight_g": 154
+      },
+      "pros": [
+        "保留內建 GPS 模組可於影片疊加時速與路線圖",
+        "支援 10-bit 色彩與 360 度水平鎖定"
+      ],
+      "cons": [
+        "高規格 5.3K 連續靜置錄影較容易發熱",
+        "無原生 1/4 吋螺牙與藍牙耳機收音"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-12T13:16:16+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -495,6 +495,211 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rog-ally-z1e",
+      "categoryId": "handheld-consoles",
+      "brand": "ASUS ROG",
+      "model": "ROG Ally (Z1 Extreme)",
+      "name": "ASUS ROG Ally (Z1 Extreme / 16GB / 512GB) 電競掌機",
+      "tagline": "AMD Z1 Extreme 滿血效能＋120Hz VRR 螢幕，降價後 CP 值極高的 Win11 掌機",
+      "buyingTip": "預算壓在一萬七以內想玩 3A PC 遊戲與 Xbox Game Pass，這台性價比非常甜。",
+      "msrp_twd": 16999,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 7.0,
+        "oled_screen": false,
+        "battery_wh": 40,
+        "weight_g": 608
+      },
+      "pros": [
+        "608 克輕盈好握＋1080p 120Hz VRR 防撕裂螢幕",
+        "Z1 Extreme 效能強悍，價格親民好入手"
+      ],
+      "cons": [
+        "40Wh 電池高功耗玩 3A 僅撐約 1～1.5 小時",
+        "初代機型 MicroSD 卡槽靠近散熱孔有過熱故障災情"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "lenovo-legion-go",
+      "categoryId": "handheld-consoles",
+      "brand": "Lenovo 聯想",
+      "model": "Legion Go",
+      "name": "Lenovo Legion Go 8.8吋可拆手把電競掌機",
+      "tagline": "8.8 吋 2.5K 144Hz 震撼大螢幕＋可拆式類 Switch 手把與垂直滑鼠模式",
+      "buyingTip": "嫌 7 吋掌機字太小、喜歡內建支架立在桌上當迷你筆電或玩 FPS 射擊遊戲首選。",
+      "msrp_twd": 24990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 8.8,
+        "oled_screen": false,
+        "battery_wh": 49.2,
+        "weight_g": 854
+      },
+      "pros": [
+        "8.8 吋 144Hz 鮮豔大螢幕視覺爽度居掌機之冠",
+        "右手把可拆下變身 FPS 垂直滑鼠＋雙 USB4 連接埠"
+      ],
+      "cons": [
+        "含手把重達 854 克，長時間懸空手持非常吃腕力",
+        "螢幕無 VRR 可變更新率，且揚聲器音質普通"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "lenovo-legion-go-s",
+      "categoryId": "handheld-consoles",
+      "brand": "Lenovo 聯想",
+      "model": "Legion Go S",
+      "name": "Lenovo Legion Go S 8吋人體工學電競掌機",
+      "tagline": "改採一體式圓潤握把與 8 吋 120Hz VRR 螢幕，手把與重量更平衡",
+      "buyingTip": "想要比 7 吋更大的 8 吋螢幕又嫌初代 Legion Go 太重者的折衷良選。",
+      "msrp_twd": 21990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 8.0,
+        "oled_screen": false,
+        "battery_wh": 55.5,
+        "weight_g": 730
+      },
+      "pros": [
+        "8 吋 120Hz VRR 螢幕兼顧畫面大小與流暢度",
+        "55.5Wh 電池＋雙 USB4 埠，一體式握感大幅改善"
+      ],
+      "cons": [
+        "Z2 Go 處理器極限效能略低於 Z1 Extreme",
+        "730 克仍略重於 ROG Ally 系列"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "nintendo-switch-lite",
+      "categoryId": "handheld-consoles",
+      "brand": "Nintendo 任天堂",
+      "model": "Switch Lite",
+      "name": "Nintendo Switch Lite 輕量純掌機",
+      "tagline": "僅 275 克極致羽量＋一體式十字鍵，專為純掌上遊玩與隨身通勤打造",
+      "buyingTip": "預算六千元內、完全不需要接電視、專門玩寶可夢／動森等掌機遊戲的首選。",
+      "msrp_twd": 6180,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2019,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "platform_os": "Nintendo Switch",
+        "screen_size_inch": 5.5,
+        "oled_screen": false,
+        "battery_wh": 13.6,
+        "weight_g": 275
+      },
+      "pros": [
+        "275 克超輕盈配一體式實體十字鍵，久握不累",
+        "價格最親民，馬卡龍色系選擇多元"
+      ],
+      "cons": [
+        "無法連接電視輸出畫面且不支援 HD 震動",
+        "搖桿採一體設計若發生飄移需整機送修"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "nintendo-switch-v2",
+      "categoryId": "handheld-consoles",
+      "brand": "Nintendo 任天堂",
+      "model": "Switch (電力加強版)",
+      "name": "Nintendo Switch 電力加強版 (紅藍／電光灰)",
+      "tagline": "可掌機可接電視的經典混合主機，比 OLED 版更實惠的入門家庭派對機",
+      "buyingTip": "主要接電視與親友同樂健身環或瑪利歐派對，省下差價多買遊戲片的實惠選擇。",
+      "msrp_twd": 8980,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2019,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "platform_os": "Nintendo Switch",
+        "screen_size_inch": 6.2,
+        "oled_screen": false,
+        "battery_wh": 16.0,
+        "weight_g": 398
+      },
+      "pros": [
+        "支援 TV 電視模式與可拆式 Joy-Con 多人同樂",
+        "任天堂獨佔遊戲庫龐大且主機價格已相當親民"
+      ],
+      "cons": [
+        "6.2 吋 LCD 螢幕邊框較寬且對比度不如 OLED 款",
+        "內建儲存空間僅 32GB，建議另購 MicroSD 卡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]

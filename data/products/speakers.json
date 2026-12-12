@@ -1,6 +1,6 @@
 {
   "categoryId": "speakers",
-  "lastUpdated": "2026-12-12T13:19:19+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "marshall-emberton-iii",
@@ -586,6 +586,130 @@
         "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
+    },
+    {
+      "id": "bose-soundlink-flex-2",
+      "categoryId": "speakers",
+      "brand": "Bose",
+      "model": "SoundLink Flex (第2代)",
+      "name": "Bose SoundLink Flex (第2代) 防水防塵藍牙喇叭",
+      "tagline": "PositionIQ 自動偵測擺放角度調音，體積小巧卻有驚人厚實低音與 IP67",
+      "buyingTip": "露營、浴室聽歌與隨身掛背包首選，第二代新增自訂 EQ 與快捷鍵更實用。",
+      "msrp_twd": 4900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": 20,
+        "battery_hrs": 12,
+        "water_dust_rating": "IP67",
+        "weight_kg": 0.59
+      },
+      "pros": [
+        "小體積爆發醇厚飽滿低頻，矽膠機身耐摔且可浮於水面",
+        "IP67 防塵防水＋新增 App 獨立 EQ 調整與雙機立體聲"
+      ],
+      "cons": [
+        "最大音量下高頻延伸略為收斂",
+        "不支援 3.5mm AUX 有線輸入"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "jbl-flip-6",
+      "categoryId": "speakers",
+      "brand": "JBL",
+      "model": "Flip 6",
+      "name": "JBL Flip 6 防水防塵攜帶式藍牙喇叭",
+      "tagline": "獨立高音＋賽道型低音雙單體結構，水壺大小輕鬆塞進單車架與背包",
+      "buyingTip": "三千元左右兼顧大音量、耐操 IP67 與清亮耐聽音質的戶外入門王。",
+      "msrp_twd": 3500,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": 30,
+        "battery_hrs": 12,
+        "water_dust_rating": "IP67",
+        "weight_kg": 0.55
+      },
+      "pros": [
+        "30W 雙單體輸出穿透力強，550 克水壺造型極好攜帶",
+        "IP67 防塵防水並具 USB-C 充電防潮保護偵測"
+      ],
+      "cons": [
+        "無內建麥克風不支援免持通話",
+        "沒有行動電源反向充電功能（Charge 5 才有）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "sony-ult-field-1",
+      "categoryId": "speakers",
+      "brand": "Sony 索尼",
+      "model": "ULT FIELD 1",
+      "name": "Sony ULT FIELD 1 重低音防水防震攜帶式藍牙喇叭",
+      "tagline": "一鍵 ULT 重低音增強模式配 IP67 防摔防鏽，露營海邊節奏感拉滿",
+      "buyingTip": "偏愛流行電音與震撼低頻、同時常在海邊泳池邊使用的輕巧耐用首選。",
+      "msrp_twd": 3990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": 20,
+        "battery_hrs": 12,
+        "water_dust_rating": "IP67",
+        "weight_kg": 0.65
+      },
+      "pros": [
+        "專屬 ULT 按鍵一鍵強化低頻動態，節奏感極佳",
+        "IP67 防水防塵防海水鏽蝕＋通過 1.2 公尺防摔測試"
+      ],
+      "cons": [
+        "不支援 LDAC 高解析藍牙編碼",
+        "單聲道單體配置，音場寬度不如雙機串聯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/SRS-ULT10"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ],
+      "image": "https://store.sony.com.tw/resource/product_files/SRS-ULT10-L/SRS-ULT10-L_pi.jpg"
     }
   ]
 }

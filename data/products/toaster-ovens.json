@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-12T13:21:22+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -572,6 +572,126 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tatung-tot-2019a",
+      "categoryId": "toaster-ovens",
+      "brand": "TATUNG 大同",
+      "model": "TOT-2019A",
+      "name": "大同 TATUNG 20L 旋風溫控電烤箱 (TOT-2019A)",
+      "tagline": "上下火獨立溫控搭配熱風對流，兩千元內台灣家庭最親民實用的入門烤箱",
+      "buyingTip": "租屋族或小家庭想烤吐司、氣炸雞塊與簡單烘焙蛋糕的超高 CP 值選擇。",
+      "msrp_twd": 1990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 20,
+        "steam_function": false,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "20L 精巧容量卻具備上下火獨立溫控與旋風功能",
+        "價位親民、機械旋鈕耐用好操作且附抽取式集屑盤"
+      ],
+      "cons": [
+        "單層玻璃門隔熱與爐內保溫均勻度屬入門水準",
+        "沒有爐內照明燈，烘烤上色需從正面觀察"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "jinkon-jk-7450",
+      "categoryId": "toaster-ovens",
+      "brand": "JINKON 晶工牌",
+      "model": "JK-7450",
+      "name": "晶工牌 45L 雙溫控旋風專業大烤箱 (JK-7450)",
+      "tagline": "台灣烘焙社團推爆的 45L 國民神機，發酵、上下獨立溫控與爐燈全配齊",
+      "buyingTip": "有認真做麵包、戚風蛋糕與烤全雞的家庭烘焙族，四千元內幾乎沒有對手。",
+      "msrp_twd": 3480,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 45,
+        "steam_function": false,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "45L 超大容量＋上下獨立溫控＋獨立發酵與爐燈",
+        "烘焙社團口碑極佳，食譜溫度參考資料極度豐富"
+      ],
+      "cons": [
+        "機身體積較大，廚房檯面需預留至少 60 公分寬度",
+        "無蒸氣功能，單烤吐司預熱時間比小烤箱長"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "sampo-kz-pa30c",
+      "categoryId": "toaster-ovens",
+      "brand": "SAMPO 聲寶",
+      "model": "KZ-PA30C",
+      "name": "SAMPO 聲寶 30L 雙溫控旋風電烤箱 (KZ-PA30C)",
+      "tagline": "30L 黃金中容量配 6 根不鏽鋼發熱管與雙層防燙玻璃門，受熱更均勻",
+      "buyingTip": "廚房空間放不下 45L 但又覺得 20L 太小的 3～4 人家庭折衷首選。",
+      "msrp_twd": 2990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 30,
+        "steam_function": false,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "30L 適中容量配上下獨立溫控、發酵功能與爐內燈",
+        "6 根發熱管加熱均勻，內壁易清潔塗層好擦拭"
+      ],
+      "cons": [
+        "無電子精準控溫，實際爐溫建議搭配烤箱溫度計校正",
+        "無內建蒸氣補水功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]

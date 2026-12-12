@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-12T15:38:29+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -421,6 +421,390 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-iphone-16-pro-max",
+      "categoryId": "smartphones",
+      "brand": "Apple 蘋果",
+      "model": "iPhone 16 Pro Max",
+      "name": "Apple iPhone 16 Pro Max (256GB)",
+      "tagline": "6.9 吋超窄邊大螢幕與 iPhone 史上最強續航，4K120 杜比視界錄影旗艦",
+      "buyingTip": "追求極致大螢幕、重度錄影與一整天不用帶行動電源的果粉頂規首選。",
+      "msrp_twd": 44900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "iOS",
+        "chipset": "Apple A18 Pro",
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "screen_size_inch": 6.9,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 4685,
+        "fast_charge_w": 30,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 227
+      },
+      "pros": [
+        "6.9 吋極窄邊 ProMotion 螢幕＋頂級續航表現",
+        "5 倍潛望式長焦與 4K120fps 杜比視界專業錄影"
+      ],
+      "cons": [
+        "227 克機身偏大偏重，單手操作與口袋攜帶較吃力",
+        "有線充電功率仍明顯慢於 Android 旗艦陣營"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s25-ultra",
+      "categoryId": "smartphones",
+      "brand": "Samsung 三星",
+      "model": "Galaxy S25 Ultra",
+      "name": "Samsung Galaxy S25 Ultra (256GB)",
+      "tagline": "Snapdragon 8 Elite 客製旗艦配抗反光大螢幕與 S Pen，圓潤鈦金屬更輕手",
+      "buyingTip": "全能商務筆記、演唱會雙長焦追星與 Galaxy AI 整合度最強 Android 機皇。",
+      "msrp_twd": 43900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.9,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 5000,
+        "fast_charge_w": 45,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 218
+      },
+      "pros": [
+        "Gorilla Armor 2 抗反光塗層烈日下極清晰＋218 克瘦身有感",
+        "2 億畫素主鏡＋3x/5x 雙長焦＋升級 5000 萬超廣角"
+      ],
+      "cons": [
+        "新版 S Pen 移除藍牙遠端遙控快門功能",
+        "定價偏高，電池容量維持 5000mAh 未跟進矽碳大電池"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s25",
+      "categoryId": "smartphones",
+      "brand": "Samsung 三星",
+      "model": "Galaxy S25",
+      "name": "Samsung Galaxy S25 (256GB)",
+      "tagline": "僅 162 克極致輕巧 6.2 吋小旗艦，全系標配 12GB RAM 與 S8 Elite",
+      "buyingTip": "討厭大磚頭手機、想要單手掌握又擁有完整三鏡頭與長系統更新的安卓首選。",
+      "msrp_twd": 27900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.2,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 4000,
+        "fast_charge_w": 25,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 162
+      },
+      "pros": [
+        "162 克羽量手感＋6.2 吋單手好握且不閹割旗艦處理器",
+        "升級 12GB RAM 並提供長達 7 年系統與安全更新"
+      ],
+      "cons": [
+        "4000mAh 電池與 25W 充電速度屬於保守配置",
+        "3 倍長焦感光元件規格多年未大改"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-z-flip6",
+      "categoryId": "smartphones",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Z Flip6",
+      "name": "Samsung Galaxy Z Flip6 (256GB) 摺疊手機",
+      "tagline": "升級 5000 萬主鏡頭與均溫板散熱，時尚粉餅造型可免腳架懸停自拍",
+      "buyingTip": "愛美自拍、喜歡小廢包好收納與雙面即時翻譯功能的輕巧摺疊首選。",
+      "msrp_twd": 35888,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.7,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": false,
+        "battery_mah": 4000,
+        "fast_charge_w": 25,
+        "wireless_charging": true,
+        "ip_rating": "IP54",
+        "weight_g": 187
+      },
+      "pros": [
+        "摺疊後體積超迷你，FlexCam 懸停免腳架自拍超實用",
+        "首度於 Flip 系列加入均溫板散熱與 12GB RAM"
+      ],
+      "cons": [
+        "無獨立光學長焦鏡頭，遠距拍攝靠數位裁切",
+        "內頁摺疊螢幕保護膜長期使用仍需留意保養"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "google-pixel-9",
+      "categoryId": "smartphones",
+      "brand": "Google",
+      "model": "Pixel 9",
+      "name": "Google Pixel 9 (128GB)",
+      "tagline": "原生 Android 最快更新與 Gemini AI 整合，直出色彩自然耐看",
+      "buyingTip": "喜愛簡潔無廣告原生系統、重視夜拍與 AI 修圖的平衡型旗艦。",
+      "msrp_twd": 26490,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": "Google Tensor G4",
+        "ram_gb": 12,
+        "storage_gb": 128,
+        "screen_size_inch": 6.3,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": false,
+        "battery_mah": 4700,
+        "fast_charge_w": 27,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 198
+      },
+      "pros": [
+        "Actua 螢幕峰值亮度高、外觀工藝紮實且享 7 年更新",
+        "升級超音波螢幕指紋解鎖與 12GB RAM"
+      ],
+      "cons": [
+        "無獨立長焦鏡頭且 Tensor G4 重度 3D 遊戲效能不如高通",
+        "27W 充電速度偏慢，滿電時間較長"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "google-pixel-9a",
+      "categoryId": "smartphones",
+      "brand": "Google",
+      "model": "Pixel 9a",
+      "name": "Google Pixel 9a (128GB)",
+      "tagline": "平整無凸起背面鏡頭與 5100mAh 大電池，萬元中段原生機王",
+      "buyingTip": "預算一萬六左右想要 IP68 防水、無線充電、大續航與 7 年更新的高 CP 值選擇。",
+      "msrp_twd": 16490,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": "Google Tensor G4",
+        "ram_gb": 8,
+        "storage_gb": 128,
+        "screen_size_inch": 6.3,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": false,
+        "battery_mah": 5100,
+        "fast_charge_w": 23,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 186
+      },
+      "pros": [
+        "極少見全平面無凸起相機背蓋，平放桌面完全不晃",
+        "5100mAh 電池創 Pixel 紀錄，兼具 IP68 與無線充電"
+      ],
+      "cons": [
+        "螢幕四周黑邊較旗艦 Pixel 9 明顯略粗",
+        "充電功率僅 23W 且 8GB RAM 較緊湊"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "xiaomi-14-ultra",
+      "categoryId": "smartphones",
+      "brand": "Xiaomi 小米",
+      "model": "14 Ultra",
+      "name": "Xiaomi 14 Ultra (512GB) 徠卡影像旗艦",
+      "tagline": "一吋可變光圈主鏡配雙長焦四鏡頭，台灣市售最強攝影取向手機之一",
+      "buyingTip": "把手機當主力隨身相機、迷戀徠卡街拍影調與專業攝影手把的玩家首選。",
+      "msrp_twd": 34999,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": "Snapdragon 8 Gen 3",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "screen_size_inch": 6.73,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 5000,
+        "fast_charge_w": 90,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 220
+      },
+      "pros": [
+        "LYT-900 一吋可變光圈＋3.2x/5x 雙長焦全焦段微距強悍",
+        "90W 有線＋80W 無線雙快充與 16GB/512GB 滿血容量"
+      ],
+      "cons": [
+        "巨大圓形鏡頭模組頭重腳輕，單手握持需適應",
+        "長時間高強度拍照錄影機身溫熱較明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "asus-rog-phone-9-pro",
+      "categoryId": "smartphones",
+      "brand": "ASUS ROG",
+      "model": "ROG Phone 9 Pro",
+      "name": "ASUS ROG Phone 9 Pro (512GB) 電競手機",
+      "tagline": "185Hz 螢幕、AirTrigger 超音波肩鍵與保留 3.5mm 耳機孔，手遊天花板",
+      "buyingTip": "重度手遊玩家需要實體肩鍵、側邊充電孔與頂級散熱的不二之選。",
+      "msrp_twd": 39990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": "Snapdragon 8 Elite",
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "screen_size_inch": 6.78,
+        "refresh_rate_hz": 165,
+        "telephoto_lens": true,
+        "battery_mah": 5800,
+        "fast_charge_w": 65,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": 227
+      },
+      "pros": [
+        "5800mAh 超大電池＋側邊充電孔＋3.5mm 耳機孔＋IP68 全給滿",
+        "獨有 AirTrigger 超音波肩鍵與六軸防手震主鏡頭"
+      ],
+      "cons": [
+        "227 克偏厚重，系統大版本更新年限較三星／蘋果短",
+        "長焦畫質雖有進步但仍非純攝影旗艦水準"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]

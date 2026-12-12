@@ -477,8 +477,11 @@ def discover_via_gemini_grounding(
     model: str,
     domains: list[str],
     err_log_state: dict[str, int],
-) -> str | None:
-    """Use official google-genai SDK Google Search Grounding to find official product page URL."""
+) -> tuple[str | None, bool]:
+    """Use official google-genai SDK Google Search Grounding to find official product page URL.
+
+    Returns `(url_or_none, hit_rate_limit)`.
+    """
     from google.genai import types
 
     allowed_domains = list(domains) + list(CLEAN_STUDIO_FALLBACK_DOMAINS)
@@ -487,7 +490,8 @@ def discover_via_gemini_grounding(
         f"Find the exact official product page URL for {brand} {model} ({domain_hint}). "
         "Reply with ONLY the single official HTTPS product page URL."
     )
-    for gemini_model in ("gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"):
+    all_429 = True
+    for gemini_model in ("gemini-3.5-flash", "gemini-3.5-flash-lite"):
         try:
             response = genai_client.models.generate_content(
                 model=gemini_model,
@@ -498,6 +502,7 @@ def discover_via_gemini_grounding(
                     max_output_tokens=256,
                 ),
             )
+            all_429 = False
             candidates = getattr(response, "candidates", None) or []
             if candidates:
                 gm = getattr(candidates[0], "grounding_metadata", None)
@@ -514,7 +519,7 @@ def discover_via_gemini_grounding(
                         and is_specific_official_url(final_url)
                         and not final_url.lower().endswith(".pdf")
                     ):
-                        return final_url
+                        return final_url, False
 
             text = str(getattr(response, "text", "") or "")
             for u in re.findall(r"https://[^\s\"'<>)\]]+", text):
@@ -525,14 +530,17 @@ def discover_via_gemini_grounding(
                     and is_specific_official_url(u)
                     and not u.lower().endswith(".pdf")
                 ):
-                    return u
-            return None
+                    return u, False
+            return None, False
         except Exception as exc:
+            msg = str(exc)
+            if "429" not in msg and "RESOURCE_EXHAUSTED" not in msg:
+                all_429 = False
             if err_log_state["count"] < 3:
                 err_log_state["count"] += 1
-                print(f"[backfill-official-images] Gemini grounding ({gemini_model}) err: {str(exc)[:180]}", flush=True)
+                print(f"[backfill-official-images] Gemini grounding ({gemini_model}) err: {msg[:180]}", flush=True)
             continue
-    return None
+    return None, all_429
 
 
 def main() -> None:
@@ -632,6 +640,7 @@ def main() -> None:
     gemini_used = 0
     gemini_found_url = 0
     gemini_200_html = 0
+    gemini_rate_limited = False
     err_log_state = {"count": 0}
     added_by_cat: dict[str, int] = {}
 
@@ -652,6 +661,7 @@ def main() -> None:
             img: str | None = None
             discovered_url: str | None = None
             attempted = False
+            hit_429_this_item = False
 
             # Tier 1A: ASUS / ASUS ROG Odin Search API
             if root in ("asus", "asusrog"):
@@ -701,13 +711,17 @@ def main() -> None:
                 time.sleep(0.2)
 
             # Tier 4: Gemini Google Search Grounding (active when GEMINI_API_KEY is set)
-            if not img and genai_client is not None and gemini_used < args.max_gemini and root in BRAND_OFFICIAL_DOMAINS:
+            if not img and genai_client is not None and not gemini_rate_limited and gemini_used < args.max_gemini and root in BRAND_OFFICIAL_DOMAINS:
                 attempted = True
                 gemini_used += 1
-                g_url = discover_via_gemini_grounding(
+                g_url, hit_429 = discover_via_gemini_grounding(
                     client, genai_client, brand, model, BRAND_OFFICIAL_DOMAINS[root], err_log_state
                 )
-                if g_url:
+                if hit_429:
+                    gemini_rate_limited = True
+                    hit_429_this_item = True
+                    print("[backfill-official-images] Gemini 429 quota hit; stopping Gemini calls without cooling down remaining items.", flush=True)
+                elif g_url:
                     gemini_found_url += 1
                     discovered_url = g_url
                     try:
@@ -733,8 +747,8 @@ def main() -> None:
                 added_by_cat[cat] = added_by_cat.get(cat, 0) + 1
                 total_added += 1
                 total_with_img += 1
-            else:
-                # Put in 7-day cooldown so next runs advance to fresh models
+            elif not hit_429_this_item:
+                # Put in 7-day cooldown only when genuinely checked (never on 429 quota limit!)
                 state[key] = today_str
 
     for cat in sorted(dirty_cats):

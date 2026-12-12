@@ -1,6 +1,6 @@
 {
   "categoryId": "graphics-cards",
-  "lastUpdated": "2026-12-12T15:14:30+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "asus-dual-rtx4070-super",
@@ -315,6 +315,375 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-prime-rtx5070-12g",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "PRIME RTX 5070 12G",
+      "name": "ASUS PRIME GeForce RTX 5070 12GB GDDR7 顯示卡",
+      "tagline": "符合 SFF-Ready 2.5 槽精巧三風扇設計，2K 高更新率與 DLSS 4 甜品首選",
+      "buyingTip": "中塔或緊湊型機殼升級 RTX 5070 的高相容選擇，650W 金牌電源即可穩推。",
+      "msrp_twd": 19990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 12,
+        "recommended_psu_w": 650,
+        "card_length_mm": 304,
+        "warranty_years": 4
+      },
+      "pros": [
+        "Blackwell 架構支援 DLSS 4 多畫格生成，2K 遊戲幀數大躍進",
+        "2.5 槽薄型 SFF-Ready 散熱與 4 年登錄保固"
+      ],
+      "cons": [
+        "12GB VRAM 在極少數 4K 全開光追大作中餘裕較緊",
+        "需使用 12V-2x6 供電接頭或隨附轉接線"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "asus-tuf-rtx5070ti-o16g",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "TUF Gaming RTX 5070 Ti OC 16G",
+      "name": "ASUS TUF Gaming GeForce RTX 5070 Ti OC 16GB 顯示卡",
+      "tagline": "16GB GDDR7 大顯存配軍規用料與雙滾珠三風扇，4K 遊戲與 AI 生圖主力",
+      "buyingTip": "預算三萬上下兼顧 4K 遊戲、影音剪輯與本地跑 AI 模型的黃金規格帶。",
+      "msrp_twd": 31990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 16,
+        "recommended_psu_w": 750,
+        "card_length_mm": 329,
+        "warranty_years": 5
+      },
+      "pros": [
+        "16GB GDDR7 大顯存＋256-bit 頻寬，4K 與本地 AI 生成游刃有餘",
+        "全金屬外殼散熱靜音佳並提供登錄 5 年保固"
+      ],
+      "cons": [
+        "卡長達 329mm 且佔用 3.125 槽，購買前務必量測機殼空間",
+        "無 RGB 浮誇燈效，外型偏硬派工業風"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "msi-rtx5070-gaming-trio-oc-12g",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5070 GAMING TRIO OC 12G",
+      "name": "MSI 微星 GeForce RTX 5070 GAMING TRIO OC 12G 顯示卡",
+      "tagline": "TRI FROZR 4 三風扇低噪散熱設計，2K 光追順跑且溫度控制極佳",
+      "buyingTip": "注重機殼安靜度與低溫表現的 2K 電競玩家首選。",
+      "msrp_twd": 21990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 12,
+        "recommended_psu_w": 650,
+        "card_length_mm": 338,
+        "warranty_years": 5
+      },
+      "pros": [
+        "TRI FROZR 4 散熱模組滿載噪音極低，溫控表現亮眼",
+        "雙 BIOS 切換（靜音／電競）與登錄 5 年保固"
+      ],
+      "cons": [
+        "卡長 338mm 對小型機殼相容性要求較高",
+        "價格較入門版 RTX 5070 略高約兩千元"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "msi-rtx4070tis-ventus-3x-16g",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 4070 Ti SUPER VENTUS 3X 16G",
+      "name": "MSI 微星 GeForce RTX 4070 Ti SUPER VENTUS 3X 16G 顯示卡",
+      "tagline": "16GB GDDR6X 配精簡無光三風扇，4K 入門與剪輯繪圖高性價比卡",
+      "buyingTip": "偏愛低調無 RGB、想用相對實惠價格入手 16GB NVIDIA 顯卡的實務派選擇。",
+      "msrp_twd": 27990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 16,
+        "recommended_psu_w": 700,
+        "card_length_mm": 308,
+        "warranty_years": 4
+      },
+      "pros": [
+        "16GB 大顯存配 308mm 適中卡長，多數中塔機殼皆可直上",
+        "雙 NVENC 編碼器大幅縮短 4K 影片輸出時間"
+      ],
+      "cons": [
+        "散熱鰭片規模較 GAMING 系列精簡，滿載風扇轉速略高",
+        "屬前代 Ada 架構不支援 DLSS 4 多畫格生成"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "gigabyte-rtx4070s-eagle-oc-12g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "RTX 4070 SUPER EAGLE OC 12G",
+      "name": "GIGABYTE 技嘉 GeForce RTX 4070 SUPER EAGLE OC 12G 顯示卡",
+      "tagline": "261mm 超短三風扇神卡，小機殼也能輕鬆享受 2K 特效全開",
+      "buyingTip": "ITX 或緊湊型 M-ATX 機殼限長 280mm 內想裝三風扇 4070 SUPER 的絕佳選擇。",
+      "msrp_twd": 20990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 12,
+        "recommended_psu_w": 700,
+        "card_length_mm": 261,
+        "warranty_years": 4
+      },
+      "pros": [
+        "僅 261mm 長度卻塞入三風扇散熱，機殼相容性極高",
+        "能耗比極佳，220W TGP 發熱量與耗電量控制出色"
+      ],
+      "cons": [
+        "小型風扇高負載時風切聲略明顯於大型旗艦卡",
+        "外觀塑膠感較 GAMING OC 系列略重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "asus-dual-rx7800xt-o16g",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "DUAL RX 7800 XT OC 16G",
+      "name": "ASUS 華碩 DUAL Radeon RX 7800 XT OC 16GB 顯示卡",
+      "tagline": "16GB 大容量 VRAM 配強悍純光柵效能，2K 遊戲最高性價比紅隊主力",
+      "buyingTip": "不追求重度光追與 CUDA、只想用一萬六買到 16GB 超強 2K 遊戲幀數的首選。",
+      "msrp_twd": 16490,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "AMD",
+        "vram_gb": 16,
+        "recommended_psu_w": 750,
+        "card_length_mm": 280,
+        "warranty_years": 4
+      },
+      "pros": [
+        "萬元中段即給滿 16GB VRAM，2K 傳統光柵遊戲效能超群",
+        "280mm 雙風扇精巧尺寸，雙 8-pin 供電免換新電源"
+      ],
+      "cons": [
+        "光線追蹤效能與本地 AI 生圖生態仍落後 NVIDIA",
+        "滿載功耗約 263W，建議搭配 750W 電源較穩妥"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "gigabyte-rx7700xt-gaming-oc-12g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "RX 7700 XT GAMING OC 12G",
+      "name": "GIGABYTE 技嘉 Radeon RX 7700 XT GAMING OC 12G 顯示卡",
+      "tagline": "12GB VRAM 搭配風之力三風扇，1080p 高刷與 2K 中高特效甜蜜點",
+      "buyingTip": "預算一萬四左右主打純遊戲體驗，效能明顯領先同價位 RTX 4060 Ti。",
+      "msrp_twd": 13990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "AMD",
+        "vram_gb": 12,
+        "recommended_psu_w": 700,
+        "card_length_mm": 302,
+        "warranty_years": 5
+      },
+      "pros": [
+        "萬元出頭即可流暢駕馭 2K 遊戲並附 5 年登錄保固",
+        "風之力正逆轉三風扇散熱壓制力優秀"
+      ],
+      "cons": [
+        "與 RX 7800 XT 價差有時不大，建議比價後決定",
+        "不支援 CUDA 加速，專業 3D／AI 軟體支援度較弱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "msi-rtx5080-vanguard-soc-16g",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5080 VANGUARD SOC 16G",
+      "name": "MSI 微星 GeForce RTX 5080 VANGUARD SOC 16G 顯示卡",
+      "tagline": "超頻旗艦 4K 光追猛獸，均溫板巨無霸散熱壓制高負載依舊冷靜",
+      "buyingTip": "4K 144Hz 以上 OLED 螢幕玩家直上 4K 全開光追的次旗艦首選。",
+      "msrp_twd": 42990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 16,
+        "recommended_psu_w": 850,
+        "card_length_mm": 357,
+        "warranty_years": 5
+      },
+      "pros": [
+        "4K 原生與 DLSS 4 遊戲效能強悍，均溫板散熱極度安靜",
+        "PCIe 5.0＋DP 2.1b 滿血輸出，完美搭配 4K 240Hz 螢幕"
+      ],
+      "cons": [
+        "卡長 357mm 極巨型尺寸，必須搭配大型中塔或全塔機殼",
+        "建議搭配 850W 以上 ATX 3.1 電源供應器"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "intel-arc-b580-le-12g",
+      "categoryId": "graphics-cards",
+      "brand": "Intel",
+      "model": "Arc B580 Limited Edition 12G",
+      "name": "Intel Arc B580 Limited Edition 12GB 顯示卡",
+      "tagline": "萬元內唯一 12GB VRAM＋雙 AV1 編解碼，預算裝機與剪輯黑馬",
+      "buyingTip": "預算壓在九千元內、需要大顯存與 AV1 影音編解碼的高 CP 值入門神卡。",
+      "msrp_twd": 8990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "Intel",
+        "vram_gb": 12,
+        "recommended_psu_w": 600,
+        "card_length_mm": 272,
+        "warranty_years": 3
+      },
+      "pros": [
+        "不到萬元給滿 12GB VRAM，1080p／2K 入門性價比極高",
+        "支援雙 AV1 硬體編解碼，公版霧黑外觀簡約耐看"
+      ],
+      "cons": [
+        "主機板需開啟 Resizable BAR 才能發揮完整效能",
+        "少數冷門老遊戲驅動相容性仍偶有微調空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]

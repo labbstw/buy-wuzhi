@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-12T13:15:42+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -272,6 +272,418 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-a6700",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "A6700",
+      "name": "Sony A6700 APS-C 旗艦無反相機 (單機身)",
+      "tagline": "搭載 AI 處理晶片與 4K120p 錄影，APS-C 動靜雙修最強小鋼炮",
+      "buyingTip": "同時重視輕便旅拍與 4K60/120p 專業錄影，且想沿用高 CP 值 E 接環副廠鏡頭首選。",
+      "msrp_twd": 41980,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 26,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 493
+      },
+      "pros": [
+        "內建獨立 AI 對焦晶片，人眼／動物／交通工具追焦極快",
+        "支援 4K60p 無裁切、4K120p 與 10-bit 4:2:2 錄影"
+      ],
+      "cons": [
+        "僅單 SD 卡槽，不適合雙卡備份商業接案",
+        "高格率 4K60/120p 長時間錄影有溫控過熱風險"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ILCE-6700"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ],
+      "image": "https://store.sony.com.tw/resource/product_files/ILCE-6700/ILCE-6700_pi.jpg"
+    },
+    {
+      "id": "sony-a7-iv",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "A7 IV",
+      "name": "Sony A7 IV 全片幅微單眼相機 (單機身)",
+      "tagline": "3300 萬畫素全片幅水桶機，雙卡槽與專業操控介面接案旅拍皆宜",
+      "buyingTip": "預算六萬多想一步到位全片幅＋雙卡槽＋完整 EVF 觀景窗的最穩妥選擇。",
+      "msrp_twd": 64980,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 33,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 658
+      },
+      "pros": [
+        "3300 萬高畫素全片幅＋雙記憶卡槽（含 CFexpress Type A）",
+        "握持手感佳、獨立照片／影片／S&Q 撥盤切換迅速"
+      ],
+      "cons": [
+        "4K60p 錄影需裁切至 Super 35 (1.5x)",
+        "未搭載新一代獨立 AI 主體辨識晶片"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ILCE-7M4"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ],
+      "image": "https://store.sony.com.tw/resource/product_files/ILCE-7M4/ILCE-7M4_pi.jpg"
+    },
+    {
+      "id": "canon-eos-r50",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "EOS R50",
+      "name": "Canon EOS R50 輕量 APS-C 微單眼 (單機身)",
+      "tagline": "僅 375 克超輕巧入門無反，雙像素 CMOS AF II 對焦與直出膚色討喜",
+      "buyingTip": "新手第一台無反相機或女性旅拍輕裝備，直出人像膚色自然免修圖。",
+      "msrp_twd": 20900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 24.2,
+        "ibis_stabilization": false,
+        "video_4k60": false,
+        "weight_g": 375
+      },
+      "pros": [
+        "375 克羽量機身配側翻螢幕，自拍與日常隨身攜帶無壓力",
+        "支援 6K 超採樣無裁切 4K30p 錄影與快速對焦"
+      ],
+      "cons": [
+        "無內建機身防手震（IBIS），需依賴鏡頭防手震",
+        "RF-S 原廠與副廠鏡頭群選擇相對 Sony E 接環少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "canon-eos-r10",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "EOS R10",
+      "name": "Canon EOS R10 中階 APS-C 無反相機 (單機身)",
+      "tagline": "具備雙轉盤、對焦搖桿與 15fps 機械連拍，動態生態與運動入門利器",
+      "buyingTip": "比 R50 多出完整雙轉盤與高速連拍，適合拍小孩、寵物或進階學攝影。",
+      "msrp_twd": 27900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 24.2,
+        "ibis_stabilization": false,
+        "video_4k60": true,
+        "weight_g": 429
+      },
+      "pros": [
+        "15fps 機械快門高速連拍＋實體對焦搖桿操控順手",
+        "僅 429 克兼具紮實握把與內建機頂閃光燈"
+      ],
+      "cons": [
+        "無內建機身五軸防手震",
+        "4K60p 錄影有約 1.56 倍裁切"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "canon-eos-r6-mark-ii",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "EOS R6 Mark II",
+      "name": "Canon EOS R6 Mark II 全片幅專業無反 (單機身)",
+      "tagline": "最高 40fps 電子連拍與無裁切 4K60p，動靜雙棲全片幅標竿",
+      "buyingTip": "婚攝、運動生態與高畫質錄影全能型機身，8 級協同防手震手持極穩。",
+      "msrp_twd": 76900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 24.2,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 670
+      },
+      "pros": [
+        "支援 6K 超採樣無裁切 4K60p 且散熱表現極佳",
+        "最高 8 級機身鏡頭協同防手震＋雙 UHS-II SD 卡槽"
+      ],
+      "cons": [
+        "2420 萬畫素對於重度裁切風景需求略顯保守",
+        "原廠 RF 紅圈鏡頭價格普遍偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "nikon-zf",
+      "categoryId": "cameras",
+      "brand": "Nikon 尼康",
+      "model": "Zf",
+      "name": "Nikon Zf 復古全片幅無反相機 (單機身)",
+      "tagline": "致敬 FM2 黃銅轉盤復古外型，內藏 8 級防手震與 EXPEED 7 旗艦核心",
+      "buyingTip": "外型顏值與全片幅夜拍實力兼具，獨立黑白切換撥桿街拍極具儀式感。",
+      "msrp_twd": 65900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 24.5,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 710
+      },
+      "pros": [
+        "黃銅機械轉盤復古工藝＋專設一鍵黑白攝影模式",
+        "8 級五軸防手震與 EXPEED 7 優異暗部對焦"
+      ],
+      "cons": [
+        "復古平直握把搭配重鏡頭較吃力，建議加購手柄",
+        "710 克機身偏重且副卡槽為 MicroSD 規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "nikon-z50-ii",
+      "categoryId": "cameras",
+      "brand": "Nikon 尼康",
+      "model": "Z50 II",
+      "name": "Nikon Z50 II APS-C 無反相機 (單機身)",
+      "tagline": "下放旗艦 EXPEED 7 處理器與專屬色彩雲端配方鍵，高 CP 值入門新機",
+      "buyingTip": "三萬元內即可擁有旗艦級 9 種主體偵測對焦與 10-bit N-Log 錄影。",
+      "msrp_twd": 28900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 20.9,
+        "ibis_stabilization": false,
+        "video_4k60": true,
+        "weight_g": 550
+      },
+      "pros": [
+        "搭載旗艦 EXPEED 7 晶片，鳥類／車輛／人眼對焦大幅升級",
+        "機頂專屬 Picture Control 快捷鍵可一鍵套用創意色彩"
+      ],
+      "cons": [
+        "未配備機身五軸防手震",
+        "4K60p 錄影具 1.5 倍裁切"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "nikon-z6-iii",
+      "categoryId": "cameras",
+      "brand": "Nikon 尼康",
+      "model": "Z6 III",
+      "name": "Nikon Z6 III 部分堆疊全片幅無反 (單機身)",
+      "tagline": "全球首款部分堆疊感光元件，支援機內 6K60p RAW 與 4000 尼特高亮觀景窗",
+      "buyingTip": "重度錄影與高動態連拍創作者首選，價位卻維持在中階全片幅帶。",
+      "msrp_twd": 84900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 24.5,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 760
+      },
+      "pros": [
+        "機內直錄 6K60p N-RAW 與 4K120p，果凍效應極低",
+        "576 萬點 4000 尼特超高亮 EVF 烈日下清晰無比"
+      ],
+      "cons": [
+        "機身重量 760 克在同級中偏厚實",
+        "低 ISO 靜態動態範圍略遜於非堆疊全片幅機身"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "fujifilm-x-s20",
+      "categoryId": "cameras",
+      "brand": "Fujifilm 富士",
+      "model": "X-S20",
+      "name": "Fujifilm X-S20 輕量影音微單 (單機身)",
+      "tagline": "深握把配 7 級五軸防手震與大電量 NP-W235，富士膠片模擬影音全能機",
+      "buyingTip": "喜歡富士直出色彩又重視長續航與防手震錄影的創作者首選。",
+      "msrp_twd": 39900,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 26.1,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 491
+      },
+      "pros": [
+        "升級 NP-W235 大電池，續航力達 750 張遠勝前代",
+        "內建 7 級五軸防手震、6.2K30p Open Gate 與 19 種膠片模擬"
+      ],
+      "cons": [
+        "採 PASM 轉盤非富士傳統復古快門轉盤風格",
+        "連續 4K60p 錄影建議搭配外掛散熱風扇"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "fujifilm-x100vi",
+      "categoryId": "cameras",
+      "brand": "Fujifilm 富士",
+      "model": "X100VI",
+      "name": "Fujifilm X100VI 4020萬畫素復古隨身機",
+      "tagline": "經典 23mm F2 定焦加入五軸防手震與 4020 萬畫素，街拍文青夢幻機",
+      "buyingTip": "固定焦段隨身街拍與旅遊紀實神器，購機前請確認台灣公司貨供貨排單。",
+      "msrp_twd": 51800,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 40.2,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 521
+      },
+      "pros": [
+        "首代於 X100 機身塞入 6 級五軸防手震＋4020 萬高畫素",
+        "內建 REALA ACE 等 20 種膠片模擬與混合光學觀景窗"
+      ],
+      "cons": [
+        "不可更換鏡頭，焦段固定等效 35mm",
+        "長期熱門缺貨，市場溢價與等待期較長"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]

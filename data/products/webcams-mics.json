@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-12T13:20:15+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "insta360-link-2",
@@ -528,6 +528,167 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "elgato-wave-3",
+      "categoryId": "webcams-mics",
+      "brand": "Elgato",
+      "model": "Wave:3",
+      "name": "Elgato Wave:3 USB-C 專業電容麥克風",
+      "tagline": "獨家 Clipguard 防爆音技術＋強大 Wave Link 數位混音軟體，實況主標配",
+      "buyingTip": "遊戲實況主、YouTuber 需要把遊戲音、Discord 與人聲分軌混音的懶人神麥。",
+      "msrp_twd": 4990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "內建 Clipguard 技術大喊不易爆音，附贈專業 Wave Link 混音器",
+        "機身電容式輕觸靜音鍵完全無按壓雜音"
+      ],
+      "cons": [
+        "電容式收音較靈敏，未開降噪容易收到機械鍵盤聲",
+        "原廠桌上底座無避震架，需另購專屬防震架"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "rode-nt-usb-plus",
+      "categoryId": "webcams-mics",
+      "brand": "Rode",
+      "model": "NT-USB+",
+      "name": "Rode NT-USB+ 專業級 USB-C 電容麥克風",
+      "tagline": "內建超低噪 Revolution Preamp 前級與 APHEX 語音處理，錄音室級清澈人聲",
+      "buyingTip": "重視純淨人聲錄音、配音、翻唱或 Podcast 錄製，插上電腦手機即錄的專業之選。",
+      "msrp_twd": 5600,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "內建 APHEX DSP 硬體人聲潤飾＋低噪前級，人聲厚實清晰",
+        "隨附專業防噴網與金屬三腳架，開箱即用"
+      ],
+      "cons": [
+        "機身無獨立實體一鍵靜音按鈕",
+        "收音靈敏度高，建議於較安靜室內環境使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "logitech-streamcam",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "StreamCam",
+      "name": "Logitech 羅技 StreamCam 1080p 60fps 直播視訊鏡頭",
+      "tagline": "原生 1080p 60fps 絲滑流暢畫面，可免配件直接旋轉 9:16 直式直播",
+      "buyingTip": "主打順暢 60fps 畫面與 Reels／Shorts 直式短影音錄製的創作者首選。",
+      "msrp_twd": 3990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "1080p 60fps 高流暢度並支援自動人臉追蹤與曝光校正",
+        "卡榫旋轉即可秒切換 9:16 垂直畫面"
+      ],
+      "cons": [
+        "固定式 USB-C 線材不可拆卸，舊電腦需加轉接頭",
+        "無內建實體隱私鏡頭蓋"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/streamcam"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ],
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/streamcam/gallery/streamcam-gallery-1-white.png"
+    },
+    {
+      "id": "shure-mv6",
+      "categoryId": "webcams-mics",
+      "brand": "Shure 舒爾",
+      "model": "MV6",
+      "name": "Shure 舒爾 MV6 USB-C 遊戲實況動圈麥克風",
+      "tagline": "傳承 SM7B 動圈抗環境噪基因，五千元內即享自動電平與即時去噪",
+      "buyingTip": "房間沒做吸音、身邊有電風扇或機械鍵盤聲的遊戲玩家，動圈麥比電容麥安靜太多。",
+      "msrp_twd": 4990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "動圈收音天生隔絕鍵盤與冷氣底噪＋內建即時 Denoiser 降噪",
+        "隨附圓形加重金屬底座與輕觸靜音鍵，性價比極高"
+      ],
+      "cons": [
+        "僅支援 USB-C 輸出，無 XLR 類比專業介面",
+        "動圈麥需保持約 5～15 公分近距離收音效果最佳"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]

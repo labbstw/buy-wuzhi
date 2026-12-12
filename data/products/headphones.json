@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-12T15:38:53+08:00",
+  "lastUpdated": "2026-12-12",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -320,6 +320,489 @@
       "sources": [
         "Technics 台灣官網",
         "PTT Headphone 看板"
+      ]
+    },
+    {
+      "id": "apple-airpods-4-anc",
+      "categoryId": "headphones",
+      "brand": "Apple 蘋果",
+      "model": "AirPods 4 (主動式降噪款)",
+      "name": "Apple AirPods 4 主動式降噪半入耳式耳機",
+      "tagline": "首款開放式半入耳結合主動降噪與適應性音訊，不愛耳塞異物感首選",
+      "buyingTip": "戴不住入耳式耳塞但又想在捷運咖啡廳隔絕低頻噪音的 iPhone 用戶必看。",
+      "msrp_twd": 5990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "真無線半入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 4,
+        "total_battery_hrs": 20,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "半入耳無壓迫配戴感竟具備有感低頻降噪與通透模式",
+        "H2 晶片支援對話感知、無線充電盒與尋找揚聲器"
+      ],
+      "cons": [
+        "開啟降噪時單次續航僅約 4 小時，不如入耳式長",
+        "物理隔音上限仍不如 AirPods Pro 2 密閉耳塞"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "apple-airpods-max-usbc",
+      "categoryId": "headphones",
+      "brand": "Apple 蘋果",
+      "model": "AirPods Max (USB-C)",
+      "name": "Apple AirPods Max (USB-C) 旗艦降噪耳罩耳機",
+      "tagline": "鋁合金耳罩質感＋頂級通透模式，新版換裝 USB-C 充電孔與新色系",
+      "buyingTip": "果粉追求居家影音空間音訊與頂級金屬工藝的耳罩首選，久戴需留意重量。",
+      "msrp_twd": 17990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 20,
+        "total_battery_hrs": 20,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "業界標竿級自然通透模式與 Apple 生態系無縫切換",
+        "全金屬耳罩與透氣網狀頭帶質感出眾"
+      ],
+      "cons": [
+        "機身重達 386 克且無法折疊收納，外出攜帶偏佔空間",
+        "未升級 H2 晶片，且無電源鍵需靠保護套休眠"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "sony-wh-1000xm4",
+      "categoryId": "headphones",
+      "brand": "Sony 索尼",
+      "model": "WH-1000XM4",
+      "name": "Sony WH-1000XM4 經典可折疊降噪耳罩耳機",
+      "tagline": "保留可折疊收納結構與 LDAC 高解析，降價後 CP 值極高的長青神機",
+      "buyingTip": "常搭飛機或重視輕便折疊收納者，XM4 的收納體積比 XM5 更小且價格更甜。",
+      "msrp_twd": 7990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 30,
+        "total_battery_hrs": 30,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "可折疊設計方便放進隨身包，重量僅 254 克配戴舒適",
+        "降噪實力與 30 小時長續航至今依然能打"
+      ],
+      "cons": [
+        "通話抗風噪麥克風表現明顯不如新一代 WH-1000XM5",
+        "原廠預設低頻量感偏多，建議至 App 微調 EQ"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/WH-1000XM4"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ],
+      "image": "https://store.sony.com.tw/resource/product_files/WH-1000XM4-L/WH-1000XM4-L_pi.jpg"
+    },
+    {
+      "id": "sony-linkbuds-s",
+      "categoryId": "headphones",
+      "brand": "Sony 索尼",
+      "model": "LinkBuds S",
+      "name": "Sony LinkBuds S 超輕量降噪真無線耳機",
+      "tagline": "單耳僅 4.8 克羽量級配戴感，支援 LDAC 與自然環境音適合整天配戴",
+      "buyingTip": "小耳道或容易耳痛的族群首選，五千元內兼具 LDAC 與不錯的日常降噪。",
+      "msrp_twd": 4990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 6,
+        "total_battery_hrs": 20,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "單耳 4.8 克極致輕巧，小耳道久戴不易脹痛",
+        "支援 LDAC 高音質編碼與雙裝置多點連線"
+      ],
+      "cons": [
+        "充電盒不支援無線充電",
+        "極端吵雜環境下的深度降噪略遜於旗艦 WF-1000XM5"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/WF-LS900N"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ],
+      "image": "https://store.sony.com.tw/resource/product_files/WF-LS900N-L/WF-LS900N-L_pi.jpg"
+    },
+    {
+      "id": "bose-qc-ultra-earbuds",
+      "categoryId": "headphones",
+      "brand": "Bose",
+      "model": "QuietComfort Ultra Earbuds",
+      "name": "Bose QuietComfort Ultra 消噪耳塞",
+      "tagline": "真無線入耳式公認最強主動降噪王者，配戴穩固並加入沉浸空間音訊",
+      "buyingTip": "對通勤捷運、高鐵與機艙降噪有最高要求者，Bose 降噪強度難以取代。",
+      "msrp_twd": 9500,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": 6,
+        "total_battery_hrs": 24,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "入耳式真無線第一梯隊頂級降噪與飽滿低頻",
+        "穩固環設計配戴服貼，運動步行不易滑落"
+      ],
+      "cons": [
+        "標配充電盒無內建無線充電，需另購充電保護套",
+        "機身體積與充電盒尺寸較競品略大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "sennheiser-mtw4",
+      "categoryId": "headphones",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "MOMENTUM True Wireless 4",
+      "name": "Sennheiser MOMENTUM True Wireless 4 真無線降噪耳機",
+      "tagline": "支援 aptX Lossless 無損與 Auracast，德系發燒級調音細膩通透",
+      "buyingTip": "重視純粹音質解析與樂器分離度、並使用高通 Snapdragon Sound 手機者首選。",
+      "msrp_twd": 9990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive",
+          "aptX Lossless",
+          "LC3"
+        ],
+        "single_battery_hrs": 7.5,
+        "total_battery_hrs": 30,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "支援 aptX Lossless 與 LE Audio，音場寬闊細膩",
+        "織布充電盒質感佳並具備 IP54 防塵防水與無線充電"
+      ],
+      "cons": [
+        "主動降噪深度略遜於 Sony WF-1000XM5 與 Bose",
+        "耳機本體偏厚實，側躺配戴較容易壓耳"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-4",
+      "categoryId": "headphones",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "MOMENTUM 4 Wireless",
+      "name": "Sennheiser MOMENTUM 4 Wireless 60小時超長續航耳罩耳機",
+      "tagline": "驚人 60 小時超長續航搭配 42mm 發燒動圈，音質表現領先同價位耳罩",
+      "buyingTip": "長途出差不想頻繁充電、同時把音質排在第一順位的耳罩首選。",
+      "msrp_twd": 9990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": 60,
+        "total_battery_hrs": 60,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "單次充電可達 60 小時降噪續航，為同級競品兩倍",
+        "42mm 動圈單體解析與低頻彈性優於多數日系競品"
+      ],
+      "cons": [
+        "無法折疊僅能平放收納，收納盒體積較大",
+        "觸控面板較靈敏，調整耳罩位置時偶爾誤觸"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "jbl-tour-pro-3",
+      "categoryId": "headphones",
+      "brand": "JBL",
+      "model": "Tour Pro 3",
+      "name": "JBL Tour Pro 3 智慧觸控螢幕真無線降噪耳機",
+      "tagline": "充電盒內建觸控螢幕且支援 Auracast 音訊發射器，搭機接娛樂系統超方便",
+      "buyingTip": "常搭飛機想把無線耳機直接連機上螢幕，Tour Pro 3 的發射器充電盒非常實用。",
+      "msrp_twd": 9990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC",
+          "LC3"
+        ],
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 32,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "充電盒可接 3.5mm／USB-C 變身無線音訊發射器",
+        "圈鐵雙單體＋LDAC 高音質與 IP55 防塵防水"
+      ],
+      "cons": [
+        "內建螢幕使充電盒體積與重量明顯大於一般真無線",
+        "機身觸控與螢幕功能多，初期需稍微熟悉"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "shokz-openrun-pro-2",
+      "categoryId": "headphones",
+      "brand": "Shokz",
+      "model": "OpenRun Pro 2",
+      "name": "Shokz OpenRun Pro 2 骨傳導＋氣傳導雙單體運動耳機",
+      "tagline": "開放式不入耳設計大幅改善低頻震動感，路跑單車聽見環境車聲最安全",
+      "buyingTip": "馬拉松路跑、戶外單車與健身房重度流汗運動者的開放式標竿。",
+      "msrp_twd": 5990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 12,
+        "total_battery_hrs": 12,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "骨傳導＋氣傳導雙單體顯著降低高音量酥麻震動並補強低音",
+        "換上通用 USB-C 充電孔＋12 小時運動長續航"
+      ],
+      "cons": [
+        "開放式設計在吵雜捷運內隔音效果有限",
+        "一體式後掛鈦絲結構平躺靠頭枕較不便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shokz.com/products/openrunpro2"
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
+      ],
+      "image": "https://cdn.shopify.com/s/files/1/0857/5574/files/LunarWhiteStandard_1.webp?v=1783562552"
+    },
+    {
+      "id": "nothing-ear-2024",
+      "categoryId": "headphones",
+      "brand": "Nothing",
+      "model": "Ear (2024)",
+      "name": "Nothing Ear 透明設計陶瓷振膜降噪真無線",
+      "tagline": "標誌性透明美學與 11mm 陶瓷振膜，支援 LDAC 與進階 8 段參數 EQ",
+      "buyingTip": "五千元內兼具設計辨識度、雙高解析編碼與高度自訂調音的高人氣機型。",
+      "msrp_twd": 4990,
+      "priceUpdatedAt": "2026-12-12",
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 5.2,
+        "total_battery_hrs": 24,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "支援 LDAC／LHDC 雙高解析編碼與專業參數等化器",
+        "輕巧透明外型＋IP54 防塵防水與無線充電"
+      ],
+      "cons": [
+        "開啟 ANC 搭配 LDAC 時單次續航掉電較快",
+        "透明充電盒表面使用久了較容易產生細微刮痕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "品牌官方規格",
+        "台灣市售規格與社群評價彙整"
       ]
     }
   ]
