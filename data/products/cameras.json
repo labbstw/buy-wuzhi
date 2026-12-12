@@ -1,15 +1,15 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-12T23:07:04+08:00",
+  "lastUpdated": "2026-12-13T03:41:32+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "A7C II",
-      "name": "Sony A7C II 小型全片幅相機單機身 ILCE-7CM2",
-      "tagline": "輕巧全片幅隨身機，結合旗艦對焦與機身防手震",
-      "buyingTip": "適合追求輕量化與高效能的全片幅玩家，若需鏡頭可考慮標準鏡頭組。",
+      "name": "SONY A7C II 小型全片幅相機 單機身 ILCE-7CM2 (公司貨)",
+      "tagline": "輕巧便攜的全片幅微單眼，搭載AI處理元件與強悍對焦。",
+      "buyingTip": "若已有鏡頭可直接選購單機身，追求極致輕便與畫質平衡的最佳選擇。",
       "msrp_twd": 54980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -28,17 +28,18 @@
         "weight_g": 514
       },
       "pros": [
-        "搭載 AI 智能對焦晶片，追焦精準可靠",
-        "輕巧機身具備強悍的全片幅畫質與五軸防手震"
+        "3300萬畫素全片幅感光元件，畫質細膩",
+        "搭載全新AI處理元件，對焦精準迅速",
+        "機身輕巧具備五軸防手震"
       ],
       "cons": [
-        "單卡槽設計，專業工作備份需注意",
-        "長時間 4K 60p 錄影仍有過熱疑慮"
+        "單卡槽設計",
+        "長時間4K 60p錄影可能會有過熱疑慮"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
@@ -97,9 +98,9 @@
       "categoryId": "cameras",
       "brand": "Canon 佳能",
       "model": "EOS R8",
-      "name": "Canon EOS R8 全片幅無反光鏡單眼相機",
-      "tagline": "輕量化全片幅新選擇，兼具專業畫質與高機動性。",
-      "buyingTip": "追求全片幅淺景深與高畫質，但預算有限且不想帶大台相機者的最佳解。",
+      "name": "Canon EOS R8 全片幅無反光鏡數位相機",
+      "tagline": "輕量化全片幅微單，享有旗艦級對焦與高畫質表現。",
+      "buyingTip": "想以輕巧體積體驗全片幅淺景深的絕佳選擇。",
       "msrp_twd": 43900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -112,19 +113,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 242,
+        "megapixels": 24.2,
         "ibis_stabilization": false,
         "video_4k60": true,
         "weight_g": 461
       },
       "pros": [
-        "擁有輕量化全片幅機身",
-        "支援 4K 60fps (6K超取樣) 專業錄影",
-        "優異的對焦性能與連拍表現"
+        "極輕量化的全片幅機身設計",
+        "支援 4K 60p 超取樣與強悍對焦"
       ],
       "cons": [
-        "未搭載機身防手震 (IBIS)",
-        "電池續航力相對較短"
+        "無機身防手震",
+        "使用小容量電池續航力較弱"
       ],
       "links": {
         "shopee": null,
@@ -143,9 +143,9 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10 II",
-      "name": "Sony ZV-E10 II 二代 Vlog微單眼相機",
-      "tagline": "專為影音創作者打造的輕巧 APS-C 微單眼，畫質與續航力全面升級。",
-      "buyingTip": "建議購買公司貨享有完整保固，並依需求選擇搭配握把或鏡頭組。",
+      "name": "Sony ZV-E10 II 二代 Vlog 相機",
+      "tagline": "專為影音創作者打造的輕巧 APS-C 微單眼相機，支援 4K 60p 高畫質錄影。",
+      "buyingTip": "建議優先選擇原廠公司貨以享有完整保固與售後服務。",
       "msrp_twd": 32980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -158,19 +158,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 260,
+        "megapixels": 26,
         "ibis_stabilization": false,
         "video_4k60": true,
         "weight_g": 292
       },
       "pros": [
-        "升級 2600 萬畫素與全新選單介面",
-        "支援 4K 60fps 高畫質影片拍攝",
-        "採用大容量 Z 電池，大幅提升續航力"
+        "支援 4K 60p 高畫質與 10-bit 記錄",
+        "輕巧機身搭配大容量 NP-FZ100 電池"
       ],
       "cons": [
-        "機身本身無內建機械快門與機身防手震",
-        "長時間錄影仍可能有過熱疑慮"
+        "機身本身無內建機械快門與五軸防手震",
+        "長時間錄影仍有過熱疑慮"
       ],
       "links": {
         "shopee": null,
@@ -370,9 +369,9 @@
       "categoryId": "cameras",
       "brand": "Canon 佳能",
       "model": "EOS R50",
-      "name": "Canon EOS R50 RF-S 18-45mm 鏡組 微單眼相機 (公司貨)",
-      "tagline": "超輕巧VLOG無反光鏡相機，新手入門的最佳選擇。",
-      "buyingTip": "重量極輕且具備優秀自動對焦，適合Vlog拍攝與日常隨拍。",
+      "name": "Canon EOS R50 微單眼相機 (公司貨)",
+      "tagline": "超輕巧VLOG無反光鏡相機，新手入門與Vlog拍攝首選",
+      "buyingTip": "建議選擇含鏡頭組或公司貨以享有完整原廠保固與優惠。",
       "msrp_twd": 17360,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -388,15 +387,15 @@
         "megapixels": 24.2,
         "ibis_stabilization": false,
         "video_4k60": false,
-        "weight_g": 375
+        "weight_g": null
       },
       "pros": [
-        "機身極度輕巧便攜",
-        "支援無裁切 4K 影片拍攝"
+        "機身輕巧好攜帶，適合Vlog創作者",
+        "具備無裁切6K超取樣4K 30p高畫質錄影"
       ],
       "cons": [
-        "機身無內建五軸防手震",
-        "電池續航力較為有限"
+        "機身未內建五軸防手震 (IBIS)",
+        "不支援4K 60fps高格率錄影"
       ],
       "links": {
         "shopee": null,
@@ -416,8 +415,8 @@
       "brand": "Canon 佳能",
       "model": "EOS R10",
       "name": "Canon EOS R10 無反光鏡相機 附 18-45mm 鏡頭",
-      "tagline": "高效能APS-C無反相機，捕捉精采動態瞬間。",
-      "buyingTip": "具備高速連拍與強大對焦，適合喜愛拍攝生態與旅遊的玩家。",
+      "tagline": "高速連拍與輕巧兼具的中階APS-C無反相機",
+      "buyingTip": "注意賣場標示為公司貨或平行輸入，影響售後保固。",
       "msrp_twd": 26000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -425,23 +424,23 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "APS-C",
         "megapixels": 24.2,
         "ibis_stabilization": false,
         "video_4k60": false,
-        "weight_g": 429
+        "weight_g": null
       },
       "pros": [
-        "優秀的追焦性能",
-        "操控手感佳，按鍵配置合理"
+        "對焦性能優異，捕捉動態主體能力佳",
+        "操控性佳，設有多功能轉盤"
       ],
       "cons": [
         "無機身防手震",
-        "4K 60p 需進行裁切"
+        "無防塵防滴構造"
       ],
       "links": {
         "shopee": null,
@@ -730,9 +729,9 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10",
-      "name": "SONY ZV-E10 經典Vlog微單眼相機 (公司貨)",
-      "tagline": "高CP值的入門Vlog微單眼，輕鬆拍出專業感影片",
-      "buyingTip": "預算有限又想入門可換鏡頭影音創作的絕佳選擇。",
+      "name": "Sony ZV-E10 Vlog 相機",
+      "tagline": "熱銷入門 APS-C 微單眼，主打可換鏡頭與便利的直播與影音功能。",
+      "buyingTip": "新手入門 Vlog 拍攝的超值選擇，具備豐富的鏡頭群可擴充。",
       "msrp_twd": 19980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -745,18 +744,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 242,
+        "megapixels": 24.2,
         "ibis_stabilization": false,
         "video_4k60": false,
         "weight_g": 343
       },
       "pros": [
-        "價格親民且鏡頭群豐富",
-        "具備背景散焦與產品展示一鍵切換功能"
+        "價格親民且具備可換鏡頭優勢",
+        "收音效果佳並具備側翻式螢幕"
       ],
       "cons": [
-        "最高僅支援 4K 30p 錄影",
-        "果凍效應抑制能力一般"
+        "無機身防手震",
+        "影片最高僅支援 4K 30p"
       ],
       "links": {
         "shopee": null,
@@ -775,33 +774,33 @@
       "categoryId": "cameras",
       "brand": "Canon 佳能",
       "model": "EOS R6 Mark III",
-      "name": "CANON EOS R6 Mark III 專業級全片幅無反相機 (公司貨)",
-      "tagline": "旗艦級全方位效能，照片與影片創作的巔峰之作",
-      "buyingTip": "適合專業攝影師與高階影像工作室的全能型無反相機。",
-      "msrp_twd": 89900,
+      "name": "Canon EOS R6 Mark III + RF 24-105mm F4-7.1 IS STM KIT 全片幅無反相機",
+      "tagline": "全方位全片幅無反相機，滿足高階影像與動態需求",
+      "buyingTip": "高階全片幅機種，適合專業攝影師與進階玩家。",
+      "msrp_twd": 79805,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 242,
+        "megapixels": null,
         "ibis_stabilization": true,
-        "video_4k60": true,
-        "weight_g": 670
+        "video_4k60": null,
+        "weight_g": null
       },
       "pros": [
-        "頂級的機身五軸防手震效能",
-        "強悍的高速連拍與AI智慧對焦能力"
+        "強悍的全片幅畫質表現",
+        "具備強大機身防手震功能"
       ],
       "cons": [
-        "機身價格與體積相對較高",
-        "檔案流量大對儲存設備要求高"
+        "價格相對高昂",
+        "整體裝備重量較重"
       ],
       "links": {
         "shopee": null,

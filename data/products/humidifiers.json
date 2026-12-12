@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-12T23:27:34+08:00",
+  "lastUpdated": "2026-12-13T03:42:11+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -140,8 +140,8 @@
       "brand": "小米",
       "model": "加濕器2",
       "name": "米家加濕器2",
-      "tagline": "4L大容量水箱與水箱分離式設計，輕音加濕好清洗",
-      "buyingTip": "採用大口徑設計與水箱分離式結構，注水與清洗水箱更加順手。",
+      "tagline": "4L大容量水箱與銀離子抗菌，輕音運行不擾眠",
+      "buyingTip": "大口徑設計方便伸手清潔，運轉安靜適合臥室使用。",
       "msrp_twd": 738,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -154,17 +154,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 4,
+        "tank_capacity_l": 4.0,
         "uv_or_antibacterial": true,
-        "noise_db_min": 38
+        "noise_db_min": 38.0
       },
       "pros": [
-        "4L大容量補水一整天",
-        "運轉噪音不超過38dB，干擾低"
+        "4L大容量補水持久",
+        "運轉聲音低於38dB，干擾極小"
       ],
       "cons": [
-        "無智慧APP連動功能",
-        "基礎物理按鍵調節"
+        "無智慧聯網功能",
+        "基礎款式無多段溫控"
       ],
       "links": {
         "shopee": null,
@@ -184,8 +184,8 @@
       "brand": "kyhome",
       "model": "智能數顯無霧加濕器",
       "name": "智能數顯無霧加濕器 2L大容量冷蒸發式加濕器",
-      "tagline": "2L大容量冷蒸發式加濕，無霧設計不留白粉",
-      "buyingTip": "採用冷蒸發式無霧加濕，適合對水霧殘留敏感或家中有嬰幼兒的環境。",
+      "tagline": "冷蒸發無霧設計附帶智能數顯，小巧美觀好上手",
+      "buyingTip": "適合小空間或桌面上使用，冷蒸發原理不挑水源且無白粉困擾。",
       "msrp_twd": 779,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -198,17 +198,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 2,
+        "tank_capacity_l": 2.0,
         "uv_or_antibacterial": false,
         "noise_db_min": null
       },
       "pros": [
-        "冷蒸發式無霧設計，不留白粉與濕漉桌面",
-        "具備智能數顯面板"
+        "冷蒸發無霧設計不沾濕家具",
+        "具備智能數顯方便隨時查看環境狀況"
       ],
       "cons": [
-        "水箱容量僅2L，需較頻繁補水",
-        "未明確標示最低運轉噪音分貝數"
+        "2L容量較小需頻繁補水",
+        "無明顯抑菌規格"
       ],
       "links": {
         "shopee": null,
@@ -272,31 +272,31 @@
       "brand": "小米",
       "model": "MJJSQ05ZM",
       "name": "米家智能除菌加濕器2",
-      "tagline": "4L大容量與銀離子抑菌，便捷上加水讓桌面與房間常保濕潤",
-      "buyingTip": "支援米家App智慧連動，適合追求智慧家電整合的小資族",
+      "tagline": "4L大容量與99.9%UV除菌，智慧連動米家App",
+      "buyingTip": "支援米家App遠端操控，具備便捷上加水設計，日常維護輕鬆。",
       "msrp_twd": 1669,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 4,
+        "tank_capacity_l": 4.0,
         "uv_or_antibacterial": true,
-        "noise_db_min": 38
+        "noise_db_min": null
       },
       "pros": [
-        "99.9%銀離子抗菌水箱，水源更潔淨",
-        "便捷上加水設計，日常補充更輕鬆"
+        "具備99.9%抗菌水箱與除菌功能",
+        "支援米家App智慧連動"
       ],
       "cons": [
-        "超音波水霧式長時間使用周邊可能略有水氣",
-        "部分功能需配合米家App陸版設定"
+        "超音波水霧式長時間使用可能需注意周遭濕度過高",
+        "部分水質可能產生白色粉末"
       ],
       "links": {
         "shopee": null,
@@ -313,12 +313,12 @@
     {
       "id": "item",
       "categoryId": "humidifiers",
-      "brand": "木洸",
-      "model": "三噴大霧量無線加濕器",
-      "name": "【木洸】小型三噴大霧量加濕器 桌面迷你無線款",
-      "tagline": "三噴口大霧量設計，無線桌面迷你加濕器兼具空氣淨化。",
-      "buyingTip": "適合需要強效加濕但桌面空間有限的使用者。",
-      "msrp_twd": 2499,
+      "brand": "藝宅",
+      "model": "雨滴加濕器",
+      "name": "【藝宅】雨滴加濕器 空氣加濕器 桌面擴香儀",
+      "tagline": "獨特雨滴造景水霧機，兼具加濕與療癒擴香功能",
+      "buyingTip": "適合重視居家氛圍與紓壓療癒效果的使用者。",
+      "msrp_twd": 2090,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -331,16 +331,16 @@
       "specs": {
         "humidify_type": "超音波水霧式",
         "tank_capacity_l": null,
-        "uv_or_antibacterial": false,
+        "uv_or_antibacterial": null,
         "noise_db_min": null
       },
       "pros": [
-        "三噴口設計，提供大霧量加濕效果",
-        "體積小巧不佔空間且支援無線使用"
+        "獨特雨滴視覺設計療癒身心",
+        "結合擴香與加濕多功能"
       ],
       "cons": [
-        "價格相較同級產品偏高",
-        "水箱容量數據未明確提供"
+        "超音波水霧式可能較易使周邊桌面潮濕",
+        "價格偏高且水箱容量不明"
       ],
       "links": {
         "shopee": null,
@@ -357,10 +357,10 @@
       "id": "item-3l",
       "categoryId": "humidifiers",
       "brand": "造物",
-      "model": "無霧加濕器3L",
-      "name": "【造物】無霧加濕器 靜音加濕器 3L加濕器 全屋增濕器",
-      "tagline": "靜音設計搭配3L容量，打造舒適無霧的全屋增濕體驗。",
-      "buyingTip": "無霧氣化蒸發原理運作，避免水霧凝結弄濕桌面或地板。",
+      "model": "3L",
+      "name": "【造物】無霧加濕器 3L 靜音加濕器",
+      "tagline": "3L容量無霧氣化加濕，靜音呵護全屋舒適濕度",
+      "buyingTip": "適合臥室或小坪數空間使用，無霧設計不易弄濕桌面。",
       "msrp_twd": 1050,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -373,18 +373,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 3,
-        "uv_or_antibacterial": false,
+        "tank_capacity_l": 3.0,
+        "uv_or_antibacterial": null,
         "noise_db_min": null
       },
       "pros": [
-        "無霧設計不留水漬與白粉",
-        "3L水箱容量適中好加水",
-        "運轉安靜適合夜間臥室使用"
+        "氣化無霧蒸發，不留白色粉末",
+        "3L水容量日常使用適中"
       ],
       "cons": [
-        "無內建紫外線或抑菌功能",
-        "無具體噪音分貝數據"
+        "未明確標示最低噪音分貝數",
+        "缺乏進階抑菌技術資料"
       ],
       "links": {
         "shopee": null,
@@ -394,8 +393,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -621,11 +619,11 @@
     {
       "id": "amywo-it-00300",
       "categoryId": "humidifiers",
-      "brand": "Amywo 艾美窩",
+      "brand": "艾美窩",
       "model": "IT-00300",
-      "name": "雙噴頭生氧機 USB充電IT-00300 大霧量 霧化機 水氧機 加濕器",
-      "tagline": "雙噴頭大霧量與USB無線輕量設計，隨身攜帶提供即時保濕。",
-      "buyingTip": "無線設計方便移動至無插座處使用，雙噴頭可提供強效霧化效果。",
+      "name": "【Amywo艾美窩】雙噴頭生氧機 USB充電無線加濕器 IT-00300",
+      "tagline": "無線輕量化雙噴頭大霧量設計，隨帶隨走不受線制",
+      "buyingTip": "適合車內或移動辦公等無插座環境的便攜需求。",
       "msrp_twd": 498,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -639,17 +637,16 @@
       "specs": {
         "humidify_type": "超音波水霧式",
         "tank_capacity_l": null,
-        "uv_or_antibacterial": false,
+        "uv_or_antibacterial": null,
         "noise_db_min": null
       },
       "pros": [
-        "雙噴頭設計霧量大",
-        "USB充電無線輕量化好攜帶",
-        "性價比高入手無負擔"
+        "無線輕量化設計機動性高",
+        "雙噴頭大霧量加濕效率佳"
       ],
       "cons": [
-        "電池續航力有限需經常充電",
-        "水霧式容易使周邊物件潮濕"
+        "續航力受限於電池容量",
+        "水箱容量與電池規格未詳細公開"
       ],
       "links": {
         "shopee": null,
@@ -659,8 +656,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -846,10 +842,10 @@
       "id": "item-4l",
       "categoryId": "humidifiers",
       "brand": "造物",
-      "model": "無霧加濕器4L",
-      "name": "【造物】無霧加濕器 4L空氣加濕器 增濕器 水氧機 負離子+抗菌蒸發濾芯",
-      "tagline": "4L大容量與抗菌蒸發濾芯，結合負離子帶來清新健康的加濕環境。",
-      "buyingTip": "搭載抗菌濾芯與負離子釋放，對空氣品質有較高要求的族群可優先考慮。",
+      "model": "4L",
+      "name": "【造物】無霧加濕器 4L 空氣加濕器 附抗菌蒸發濾芯",
+      "tagline": "4L大容量搭配抗菌蒸發濾芯，提供清淨舒適的水霧體驗",
+      "buyingTip": "具備抗菌蒸發濾芯與負離子功能，重視空氣品質者可優先考慮。",
       "msrp_twd": 1499,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -862,18 +858,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 4,
+        "tank_capacity_l": 4.0,
         "uv_or_antibacterial": true,
         "noise_db_min": null
       },
       "pros": [
-        "4L大容量水箱延長加濕時間",
-        "配備抗菌蒸發濾芯與負離子",
-        "無霧蒸發不留白粉"
+        "搭載抗菌蒸發濾芯與負離子",
+        "4L大容量減少加水頻率"
       ],
       "cons": [
-        "體積相對3L款式稍大",
-        "濾芯需定期維護"
+        "濾芯屬於消耗品需定期更換",
+        "體積相對3L款式稍大"
       ],
       "links": {
         "shopee": null,
@@ -883,8 +878,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
