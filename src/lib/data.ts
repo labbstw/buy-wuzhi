@@ -10,7 +10,8 @@ import type {
 
 const DATA_ROOT = path.join(process.cwd(), "data");
 
-const BLOCKED_PROMO_IMG_RE = /(ecimg\.tw|pchome\.com\.tw|momoshop\.com\.tw|shopee\.|susercontent\.com|coupang)/i;
+const BLOCKED_PROMO_IMG_RE =
+  /(ecimg\.tw|pchome\.com\.tw|momoshop\.com\.tw|shopee\.|susercontent\.com|coupang|wikimedia\.org|cybassets\.com|site-thumbnail|\/share\.jpg|-pcd-og|-features\.|\/series\/|\/productline\/)/i;
 
 function resolveProductImage(existing?: string | null): string | undefined {
   if (!existing) return undefined;

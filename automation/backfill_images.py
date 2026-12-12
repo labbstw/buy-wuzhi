@@ -54,6 +54,8 @@ BLOCKED_IMAGE_HOSTS = (
     "rakuten.com.tw",
     "ruten.com.tw",
     "duckduckgo.com",
+    "wikimedia.org",
+    "cybassets.com",
 )
 
 BAD_IMAGE_PATTERNS = (
@@ -73,6 +75,12 @@ BAD_IMAGE_PATTERNS = (
     "meta-tag-preview-image",
     "img_synology",
     "open_graph_logo",
+    "site-thumbnail",
+    "/share.jpg",
+    "-pcd-og",
+    "-features.",
+    "/series/",
+    "/productline/",
     "/static/og.jpg",
     "/static/og.png",
 )
@@ -699,16 +707,6 @@ def main() -> None:
                 except Exception:
                     pass
                 time.sleep(0.25)
-
-            # Tier 3.5: Wikimedia Commons API (clean free studio photos for global models)
-            if not img and root in (
-                "apple", "sony", "canon", "nikon", "fujifilm", "nintendo", "valve",
-                "gopro", "dji", "bose", "marshall", "logitech", "logitechg", "razer",
-                "samsung", "google", "dyson", "philips", "lenovo", "dell", "hp",
-            ):
-                attempted = True
-                img = lookup_wikimedia_commons(client, brand, model)
-                time.sleep(0.2)
 
             # Tier 4: Gemini Google Search Grounding (active when GEMINI_API_KEY is set)
             if not img and genai_client is not None and not gemini_rate_limited and gemini_used < args.max_gemini and root in BRAND_OFFICIAL_DOMAINS:
