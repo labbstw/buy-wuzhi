@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-12T09:37:05+08:00",
+  "lastUpdated": "2026-12-12T13:16:38+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -143,15 +143,15 @@
       "brand": "Dyson 戴森",
       "model": "SV57",
       "name": "Dyson SV57 Digital Slim Fluffy 輕量無線吸塵器",
-      "tagline": "極致輕量化設計，專為亞洲家庭與日常清潔打造",
-      "buyingTip": "重量輕盈好拿，適合手部力氣較小的使用者或高處清潔。",
+      "tagline": "專為亞洲家庭設計的輕量化無線吸塵器，主機輕巧且吸力強勁。",
+      "buyingTip": "重量輕盈適合單手長時間操作，但集塵容量較小需頻繁清理。",
       "msrp_twd": 14900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -163,12 +163,12 @@
         "removable_battery": true
       },
       "pros": [
-        "機身輕巧，單手操作無負擔",
-        "配件齊全，適合多種日常場景"
+        "機身輕巧，長時間使用手腕無負擔",
+        "配件齊全，適合多種日常清潔情境"
       ],
       "cons": [
-        "續航力相對較短，大坪數需分次清理",
-        "價格定位偏高"
+        "集塵筒容量相對較小",
+        "定價偏高，預算需稍加考量"
       ],
       "links": {
         "shopee": null,
@@ -188,8 +188,8 @@
       "brand": "Dyson 戴森",
       "model": "SV47",
       "name": "Dyson V15 Detect Fluffy SV47 智慧無線吸塵器",
-      "tagline": "雷射偵測微塵科技，智慧調節吸力深層清潔",
-      "buyingTip": "具備雷射顯塵功能，肉眼看不見的灰塵一目了然。",
+      "tagline": "搭載智慧光學顯塵技術，深層清潔看得見微塵。",
+      "buyingTip": "重視居家空氣品質與寵物家庭的旗艦首選。",
       "msrp_twd": 17900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -201,19 +201,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "weight_kg": 2.2,
+        "weight_kg": 2.61,
         "max_runtime_min": 60,
         "auto_empty_station": false,
         "green_laser_dust": true,
         "removable_battery": true
       },
       "pros": [
-        "綠光雷射顯塵效果顯著",
-        "智慧感應吸力，清潔更有效率"
+        "具備綠光雷射顯塵，微塵無所遁形",
+        "大容量 0.77L 集塵筒減少倒垃圾頻率"
       ],
       "cons": [
-        "機身重量較重",
-        "售價高昂"
+        "主機重量稍重",
+        "價格帶偏高"
       ],
       "links": {
         "shopee": null,
@@ -233,32 +233,32 @@
       "brand": "Dyson 戴森",
       "model": "SV55",
       "name": "Dyson V8 Cyclone SV55 無線吸塵器",
-      "tagline": "經典入門首選，升級可換電池更耐用",
-      "buyingTip": "預算有限又想體驗戴森吸力的絕佳入門款。",
+      "tagline": "經典入門首選無線吸塵器，兼具長效續航與高性價比。",
+      "buyingTip": "預算有限又想體驗戴森強效吸力的絕佳入門款。",
       "msrp_twd": 9900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
-        "weight_kg": 2.5,
+        "weight_kg": 2.6,
         "max_runtime_min": 60,
         "auto_empty_station": false,
         "green_laser_dust": false,
         "removable_battery": true
       },
       "pros": [
-        "價格親民好入手",
-        "續航力達60分鐘並支援更換電池"
+        "續航力高達 60 分鐘",
+        "價格相對親民好入手"
       ],
       "cons": [
-        "吸力科技較新機型舊",
-        "全機重量稍重"
+        "重量較新款輕量系列略重",
+        "無雷射顯塵科技"
       ],
       "links": {
         "shopee": null,
@@ -367,9 +367,9 @@
       "categoryId": "cordless-vacuums",
       "brand": "LG 樂金",
       "model": "A9X-STEAM",
-      "name": "LG 樂金 CordZero A9X 蒸氣濕拖自動集塵無線吸塵器 (雪霧白)",
+      "name": "LG CordZero A9X 蒸氣濕拖自動集塵無線吸塵器 雪霧白",
       "tagline": "結合蒸氣濕拖與自動集塵的高階旗艦無線吸塵器",
-      "buyingTip": "適合預算充足、追求高效清潔與高溫殺菌濕拖功能的家庭。",
+      "buyingTip": "適合預算充足、重視地面高溫蒸氣殺菌與自動集塵便利性的家庭。",
       "msrp_twd": 25111,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -381,20 +381,20 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "weight_kg": 2.47,
-        "max_runtime_min": 60,
+        "weight_kg": null,
+        "max_runtime_min": null,
         "auto_empty_station": true,
         "green_laser_dust": false,
         "removable_battery": true
       },
       "pros": [
-        "具備蒸氣濕拖功能，有效分解地板頑固污漬",
-        "配備自動集塵充電座，清理集塵盒更輕鬆",
-        "雙電池配置，提供充足的續航表現"
+        "具備蒸氣濕拖功能，清潔頑固汙漬更有效率",
+        "配備自動集塵基座，清理塵桶不髒手",
+        "支援雙電池替換與吸頭收納設計"
       ],
       "cons": [
-        "機身與全配重量相對較重",
-        "售價偏高"
+        "售價較高，體積與重量相對笨重",
+        "蒸氣模式下耗電量較快"
       ],
       "links": {
         "shopee": null,
@@ -458,33 +458,33 @@
       "categoryId": "cordless-vacuums",
       "brand": "Hitachi 日立",
       "model": "PV-XHW4P",
-      "name": "HITACHI 日立 六變士 6合1全能洗地吸塵器 (PV-XHW4P)",
-      "tagline": "集吸塵與洗地於一身的多功能無線吸塵器",
-      "buyingTip": "適合硬地板為主的居家環境，能同時處理乾濕垃圾。",
+      "name": "HITACHI日立 六變士 6合1全能洗地吸塵器",
+      "tagline": "吸塵與洗地多機一體，全面應對各種居家清潔需求",
+      "buyingTip": "推薦給希望同時完成乾吸與濕拖洗地、減少清潔步驟的使用者。",
       "msrp_twd": 11868,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "weight_kg": 2.2,
-        "max_runtime_min": 40,
+        "weight_kg": null,
+        "max_runtime_min": null,
         "auto_empty_station": false,
         "green_laser_dust": false,
         "removable_battery": null
       },
       "pros": [
-        "吸塵與洗地同步完成，大幅縮短清潔時間",
-        "多種配件應對不同居家場景"
+        "6合1多功能合一，兼具吸塵與洗地能力",
+        "大幅節省地面清潔時間"
       ],
       "cons": [
-        "洗地後需手動清理與晾乾滾刷",
-        "續航力在中階機種中表現一般"
+        "多合一機型結構較複雜，需定期維護清洗水箱與滾刷",
+        "續航力在強力洗地模式下會縮短"
       ],
       "links": {
         "shopee": null,
@@ -503,9 +503,9 @@
       "categoryId": "cordless-vacuums",
       "brand": "Hitachi 日立",
       "model": "PV-X95N",
-      "name": "HITACHI 日立 直立/手持無線吸塵器 典雅白 (PV-X95N)",
-      "tagline": "輕量好上手的高CP值直立手持兩用無線吸塵器",
-      "buyingTip": "適合小坪數空間或作為日常隨手清潔的第二支吸塵器。",
+      "name": "HITACHI日立 直立手持無線吸塵器 典雅白",
+      "tagline": "高CP值的直立手持無線吸塵器，輕巧日常清潔首選",
+      "buyingTip": "預算有限但又想擺脫電線束縛的日常清掃族群可考慮。",
       "msrp_twd": 5060,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -517,19 +517,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "weight_kg": 1.6,
-        "max_runtime_min": 45,
+        "weight_kg": null,
+        "max_runtime_min": null,
         "auto_empty_station": false,
         "green_laser_dust": false,
         "removable_battery": null
       },
       "pros": [
-        "重量輕盈，單手操作不費力",
-        "價格親民，入手門檻低"
+        "價格親民好入手",
+        "直立與手持兩用，操作靈活"
       ],
       "cons": [
-        "大顆粒垃圾或重度髒污清潔力有限",
-        "無自動集塵或高效智慧螢幕"
+        "吸力與高階機種相比有限",
+        "不支援自動集塵與綠光顯塵"
       ],
       "links": {
         "shopee": null,
@@ -548,33 +548,33 @@
       "categoryId": "cordless-vacuums",
       "brand": "Hitachi 日立",
       "model": "PVXH4Q",
-      "name": "HITACHI 日立 多合一全能吸塵器 (PVXH4Q)",
-      "tagline": "兼具實用性與靈活性的一體成型無線吸塵器",
-      "buyingTip": "適合追求品牌綜合表現與日常清潔便利性的消費者。",
+      "name": "HITACHI日立 多合一全能吸塵器PVXH4Q",
+      "tagline": "多合一全能設計，滿足日常高效清潔需求。",
+      "buyingTip": "適合追求品牌與多功能清潔的消費者。",
       "msrp_twd": 8270,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "weight_kg": 1.9,
-        "max_runtime_min": 45,
-        "auto_empty_station": false,
-        "green_laser_dust": false,
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": null,
+        "green_laser_dust": null,
         "removable_battery": null
       },
       "pros": [
-        "吸頭配置豐富，能應付多種地板材質",
-        "性價比高，操作直覺"
+        "日立知名品牌，品質有保障",
+        "多合一設計，清潔應用多元"
       ],
       "cons": [
-        "強效模式下續航力會明顯縮短",
-        "配件收納需要額外空間"
+        "公開規格資訊較少，重量與續航不明",
+        "價格相對入門款略高"
       ],
       "links": {
         "shopee": null,
@@ -773,18 +773,18 @@
       "brand": "SAMPO 聲寶",
       "model": "EC-HC10URP",
       "name": "SAMPO聲寶 輕量無線吸塵器 EC-HC10URP",
-      "tagline": "900g極輕量無線設計，手持直立兩用清潔靈活不費力",
-      "buyingTip": "適合小坪數或套房日常局部清潔，重量輕巧但續航時間有限。",
+      "tagline": "900g無線極輕量機身，2in1手持直立靈活好用。",
+      "buyingTip": "重量極輕且價格親民，適合小坪數或高處清潔。",
       "msrp_twd": 1988,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "weight_kg": 0.9,
         "max_runtime_min": 30,
@@ -794,11 +794,11 @@
       },
       "pros": [
         "900g超輕量機身，單手操作無負擔",
-        "直立與手持二合一，靈活應對各種場景"
+        "可水洗HEPA與不鏽鋼集塵組件，維護方便"
       ],
       "cons": [
-        "最大續航力約30分鐘，大坪數清潔需注意電量",
-        "吸力配置適合日常輕度灰塵"
+        "最長續航30分鐘，大坪數需分段清潔",
+        "吸力對於重度髒污可能稍顯不足"
       ],
       "links": {
         "shopee": null,
@@ -815,21 +815,21 @@
     {
       "id": "iris-scd-141p",
       "categoryId": "cordless-vacuums",
-      "brand": "IRIS OHYAMA",
+      "brand": "IRIS OHYAMA 愛麗思歐雅瑪",
       "model": "SCD-141P",
       "name": "IRIS OHYAMA 強力吸頭版 氣旋式超輕量無線手持吸塵器 SCD-141P",
-      "tagline": "遠心分離氣旋科技搭配強力刷頭，深入地毯縫隙徹底清除粉塵",
-      "buyingTip": "具備4階段電量顯示與多樣化刷頭，兼顧車內與居家細縫清潔。",
+      "tagline": "氣旋式超輕量設計，搭配強力電動刷頭有效深層除塵。",
+      "buyingTip": "日系美型且具備多段電量顯示，適合注重外觀與實用性的小資族。",
       "msrp_twd": 2399,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "weight_kg": null,
         "max_runtime_min": 35,
@@ -838,12 +838,12 @@
         "removable_battery": null
       },
       "pros": [
-        "2段遠心分離氣旋模式維持穩定吸力",
-        "4階段電量顯示隨時掌握使用狀況"
+        "2段遠心分離氣旋模式，維持穩定吸力",
+        "4階段電量顯示，隨時掌握剩餘電力"
       ],
       "cons": [
-        "完整重量原廠未明確標示",
-        "充電時間約需4小時"
+        "充電時間需要約4小時",
+        "未標明具體總重量"
       ],
       "links": {
         "shopee": null,

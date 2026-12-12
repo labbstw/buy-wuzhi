@@ -1,25 +1,25 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-12T09:32:47+08:00",
+  "lastUpdated": "2026-12-12T13:15:42+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "A7C II",
-      "name": "SONY A7C II 小型全片幅相機 單機身 ILCE-7CM2 (公司貨)",
-      "tagline": "輕巧全片幅隨身機，搭載AI智能對焦與強悍防手震。",
-      "buyingTip": "追求高畫質與輕量化的攝影愛好者首選，單機身可依需求搭配喜愛的鏡頭。",
+      "name": "Sony A7C II 小型全片幅相機單機身 ILCE-7CM2",
+      "tagline": "輕巧全片幅隨身機，結合旗艦對焦與機身防手震",
+      "buyingTip": "適合追求輕量化與高效能的全片幅玩家，若需鏡頭可考慮標準鏡頭組。",
       "msrp_twd": 54980,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
         "megapixels": 33.0,
@@ -28,12 +28,12 @@
         "weight_g": 514
       },
       "pros": [
-        "機身輕巧且具備全片幅高畫質",
-        "搭載獨立AI處理晶片，主體辨識對焦極為強悍"
+        "搭載 AI 智能對焦晶片，追焦精準可靠",
+        "輕巧機身具備強悍的全片幅畫質與五軸防手震"
       ],
       "cons": [
-        "單卡槽設計",
-        "長時間4K 60p錄影可能會有過熱疑慮"
+        "單卡槽設計，專業工作備份需注意",
+        "長時間 4K 60p 錄影仍有過熱疑慮"
       ],
       "links": {
         "shopee": null,
@@ -142,9 +142,9 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10 II",
-      "name": "SONY ZV-E10 II Vlog相機 單機身 (公司貨)",
-      "tagline": "專為Vlog影音創作者打造的APS-C可換鏡頭微單眼",
-      "buyingTip": "若需日常隨拍可選購搭配電動鏡組的版本，單機身適合已有E接環鏡頭的玩家。",
+      "name": "SONY ZV-E10 II Vlog相機 單機身",
+      "tagline": "專為影音創作者打造的輕巧 APS-C 片幅 Vlog 微單眼",
+      "buyingTip": "若無鏡頭群建議直接購買含鏡組，單機身適合已有 Sony E 接環鏡頭的進階玩家。",
       "msrp_twd": 29080,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -163,13 +163,14 @@
         "weight_g": 377
       },
       "pros": [
-        "支援 4K 60p 高畫質錄影",
-        "升級大容量 NP-FZ100 電池，續航力大幅提升",
-        "搭載 AI 輔助對焦與運鏡功能"
+        "搭載 2600 萬畫素 APS-C 感光元件，畫質細膩",
+        "支援 4K 60fps 高畫質影片錄製，滿足專業 Vlogger 需求",
+        "機身輕巧便攜，長時間手持拍攝無負擔",
+        "直覺的觸控操作與 AI 對焦功能，單人拍片更輕鬆"
       ],
       "cons": [
-        "機身本身無內建機械防手震（僅電子防手震）",
-        "取消了機械快門簾結構"
+        "無內建機械快門與機身五軸防手震 (IBIS)",
+        "單機身不含鏡頭，初學者需額外選購"
       ],
       "links": {
         "shopee": null,
@@ -233,19 +234,19 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10K",
-      "name": "SONY ZV-E10K Vlog相機 GP-VPT3手持握把組",
-      "tagline": "專為Vlogger打造的換鏡頭微單眼，輕鬆拍出高畫質影片。",
-      "buyingTip": "附帶手持握把組合，適合新手直接入手進行直播與Vlog創作。",
+      "name": "SONY ZV-E10K Vlog相機 搭配手持握把組 公司貨",
+      "tagline": "專為Vlogger打造的熱銷可換鏡頭影音相機，具備美肌與多樣化對焦。",
+      "buyingTip": "購買組合包裝時注意是否包含標準鏡頭與想要的配件。",
       "msrp_twd": 23260,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": "https://store.sony.com.tw/resource/product_files/ZV-E10K-W/ZV-E10K-W_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2021,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "APS-C",
         "megapixels": 24.2,
@@ -254,12 +255,12 @@
         "weight_g": 343
       },
       "pros": [
-        "可換鏡頭設計，創作彈性極高",
-        "具備美肌與主體追蹤等Vlog實用功能"
+        "支援可換鏡頭設計，創作彈性大",
+        "具備背景散焦與產品展示設定功能"
       ],
       "cons": [
-        "機身本身無內建光學五軸防手震",
-        "4K影片有裁切現象"
+        "機身本身無內建光學防手震",
+        "4K影片拍攝有輕微裁切"
       ],
       "links": {
         "shopee": null,

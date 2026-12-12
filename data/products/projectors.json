@@ -1,39 +1,40 @@
 {
   "categoryId": "projectors",
-  "lastUpdated": "2026-12-11T21:17:58+08:00",
+  "lastUpdated": "2026-12-12T13:15:23+08:00",
   "products": [
     {
       "id": "benq-gv50",
       "categoryId": "projectors",
       "brand": "BenQ 明基",
       "model": "GV50",
-      "name": "BenQ GV50 1080P 雷射智慧微型投影機",
-      "tagline": "多角度雲台設計，躺在床上輕鬆投天花板",
-      "buyingTip": "適合戶外露營或房間卧室躺著看天花板投影的買家",
+      "name": "BenQ 明基 GV50 1080P 雷射智慧微型投影機",
+      "tagline": "搭載雷射光源與靈活角度設計的1080P智慧微型投影機",
+      "buyingTip": "適合露營與多角度投影，具備雷射光源壽命長與高畫質表現。",
       "msrp_twd": 24900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": "https://image.benq.com/is/image/benqco/gv50-left45?$ResponsivePreset$",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "resolution": "1080p FHD",
         "brightness_lumens": 500,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
-        "portable_battery": true
+        "portable_battery": false
       },
       "pros": [
-        "靈活轉轉雲台，輕鬆天花板投影",
-        "內建電池與 Google TV 系統，方便攜帶露營"
+        "採用長壽命雷射光源",
+        "支援自動對焦與側投校正",
+        "內建 Google TV 串流方便"
       ],
       "cons": [
-        "500 流明亮度較適合遮光良好的暗室使用",
-        "解析度為 1080P 非 4K 機型"
+        "價格相對一般LED微型投影機高",
+        "亮度在白天強光下稍顯不足"
       ],
       "links": {
         "shopee": null,
@@ -458,32 +459,32 @@
       "brand": "BenQ 明基",
       "model": "GV32",
       "name": "BenQ 1080p Google TV 智慧微型投影機 GV32",
-      "tagline": "靈活角度投射，內建豐富串流娛樂體驗",
-      "buyingTip": "適合小空間臥室或客廳靈活擺放。",
+      "tagline": "支援 Google TV 的 1080p 智慧微型投影機，隨時隨地享受大螢幕。",
+      "buyingTip": "適合小空間房間或露營輕旅行使用的智慧投影機選擇。",
       "msrp_twd": 18500,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": "https://image.benq.com/is/image/benqco/gv32-left45-1?$ResponsivePreset$",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "resolution": "1080p FHD",
-        "brightness_lumens": 500,
+        "brightness_lumens": null,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
         "portable_battery": true
       },
       "pros": [
-        "搭載 1080p 解析度與 Google TV",
-        "擺放角度彈性高"
+        "內建 Google TV 系統，操作直覺",
+        "支援自動對焦與梯形校正"
       ],
       "cons": [
-        "白日觀看需搭配抗光幕",
-        "體積比口袋型稍大"
+        "白天強光下亮度可能表現有限",
+        "體積雖小但仍需注意攜帶時的防撞"
       ],
       "links": {
         "shopee": null,
@@ -728,18 +729,18 @@
       "brand": "Epson 愛普生",
       "model": "CO-FH02",
       "name": "Epson CO-FH02 Full HD 高亮彩3LCD智慧投影機",
-      "tagline": "3倍彩色亮度、內建Android TV，家庭娛樂與辦公會議皆宜。",
-      "buyingTip": "搭載Android TV電視棒，適合喜歡追劇與看串流的使用者。",
+      "tagline": "3LCD 3000流明高亮度，不關燈也能享受百吋大畫面",
+      "buyingTip": "適合客廳娛樂與商務簡報，彩色亮度表現出色。",
       "msrp_twd": 21900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "resolution": "1080p FHD",
         "brightness_lumens": 3000,
@@ -748,12 +749,13 @@
         "portable_battery": false
       },
       "pros": [
-        "彩色與白色亮度皆達3000流明，白天也能清晰投影",
-        "內建Google認證Android TV，開機即可觀看串流"
+        "3LCD技術色彩表現鮮明亮麗",
+        "3000流明高亮度日間可用",
+        "內建 Android TV 智慧電視棒"
       ],
       "cons": [
-        "自動對焦與側投校正功能較為陽春",
-        "未內建電池，外出使用需接電源"
+        "機身相對傳統微型投影機略大",
+        "自動對焦與校正功能較陽春"
       ],
       "links": {
         "shopee": null,
@@ -952,19 +954,19 @@
       "categoryId": "projectors",
       "brand": "Epson 愛普生",
       "model": "EF-72",
-      "name": "Epson EF-72 4K 迷你智慧投影機",
-      "tagline": "4K超高畫質、1000流明，支援Netflix與Google TV的迷你智慧投影機。",
-      "buyingTip": "支援4K畫質並內建正版Netflix與Google TV，畫質控首選。",
+      "name": "EPSON EF-72 4K 迷你智慧投影機 搖滾咖",
+      "tagline": "1000流明高亮度4K迷你智慧投影機，享受沈浸視聽體驗。",
+      "buyingTip": "亮度升級至1000流明，對環境光線的容忍度更好。",
       "msrp_twd": 36900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "resolution": "4K UHD",
         "brightness_lumens": 1000,
@@ -973,12 +975,101 @@
         "portable_battery": false
       },
       "pros": [
-        "支援4K UHD高畫質與原生串流影音",
-        "具備自動對焦與側投校正，擺放更彈性"
+        "1000流明亮度在同級智慧投影機中表現亮眼",
+        "支援4K解析度與自動校正功能"
       ],
       "cons": [
-        "1000流明亮度建議在遮光環境下使用最佳",
-        "售價相對較高"
+        "價格相對較高",
+        "無內建電池無法完全無線戶外使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "benq-mx560c",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "MX560C",
+      "name": "BenQ 4000流明 XGA 節能高亮會議投影機 MX560C",
+      "tagline": "4000流明高亮度商用投影機，滿足明亮環境的會議簡報需求。",
+      "buyingTip": "此款為辦公商用取向，原生解析度為 XGA，非家用高畫質首選。",
+      "msrp_twd": 14500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://image.benq.com/is/image/benqco/03-mx560c-right30-1?$ResponsivePreset$",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000流明高亮度，開燈辦公也能清晰投影",
+        "具備節能設計，適合長時間開會使用"
+      ],
+      "cons": [
+        "原生解析度僅支援 XGA，不適合追劇或看電影",
+        "無內建智慧系統或電池"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.benq.com/zh-tw/projector/business/mx560c.html"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-lw600st",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "LW600ST+",
+      "name": "BenQ 3200lms WXGA LED 短焦沉浸式投影機 LW600ST+",
+      "tagline": "3200流明 LED 短焦投影機，小空間也能投影大畫面。",
+      "buyingTip": "適合空間有限但需要大畫面的使用者，短焦設計減少陰影干擾。",
+      "msrp_twd": 32900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 3200,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "短焦設計，短距離即可投射大尺寸畫面",
+        "LED 光源壽命長且亮度表現穩定"
+      ],
+      "cons": [
+        "未內建智慧電視系統",
+        "原生解析度非 1080p 或 4K"
       ],
       "links": {
         "shopee": null,
@@ -990,6 +1081,359 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "benq-w1700m",
+      "categoryId": "projectors",
+      "brand": "BenQ 明基",
+      "model": "W1700M",
+      "name": "BenQ W1700M 色準三坪機 4K 3D 2000流明投影機",
+      "tagline": "專為小客廳設計的 4K 色準三坪機，還原真實電影色彩。",
+      "buyingTip": "適合追求 4K 高畫質與色彩準確度的家庭劇院入門玩家。",
+      "msrp_twd": 36500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://image.benq.com/is/image/benqco/site-thumbnail-b2c-1200x630?$ResponsivePreset$",
+      "imageAlt": null,
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 2000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援 4K UHD 高畫質與 HDR",
+        "色彩準確度高，適合電影欣賞"
+      ],
+      "cons": [
+        "無內建智慧系統，需外接電視棒",
+        "流明數較適合全暗或遮光良好的視听室"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.benq.com/zh-tw/support/downloads-faq/products/projector/w1700/manual.html"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-eb-fh08",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EB-FH08",
+      "name": "EPSON EB-FH08 3600流明 FullHD 高亮彩商用3LCD投影機",
+      "tagline": "3600流明高亮度，滿足商務簡報與日常明亮空間投影需求。",
+      "buyingTip": "亮度表現優異，但定位偏向商用，無內建智慧系統與電池。",
+      "msrp_twd": 25900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 3600,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "3600流明高亮度，開燈也能看清簡報",
+        "3LCD色彩鮮豔，長時間觀看眼睛較舒適"
+      ],
+      "cons": [
+        "無內建智慧電視系統",
+        "體積較大不適合隨身露營攜帶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "epson-co-fh01",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "CO-FH01",
+      "name": "EPSON CO-FH01 3000流明 FullHD住商兩用高亮彩3LCD投影機",
+      "tagline": "高CP值住商兩用投影機，輕鬆享受大畫面。",
+      "buyingTip": "適合預算有限但又需要FHD高畫質的使用者。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 3000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "價格親民好入手",
+        "3000流明亮度，居家辦公兩相宜"
+      ],
+      "cons": [
+        "缺乏自動對焦與側投校正",
+        "無內建串流影音系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "epson-eh-tw850",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EH-TW850",
+      "name": "EPSON EH-TW850 3400流明FHD高亮彩住商兩用投影機",
+      "tagline": "跨界小霸王住商兩用，兼顧娛樂與辦公需求。",
+      "buyingTip": "具備高亮彩表現，適合多功能空間使用。",
+      "msrp_twd": 24900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 3400,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "3400流明應對一般室內環境綽綽有餘",
+        "支援FHD高解析度影像"
+      ],
+      "cons": [
+        "未內建智慧聯網功能",
+        "需額外連接電視棒才能看Netflix"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "epson-eh-tw840",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EH-TW840",
+      "name": "EPSON EH-TW840 Full-HD 高解析住商兩用高亮彩投影機",
+      "tagline": "清晰畫質與高亮彩結合，滿足多元投影需求。",
+      "buyingTip": "經典住商兩用款，選購時可與TW850進行規格比較。",
+      "msrp_twd": 21900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": null,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "Full-HD高畫質表現",
+        "商辦與家用皆適宜"
+      ],
+      "cons": [
+        "無智慧系統，需外接裝置",
+        "流明數官方未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "epson-ef-62n",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EF-62N",
+      "name": "EPSON EF-62N 4K 迷你智慧投影機 爵士藍",
+      "tagline": "時尚美型4K迷你智慧投影機，打造質感居家劇院。",
+      "buyingTip": "適合重視外型設計與智慧串流功能的租屋族與小空間。",
+      "msrp_twd": 26900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 700,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援4K畫質與內建智慧系統",
+        "爵士藍外觀時尚美型，融入居家裝潢"
+      ],
+      "cons": [
+        "700流明適合遮光環境使用",
+        "無內建電池"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "epson-eb-fh54",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EB-FH54",
+      "name": "EPSON EB-FH54 4100流明 高亮彩商用 3LCD 投影機",
+      "tagline": "4100流明超高亮度，大型會議室與明亮環境首選。",
+      "buyingTip": "專為商務高亮度需求打造，不需犧牲室內光線即可清晰簡報。",
+      "msrp_twd": 31500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 4100,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4100流明超高亮度，開燈會議完全沒問題",
+        "3LCD技術色彩表現飽和"
+      ],
+      "cons": [
+        "體積偏大，無智慧娛樂系統",
+        "主要針對商用市場設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "epson-eb-2065",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EB-2065",
+      "name": "EPSON EB-2065 高亮彩5500流明專業商務投影機",
+      "tagline": "5500流明旗艦級商務投影機，應付大型講堂與亮麗空間。",
+      "buyingTip": "適合大型會議室、禮堂或學校教室等超大場域。",
+      "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 5500,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "高達5500流明極致亮度",
+        "專業商務連接介面齊全"
+      ],
+      "cons": [
+        "機身較笨重且運作噪音可能較大",
+        "完全不適合家用娛樂場景"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

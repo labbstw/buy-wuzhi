@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-11T21:09:35+08:00",
+  "lastUpdated": "2026-12-12T13:12:36+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -55,38 +55,39 @@
       "id": "samsung-990-pro-2tb",
       "categoryId": "ssds",
       "brand": "Samsung 三星",
-      "model": "990 PRO 2TB",
-      "name": "Samsung 三星 990 PRO 2TB SSD 固態硬碟",
-      "tagline": "隨機讀寫效能與溫控天花板，專業剪片與系統碟指標",
-      "buyingTip": "核心規格具備 硬碟型態 M.2 NVMe PCIe 4.0、儲存容量 2 TB、最高連續讀取速度 7450MB/s，並支援 獨立 DRAM 快取（參考定價 NT$ 5,690）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 5690,
+      "model": "990 PRO 含散熱片 2TB",
+      "name": "SAMSUNG 三星 990 PRO 含散熱片 2TB NVMe M.2 2280 PCIe 固態硬碟 (MZ-V9P2T0CW)",
+      "tagline": "PS5 擴充完美相容，原廠散熱片提供極致溫控與穩定效能",
+      "buyingTip": "PS5 主機擴充或不想額外購買散熱片的 PC 玩家的最佳即插即用選擇。",
+      "msrp_twd": 6700,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-08",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-12",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 2,
         "read_speed_mbps": 7450,
-        "has_dram": true,
-        "warranty_years": 5,
         "writeSpeedMBs": 6900,
         "tbw": 1200,
         "nandType": "TLC",
-        "controller": "Samsung Pascal (S4LV008)"
+        "controller": "Samsung Pascal",
+        "has_dram": true,
+        "warranty_years": 5
       },
       "pros": [
-        "隨機讀寫效能與溫控天花板，專業剪片與系統碟指標",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "原廠附贈精美且高效的散熱片",
+        "完美符合 PlayStation 5 官方安裝尺寸規範",
+        "長時間高負載遊戲不易過熱降速"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "價格比無散熱片版本略貴一些",
+        "安裝於部分緊湊型 ITX 主機板時需注意散熱片厚度限制"
       ],
       "links": {
         "shopee": null,
@@ -96,8 +97,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT Storage_Zone 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -105,37 +106,38 @@
       "categoryId": "ssds",
       "brand": "Kingston 金士頓",
       "model": "KC3000 2TB",
-      "name": "Kingston 金士頓 KC3000 2TB SSD 固態硬碟",
-      "tagline": "台灣裝機高 CP 值常勝軍，Phison 主控＋DRAM＋5 年保固",
-      "buyingTip": "核心規格具備 硬碟型態 M.2 NVMe PCIe 4.0、儲存容量 2 TB、最高連續讀取速度 7000MB/s，並支援 獨立 DRAM 快取（參考定價 NT$ 4,390）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 4390,
+      "name": "金士頓 Kingston KC3000 2TB PCIe 4.0 NVMe M.2 SSD (SKC3000D/2048G)",
+      "tagline": "高 CP 值的效能怪獸，強悍讀寫速度與絕佳耐用度兼具",
+      "buyingTip": "追求高效能但同時希望兼顧性價比的玩家與工作站使用者的熱門選擇。",
+      "msrp_twd": 5200,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-08",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2021,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-12",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 2,
         "read_speed_mbps": 7000,
-        "has_dram": true,
-        "warranty_years": 5,
         "writeSpeedMBs": 7000,
         "tbw": 1600,
         "nandType": "TLC",
-        "controller": "Phison E18"
+        "controller": "Phison E18",
+        "has_dram": true,
+        "warranty_years": 5
       },
       "pros": [
-        "台灣裝機高 CP 值常勝軍，Phison 主控＋DRAM＋5 年保固",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "讀寫速度雙雙達到 7000 MB/s 標竿",
+        "具備極高的 1600 TBW 寫入壽命",
+        "性價比表現極為出色"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "石墨烯散熱貼片較薄，建議加裝主機板散熱片",
+        "全速運轉時發熱量明顯"
       ],
       "links": {
         "shopee": null,
@@ -145,8 +147,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT Storage_Zone 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -234,55 +236,6 @@
       "cons": [
         "1TB 容量在現今大作遊戲時代較易用盡",
         "價格比同級競品略高"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "samsung-mz-v9p2t0cw",
-      "categoryId": "ssds",
-      "brand": "Samsung 三星",
-      "model": "MZ-V9P2T0CW",
-      "name": "SAMSUNG 三星 990 PRO 含散熱片 2TB NVMe M.2 2280 PCIe 固態硬碟",
-      "tagline": "PS5 擴充推薦，原廠專用散熱片提供最佳散熱與效能",
-      "buyingTip": "PS5 主機擴充或無主機板散熱片使用者的絕佳選擇。",
-      "msrp_twd": 6190,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-08",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2022,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-08",
-      "specs": {
-        "form_factor": "M.2 NVMe PCIe 4.0",
-        "capacity_tb": 2,
-        "read_speed_mbps": 7450,
-        "has_dram": true,
-        "warranty_years": 5,
-        "writeSpeedMBs": 6900,
-        "tbw": 1200,
-        "nandType": "TLC",
-        "controller": "Samsung Pascal (S4LV008)"
-      },
-      "pros": [
-        "內建高效原廠散熱片，完美相容 PS5 規範",
-        "有效壓制高速運轉時的溫度"
-      ],
-      "cons": [
-        "帶散熱片的厚度需注意部分筆電或小主機相容性",
-        "價格較無散熱片版本稍高"
       ],
       "links": {
         "shopee": null,
@@ -1259,6 +1212,104 @@
       "cons": [
         "單價偏高",
         "體積與重量略大於入門款式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e61-1tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E61 1TB",
+      "name": "SanDisk Extreme E61 1TB 行動固態硬碟",
+      "tagline": "高速耐用行動硬碟，支援 IP55 防水防塵與 2 公尺耐摔。",
+      "buyingTip": "適合需要隨身攜帶大量資料、影片剪輯與戶外工作的使用者。",
+      "msrp_twd": 4999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 1050,
+        "writeSpeedMBs": 1000,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "讀寫速度高達 1050 MB/s",
+        "具備 IP55 防水防塵等級與防摔設計"
+      ],
+      "cons": [
+        "長時間高負載寫入容易發熱降速",
+        "僅提供 5 年有限保固"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e81-1tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E81 1TB",
+      "name": "SanDisk Extreme PRO E81 1TB 行動固態硬碟",
+      "tagline": "專業級極速行動固態硬碟，提供高達 2000MB/s 讀寫效能。",
+      "buyingTip": "適合專業攝影師或影音創作者，需搭配支援 USB 3.2 Gen 2x2 的連接埠才能發揮最大效能。",
+      "msrp_twd": 5698,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 2000,
+        "writeSpeedMBs": 2000,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "極致讀寫速度高達 2000 MB/s",
+        "鋁合金外殼搭配矽膠保護套，耐用度高"
+      ],
+      "cons": [
+        "運作時溫度較高",
+        "主機需支援 USB 3.2 Gen 2x2 規格才能滿速"
       ],
       "links": {
         "shopee": null,

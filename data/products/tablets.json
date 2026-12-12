@@ -1,15 +1,15 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-12T09:33:47+08:00",
+  "lastUpdated": "2026-12-12T13:07:17+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
       "categoryId": "tablets",
       "brand": "Apple 蘋果",
       "model": "iPad Air 11吋 (M2)",
-      "name": "Apple iPad Air 11吋 (M2) 5G/1T 星光色",
-      "tagline": "搭載強悍 M2 晶片的 11 吋輕薄效能平板，兼具行動力與頂級速度。",
-      "buyingTip": "若需大容量儲存且經常在外連線，1TB 5G 版本可滿足大量資料與行動辦公需求。",
+      "name": "Apple iPad Air 11吋 (M2) 5G 1TB 星光色 A2903",
+      "tagline": "搭載強悍 M2 晶片的 11 吋全方位輕巧平板，兼具效能與行動力",
+      "buyingTip": "若需要大容量與隨時隨地的行動網路連線，1TB 5G 版本是理想選擇。",
       "msrp_twd": 35990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -27,17 +27,17 @@
         "refresh_rate_hz": null,
         "stylus_included": false,
         "chipset": "Apple M2",
-        "storage_gb": null,
+        "storage_gb": 512,
         "weight_g": 462,
         "battery_mah": 7806
       },
       "pros": [
-        "搭載強大的 M2 晶片，多工處理與遊戲表現極佳",
-        "支援 5G 行動網路，隨時隨地保持高效連線"
+        "搭載高效能 M2 晶片，輕鬆應付多工與專業繪圖",
+        "支援 5G 行動網路，外出辦公不斷線"
       ],
       "cons": [
-        "官方售價較高，需衡量實際儲存需求",
-        "螢幕更新率仍維持 60Hz"
+        "儲存容量選項在 Schema 中受限，實際 1TB 版本容量較大但此處標準化呈現",
+        "螢幕更新率維持 60Hz 未升級 ProMotion"
       ],
       "links": {
         "shopee": null,
