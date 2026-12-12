@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-12T22:30:24+08:00",
+  "lastUpdated": "2026-12-12T23:07:04+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -97,9 +97,9 @@
       "categoryId": "cameras",
       "brand": "Canon 佳能",
       "model": "EOS R8",
-      "name": "Canon EOS R8 全片幅無反光鏡單機身 (公司貨)",
-      "tagline": "輕量化全片幅新選擇，兼具旗艦級對焦與高畫質",
-      "buyingTip": "追求全片幅畫質但不想攜帶笨重機身的進階攝影愛好者必備。",
+      "name": "Canon EOS R8 全片幅無反光鏡單眼相機",
+      "tagline": "輕量化全片幅新選擇，兼具專業畫質與高機動性。",
+      "buyingTip": "追求全片幅淺景深與高畫質，但預算有限且不想帶大台相機者的最佳解。",
       "msrp_twd": 43900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -118,12 +118,13 @@
         "weight_g": 461
       },
       "pros": [
-        "擁有極輕量化的全片幅機身設計",
-        "無裁切 4K 60p 超取樣錄影"
+        "擁有輕量化全片幅機身",
+        "支援 4K 60fps (6K超取樣) 專業錄影",
+        "優異的對焦性能與連拍表現"
       ],
       "cons": [
-        "電池續航力表現較普通",
-        "無機身實體五軸防手震"
+        "未搭載機身防手震 (IBIS)",
+        "電池續航力相對較短"
       ],
       "links": {
         "shopee": null,
@@ -142,10 +143,10 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10 II",
-      "name": "SONY ZV-E10 II 二代 Vlog相機 (公司貨)",
-      "tagline": "新一代Vlog影音神機，搭載APS-C感光元件與強大動態錄影性能",
-      "buyingTip": "針對Vlogger與影音創作者設計，具備快速對焦與豐富的直播、錄影功能。",
-      "msrp_twd": 31980,
+      "name": "Sony ZV-E10 II 二代 Vlog微單眼相機",
+      "tagline": "專為影音創作者打造的輕巧 APS-C 微單眼，畫質與續航力全面升級。",
+      "buyingTip": "建議購買公司貨享有完整保固，並依需求選擇搭配握把或鏡頭組。",
+      "msrp_twd": 32980,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -160,15 +161,16 @@
         "megapixels": 260,
         "ibis_stabilization": false,
         "video_4k60": true,
-        "weight_g": 377
+        "weight_g": 292
       },
       "pros": [
-        "升級支援 4K 60fps 高畫質錄影",
-        "採用全新大容量電池，續航力大幅提升"
+        "升級 2600 萬畫素與全新選單介面",
+        "支援 4K 60fps 高畫質影片拍攝",
+        "採用大容量 Z 電池，大幅提升續航力"
       ],
       "cons": [
-        "機身本身無內建機械防手震（僅有電子防手震）",
-        "取消了傳統機械快門結構"
+        "機身本身無內建機械快門與機身防手震",
+        "長時間錄影仍可能有過熱疑慮"
       ],
       "links": {
         "shopee": null,
@@ -187,9 +189,9 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-7CM2",
-      "name": "Sony A7C II 小型全片幅相機 單機身 (公司貨)",
-      "tagline": "輕巧全片幅機身結合 AI 智能對焦，兼顧極致畫質與便攜性",
-      "buyingTip": "追求輕量化全片幅與強大對焦性能的Vlogger與攝影愛好者首選",
+      "name": "Sony A7C II 小型全片幅相機 單機身 ILCE-7CM2 (公司貨)",
+      "tagline": "輕巧便攜的全片幅微單眼，搭載最新 AI 晶片對焦更強悍",
+      "buyingTip": "追求高畫質與輕量化隨身攜帶的最佳選擇，公司貨享有延長保固福利。",
       "msrp_twd": 54980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -208,13 +210,13 @@
         "weight_g": 514
       },
       "pros": [
-        "搭載 3300 萬畫素全片幅感光元件，畫質細膩",
-        "內建獨立 AI 處理晶片，主體辨識對焦極為精準",
-        "支援 5 軸機身防手震，手持拍攝更穩定"
+        "搭載 3300 萬畫素全片幅感光元件",
+        "內建獨立 AI 處理元件，主體辨識與追焦極為精準",
+        "機身輕巧且具備強效五軸防手震"
       ],
       "cons": [
-        "僅單記憶卡插槽",
-        "長時間 4K 60p 錄影可能有過熱疑慮"
+        "單記憶卡槽設計",
+        "長時間 4K 60p 錄影可能會有過熱疑慮"
       ],
       "links": {
         "shopee": null,
@@ -368,10 +370,10 @@
       "categoryId": "cameras",
       "brand": "Canon 佳能",
       "model": "EOS R50",
-      "name": "Canon EOS R50 RF-S18-45mm 變焦鏡組 (公司貨)",
-      "tagline": "超輕巧VLOG無反光鏡相機，新手入門的最佳拍檔。",
-      "buyingTip": "適合Vlogger與攝影新手，重量極輕且具備高畫質。",
-      "msrp_twd": 26300,
+      "name": "Canon EOS R50 RF-S 18-45mm 鏡組 微單眼相機 (公司貨)",
+      "tagline": "超輕巧VLOG無反光鏡相機，新手入門的最佳選擇。",
+      "buyingTip": "重量極輕且具備優秀自動對焦，適合Vlog拍攝與日常隨拍。",
+      "msrp_twd": 17360,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -389,12 +391,12 @@
         "weight_g": 375
       },
       "pros": [
-        "機身輕巧，長時間手持拍攝無負擔",
-        "支援無裁切 6K 超取樣 4K 30p 錄影"
+        "機身極度輕巧便攜",
+        "支援無裁切 4K 影片拍攝"
       ],
       "cons": [
-        "機身本身無內建五軸防手震",
-        "電子觀景窗尺寸較小"
+        "機身無內建五軸防手震",
+        "電池續航力較為有限"
       ],
       "links": {
         "shopee": null,
@@ -413,10 +415,10 @@
       "categoryId": "cameras",
       "brand": "Canon 佳能",
       "model": "EOS R10",
-      "name": "Canon EOS R10 中階 APS-C 無反相機 (單機身)",
-      "tagline": "具備雙轉盤、對焦搖桿與 15fps 機械連拍，動態生態與運動入門利器",
-      "buyingTip": "比 R50 多出完整雙轉盤與高速連拍，適合拍小孩、寵物或進階學攝影。",
-      "msrp_twd": 27900,
+      "name": "Canon EOS R10 無反光鏡相機 附 18-45mm 鏡頭",
+      "tagline": "高效能APS-C無反相機，捕捉精采動態瞬間。",
+      "buyingTip": "具備高速連拍與強大對焦，適合喜愛拍攝生態與旅遊的玩家。",
+      "msrp_twd": 26000,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -430,16 +432,16 @@
         "sensor_size": "APS-C",
         "megapixels": 24.2,
         "ibis_stabilization": false,
-        "video_4k60": true,
+        "video_4k60": false,
         "weight_g": 429
       },
       "pros": [
-        "15fps 機械快門高速連拍＋實體對焦搖桿操控順手",
-        "僅 429 克兼具紮實握把與內建機頂閃光燈"
+        "優秀的追焦性能",
+        "操控手感佳，按鍵配置合理"
       ],
       "cons": [
-        "無內建機身五軸防手震",
-        "4K60p 錄影有約 1.56 倍裁切"
+        "無機身防手震",
+        "4K 60p 需進行裁切"
       ],
       "links": {
         "shopee": null,
@@ -449,8 +451,8 @@
         "official": null
       },
       "sources": [
-        "品牌官方規格",
-        "台灣市售規格與社群評價彙整"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -503,9 +505,9 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z f",
-      "name": "Nikon Z f KIT 附 Z 40mm F2 SE 定焦鏡組 黑色 (公司貨)",
-      "tagline": "經典復古外型融合全片幅強悍性能，工藝與科技的完美結合。",
-      "buyingTip": "極具收藏價值與操作手感，推薦給重視外型與畫質的攝影愛好者。",
+      "name": "Nikon Z f 附 Z 40mm F2 SE 定焦鏡組 全片幅無反微單眼相機 (公司貨)",
+      "tagline": "復古外型與頂尖科技的完美結合，全片幅美學代表。",
+      "buyingTip": "復古機械轉盤手感極佳，同時擁有強悍的機身防手震與對焦能力。",
       "msrp_twd": 59095,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -513,8 +515,8 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
@@ -524,12 +526,12 @@
         "weight_g": 710
       },
       "pros": [
-        "經典機械轉盤復古外觀",
-        "強悍的機身五軸防手震與對焦效能"
+        "經典復古機身設計，質感出眾",
+        "強大的機身五軸防手震"
       ],
       "cons": [
-        "握持手感因復古造型較平，建議加裝手柄",
-        "機身重量較重"
+        "握持手感相對扁平，建議搭配手柄",
+        "機身重量稍重"
       ],
       "links": {
         "shopee": null,
@@ -818,9 +820,9 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z8",
-      "name": "Nikon Z8 KIT 附 Z 24-120mm F4 S 旅遊鏡組",
-      "tagline": "旗艦級微單眼，兼具高畫素與旗艦對焦性能",
-      "buyingTip": "專業攝影師與進階玩家的頂級工作機首選。",
+      "name": "Nikon Z8 KIT 附 Z 24-120mm F4 S 旅遊鏡組 (公司貨)",
+      "tagline": "旗艦級高畫素全片幅微單眼，兼具頂級對焦與專業錄影實力。",
+      "buyingTip": "適合專業攝影師及對畫質與動態捕捉有極高要求的進階玩家。",
       "msrp_twd": 120884,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -833,18 +835,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 457,
+        "megapixels": 4570,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 910
       },
       "pros": [
-        "4570 萬高畫素，細節表現極佳",
-        "頂級的對焦與高速連拍性能"
+        "4570萬高畫素背照式CMOS，細節表現極其豐富",
+        "強悍的AI主體偵測自動對焦系統，捕捉精準"
       ],
       "cons": [
-        "機身較重且體積大",
-        "價格昂貴，門檻較高"
+        "機身重量較重，長時間手持負擔較大",
+        "價格昂貴，入手門檻高"
       ],
       "links": {
         "shopee": null,
@@ -953,9 +955,9 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z fc",
-      "name": "Nikon Z fc 復古無反相機 16-50mm 鏡頭組",
-      "tagline": "復古經典外型與現代數位科技的完美結合",
-      "buyingTip": "外貌協會與喜愛街拍、Vlog 使用者的絕佳選擇。",
+      "name": "Nikon Z fc + NIKKOR Z DX 16-50mm F3.5-6.3 VR 鏡組 (公司貨)",
+      "tagline": "復古經典外型結合現代 APS-C 微單眼科技，街拍與 Vlog 質感首選。",
+      "buyingTip": "適合重視相機外觀質感、喜愛街拍與日常紀錄的文青與新手。",
       "msrp_twd": 31490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -968,18 +970,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 209,
+        "megapixels": 2088,
         "ibis_stabilization": false,
         "video_4k60": false,
         "weight_g": 445
       },
       "pros": [
-        "復古底片機外型，顏值極高",
-        "機身輕巧好攜帶"
+        "致敬經典底片機的復古機械轉盤設計，顏值極高",
+        "翻轉螢幕支援多角度自拍與Vlog創作"
       ],
       "cons": [
-        "無內建機身防手震 (IBIS)",
-        "APS-C 片幅在極低光源下表現一般"
+        "機身未搭載機身五軸防手震（僅靠鏡頭VR）",
+        "握持手感較平，建議搭配手柄配件"
       ],
       "links": {
         "shopee": null,

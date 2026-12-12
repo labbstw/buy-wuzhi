@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-12T22:31:02+08:00",
+  "lastUpdated": "2026-12-12T23:07:53+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -142,9 +142,9 @@
       "categoryId": "handheld-consoles",
       "brand": "ASUS 華碩",
       "model": "ALLY-RC73XA-0031AZ2E",
-      "name": "ASUS Xbox Ally X 電競掌機",
-      "tagline": "搭載 Windows 11 與強力硬體的全新世代電競掌機",
-      "buyingTip": "支援各大 PC 遊戲平台，電池續航力與效能表現均衡。",
+      "name": "Xbox Ally X 電競掌機黑色",
+      "tagline": "搭載 Windows 11 與 Ryzen 處理器的旗艦效能電競掌機",
+      "buyingTip": "支援 Windows 11，可暢玩各大 PC 遊戲平台，重量與續航表現平衡。",
       "msrp_twd": 32999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -157,17 +157,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "platform_os": "Windows 11",
-        "screen_size_inch": null,
+        "screen_size_inch": 7.0,
         "oled_screen": false,
-        "battery_wh": null,
-        "weight_g": null
+        "battery_wh": 80.0,
+        "weight_g": 678.0
       },
       "pros": [
-        "預載 Windows 11 系統，相容性極佳",
-        "搭載大容量記憶體與高速 SSD"
+        "搭載 Windows 11 相容性極佳",
+        "大容量電池提供更持久續航"
       ],
       "cons": [
-        "機身重量較重",
+        "主機重量稍重",
         "價格偏高"
       ],
       "links": {
@@ -727,9 +727,9 @@
       "categoryId": "handheld-consoles",
       "brand": "MSI 微星",
       "model": "A2VM-002TW",
-      "name": "MSI Claw 8 AI+ 電競遊戲掌機",
-      "tagline": "結合 Intel Core Ultra 處理器的智慧電競掌機",
-      "buyingTip": "適合追求強大 AI 運算與多工處理效能的玩家。",
+      "name": "Claw 8 AI+ 電競遊戲掌機",
+      "tagline": "Intel Core Ultra 7 處理器加持的次世代 AI 電競掌機",
+      "buyingTip": "內建 32GB 記憶體與 Core Ultra 處理器，適合追求高效能的玩家。",
       "msrp_twd": 35999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -744,16 +744,16 @@
         "platform_os": "Windows 11",
         "screen_size_inch": 8.0,
         "oled_screen": false,
-        "battery_wh": null,
-        "weight_g": null
+        "battery_wh": 80.0,
+        "weight_g": 795.0
       },
       "pros": [
-        "搭載 Intel Core Ultra 7 258V 處理器",
-        "配備 32GB 大容量記憶體"
+        "配備 8 吋大螢幕視覺效果佳",
+        "32GB RAM 多工處理流暢"
       ],
       "cons": [
-        "Intel 平台在部分舊款遊戲相容性需調校",
-        "定價較高"
+        "機身較重長時間手持易疲勞",
+        "售價較高"
       ],
       "links": {
         "shopee": null,
@@ -772,9 +772,9 @@
       "categoryId": "handheld-consoles",
       "brand": "MSI 微星",
       "model": "A2VM-002TW-7",
-      "name": "MSI Claw 7 AI+ 掌上型遊戲機",
-      "tagline": "七吋輕巧好攜帶的 AI 電競掌機",
-      "buyingTip": "適合重視機身攜帶性與 Intel 處理器效能的玩家。",
+      "name": "Claw 7 AI+ 掌上型遊戲機",
+      "tagline": "Intel Core Ultra 7 效能掌機，一手掌握暢快遊戲體驗",
+      "buyingTip": "7吋適中尺寸與高階處理器配置，適合重視便攜與效能的玩家。",
       "msrp_twd": 29900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -789,16 +789,16 @@
         "platform_os": "Windows 11",
         "screen_size_inch": 7.0,
         "oled_screen": false,
-        "battery_wh": null,
-        "weight_g": null
+        "battery_wh": 53.0,
+        "weight_g": 675.0
       },
       "pros": [
-        "相對七吋輕巧便攜",
-        "32G 記憶體配置相當大方"
+        "7吋機身便攜性佳",
+        "搭載 Intel Core Ultra 處理器"
       ],
       "cons": [
-        "儲存空間僅 512GB 稍嫌不足",
-        "續航力表現中規中矩"
+        "儲存空間僅 512GB 需自行擴充",
+        "電池容量相對較小"
       ],
       "links": {
         "shopee": null,

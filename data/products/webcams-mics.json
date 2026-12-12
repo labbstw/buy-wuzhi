@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-12T22:35:26+08:00",
+  "lastUpdated": "2026-12-12T23:17:17+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -184,15 +184,15 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 100",
       "name": "Logitech 羅技 BRIO 100 網路攝影機",
-      "tagline": "高畫質入門視訊鏡頭，滿足日常線上會議需求",
-      "buyingTip": "適合預算有限且僅需基本視訊畫質的辦公與上課族群。",
+      "tagline": "平價入門款視訊鏡頭，滿足日常視訊通話需求",
+      "buyingTip": "適合預算有限且僅需基礎視訊畫質的學生與辦公族",
       "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio-100/gallery/brio-100-gallery-rose-1.png",
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
@@ -204,11 +204,11 @@
       },
       "pros": [
         "價格親民好入手",
-        "隨插即用設定簡單"
+        "操作簡單隨插即用"
       ],
       "cons": [
-        "解析度僅支援基本水準",
-        "缺少高階自動追蹤與降噪功能"
+        "解析度與進階功能較為陽春",
+        "無自動對焦功能"
       ],
       "links": {
         "shopee": null,
@@ -228,8 +228,8 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 500",
       "name": "Logitech 羅技 BRIO 500 網路攝影機",
-      "tagline": "Full HD 高畫質與自動光線補正，打造專業視訊質感",
-      "buyingTip": "支援 Show Mode 與多色選擇，適合注重外觀與視訊表現的商務人士。",
+      "tagline": "具備高畫質與實用降噪功能的質感視訊鏡頭",
+      "buyingTip": "推薦給重視外型搭配與良好視訊會議品質的專業工作者",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -243,16 +243,16 @@
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
         "connection": "USB-C",
-        "ai_tracking_or_mute": false,
+        "ai_tracking_or_mute": true,
         "zero_latency_monitor": false
       },
       "pros": [
-        "Full HD 1080p 高畫質",
-        "具備 HDR 與自動光線補正功能"
+        "提供多種質感配色選擇",
+        "具備自動光影調整與防窺遮罩"
       ],
       "cons": [
-        "定價略高於入門款",
-        "不支援 4K 錄影規格"
+        "不支援 4K 解析度",
+        "價格比入門款稍高"
       ],
       "links": {
         "shopee": null,
@@ -272,8 +272,8 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 300",
       "name": "Logitech 羅技 BRIO 300 網路攝影機",
-      "tagline": "USB-C 連接與隱私遮板，兼顧便利與安全",
-      "buyingTip": "搭載 USB-C 介面並內建隱私遮板，適合重視資安與簡約美學的使用者。",
+      "tagline": "時尚外型兼具 USB-C 連線的便利視訊鏡頭",
+      "buyingTip": "適合想要更佳外觀設計與穩定連線品質的居家辦公者",
       "msrp_twd": 1990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -291,12 +291,12 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "內建物理隱私遮板",
-        "現代化外觀設計搭配多種色彩"
+        "採用 USB-C 現代介面",
+        "內建隱私遮板保護個人隱私"
       ],
       "cons": [
-        "畫質表現中規中矩",
-        "無自動對焦功能"
+        "僅支援 1080p 畫質",
+        "無進階 AI 追蹤功能"
       ],
       "links": {
         "shopee": null,
@@ -491,32 +491,32 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "MX Brio",
-      "name": "羅技 MX Brio Ultra 4K 旗艦視訊鏡頭",
-      "tagline": "頂級 4K 超高畫質與大型感光元件，專業創作者首選",
-      "buyingTip": "適合專業直播主、內容創作者或極度要求視訊畫質的專業工作者。",
+      "name": "Logitech 羅技 MX Brio Ultra 4K 網路攝影機",
+      "tagline": "頂級 4K 超高畫質旗艦視訊鏡頭，滿足專業內容創作者",
+      "buyingTip": "預算充足且對影像細節與色彩表現有極高要求的直播主或高階主管首選",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/mx-brio/buy/migration-assets-for-delorean-2025/gallery/mx-brio-3qtr-front-right-pale-gray.png",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
-        "device_type": null,
+        "device_type": "4K/1080p 視訊鏡頭",
         "connection": "USB-C",
-        "ai_tracking_or_mute": false,
+        "ai_tracking_or_mute": true,
         "zero_latency_monitor": false
       },
       "pros": [
-        "頂級 4K 畫質與精細色彩表現",
-        "大型感光元件在低光源下表現優異"
+        "支援 4K Ultra HD 極致畫質",
+        "金屬質感外殼與優異的低光源表現"
       ],
       "cons": [
-        "價格帶偏高",
-        "對電腦硬體效能要求較高"
+        "價格相對高昂",
+        "對電腦硬體效能與傳輸頻寬要求較高"
       ],
       "links": {
         "shopee": null,

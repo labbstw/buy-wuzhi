@@ -1,6 +1,6 @@
 {
   "categoryId": "projectors",
-  "lastUpdated": "2026-12-12T22:29:57+08:00",
+  "lastUpdated": "2026-12-12T23:06:29+08:00",
   "products": [
     {
       "id": "benq-gv50",
@@ -8,8 +8,8 @@
       "brand": "BenQ 明基",
       "model": "GV50",
       "name": "BenQ 明基 GV50 1080P 雷射智慧微型投影機",
-      "tagline": "搭載雷射光源與靈活雲台設計，打造全方位家庭劇院與露營娛樂體驗",
-      "buyingTip": "適合重視色彩表現與便攜需求的露營、租屋族群。",
+      "tagline": "支援 1080P 與雷射光源的智慧微型投影機，適合居家娛樂與露營使用。",
+      "buyingTip": "具備雷射光源與微型輕巧設計，適合多元空間擺放。",
       "msrp_twd": 24900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -22,19 +22,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "resolution": "1080p FHD",
-        "brightness_lumens": 500,
+        "brightness_lumens": null,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
-        "portable_battery": true
+        "portable_battery": false
       },
       "pros": [
-        "雷射光源壽命長且色彩表現佳",
-        "內建電池與多角度雲台，戶外使用超方便",
-        "內建 Google TV 串流資源豐富"
+        "採用雷射光源，色彩表現與壽命佳",
+        "內建智慧系統，串流影音輕鬆看"
       ],
       "cons": [
-        "高亮度環境下畫面表現有限",
-        "售價相對一般微型投影機稍高"
+        "價格相對一般 LED 微型投影機稍高",
+        "未內建大容量電池，戶外使用需搭配行動電源"
       ],
       "links": {
         "shopee": null,
@@ -459,8 +458,8 @@
       "brand": "BenQ 明基",
       "model": "GV32",
       "name": "BenQ 1080p Google TV 智慧微型投影機 GV32",
-      "tagline": "內建 Google TV 的便利 LED 微型投影機",
-      "buyingTip": "適合日常追劇與房間內的多角度投影使用。",
+      "tagline": "1080p 高畫質搭配 Google TV 的智慧投影機",
+      "buyingTip": "適合小空間追劇與日常娛樂使用。",
       "msrp_twd": 18500,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -473,18 +472,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "resolution": "1080p FHD",
-        "brightness_lumens": 400,
+        "brightness_lumens": null,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
-        "portable_battery": false
+        "portable_battery": null
       },
       "pros": [
-        "內建 Google TV 串流應用完整",
-        "操作直覺且支援自動校正"
+        "內建 Google TV 智慧系統",
+        "具備 1080p 清晰畫質"
       ],
       "cons": [
-        "白天或開燈環境下亮度稍顯不足",
-        "低音表現受限於體積"
+        "亮度表現需視使用環境暗度而定",
+        "內建電池規格未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -729,32 +728,32 @@
       "brand": "Epson 愛普生",
       "model": "CO-FH02",
       "name": "EPSON CO-FH02 Full HD 1080P 住商兩用高亮彩智慧投影機",
-      "tagline": "住商兩用高亮度智慧投影機，滿足居家娛樂與辦公簡報需求。",
-      "buyingTip": "適合需要兼顧辦公簡報與家庭劇院的多元使用場景。",
+      "tagline": "住商兩用高亮彩智慧投影機，滿足日常追劇與商務簡報需求。",
+      "buyingTip": "適合需要兼顧居家娛樂與辦公簡報，且預算適中的消費者。",
       "msrp_twd": 21900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "resolution": "1080p FHD",
-        "brightness_lumens": null,
+        "brightness_lumens": 3000,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
         "portable_battery": false
       },
       "pros": [
-        "住商兩用高亮彩設計",
-        "Full HD 1080p 高畫質"
+        "3LCD 技術帶來高色彩亮度，畫面生動",
+        "具備住商兩用彈性，支援智慧功能"
       ],
       "cons": [
-        "體積相對較大不便隨身攜帶",
-        "無內建電池"
+        "體積相對迷你投影機稍大",
+        "無內建電池無法戶外攜帶"
       ],
       "links": {
         "shopee": null,
@@ -1177,9 +1176,9 @@
       "categoryId": "projectors",
       "brand": "Epson 愛普生",
       "model": "CO-FH01",
-      "name": "Epson FullHD 住商兩用高亮彩 3LCD CO-FH01 投影機",
-      "tagline": "3000流明高亮度與1080P解析度，辦公室與居家娛樂兩相宜。",
-      "buyingTip": "適合需要兼顧日常辦公簡報與偶爾追劇的高CP值買家。",
+      "name": "EPSON FullHD 住商兩用高亮彩 3LCD CO-FH01 投影機",
+      "tagline": "高亮度FullHD住商兩用，辦公與追劇皆適宜。",
+      "buyingTip": "適合需要兼顧辦公簡報與日常娛樂的性價比買家。",
       "msrp_twd": 17900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1198,8 +1197,8 @@
         "portable_battery": false
       },
       "pros": [
-        "3000流明高亮度白天可用",
-        "1080P高畫質文字清晰"
+        "3000流明高亮度白天表現佳",
+        "FullHD 解析度清晰度高"
       ],
       "cons": [
         "未內建智慧系統需外接電視棒",
@@ -1533,9 +1532,9 @@
       "categoryId": "projectors",
       "brand": "Epson 愛普生",
       "model": "EF-62B",
-      "name": "Epson EF-62B 4K 迷你智慧投影機 夜曲黑",
-      "tagline": "4K高畫質與精巧外型兼具，打造沉浸式家庭劇院新體驗。",
-      "buyingTip": "適合重視畫質與質感外型的居家視聽愛好者。",
+      "name": "EPSON EF-62B 4K 迷你智慧投影機 (夜曲黑)",
+      "tagline": "4K高畫質與精巧外型兼具，打造沉浸式家庭劇院。",
+      "buyingTip": "適合追求高畫質與時尚外型的居家影音愛好者。",
       "msrp_twd": 26900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1554,11 +1553,11 @@
         "portable_battery": false
       },
       "pros": [
-        "支援 4K 解析度呈現細膩畫質",
+        "支援 4K 解析度畫質細膩",
         "內建智慧系統操作便利"
       ],
       "cons": [
-        "700流明較適合遮光良好的環境",
+        "流明數在白天環境使用較受限",
         "無內建電池需插電使用"
       ],
       "links": {
@@ -1578,9 +1577,9 @@
       "categoryId": "projectors",
       "brand": "Epson 愛普生",
       "model": "EF-61",
-      "name": "Epson EF-61 1080P 3LCD+RGB LED 智慧迷你投影機",
-      "tagline": "3LCD色彩飽和度高，1080P智慧投影輕鬆享受大螢幕。",
-      "buyingTip": "預算兩萬元內、追求色彩表現的入門智慧投影機首選。",
+      "name": "EPSON EF-61 1080P 3LCD+RGB LED 智慧迷你投影機",
+      "tagline": "3LCD色彩飽和不彩虹，輕巧智慧投影好選擇。",
+      "buyingTip": "適合預算有限又重視色彩表現的租屋族。",
       "msrp_twd": 18900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1599,12 +1598,12 @@
         "portable_battery": false
       },
       "pros": [
-        "3LCD技術色彩鮮明無彩虹效應",
-        "內建智慧系統操作直覺"
+        "3LCD色彩表現自然鮮明",
+        "內建智慧功能與自動校正"
       ],
       "cons": [
-        "亮度數據未標示需注意使用場景",
-        "無內建電池"
+        "未標示具體流明亮度",
+        "需接電源使用"
       ],
       "links": {
         "shopee": null,
@@ -1624,15 +1623,15 @@
       "brand": "Epson 愛普生",
       "model": "EF-61R",
       "name": "EPSON EF-61R Full HD 迷你智慧投影機 (圓舞粉)",
-      "tagline": "全球首款 Bose 喇叭 Full HD 迷你智慧投影機，音效與畫質兼具。",
-      "buyingTip": "適合重視音質與外型顏值的租屋族與臥室觀影使用。",
+      "tagline": "全球首款 Bose 喇叭的 Full HD 迷你智慧投影機，結合高音質與輕巧外型。",
+      "buyingTip": "適合重視音質、房間空間有限且喜歡粉色美學的租屋族。",
       "msrp_twd": 18900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1644,11 +1643,11 @@
         "portable_battery": false
       },
       "pros": [
-        "搭載 Bose 喇叭，音質表現出眾",
-        "1080p 解析度搭配 700 流明亮度"
+        "內建知名 Bose 揚聲器，音效表現出色",
+        "Full HD 高畫質搭配 700 流明亮度"
       ],
       "cons": [
-        "無內建電池，需插電使用",
+        "未內建電池，需插電使用",
         "價格相對一般迷你投影機稍高"
       ],
       "links": {

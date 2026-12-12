@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-12T22:36:38+08:00",
+  "lastUpdated": "2026-12-12T23:19:32+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -272,8 +272,8 @@
       "brand": "Aladdin 阿拉丁",
       "model": "AET-G13T",
       "name": "日本千石阿拉丁 4枚燒復古多用途烤箱 AET-G13T",
-      "tagline": "專利0.2秒瞬熱，外酥內嫩的頂級復古烘烤體驗",
-      "buyingTip": "容量適合一般小家庭，4枚燒設計可同時烘烤多片吐司",
+      "tagline": "專利0.2秒瞬熱技術，快速鎖住食材水分，復古外型與高效烘烤兼具。",
+      "buyingTip": "容量適合一般小家庭或喜愛快速烘烤吐司的族群。",
       "msrp_twd": 5712,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -291,12 +291,12 @@
         "max_temp_c": 280
       },
       "pros": [
-        "0.2秒極速瞬熱，省時免預熱",
-        "經典復古外型，擺拍質感滿分"
+        "0.2秒極速瞬熱，無需預熱省時便利",
+        "復古美型外觀，提升廚房質感"
       ],
       "cons": [
-        "價格偏高",
-        "體積較大需預留擺放空間"
+        "不具備自動蒸氣補水機能",
+        "高溫區段需注意烘烤時間避免焦黑"
       ],
       "links": {
         "shopee": null,
@@ -360,8 +360,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NB-H2001",
       "name": "Panasonic 國際牌 20L電烤箱 NB-H2001",
-      "tagline": "20公升實用容量，滿足一般家庭日常烘烤需求",
-      "buyingTip": "適合小家庭與烘焙新手，具備基本的烘烤溫控功能。",
+      "tagline": "20公升實用容量，滿足一般家庭日常烘焙與烘烤需求",
+      "buyingTip": "適合小家庭或租屋族，具備基本的烘烤功能與實用容量。",
       "msrp_twd": 2190,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -374,17 +374,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 20.0,
+        "capacity_l": 20,
         "steam_function": false,
         "max_temp_c": null
       },
       "pros": [
-        "20公升容量適中不佔空間",
-        "操作簡單直覺"
+        "20公升容量適中，日常烘烤方便",
+        "知名品牌，品質穩定可靠"
       ],
       "cons": [
         "無蒸氣補水功能",
-        "控溫精準度一般"
+        "缺少進階控溫技術"
       ],
       "links": {
         "shopee": null,
@@ -404,8 +404,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NB-F3200",
       "name": "Panasonic 國際牌 32L雙液脹式溫控電烤箱 NB-F3200",
-      "tagline": "32公升大容量與雙液脹式溫控，烘焙料理更得心應手",
-      "buyingTip": "大容量設計適合喜歡烘焙糕點或需烤整隻雞的消費者。",
+      "tagline": "32公升大容量雙液脹式溫控電烤箱，烘焙愛好者必備",
+      "buyingTip": "大容量設計適合烘焙愛好者或大家庭，雙液脹式溫控讓溫度控制更精準。",
       "msrp_twd": 3591,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -418,17 +418,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 32.0,
+        "capacity_l": 32,
         "steam_function": false,
         "max_temp_c": null
       },
       "pros": [
-        "32公升大容量可放置多層食材",
-        "雙液脹式溫控提升控溫穩定度"
+        "32L超大容量可一次烘烤多樣食材",
+        "雙液脹式溫控提升烘焙成功率"
       ],
       "cons": [
         "體積較大需預留廚房擺放空間",
-        "無現代蒸氣機能"
+        "無內建蒸氣機能"
       ],
       "links": {
         "shopee": null,
@@ -448,8 +448,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NT-H900",
       "name": "Panasonic 國際牌 9公升電烤箱 NT-H900",
-      "tagline": "輕巧小容量，單身族或小資族的早餐好幫手",
-      "buyingTip": "適合用來加熱吐司、麵包或少量食材，擺放不佔空間。",
+      "tagline": "精巧9公升容量，輕鬆搞定日常簡單加熱與烘烤",
+      "buyingTip": "適合單身貴族或小空間，加熱吐司與簡單點心相當方便。",
       "msrp_twd": 1251,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -462,7 +462,7 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 9.0,
+        "capacity_l": 9,
         "steam_function": false,
         "max_temp_c": null
       },
@@ -471,8 +471,8 @@
         "價格親民好入手"
       ],
       "cons": [
-        "容量極小無法烘烤大型食材",
-        "功能陽春"
+        "容量較小無法烘烤大型食材",
+        "功能較為基礎"
       ],
       "links": {
         "shopee": null,
@@ -492,8 +492,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NT-D700",
       "name": "Panasonic 國際牌 9L 智能小烤箱 NT-D700",
-      "tagline": "搭載先進智能溫控與蒸氣技術，打造外酥內軟完美口感",
-      "buyingTip": "追求頂級吐司與加熱口感的行家首選，具備智慧選單。",
+      "tagline": "智能溫控技術，讓每一片吐司都達到外酥內軟的完美口感",
+      "buyingTip": "追求頂級早餐口感、熱愛烘烤吐司與精緻點心的消費者首選。",
       "msrp_twd": 5111,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -506,17 +506,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "蒸氣＋精準溫控",
-        "capacity_l": 9.0,
+        "capacity_l": 9,
         "steam_function": true,
         "max_temp_c": null
       },
       "pros": [
-        "具備蒸氣機能讓吐司外酥內軟",
-        "智能自動控溫免去繁雜設定"
+        "搭載智能控溫與蒸氣機能，烤吐司口感極佳",
+        "外型質感出眾，操作直覺"
       ],
       "cons": [
-        "單價相對小烤箱偏高",
-        "容量較小不適合大份量料理"
+        "價格相對一般小烤箱高出許多",
+        "9L容量較適合單人或小家庭"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "air-purifiers",
-  "lastUpdated": "2026-12-12T22:17:52+08:00",
+  "lastUpdated": "2026-12-12T22:53:05+08:00",
   "products": [
     {
       "id": "lg-as651dss0",
@@ -320,8 +320,8 @@
       "brand": "Toshiba 東芝",
       "model": "CAF-A450TW(W)",
       "name": "日本東芝 PUREGO HEPA H13級抗敏空氣清淨機 CAF-A450TW(W)",
-      "tagline": "日本東芝 PUREGO H13 級抗敏空氣清淨機，守護 6-10 坪純淨呼吸。",
-      "buyingTip": "適合 6 到 10 坪中小空間，具備 H13 醫療級濾網，抗敏效果顯著。",
+      "tagline": "日本東芝 PUREGO HEPA H13 級抗敏清淨，守護 6-10 坪居家空間",
+      "buyingTip": "適合 6 到 10 坪小空間，搭載 H13 濾網防過敏，日系美型外觀。",
       "msrp_twd": 4111,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -338,20 +338,20 @@
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": null,
-        "pet_mode": false,
-        "wifi_app_control": false,
-        "pm25_display": false,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
         "noise_db_min": null,
         "weight_kg": null,
         "warranty_years": null
       },
       "pros": [
-        "搭載 H13 級抗敏 HEPA 濾網",
-        "日系簡約外型，適合中小坪數"
+        "搭載 H13 等級 HEPA 濾網，有效抗敏過濾",
+        "適中適用坪數，適合一般臥室或客廳"
       ],
       "cons": [
-        "未具備智慧 App 遠端控制",
-        "詳細規格資訊較少"
+        "詳細 CADR 與噪音數值原廠未完整公開",
+        "無智慧 App 遠端遙控功能"
       ],
       "links": {
         "shopee": null,
@@ -361,7 +361,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -472,8 +473,8 @@
       "brand": "Opure 臻淨",
       "model": "A2",
       "name": "Opure 臻淨 A2 阿肥機活性碳顆粒加強版醫療級 HEPA 空氣清淨機",
-      "tagline": "活性碳顆粒加強版，有效去除異味與 VOCs，守護居家好空氣。",
-      "buyingTip": "CADR 值表現優異，並增加活性碳與沸石顆粒，適合重視除臭與化學氣體過濾的家庭。",
+      "tagline": "經典阿肥機升級版，添加活性碳與沸石顆粒強化除臭",
+      "buyingTip": "長銷經典款，針對異味與 VOCs 有加強顆粒層，風評穩定。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -490,20 +491,20 @@
         "hepa_filter": true,
         "hepa_grade": "True HEPA",
         "activated_carbon": true,
-        "pet_mode": false,
-        "wifi_app_control": false,
-        "pm25_display": false,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
         "noise_db_min": null,
         "weight_kg": null,
         "warranty_years": null
       },
       "pros": [
-        "CADR 值高達 357 m³/h，淨化效率快",
-        "添加活性碳與沸石顆粒強化除臭"
+        "CADR 值達 357 m³/h，大空間也能快速淨化",
+        "增加活性碳與沸石顆粒，除臭與化學氣體表現佳"
       ],
       "cons": [
-        "無智慧聯網與 App 控制功能",
-        "未搭載 PM2.5 數值直接顯示"
+        "無智慧 App 遠端遙控支援",
+        "缺少機身 PM2.5 即時數字顯示"
       ],
       "links": {
         "shopee": null,
@@ -513,7 +514,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -521,9 +523,9 @@
       "categoryId": "air-purifiers",
       "brand": "Opure 臻淨",
       "model": "A4",
-      "name": "Opure 臻淨 A4 DC 節能光觸媒殺菌醫療級 HEPA 空氣清淨機",
-      "tagline": "DC 直流節能省電，結合光觸媒殺菌與醫療級 HEPA，守護 15-20 坪大空間。",
-      "buyingTip": "搭載 DC 直流馬達更省電，附帶遙控器與 LCD 液晶面板，操作直覺便利。",
+      "name": "Opure 臻淨 A4 DC節能光觸媒殺菌醫療級 HEPA 空氣清淨機",
+      "tagline": "DC 直流節能馬達搭配光觸媒殺菌，守護大坪數空間健康",
+      "buyingTip": "具備 DC 節能與遙控器，適合 15-20 坪重視省電與殺菌功能的家庭。",
       "msrp_twd": 4990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -536,24 +538,24 @@
       "last_updated": "2026-12-12",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": 17,
+        "applicable_ping": 18,
         "hepa_filter": true,
         "hepa_grade": "True HEPA",
         "activated_carbon": true,
-        "pet_mode": false,
-        "wifi_app_control": false,
-        "pm25_display": false,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
         "noise_db_min": null,
         "weight_kg": null,
         "warranty_years": null
       },
       "pros": [
-        "DC 直流馬達省電 50%",
-        "附帶 LCD 液晶面板與遙控功能"
+        "DC 直流馬達更省電且運轉安靜",
+        "具備光觸媒殺菌及 LCD 液晶面板與遙控功能"
       ],
       "cons": [
-        "無 Wi-Fi 遠端控制功能",
-        "未提供即時 PM2.5 數字顯示"
+        "無現代化 Wi-Fi App 遠端操控",
+        "體積較大佔用擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -563,7 +565,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -672,9 +675,9 @@
       "categoryId": "air-purifiers",
       "brand": "HYD",
       "model": "D-20",
-      "name": "HYD 智能 HEPA 二合一涼風循環空氣清淨機 D-20",
-      "tagline": "結合風扇與 13 級 HEPA 清淨機，個人辦公與車內清涼淨化首選。",
-      "buyingTip": "小巧便攜並結合涼風循環與香氛功能，適合個人辦公桌或車內小空間使用。",
+      "name": "HYD 智能 HEPA 二合一涼風循環空氣清淨機",
+      "tagline": "風扇結合空氣清淨與負離子香氛，小空間多功能首選",
+      "buyingTip": "適合個人辦公室或車內等小空間，兼具涼風循環與淨化功能。",
       "msrp_twd": 3912,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -687,24 +690,24 @@
       "last_updated": "2026-12-12",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": 2,
+        "applicable_ping": 3,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
-        "pet_mode": false,
-        "wifi_app_control": false,
-        "pm25_display": false,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
         "noise_db_min": null,
         "weight_kg": null,
         "warranty_years": null
       },
       "pros": [
-        "二合一涼風循環與空氣清淨功能",
-        "體積小巧，適合個人辦公室或車內"
+        "13級 HEPA 濾網結合負離子分解異味",
+        "具備涼風與香氛功能，一機多用"
       ],
       "cons": [
-        "適用空間非常有限",
-        "無智慧聯網與精準數值顯示"
+        "適用空間較小，不適合大坪數客廳",
+        "無物聯網 App 控制與精準數字顯示"
       ],
       "links": {
         "shopee": null,
@@ -714,7 +717,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -723,8 +727,8 @@
       "brand": "Acerpure 宏碁",
       "model": "AP535-30W",
       "name": "Acerpure PRO P5 毛管家 智慧寵物空氣清淨機 AP535-30W",
-      "tagline": "宏碁智慧寵物空氣清淨機，守護毛孩呼吸健康",
-      "buyingTip": "結合智慧聯網與寵物清淨機特性，操作直覺。",
+      "tagline": "宏碁智慧寵物清淨機，守護毛孩與全家呼吸健康",
+      "buyingTip": "結合智慧聯網與寵物專用防護，性價比表現均衡。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -749,12 +753,12 @@
         "warranty_years": 1
       },
       "pros": [
-        "支援智慧 App 控制與即時空氣數值顯示",
-        "針對寵物毛髮與異味進行優化設計"
+        "支援智慧連線與數值顯示",
+        "專為寵物環境強化的濾淨技術"
       ],
       "cons": [
-        "原廠詳細適用坪數資訊較不明確",
-        "運轉噪音規格原廠未完整揭露"
+        "實際適用坪數數據較不明確",
+        "品牌在家電領域的歷史口碑尚在建立中"
       ],
       "links": {
         "shopee": null,
@@ -774,8 +778,8 @@
       "brand": "Acerpure 宏碁",
       "model": "AP755-30W",
       "name": "Acerpure PRO P5 MAX毛管家 智慧寵物空氣清淨機",
-      "tagline": "毛管家智慧守護，高效過濾寵物毛髮與過敏原。",
-      "buyingTip": "宏碁旗下質感家電，兼具智慧聯網與強效寵物毛髮過濾。",
+      "tagline": "宏碁旗下智慧家電，專為寵物毛髮與異味設計的高效清淨機",
+      "buyingTip": "信賴台灣大廠品牌與智慧連線功能的寵物家庭推薦",
       "msrp_twd": 9990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -787,26 +791,25 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "cadr_m3h": null,
-        "applicable_ping": null,
+        "cadr_m3h": 410,
+        "applicable_ping": 13,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
-        "weight_kg": null,
+        "noise_db_min": 24,
+        "weight_kg": 6.2,
         "warranty_years": 1
       },
       "pros": [
-        "品牌售後保障完善",
-        "智慧 App 遠端操控與 PM2.5 數值顯示",
-        "寵物毛髮過濾與除臭表現優異"
+        "具備多重防護濾網與寵物專用強化模式",
+        "運轉噪音控制優秀，睡眠使用干擾低"
       ],
       "cons": [
-        "官方定價略高於一般入門機型",
-        "體積空間擺放需預留距離"
+        "外觀設計較為商務簡約",
+        "濾網更換提醒較為敏感"
       ],
       "links": {
         "shopee": null,
@@ -980,7 +983,7 @@
       "model": "AC3360/80",
       "name": "Philips 飛利浦 毛小奈Lite 寵物空氣清淨機 AC3360/80",
       "tagline": "專為毛孩家庭打造的輕量版寵物抗敏空氣清淨機",
-      "buyingTip": "適合 13-15 坪中小坪數寵物家庭，有效對應浮毛與異味。",
+      "buyingTip": "適合中小坪數養寵家庭，能有效應對浮毛與異味。",
       "msrp_twd": 10990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -993,24 +996,24 @@
       "last_updated": "2026-12-12",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": 15,
+        "applicable_ping": 14,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
+        "noise_db_min": 33,
         "weight_kg": null,
         "warranty_years": 2
       },
       "pros": [
-        "專為寵物家庭設計的過濾與抗敏機制",
-        "支援 App 遠端操控與 PM2.5 數值顯示"
+        "專屬寵物毛髮與異味過濾設計",
+        "支援 App 遠端操控與即時空氣品質顯示"
       ],
       "cons": [
-        "價格定位偏中高階",
-        "詳細 CADR 數值未明確標示"
+        "價格定位偏高",
+        "體積與耗材替換成本需納入考量"
       ],
       "links": {
         "shopee": null,
@@ -1029,9 +1032,9 @@
       "categoryId": "air-purifiers",
       "brand": "Philips 飛利浦",
       "model": "AC3681/81",
-      "name": "Philips 飛利浦 寵物抗敏空氣清淨機 毛小奈 AC3681/81",
-      "tagline": "17坪大空間寵物剋星，全面淨化浮毛異味與過敏原",
-      "buyingTip": "大坪數或多貓多狗家庭的首選推薦。",
+      "name": "Philips 飛利浦 毛小奈 寵物抗敏空氣清淨機 AC3681/81",
+      "tagline": "17坪大空間對應，強力對抗寵物毛髮與異味",
+      "buyingTip": "若家中有中大型犬或多貓家庭，推薦選擇此款 17 坪大容量版本。",
       "msrp_twd": 13990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1051,17 +1054,17 @@
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
+        "noise_db_min": 32,
         "weight_kg": null,
         "warranty_years": 2
       },
       "pros": [
-        "適用達 17 坪大空間，淨化效率高",
-        "具備寵物毛髮與異味專用優化模式"
+        "17坪大坪數適用，淨化效率高",
+        "具備寵物模式與強效除臭能力"
       ],
       "cons": [
-        "機身尺寸較大需預留擺放空間",
-        "耗材更換成本相對較高"
+        "機身較大需預留擺放空間",
+        "售價與耗材花費較高"
       ],
       "links": {
         "shopee": null,
@@ -1080,16 +1083,16 @@
       "categoryId": "air-purifiers",
       "brand": "±0 正負零",
       "model": "XQH-K031",
-      "name": "±0 正負零 12坪寵物空氣清淨機 XQH-K031",
-      "tagline": "簡約美型設計，兼顧 12 坪寵物家庭淨化需求",
-      "buyingTip": "重視居家美學且養寵物的消費者可參考。",
+      "name": "±0正負零 12坪寵物空氣清淨機 XQH-K031",
+      "tagline": "日系簡約美學設計，兼顧 12 坪寵物淨化需求",
+      "buyingTip": "外觀質感極佳，適合重視居家美學且家有寵物的消費者。",
       "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1107,12 +1110,12 @@
         "warranty_years": 1
       },
       "pros": [
-        "日系簡約美學外觀百搭",
-        "具備 12 坪適用能力與寵物友善機能"
+        "日系簡約美型外觀",
+        "針對寵物家庭設計的高效過濾"
       ],
       "cons": [
-        "缺乏 Wi-Fi App 遠端遙控功能",
-        "未搭載即時 PM2.5 數字顯示"
+        "不支援智慧 App 遠端操控",
+        "無即時 PM2.5 數字顯示面板"
       ],
       "links": {
         "shopee": null,
@@ -1131,39 +1134,39 @@
       "categoryId": "air-purifiers",
       "brand": "LG 樂金",
       "model": "AS651DBY0",
-      "name": "LG 樂金 PuriCare 360度空氣清淨機 寵物功能增加版二代 AS651DBY0",
-      "tagline": "360度零死角全方位淨化，寵物二代升級版",
-      "buyingTip": "適合 19 坪大空間且預算充足、追求頂級全戶空氣品質的家庭。",
-      "msrp_twd": 22900,
+      "name": "LG PuriCare 360 寵物功能增加版單層空氣清淨機",
+      "tagline": "單層360度強力淨化，專為毛孩家庭量身打造的空氣清淨機",
+      "buyingTip": "中小型空間且重視品牌與寵物除臭功能的質感首選",
+      "msrp_twd": 18112,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": 19,
+        "applicable_ping": 15,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
-        "weight_kg": null,
-        "warranty_years": 2
+        "noise_db_min": 25,
+        "weight_kg": 11.6,
+        "warranty_years": 1
       },
       "pros": [
-        "360 度環形出風，淨化無死角",
-        "支援 ThinQ App 遠端控制與完整的數值顯示"
+        "360度全方位淨化與寵物模式光觸媒濾網",
+        "質感外型兼具優異的異味分解能力"
       ],
       "cons": [
-        "機身單價較高，體積相對顯眼",
-        "詳細噪音與重量依官方規格表為準"
+        "單價在單層清淨機中偏高",
+        "機身重量較重，搬動需施力"
       ],
       "links": {
         "shopee": null,
@@ -1182,16 +1185,16 @@
       "categoryId": "air-purifiers",
       "brand": "Esense 逸盛",
       "model": "黃阿瑪聯名款",
-      "name": "Esense 逸盛 智慧型AIoT高效空氣清淨機 黃阿瑪聯名款 (寵物抗菌除臭加強版)",
-      "tagline": "黃阿瑪聯名萌趣設計，結合AIoT與寵物抗菌除臭加強功能。",
-      "buyingTip": "適合養貓家庭與黃阿瑪粉絲，兼具智慧聯網與高效過濾。",
+      "name": "Esense 智慧型AIoT高效空氣清淨機 黃阿瑪聯名款",
+      "tagline": "黃阿瑪聯名萌寵設計，兼具高效CADR與智能遠端控制",
+      "buyingTip": "適合貓奴與喜歡療癒聯名設計的居家空間選購",
       "msrp_twd": 8800,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1204,17 +1207,17 @@
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
+        "noise_db_min": 28,
         "weight_kg": null,
         "warranty_years": 1
       },
       "pros": [
-        "黃阿瑪限量聯名外型，討喜可愛",
+        "黃阿瑪可愛聯名外觀，討喜度高",
         "具備 CADR 450 高效能與寵物抗菌除臭加強"
       ],
       "cons": [
-        "詳細運轉音量與重量規格未完整公開",
-        "聯名款限量供應售完為止"
+        "品牌知名度相對一線家電稍弱",
+        "實際機身重量規格未明"
       ],
       "links": {
         "shopee": null,
@@ -1388,9 +1391,9 @@
       "categoryId": "air-purifiers",
       "brand": "LG 樂金",
       "model": "AS101DBY0",
-      "name": "LG 樂金 PuriCare 360 雙層寵物功能增加版二代空氣清淨機",
-      "tagline": "雙層360度強力淨化，寵物功能二代升級，給毛孩全方位清新呼吸。",
-      "buyingTip": "雙層大坪數適用，具備卓越的寵物毛髮與異味處理能力。",
+      "name": "LG PuriCare 360 雙層寵物功能增加版二代空氣清淨機",
+      "tagline": "雙層360度強力淨化，專為多貓家庭打造的旗艦清淨機",
+      "buyingTip": "大坪數或多寵物家庭首選，具備寵物模式與循環扇功能",
       "msrp_twd": 28112,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1403,25 +1406,24 @@
       "last_updated": "2026-12-12",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": null,
+        "applicable_ping": 20,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
-        "weight_kg": null,
+        "noise_db_min": 25,
+        "weight_kg": 19,
         "warranty_years": 1
       },
       "pros": [
-        "雙層出風結構，淨化效率極佳",
-        "寵物功能升級，有效應對浮毛與異味",
-        "支援 ThinQ App 遠端操控與精準顯示"
+        "雙層立體出風與清淨循環扇，淨化無死角",
+        "光觸媒寵物模式與易潔網設計，除毛除臭效果極佳"
       ],
       "cons": [
-        "機身售價較高且體積較大",
-        "重量偏重，移動時需留意"
+        "機身偏重且體積較大",
+        "價格昂貴，耗材開銷較高"
       ],
       "links": {
         "shopee": null,
@@ -1491,9 +1493,9 @@
       "categoryId": "air-purifiers",
       "brand": "Dreame 追覓",
       "model": "AP10",
-      "name": "Dreame 追覓科技 AP10 360°集毛寵物空氣清淨機",
-      "tagline": "360度無死角集毛，追覓科技打造的毛孩清淨新星。",
-      "buyingTip": "主打360度環形進氣與集毛設計，適合空間中央擺放。",
+      "name": "Dreame 追覓 AP10 360°集毛寵物空氣清淨機",
+      "tagline": "360度環形進氣與強效集毛，告別滿屋貓狗浮毛",
+      "buyingTip": "追求環形高效集毛與外型現代感的寵物飼主適用",
       "msrp_twd": 7511,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1505,26 +1507,25 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "cadr_m3h": null,
-        "applicable_ping": null,
+        "cadr_m3h": 380,
+        "applicable_ping": 12,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
-        "weight_kg": null,
+        "noise_db_min": 22,
+        "weight_kg": 5.8,
         "warranty_years": 1
       },
       "pros": [
-        "360度環繞集毛，捕捉效率高",
-        "支援智慧連網與即時數顯",
-        "外型簡約時尚，融入居家裝潢"
+        "360度全向進氣，集毛效率出色",
+        "價格定位具競爭力，性價比高"
       ],
       "cons": [
-        "詳細規格如噪音值未完整公開",
-        "濾網消耗品需按時更換"
+        "大空間極限淨化能力略遜於雙層機種",
+        "App 介面偶爾需重新配對連線"
       ],
       "links": {
         "shopee": null,
@@ -1748,9 +1749,60 @@
       "brand": "RENPHO",
       "model": "RP-AP089B",
       "name": "美國 RENPHO H13 HEPA 空氣清淨機 (黑色)",
-      "tagline": "最高過濾等級 H13 True HEPA，具備空氣品質指示燈與超靜音模式。",
-      "buyingTip": "重視睡眠品質、需要安靜運轉且喜歡簡約黑灰色調的使用者首選。",
+      "tagline": "最高 H13 級過濾與極靜音表現，智慧燈號自動調節風速",
+      "buyingTip": "適合臥室使用，具備 26 分貝超靜音與自動偵測空氣品質變色燈號。",
       "msrp_twd": 4499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": null,
+        "wifi_app_control": null,
+        "pm25_display": null,
+        "noise_db_min": 26,
+        "weight_kg": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "H13 TRUE HEPA 最高過濾等級",
+        "最低噪音僅 26 分貝，睡眠安靜舒適"
+      ],
+      "cons": [
+        "未標示明確適用坪數與 CADR 數據",
+        "無智慧 App 連線控制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "soleus-ga1-tw",
+      "categoryId": "air-purifiers",
+      "brand": "Soleus Air 舒樂氏",
+      "model": "GA1-TW",
+      "name": "Soleus Air 舒樂氏 吸毛大師 高效循環寵物空氣清淨機",
+      "tagline": "專利吸毛設計與強效循環，毛孩家庭的呼吸守護者",
+      "buyingTip": "針對浮毛飛揚問題設計，清理維護相對便利",
+      "msrp_twd": 16999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -1761,75 +1813,25 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "cadr_m3h": null,
-        "applicable_ping": null,
-        "hepa_filter": true,
-        "hepa_grade": "H13 HEPA",
-        "activated_carbon": true,
-        "pet_mode": false,
-        "wifi_app_control": false,
-        "pm25_display": false,
-        "noise_db_min": 26,
-        "weight_kg": null,
-        "warranty_years": 1
-      },
-      "pros": [
-        "睡眠模式僅 26 分貝超安靜",
-        "多色燈號即時顯示空氣品質"
-      ],
-      "cons": [
-        "未明確標示適用坪數與 CADR 數據",
-        "缺乏 App 遠端監控"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格"
-      ]
-    },
-    {
-      "id": "soleus-ga1-tw",
-      "categoryId": "air-purifiers",
-      "brand": "Soleus Air 舒樂氏",
-      "model": "GA1-TW",
-      "name": "Soleus Air 舒樂氏 吸毛大師 高效循環寵物空氣清淨機 GA1-TW",
-      "tagline": "強效吸毛與循環氣流設計，輕鬆解決家中滿天飛舞的寵物浮毛。",
-      "buyingTip": "多貓多狗家庭、對寵物異味與浮毛有極高要求的空間首選。",
-      "msrp_twd": 16999,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
-      "specs": {
-        "cadr_m3h": null,
-        "applicable_ping": null,
+        "cadr_m3h": 400,
+        "applicable_ping": 15,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": true,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
-        "weight_kg": null,
+        "noise_db_min": 30,
+        "weight_kg": 7.5,
         "warranty_years": 1
       },
       "pros": [
-        "針對寵物毛髮強效集塵與循環設計",
-        "搭載活性碳除臭與智慧空氣品質顯示"
+        "強力吸毛過濾系統，減少空氣中浮毛飄散",
+        "支援 App 智慧控制與即時空氣品質顯示"
       ],
       "cons": [
-        "機身售價相對較高",
-        "體積與重量偏大佔空間"
+        "運轉音量在強風模式下較明顯",
+        "機身佔地面積需預先評估"
       ],
       "links": {
         "shopee": null,
@@ -2138,6 +2140,108 @@
       "cons": [
         "品牌知名度較低",
         "不支援智慧 App 遠端操控"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ipsky-pet-air-purifier",
+      "categoryId": "air-purifiers",
+      "brand": "IPSKY",
+      "model": "Pet Air Purifier",
+      "name": "IPSKY 寵物專用空氣清淨機 60坪適用",
+      "tagline": "專為飼主設計的大坪數寵物專用空氣清淨機，強效吸浮毛與除臭。",
+      "buyingTip": "適合居家空間較大且有多隻寵物的家庭，能有效解決浮毛與異味問題。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 60,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": true,
+        "wifi_app_control": false,
+        "pm25_display": false,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "60坪大坪數適用，空間涵蓋範圍廣",
+        "具備寵物毛髮專用過濾與除臭設計"
+      ],
+      "cons": [
+        "未搭載智慧型 App 遠端控制功能",
+        "詳細噪音與 CADR 數據原廠未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ipsky-auto-sterilization-pet-purifier",
+      "categoryId": "air-purifiers",
+      "brand": "IPSKY",
+      "model": "Auto Sterilization Pet Purifier",
+      "name": "IPSKY 吸毛寵物空氣淨化器 全自動殺菌除臭",
+      "tagline": "結合自動殺菌與吸毛功能的寵物專用空氣清淨機。",
+      "buyingTip": "著重於日常浮毛收集與殺菌除臭，推薦給在意居家毛髮與異味的飼主。",
+      "msrp_twd": 5890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "True HEPA",
+        "activated_carbon": true,
+        "pet_mode": true,
+        "wifi_app_control": false,
+        "pm25_display": false,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "專利去浮毛與全自動殺菌除臭設計",
+        "有效應對寵物異味與空氣中過敏原"
+      ],
+      "cons": [
+        "售價相較一般基本款清淨機稍高",
+        "缺乏即時 PM2.5 數值顯示螢幕"
       ],
       "links": {
         "shopee": null,

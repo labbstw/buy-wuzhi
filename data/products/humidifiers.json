@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-12T22:38:58+08:00",
+  "lastUpdated": "2026-12-12T23:27:34+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -140,8 +140,8 @@
       "brand": "小米",
       "model": "加濕器2",
       "name": "米家加濕器2",
-      "tagline": "4L水箱分離式設計，輕音運轉不超過38dB",
-      "buyingTip": "大口徑設計便於伸手清潔，運轉安靜適合臥室使用。",
+      "tagline": "4L大容量水箱與水箱分離式設計，輕音加濕好清洗",
+      "buyingTip": "採用大口徑設計與水箱分離式結構，注水與清洗水箱更加順手。",
       "msrp_twd": 738,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -154,18 +154,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 4.0,
+        "tank_capacity_l": 4,
         "uv_or_antibacterial": true,
-        "noise_db_min": 38.0
+        "noise_db_min": 38
       },
       "pros": [
-        "水箱分離式設計，大口徑好清洗",
-        "運轉聲音低於 38dB，夜間使用安靜",
-        "搭載銀離子抗菌材料"
+        "4L大容量補水一整天",
+        "運轉噪音不超過38dB，干擾低"
       ],
       "cons": [
-        "無智慧聯網功能",
-        "超音波加濕易挑選水源以免水垢累積"
+        "無智慧APP連動功能",
+        "基礎物理按鍵調節"
       ],
       "links": {
         "shopee": null,
@@ -183,34 +182,33 @@
       "id": "kyhome",
       "categoryId": "humidifiers",
       "brand": "kyhome",
-      "model": "智慧數顯無霧加濕器",
-      "name": "智慧數顯無霧加濕器 2L大容量冷蒸發式加濕器",
-      "tagline": "2L大容量冷蒸發式無霧加濕，不留白粉更健康",
-      "buyingTip": "採用無霧蒸發技術，不會在家具表面留下白色粉末，適合擺放於桌面。",
+      "model": "智能數顯無霧加濕器",
+      "name": "智能數顯無霧加濕器 2L大容量冷蒸發式加濕器",
+      "tagline": "2L大容量冷蒸發式加濕，無霧設計不留白粉",
+      "buyingTip": "採用冷蒸發式無霧加濕，適合對水霧殘留敏感或家中有嬰幼兒的環境。",
       "msrp_twd": 779,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 2.0,
+        "tank_capacity_l": 2,
         "uv_or_antibacterial": false,
         "noise_db_min": null
       },
       "pros": [
-        "氣化無霧蒸發設計，不留白粉且不濕桌面",
-        "配備智慧數顯面板，狀態一目了然",
-        "USB 供電使用場景多元"
+        "冷蒸發式無霧設計，不留白粉與濕漉桌面",
+        "具備智能數顯面板"
       ],
       "cons": [
-        "水箱容量僅 2L，需較頻繁補水",
-        "無搭載紫外線或銀離子抑菌功能"
+        "水箱容量僅2L，需較頻繁補水",
+        "未明確標示最低運轉噪音分貝數"
       ],
       "links": {
         "shopee": null,
@@ -244,7 +242,7 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 3.0,
+        "tank_capacity_l": 3,
         "uv_or_antibacterial": true,
         "noise_db_min": null
       },
@@ -315,12 +313,12 @@
     {
       "id": "item",
       "categoryId": "humidifiers",
-      "brand": "藝宅",
-      "model": "雨滴加濕器",
-      "name": "藝宅 雨滴加濕器 桌面擴香儀 香薰水霧機",
-      "tagline": "療癒雨滴水霧設計，兼具桌面擴香與加濕功能。",
-      "buyingTip": "適合喜歡視覺療癒效果與擴香功能的辦公或居家桌面使用。",
-      "msrp_twd": 2090,
+      "brand": "木洸",
+      "model": "三噴大霧量無線加濕器",
+      "name": "【木洸】小型三噴大霧量加濕器 桌面迷你無線款",
+      "tagline": "三噴口大霧量設計，無線桌面迷你加濕器兼具空氣淨化。",
+      "buyingTip": "適合需要強效加濕但桌面空間有限的使用者。",
+      "msrp_twd": 2499,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -337,12 +335,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "獨特雨滴造景療癒紓壓",
-        "可結合香薰進行空間擴香"
+        "三噴口設計，提供大霧量加濕效果",
+        "體積小巧不佔空間且支援無線使用"
       ],
       "cons": [
-        "超音波水霧式長期使用需注意周遭水氣與白粉",
-        "未提供詳細水箱容量"
+        "價格相較同級產品偏高",
+        "水箱容量數據未明確提供"
       ],
       "links": {
         "shopee": null,
@@ -360,9 +358,9 @@
       "categoryId": "humidifiers",
       "brand": "造物",
       "model": "無霧加濕器3L",
-      "name": "造物 無霧加濕器 3L",
-      "tagline": "靜音設計全屋增濕，3L容量帶來持久保濕效果。",
-      "buyingTip": "著重靜音與基本無霧加濕需求的實惠選擇。",
+      "name": "【造物】無霧加濕器 靜音加濕器 3L加濕器 全屋增濕器",
+      "tagline": "靜音設計搭配3L容量，打造舒適無霧的全屋增濕體驗。",
+      "buyingTip": "無霧氣化蒸發原理運作，避免水霧凝結弄濕桌面或地板。",
       "msrp_twd": 1050,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -375,17 +373,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 3.0,
+        "tank_capacity_l": 3,
         "uv_or_antibacterial": false,
         "noise_db_min": null
       },
       "pros": [
-        "價格親民好入手",
-        "3L水箱容量適合日常臥室或辦公空間"
+        "無霧設計不留水漬與白粉",
+        "3L水箱容量適中好加水",
+        "運轉安靜適合夜間臥室使用"
       ],
       "cons": [
-        "無抗菌或UV抑菌功能",
-        "詳細規格資訊較少"
+        "無內建紫外線或抑菌功能",
+        "無具體噪音分貝數據"
       ],
       "links": {
         "shopee": null,
@@ -395,7 +394,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -623,9 +623,9 @@
       "categoryId": "humidifiers",
       "brand": "Amywo 艾美窩",
       "model": "IT-00300",
-      "name": "Amywo艾美窩 雙噴頭無線生氧水霧機 IT-00300",
-      "tagline": "雙噴頭大霧量無線設計，隨帶隨走隨時保濕。",
-      "buyingTip": "適合車用或個人隨身攜帶、講求無線便利的使用者。",
+      "name": "雙噴頭生氧機 USB充電IT-00300 大霧量 霧化機 水氧機 加濕器",
+      "tagline": "雙噴頭大霧量與USB無線輕量設計，隨身攜帶提供即時保濕。",
+      "buyingTip": "無線設計方便移動至無插座處使用，雙噴頭可提供強效霧化效果。",
       "msrp_twd": 498,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -643,12 +643,13 @@
         "noise_db_min": null
       },
       "pros": [
-        "無線輕量化設計，攜帶方便",
-        "雙噴頭大霧量快速增濕"
+        "雙噴頭設計霧量大",
+        "USB充電無線輕量化好攜帶",
+        "性價比高入手無負擔"
       ],
       "cons": [
-        "水箱容量較小需經常補水",
-        "超音波水霧式需留意水質清潔"
+        "電池續航力有限需經常充電",
+        "水霧式容易使周邊物件潮濕"
       ],
       "links": {
         "shopee": null,
@@ -658,7 +659,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -666,9 +668,9 @@
       "categoryId": "humidifiers",
       "brand": "kyhome",
       "model": "JS04",
-      "name": "Kyhome JS04 雙噴霧靜音加濕器 1L",
-      "tagline": "1L大容量搭配雙噴霧與氛圍夜燈，臥室辦公皆宜。",
-      "buyingTip": "1L容量在隨身加濕器中算相對充裕，適合放在床頭。",
+      "name": "JS04雙噴霧靜音加濕器 1L空氣淨化水氧機 氛圍小夜燈",
+      "tagline": "1L容量結合雙噴霧與氛圍小夜燈，打造舒適的臥室夜間環境。",
+      "buyingTip": "1L容量適合放在辦公桌或個人床頭，具備夜燈功能適合夜間使用。",
       "msrp_twd": 336,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -681,17 +683,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 1.0,
+        "tank_capacity_l": 1,
         "uv_or_antibacterial": false,
         "noise_db_min": null
       },
       "pros": [
-        "1L水箱容量提供更長續航",
-        "內建氛圍小夜燈實用美觀"
+        "內建氛圍小夜燈實用便利",
+        "1L水箱容量適中",
+        "雙噴霧設計加濕效率佳"
       ],
       "cons": [
-        "超音波水霧式容易產生水珠凝聚",
-        "無抗菌抑菌規格"
+        "超音波水霧式需注意周遭濕度",
+        "無抗菌或紫外線抑菌配置"
       ],
       "links": {
         "shopee": null,
@@ -701,7 +704,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -709,9 +713,9 @@
       "categoryId": "humidifiers",
       "brand": "HERAN 禾聯",
       "model": "HAD-12LF010",
-      "name": "HERAN 禾聯 炫彩香氛加濕機 HAD-12LF010",
-      "tagline": "知名品牌禾聯出品，炫彩香氛兼顧加濕與氛圍。",
-      "buyingTip": "若在意品牌售後與基本品質，禾聯這款入門香氛加濕器是安全選擇。",
+      "name": "【HERAN 禾聯】炫彩香氛加濕機器HAD-12LF010",
+      "tagline": "知名品牌禾聯推出的炫彩香氛加濕器，兼具七彩夜燈與香氛水霧。",
+      "buyingTip": "大品牌出品品質相對有保障，適合作為個人桌面的香氛加濕選擇。",
       "msrp_twd": 588,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -729,12 +733,13 @@
         "noise_db_min": null
       },
       "pros": [
-        "禾聯品牌相對有保障",
-        "具備炫彩夜燈與香氛功能"
+        "禾聯品牌售後相對安心",
+        "具備炫彩燈光與香氛功能",
+        "體積小巧不佔空間"
       ],
       "cons": [
-        "未標示水箱確切容量",
-        "超音波水霧式需定期清洗水槽"
+        "未標示具體水箱公升數",
+        "水霧式加濕需定期清潔水箱避免水垢"
       ],
       "links": {
         "shopee": null,
@@ -744,17 +749,18 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
       "id": "item-hnha31",
       "categoryId": "humidifiers",
-      "brand": "通用",
+      "brand": "通用品牌",
       "model": "HNHA31",
-      "name": "350ml 無線加濕器 車家兩用 USB充電 HNHA31",
-      "tagline": "350ml密封防漏水設計，車用與辦公桌皆適宜。",
-      "buyingTip": "專為車用或小範圍移動設計，具防乾燒與防傾倒漏水功能。",
+      "name": "【350ml大容量】無線加濕器 水氧機 香薰機 噴霧機 車用加濕器",
+      "tagline": "350ml車家兩用無線加濕器，具備防乾燒與防漏水密封圈設計。",
+      "buyingTip": "體積小巧且支援車用與桌面兩用，具備防乾燒機制使用更安全。",
       "msrp_twd": 550,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -772,12 +778,13 @@
         "noise_db_min": null
       },
       "pros": [
-        "密封圈設計傾倒不漏水，適合車用",
-        "具備智能防乾燒保護機制"
+        "車家兩用且具備防漏水密封設計",
+        "具備智能防乾燒安全保護",
+        "USB充電無線使用方便"
       ],
       "cons": [
-        "350ml容量較小，續航有限",
-        "無進階抑菌技術"
+        "350ml容量較小需頻繁加水",
+        "水霧式加濕不適合密閉極小車內過久"
       ],
       "links": {
         "shopee": null,
@@ -787,7 +794,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -839,9 +847,9 @@
       "categoryId": "humidifiers",
       "brand": "造物",
       "model": "無霧加濕器4L",
-      "name": "造物 無霧加濕器 4L 負離子抗菌蒸發濾芯",
-      "tagline": "4L大容量搭配負離子與抗菌蒸發濾芯，加濕更安心。",
-      "buyingTip": "若需要更大加濕時數與過濾效果，4L版本比3L版本更合適。",
+      "name": "【造物】無霧加濕器 4L空氣加濕器 增濕器 水氧機 負離子+抗菌蒸發濾芯",
+      "tagline": "4L大容量與抗菌蒸發濾芯，結合負離子帶來清新健康的加濕環境。",
+      "buyingTip": "搭載抗菌濾芯與負離子釋放，對空氣品質有較高要求的族群可優先考慮。",
       "msrp_twd": 1499,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -854,17 +862,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 4.0,
+        "tank_capacity_l": 4,
         "uv_or_antibacterial": true,
         "noise_db_min": null
       },
       "pros": [
-        "4L大容量減少頻繁加水次數",
-        "具備抗菌蒸發濾芯與負離子淨化"
+        "4L大容量水箱延長加濕時間",
+        "配備抗菌蒸發濾芯與負離子",
+        "無霧蒸發不留白粉"
       ],
       "cons": [
         "體積相對3L款式稍大",
-        "無詳細噪音分貝數據"
+        "濾芯需定期維護"
       ],
       "links": {
         "shopee": null,
@@ -874,7 +883,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -882,9 +892,9 @@
       "categoryId": "humidifiers",
       "brand": "ProTap",
       "model": "氛圍燈加濕器",
-      "name": "ProTap 氛圍燈無線加濕機",
-      "tagline": "呼吸燈氣氛營造與無線噴霧，點綴個人桌面空間。",
-      "buyingTip": "適合作為夜燈與桌面輕度補水的小物。",
+      "name": "氛圍燈加濕器(氣氛燈 呼吸燈 無線 加濕機 噴霧機 水霧機 增濕器)",
+      "tagline": "搭載呼吸燈與氣氛燈設計的無線加濕噴霧機，營造放鬆空間。",
+      "buyingTip": "主打燈光氣氛營造，適合夜間臥室或放鬆角落使用。",
       "msrp_twd": 571,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -902,12 +912,101 @@
         "noise_db_min": null
       },
       "pros": [
-        "無線設計擺脫線材拘束",
-        "呼吸燈氛圍營造效果佳"
+        "內建呼吸燈與氣氛燈效果",
+        "無線設計擺放不受線材限制",
+        "操作簡單直覺"
       ],
       "cons": [
-        "規格資訊較為陽春",
-        "無水箱容量與噪音數據"
+        "無詳細水容量與規格數據",
+        "超音波噴霧需注意桌面潮濕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-mjjsq06dy",
+      "categoryId": "humidifiers",
+      "brand": "小米",
+      "model": "MJJSQ06DY",
+      "name": "米家智能除菌加濕器2",
+      "tagline": "4L大容量與99.9%銀離子抗菌，支援米家APP智慧連動",
+      "buyingTip": "支援米家APP遠端控制，具備4L大容量與上加水設計，日常清潔與補水更便利。",
+      "msrp_twd": 1669,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": 4,
+        "uv_or_antibacterial": true,
+        "noise_db_min": 38
+      },
+      "pros": [
+        "具備99.9%抗菌水箱設計",
+        "支援米家APP智慧控制"
+      ],
+      "cons": [
+        "超音波水霧式可能在水質硬度高時產生白色粉末",
+        "陸版商品連動台灣伺服器需注意設定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-6l",
+      "categoryId": "humidifiers",
+      "brand": "通用品牌",
+      "model": "6L加熱除菌款",
+      "name": "6L大容量恆濕加熱除菌空氣加濕器",
+      "tagline": "6公升超大容量搭配加熱除菌與恆濕功能，全天候守護室內濕度。",
+      "buyingTip": "大容量省去頻繁加水困擾，加熱設計能輔助殺菌。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "humidify_type": "加熱煮沸蒸氣式",
+        "tank_capacity_l": 6,
+        "uv_or_antibacterial": true,
+        "noise_db_min": null
+      },
+      "pros": [
+        "6公升超大水箱，長時間運作免加水",
+        "具備加熱除菌功能，水質更衛生安全"
+      ],
+      "cons": [
+        "體積較大，需佔用較多擺放空間",
+        "功耗相對傳統超音波式高"
       ],
       "links": {
         "shopee": null,

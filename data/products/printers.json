@@ -1,6 +1,6 @@
 {
   "categoryId": "printers",
-  "lastUpdated": "2026-12-12T22:35:09+08:00",
+  "lastUpdated": "2026-12-12T23:16:53+08:00",
   "products": [
     {
       "id": "epson-l3250",
@@ -800,15 +800,15 @@
         "multifunction": true,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": null
+        "ppm_black": 11
       },
       "pros": [
-        "原廠連續供墨印量大、成本低",
+        "支援原廠連續供墨，列印成本極低",
         "具備自動進稿器與傳真功能，辦公便利"
       ],
       "cons": [
-        "體積相對較大",
-        "初期購機成本高於一般陽春型印表機"
+        "噴墨印表機若長時間不用可能需清潔噴頭",
+        "體積相對較大"
       ],
       "links": {
         "shopee": null,
@@ -918,8 +918,8 @@
       "brand": "Brother 兄弟",
       "model": "HL-1210W",
       "name": "Brother HL-1210W 無線黑白雷射印表機",
-      "tagline": "極致輕巧無線黑白雷射印表機，支援Wi-Fi列印",
-      "buyingTip": "適合桌面空間有限、需要無線手機列印的居家辦公環境。",
+      "tagline": "小巧美型無線黑白雷射印表機，支援行動列印",
+      "buyingTip": "適合桌面空間有限且需要無線手機列印的居家辦公者。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -938,12 +938,12 @@
         "ppm_black": 20
       },
       "pros": [
-        "體積小巧不佔空間",
-        "內建Wi-Fi無線網路支援手機列印"
+        "機身輕巧不佔空間",
+        "支援Wi-Fi無線網路與行動列印"
       ],
       "cons": [
-        "無自動雙面列印功能",
-        "僅支援黑白列印"
+        "不支援自動雙面列印",
+        "僅提供基本的黑白列印功能"
       ],
       "links": {
         "shopee": null,
@@ -964,7 +964,7 @@
       "model": "HL-L2460DW",
       "name": "Brother HL-L2460DW 無線黑白雷射自動雙面印表機",
       "tagline": "支援無線網路與自動雙面列印的輕巧黑白雷射印表機。",
-      "buyingTip": "純列印機種，若有掃描與複印需求請選擇 MFC 系列複合機。",
+      "buyingTip": "專注於黑白文件列印，適合居家辦公或小型工作室。",
       "msrp_twd": 9370,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -983,12 +983,12 @@
         "ppm_black": null
       },
       "pros": [
-        "支援 Wi-Fi 與手機無線列印",
-        "支援自動雙面列印提升效率"
+        "支援 Wi-Fi 與行動裝置列印",
+        "具備自動雙面列印功能，節省紙張"
       ],
       "cons": [
-        "僅具備列印單一功能",
-        "初次設定 Wi-Fi 連線需要點耐心"
+        "僅能單機列印，無掃描影印功能",
+        "為純黑白機種"
       ],
       "links": {
         "shopee": null,
@@ -1008,8 +1008,8 @@
       "brand": "Brother 兄弟",
       "model": "HL-1110",
       "name": "Brother HL-1110 黑白雷射印表機",
-      "tagline": "極致輕巧平價黑白雷射印表機首選",
-      "buyingTip": "適合預算有限、僅需偶爾列印文字文件的學生或個人使用者。",
+      "tagline": "極致輕巧高CP值的入門黑白雷射印表機",
+      "buyingTip": "預算有限且僅需純USB黑白列印的學生或個人最佳選擇。",
       "msrp_twd": 2590,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1028,12 +1028,12 @@
         "ppm_black": 20
       },
       "pros": [
-        "價格親民好入手",
-        "體積小巧不佔空間"
+        "入手價格親民，CP值高",
+        "體積輕巧不佔桌面空間"
       ],
       "cons": [
-        "無Wi-Fi無線列印功能",
-        "無自動雙面列印功能"
+        "無Wi-Fi無線功能，僅支援USB連接",
+        "不支援自動雙面列印"
       ],
       "links": {
         "shopee": null,
@@ -1053,8 +1053,8 @@
       "brand": "Brother 兄弟",
       "model": "DCP-L2540DW",
       "name": "Brother DCP-L2540DW 無線雙面多功能雷射複合機",
-      "tagline": "集列印、掃描、影印於一身的無線雙面雷射複合機",
-      "buyingTip": "適合需要黑白列印、自動雙面與掃描影印功能的小辦公室。",
+      "tagline": "集列印、掃描、影印與無線雙面於一身的雷射複合機",
+      "buyingTip": "適合需要全方位文書處理（印/掃/影）的辦公環境。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1070,15 +1070,15 @@
         "multifunction": true,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": null
+        "ppm_black": 30
       },
       "pros": [
-        "具備列印、掃描、影印三合一功能",
+        "一台搞定列印、掃描、影印三合一需求",
         "支援無線網路與自動雙面列印"
       ],
       "cons": [
-        "機身重量與體積較大",
-        "僅支援黑白列印"
+        "體積與重量較單功能印表機大",
+        "僅支援黑白文件處理"
       ],
       "links": {
         "shopee": null,
@@ -1098,8 +1098,8 @@
       "brand": "Brother 兄弟",
       "model": "MFC-L2700D",
       "name": "Brother MFC-L2700D 高速雙面多功能雷射傳真複合機",
-      "tagline": "具備傳真與雙面列印功能的高效黑白雷射複合機，適合小型辦公室。",
-      "buyingTip": "無內建 Wi-Fi 無線網路，若有行動裝置列印需求請挑選帶 W 結尾的型號。",
+      "tagline": "具備傳真與雙面列印功能的高速黑白雷射複合機，適合小型辦公室。",
+      "buyingTip": "無內建 Wi-Fi 功能，若需無線列印請注意需透過有線網路或 USB 連接。",
       "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1118,12 +1118,12 @@
         "ppm_black": null
       },
       "pros": [
-        "支援自動雙面列印與多功能傳真掃描",
-        "列印速度快且耗材成本經濟"
+        "支援自動雙面列印與多功能複合操作",
+        "具備傳真功能，適合傳統辦公需求"
       ],
       "cons": [
-        "不支援 Wi-Fi 無線連接",
-        "體積相對傳統印表機稍大"
+        "不支援 Wi-Fi 無線列印",
+        "體積相對較大佔空間"
       ],
       "links": {
         "shopee": null,
@@ -1250,7 +1250,7 @@
         "multifunction": false,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": 13.0
+        "ppm_black": 13
       },
       "pros": [
         "黑白超高印量達8300頁",
@@ -1295,7 +1295,7 @@
         "multifunction": true,
         "auto_duplex": false,
         "wifi_mobile_print": true,
-        "ppm_black": 11.0
+        "ppm_black": 11
       },
       "pros": [
         "支援Wi-Fi與行動裝置直印",
@@ -1340,7 +1340,7 @@
         "multifunction": true,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": 18.0
+        "ppm_black": 18
       },
       "pros": [
         "四色全防水墨水，文件保存更持久",
@@ -1385,7 +1385,7 @@
         "multifunction": true,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": 11.0
+        "ppm_black": 11
       },
       "pros": [
         "支援自動雙面列印",
@@ -1430,7 +1430,7 @@
         "multifunction": true,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": 11.0
+        "ppm_black": 11
       },
       "pros": [
         "同時具備自動雙面列印與自動送稿器",
@@ -1475,7 +1475,7 @@
         "multifunction": true,
         "auto_duplex": true,
         "wifi_mobile_print": true,
-        "ppm_black": 24.0
+        "ppm_black": 24
       },
       "pros": [
         "極速黑白列印達每分鐘24頁",
@@ -1503,8 +1503,8 @@
       "brand": "Brother 兄弟",
       "model": "HL-L2320D",
       "name": "Brother HL-L2320D 高速黑白雷射自動雙面印表機",
-      "tagline": "高速黑白雷射列印，支援自動雙面列印功能",
-      "buyingTip": "適合文件量大、只需要單機黑白列印且重視雙面省紙的使用者。",
+      "tagline": "高效高速黑白雷射印表機，支援自動雙面列印",
+      "buyingTip": "適合追求列印速度與自動雙面省紙的個人或學生族群。",
       "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1520,15 +1520,15 @@
         "multifunction": false,
         "auto_duplex": true,
         "wifi_mobile_print": false,
-        "ppm_black": null
+        "ppm_black": 30
       },
       "pros": [
-        "支援自動雙面列印",
-        "列印速度快，文字清晰"
+        "列印速度快，黑白文件輸出效率高",
+        "支援自動雙面列印，節省紙張"
       ],
       "cons": [
-        "無Wi-Fi無線網路功能",
-        "僅限黑白列印"
+        "無內建Wi-Fi無線網路功能",
+        "僅能黑白單色列印"
       ],
       "links": {
         "shopee": null,
@@ -1548,8 +1548,8 @@
       "brand": "Brother 兄弟",
       "model": "MFC-L2805DW",
       "name": "Brother MFC-L2805DW 無線雙面多功能雷射傳真複合機",
-      "tagline": "集列印、掃描、影印、傳真與無線連接於一身的高效事務機。",
-      "buyingTip": "功能完整，適合居家辦公與小型工作室使用。",
+      "tagline": "結合列印、掃描、影印與傳真的全方位無線雷射複合機。",
+      "buyingTip": "支援無線網路連線與自動雙面列印，滿足多樣化辦公需求。",
       "msrp_twd": 11680,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1568,12 +1568,12 @@
         "ppm_black": null
       },
       "pros": [
-        "四合一完整事務功能",
-        "支援無線與行動裝置列印"
+        "集列印、掃描、影印、傳真於一體",
+        "支援 Wi-Fi 手機直印與自動雙面"
       ],
       "cons": [
-        "體積較純列印機種佔空間",
-        "耗材原廠價格稍高"
+        "僅支援黑白列印",
+        "機身重量與體積較大"
       ],
       "links": {
         "shopee": null,
@@ -1593,8 +1593,8 @@
       "brand": "Brother 兄弟",
       "model": "HL-L3280CDW",
       "name": "Brother HL-L3280CDW 超值商務彩色雷射印表機",
-      "tagline": "高效商務彩色雷射印表機，支援無線列印與自動雙面",
-      "buyingTip": "適合有彩色商務列印需求的小型辦公室或工作室。",
+      "tagline": "高效能商務彩色雷射印表機，支援無線與自動雙面列印",
+      "buyingTip": "適合有彩色文件輸出需求的中小型辦公室或SOHO族",
       "msrp_twd": 13590,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1613,12 +1613,12 @@
         "ppm_black": 26
       },
       "pros": [
-        "支援彩色雷射高品質列印",
-        "具備 Wi-Fi 與行動裝置列印功能"
+        "支援無線網路與行動列印",
+        "具備自動雙面列印功能，節省紙張"
       ],
       "cons": [
         "體積較大需預留擺放空間",
-        "消耗性碳粉匣成本較高"
+        "單機價格與耗材成本較噴墨高"
       ],
       "links": {
         "shopee": null,
@@ -1638,8 +1638,8 @@
       "brand": "Brother 兄弟",
       "model": "MFC-L2770DW",
       "name": "Brother MFC-L2770DW 無線黑白雷射自動雙面複合機",
-      "tagline": "全方位黑白雷射複合機，列印掃描影印傳真一機搞定",
-      "buyingTip": "辦公室文件大量處理的極佳選擇，具備完整複合功能。",
+      "tagline": "集列印、掃描、影印、傳真於一身的黑白雷射複合機",
+      "buyingTip": "辦公室文書處理的高CP值好幫手，功能全面",
       "msrp_twd": 13680,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1658,11 +1658,11 @@
         "ppm_black": 34
       },
       "pros": [
-        "列印速度快，支援自動雙面",
-        "整合列印、掃描、影印、傳真四合一"
+        "列印速度快，支援自動雙面列印與掃描",
+        "具備完整四合一功能（列印/掃描/影印/傳真）"
       ],
       "cons": [
-        "僅支援黑白列印",
+        "僅支援黑白列印，無法印彩色文件",
         "運作時音量稍大"
       ],
       "links": {
@@ -1683,8 +1683,8 @@
       "brand": "Brother 兄弟",
       "model": "MFC-L2885DW",
       "name": "Brother MFC-L2885DW 無線雙面多功能雷射傳真複合機",
-      "tagline": "高效黑白雷射複合機，支援自動雙面與無線連線",
-      "buyingTip": "商務辦公首選，兼顧列印速度與高容量碳粉支援。",
+      "tagline": "高速耐用的商用黑白雷射多功能複合機",
+      "buyingTip": "適合印量大且需要傳真功能的辦公環境",
       "msrp_twd": 13880,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1703,11 +1703,11 @@
         "ppm_black": 34
       },
       "pros": [
-        "支援自動雙面列印與掃描",
-        "無線連線穩定方便手機直接列印"
+        "列印及掃描雙面功能齊全",
+        "支援多種行動列印與Wi-Fi連線"
       ],
       "cons": [
-        "機身重量較重",
+        "體積偏重",
         "不支援彩色輸出"
       ],
       "links": {
@@ -1728,8 +1728,8 @@
       "brand": "Brother 兄弟",
       "model": "HL-L8360CDW",
       "name": "Brother HL-L8360CDW 高速無線彩色雷射印表機",
-      "tagline": "專為企業辦公設計的高速無線彩色雷射印表機。",
-      "buyingTip": "適合列印量大、對彩色文件輸出速度與品質有要求的公司行號。",
+      "tagline": "專為企業打造的高速無線彩色雷射印表機，列印品質卓越。",
+      "buyingTip": "適合有大量彩色文件輸出需求的中大型辦公環境。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1748,12 +1748,12 @@
         "ppm_black": null
       },
       "pros": [
-        "高速彩色雷射輸出表現",
-        "支援豐富的網路連線與行動列印"
+        "高速彩色雷射輸出，文件質感細緻",
+        "支援完整的無線與網路連接功能"
       ],
       "cons": [
-        "體積與重量皆大，耗電量較高",
-        "四色碳粉耗材總體花費較大"
+        "體積龐大且重量較重",
+        "耗材與維護成本相對較高"
       ],
       "links": {
         "shopee": null,
@@ -1770,11 +1770,11 @@
     {
       "id": "hp-laserjet-m111w",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "LaserJet M111w",
       "name": "HP LaserJet M111w 無線黑白雷射印表機",
-      "tagline": "極致輕巧無線黑白雷射印表機，適合居家辦公",
-      "buyingTip": "空間有限且只需黑白文字列印使用者的好幫手。",
+      "tagline": "極致小巧的無線黑白雷射印表機，適合居家辦公",
+      "buyingTip": "空間有限又只需基本黑白列印使用者的絕佳選擇",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1793,12 +1793,12 @@
         "ppm_black": 20
       },
       "pros": [
-        "體積小巧不佔空間",
-        "價格親民入手門檻低"
+        "機身小巧不佔桌面空間",
+        "價格親民好入手"
       ],
       "cons": [
         "無自動雙面列印功能",
-        "無掃描與影印複合功能"
+        "單純列印功能，無掃描影印"
       ],
       "links": {
         "shopee": null,
@@ -1815,11 +1815,11 @@
     {
       "id": "hp-smart-tank-580",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "Smart Tank 580",
       "name": "HP Smart Tank 580 All-in-One 連續供墨印表機",
-      "tagline": "大容量連續供墨，省墨經濟高印量首選",
-      "buyingTip": "適合需要大量彩色與黑白列印的家庭或學生族群。",
+      "tagline": "大印量彩色連續供墨複合機，節省墨水成本",
+      "buyingTip": "適合有大量彩色文件或相片列印需求的家庭與學生",
       "msrp_twd": 4790,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1838,11 +1838,11 @@
         "ppm_black": 22
       },
       "pros": [
-        "原廠連續供墨印量大成本低",
-        "支援 Wi-Fi 無線與手機列印"
+        "連續供墨單張列印成本極低",
+        "支援手機無線列印與掃描影印"
       ],
       "cons": [
-        "不支援自動雙面列印",
+        "無自動雙面列印",
         "噴墨印表機若長時間不用需注意噴頭保養"
       ],
       "links": {
@@ -1860,7 +1860,7 @@
     {
       "id": "hp-color-laser-150a",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "Color Laser 150a",
       "name": "HP Color Laser 150a 彩色雷射印表機",
       "tagline": "精巧型入門彩色雷射印表機",
@@ -1905,18 +1905,18 @@
     {
       "id": "hp-smart-tank-755",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "Smart Tank 755",
       "name": "HP Smart Tank 755 三合一多功能自動雙面無線連供印表機",
-      "tagline": "高階連續供墨事務機，支援自動雙面與完整無線功能",
-      "buyingTip": "追求低列印成本同時又需要自動雙面與多功能的高印量用戶首選。",
+      "tagline": "旗艦級自動雙面連續供墨複合機，滿足全方位列印需求",
+      "buyingTip": "適合印量大且重視自動雙面與無線便利性的辦公室與家庭",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1928,12 +1928,12 @@
         "ppm_black": 22
       },
       "pros": [
-        "支援自動雙面列印省時省紙",
-        "連續供墨墨水成本極低"
+        "具備自動雙面列印，省時省紙",
+        "大容量連續供墨，列印成本超低"
       ],
       "cons": [
-        "機身價格比一般連供稍高",
-        "體積較佔空間"
+        "價格比一般連供機種稍高",
+        "體積較大"
       ],
       "links": {
         "shopee": null,
@@ -1950,18 +1950,18 @@
     {
       "id": "hp-smart-tank-725",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "Smart Tank 725",
-      "name": "HP Smart Tank 725 三合一多功能自動雙面無線連供印表機",
-      "tagline": "全方位智慧連續供墨事務機，兼顧自動雙面與列印品質",
-      "buyingTip": "適合居家辦公或中小企業的環保省墨高階連供事務機。",
+      "name": "HP Smart Tank 725 三合一多功能 自動雙面無線連供印表機",
+      "tagline": "高性價比自動雙面連續供墨複合機",
+      "buyingTip": "適合需要自動雙面列印與彩色連供但預算適中的用戶",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1973,12 +1973,12 @@
         "ppm_black": 22
       },
       "pros": [
-        "具備自動雙面列印功能",
-        "支援雙頻 Wi-Fi 與智慧手機操作"
+        "支援自動雙面列印與無線連線",
+        "原廠連供墨水匣補充方便乾淨"
       ],
       "cons": [
-        "無內建傳真功能",
-        "價格定位在連供中高階"
+        "無傳真功能",
+        "噴墨印表機列印相片速度一般"
       ],
       "links": {
         "shopee": null,
@@ -1995,11 +1995,11 @@
     {
       "id": "hp-smart-tank-795",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "Smart Tank 795",
-      "name": "HP Smart Tank 795 四合一多功能自動雙面無線連供印表機",
-      "tagline": "四合一多功能與自動雙面列印，滿足大印量需求",
-      "buyingTip": "適合有影印、掃描、自動雙面列印及傳真需求的辦公或家庭使用。",
+      "name": "HP Smart Tank 795 四合一多功能自動雙面無線連續供墨印表機",
+      "tagline": "旗艦級四合一自動雙面連供，滿足大印量辦公需求",
+      "buyingTip": "適合有大量列印、掃描影印及傳真需求的家用辦公室或微型企業",
       "msrp_twd": 10590,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2018,12 +2018,12 @@
         "ppm_black": null
       },
       "pros": [
-        "支援自動雙面列印省時省紙",
-        "具備四合一多功能整合事務"
+        "支援自動雙面列印，有效節省紙密與時間",
+        "具備四合一多功能（列印、影印、掃描、傳真）與無線連線功能"
       ],
       "cons": [
-        "體積相對單功能機種稍大",
-        "初始購機成本較高"
+        "機身體積與預算門檻相對入門連供機種較高",
+        "黑白與彩色列印速度規格未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -2040,11 +2040,11 @@
     {
       "id": "hp-smart-tank-215",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "Smart Tank 215",
-      "name": "HP Smart Tank 215 高速無線連續供墨印表機",
-      "tagline": "具備自我修復 Wi-Fi 與自動墨水感測的入門連供機",
-      "buyingTip": "預算有限又想享受連續供墨低列印成本的居家首選。",
+      "name": "HP Smart Tank 215 連續供墨印表機",
+      "tagline": "高 CP 值單功能連供印表機，黑色防水且支援無線列印",
+      "buyingTip": "僅需列印功能且講求極低耗材成本的學生與家庭用戶首選",
       "msrp_twd": 2790,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2060,15 +2060,15 @@
         "multifunction": false,
         "auto_duplex": false,
         "wifi_mobile_print": true,
-        "ppm_black": 22.0
+        "ppm_black": 22
       },
       "pros": [
-        "支援無線列印與自動墨水感測",
-        "具備自我修復 Wi-Fi 避免斷線"
+        "黑色墨水具備防水效果，且可自行更換噴頭延長機體壽命",
+        "支援自我修復 Wi-Fi 功能，降低網路連線中斷風險"
       ],
       "cons": [
-        "無自動雙面列印功能",
-        "僅為純列印單功能機種"
+        "僅具備單列印功能，無法進行掃描與影印",
+        "不支援自動雙面列印功能"
       ],
       "links": {
         "shopee": null,
@@ -2085,11 +2085,11 @@
     {
       "id": "hp-laserjet-pro-m111w",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "LaserJet Pro M111w",
       "name": "HP LaserJet Pro M111w 無線黑白雷射印表機",
-      "tagline": "小巧俐落的無線黑白雷射印表機，列印清晰快速",
-      "buyingTip": "適合只需要列印文件、講求速度與不常使用彩色輸出的居家辦公室。",
+      "tagline": "極致輕巧簡約，專為清晰快速文件列印打造的無線黑白雷射",
+      "buyingTip": "適合僅需列印黑白文件且要求字跡清晰迅速的個人或居家辦公環境",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2108,12 +2108,12 @@
         "ppm_black": null
       },
       "pros": [
-        "體積精巧不佔空間",
-        "支援無線列印操作便利"
+        "雷射列印文字清晰銳利，不受受潮暈染影響",
+        "支援 Wi-Fi 無線與手機行動列印，擺設位置不受限"
       ],
       "cons": [
-        "僅支援黑白列印",
-        "無自動雙面列印"
+        "僅支援黑白單色列印，無法印製彩色圖表",
+        "無掃描與影印功能，無法應對多功能事務需求"
       ],
       "links": {
         "shopee": null,
@@ -2130,11 +2130,11 @@
     {
       "id": "hp-laserjet-m141w",
       "categoryId": "printers",
-      "brand": "HP",
+      "brand": "HP 惠普",
       "model": "LaserJet M141w",
       "name": "HP LaserJet M141w 黑白雷射多功能印表機",
-      "tagline": "集列印、掃描、影印於一身的精巧雷射事務機",
-      "buyingTip": "適合需要影印與掃描功能的微型工作室與居家辦公環境。",
+      "tagline": "緊湊型黑白雷射多功能事務機，兼顧效率與掃描影印",
+      "buyingTip": "適合有大量黑白文件列印與少量證件/文件影印需求的微型工作室",
       "msrp_twd": 5490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2148,17 +2148,17 @@
       "specs": {
         "print_tech": "黑白雷射",
         "multifunction": true,
-        "auto_duplex": false,
+        "auto_duplex": null,
         "wifi_mobile_print": true,
         "ppm_black": null
       },
       "pros": [
-        "具備列印、掃描、影印多功能",
-        "雷射列印文字清晰且不暈染"
+        "集列印、影印與掃描於一身，體積緊湊不佔空間",
+        "支援無線列印，方便多台裝置共享使用"
       ],
       "cons": [
-        "不支援彩色輸出",
-        "無自動雙面列印"
+        "不支援彩色列印，色彩需求者需另選噴墨機種",
+        "原廠雷射碳粉匣替換成本相較於連供機種較高"
       ],
       "links": {
         "shopee": null,

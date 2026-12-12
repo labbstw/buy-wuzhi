@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-12T22:20:09+08:00",
+  "lastUpdated": "2026-12-12T22:55:21+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,9 +59,9 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "SONY WF-1000XM5 旗艦真無線主動式降噪藍牙耳機",
-      "tagline": "業界領先降噪技術，結合極真音質與舒適配戴體驗",
-      "buyingTip": "追求頂級降噪與高音質表現的商務與通勤族首選。",
+      "name": "SONY WF-1000XM5 真無線主動式降噪藍牙耳機",
+      "tagline": "業界領先降噪技術，結合極真音質與舒適配戴",
+      "buyingTip": "追求頂級降噪與高音質真無線耳機的首選，具備多點連線與高續航力。",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -81,20 +81,20 @@
           "LDAC",
           "LC3"
         ],
-        "single_battery_hrs": 8,
-        "total_battery_hrs": 24,
+        "single_battery_hrs": 8.0,
+        "total_battery_hrs": 24.0,
         "multipoint": true,
         "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "業界頂尖的主動降噪與AI通話品質",
-        "支援LDAC與高解析音質表現",
-        "體積輕巧且隨附多尺寸噪音隔離耳塞"
+        "業界領先的主動式降噪與環境音表現",
+        "支援高解析 LDAC 藍牙編碼與全新動態單體，音質細緻",
+        "支援藍牙多點連線與無線充電功能"
       ],
       "cons": [
         "官方定價較高",
-        "觸控操作需要一段時間適應"
+        "耳塞材質特殊，需定期清潔保養"
       ],
       "links": {
         "shopee": null,
@@ -115,7 +115,7 @@
       "model": "WH-1000XM5",
       "name": "SONY WH-1000XM5 無線藍牙降噪耳罩式耳機",
       "tagline": "旗艦級主動降噪與超凡音質，全天候舒適配戴。",
-      "buyingTip": "支援 PD 快充與多點連線，適合商務辦公與通勤族。",
+      "buyingTip": "追求頂級降噪與通話品質的商務與通勤族首選，需注意此款改為非完全摺疊收納設計。",
       "msrp_twd": 8900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -134,18 +134,20 @@
           "AAC"
         ],
         "single_battery_hrs": 30,
-        "total_battery_hrs": 30,
+        "total_battery_hrs": null,
         "multipoint": true,
         "wireless_charging": false,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "業界頂尖的主動降噪能力與AI通話減噪",
-        "30小時長效續航並支援USB PD快充"
+        "業界頂尖的主動降噪與環境音表現",
+        "30小時長效續航力並支援快充",
+        "全新柔軟貼合皮革，長時間配戴舒適",
+        "優異的 AI 減噪通話收音品質"
       ],
       "cons": [
-        "耳罩無法像前代一樣完全摺疊收納",
-        "無防水防塵認證，戶外運動需小心汗水"
+        "耳機無法如前代 XM4 進行多段摺疊收納",
+        "不支援高階的 LDAC 以外之更多無損藍牙編碼"
       ],
       "links": {
         "shopee": null,

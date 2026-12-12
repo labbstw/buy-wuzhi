@@ -1,6 +1,6 @@
 {
   "categoryId": "microwaves",
-  "lastUpdated": "2026-12-12T22:36:20+08:00",
+  "lastUpdated": "2026-12-12T23:19:13+08:00",
   "products": [
     {
       "id": "panasonic-nn-st65j",
@@ -97,9 +97,9 @@
       "categoryId": "microwaves",
       "brand": "Sharp 夏普",
       "model": "AX-XP10T",
-      "name": "夏普Healsio炙燒水波爐 蒸氣烘烤微波爐 AX-XP10T",
-      "tagline": "頂級Healsio炙燒水波爐，帶來餐廳級的完美烹調表現",
-      "buyingTip": "追求頂級炙燒口感與高階水波爐效能的料理玩家首選",
+      "name": "SHARP 夏普 30L Healsio炙燒水波爐 AX-XP10T",
+      "tagline": "獨家高溫炙燒模式配合水蒸氣技術，打造外酥內嫩的頂級口感",
+      "buyingTip": "主打獨特的高溫炙燒功能與雙層不同溫層同時調理，非常適合喜愛排餐與炙燒肉品的高階玩家",
       "msrp_twd": 28800,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -118,12 +118,12 @@
         "infrared_sensor": true
       },
       "pros": [
-        "獨家Healsio過熱水蒸氣與炙燒功能",
-        "紅外線感測溫控精準到位"
+        "獨家炙燒功能，高溫直火級口感風味絕佳",
+        "搭載多點紅外線感應，上層炙燒下層蒸煮可同時進行"
       ],
       "cons": [
-        "體積龐大且重量較重",
-        "價格相對高昂"
+        "運轉後內部蒸氣殘留較多，每次使用後皆需擦拭與排氣",
+        "機體較重，需穩固廚櫃支撐"
       ],
       "links": {
         "shopee": null,
@@ -142,9 +142,9 @@
       "categoryId": "microwaves",
       "brand": "Panasonic 國際牌",
       "model": "NN-ST65QB",
-      "name": "Panasonic 國際牌32L變頻電子式微波爐 NN-ST65QB",
-      "tagline": "大容量變頻微波，滿足日常快速加熱需求",
-      "buyingTip": "32公升大容量空間，適合擺放大型碗盤與多人家庭使用",
+      "name": "Panasonic 國際牌 32L 變頻電子式微波爐 NN-ST65QB",
+      "tagline": "32L超大容量轉盤式變頻微波爐，滿足大份量食材快速解凍與加熱",
+      "buyingTip": "大容量且價格平實，若料理需求僅限於加熱與解凍，此款CP值極高",
       "msrp_twd": 5890,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -152,23 +152,23 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "oven_type": "純微波爐",
         "capacity_l": 32,
         "inverter_microwave": true,
         "flatbed_design": false,
-        "infrared_sensor": null
+        "infrared_sensor": false
       },
       "pros": [
-        "32L超大容量，實用性高",
-        "變頻技術加熱均勻且省電"
+        "32 公升超大容量，可輕鬆容納大碗盤與整隻雞",
+        "變頻技術讓火力輸出平穩，解凍更均勻"
       ],
       "cons": [
-        "僅具純微波功能，無燒烤或蒸氣",
-        "傳統轉盤設計清潔較費時"
+        "採用轉盤式設計，爐內底部清潔相對費時",
+        "無燒烤與蒸氣等複合加熱功能"
       ],
       "links": {
         "shopee": null,
@@ -187,9 +187,9 @@
       "categoryId": "microwaves",
       "brand": "Panasonic 國際牌",
       "model": "NN-ST67QS",
-      "name": "Panasonic 國際牌 32L智慧感應變頻微波爐 NN-ST67QS",
-      "tagline": "智慧感應溫控搭配變頻技術，食材加熱更精準",
-      "buyingTip": "在意加熱均勻度與不想手動設定秒數的使用者的好選擇",
+      "name": "Panasonic 國際牌 32L 智慧感應變頻微波爐 NN-ST67QS",
+      "tagline": "搭載智慧濕度/紅外線感應，無需設定時間一鍵自動加熱",
+      "buyingTip": "適合重視操作便利度的族群，透過智慧感測可避免微波過久造成食物乾硬",
       "msrp_twd": 6888,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -197,8 +197,8 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "oven_type": "純微波爐",
@@ -208,12 +208,12 @@
         "infrared_sensor": true
       },
       "pros": [
-        "內建智慧感應，自動判定加熱時間",
-        "32L大容量空間好運用"
+        "配備智慧感應器，自動偵測食物蒸氣溫度完成最適加熱",
+        "32L大容量搭配變頻微波，加熱效率優異"
       ],
       "cons": [
-        "定位為純微波爐無其他複合烹調",
-        "體積較大佔用檯面空間"
+        "傳統轉盤結構較佔用底座高度",
+        "無燒烤或水蒸氣輔助功能"
       ],
       "links": {
         "shopee": null,
@@ -233,15 +233,15 @@
       "brand": "Panasonic 國際牌",
       "model": "NN-BS10EK",
       "name": "Panasonic 國際牌 30L 智慧5in1變頻蒸烘烤氣炸微波爐 NN-BS10EK",
-      "tagline": "集結蒸、烘、烤、氣炸與微波於一身的頂級旗艦水波爐",
-      "buyingTip": "功能極為全面，適合追求廚房家電極致整合的烹飪愛好者",
+      "tagline": "旗艦級5合1全能水波爐，整合蒸氣、烘烤、氣炸與變頻微波",
+      "buyingTip": "功能極為完整且容量達 30L，可完全替代氣炸鍋與電烤箱，適合預算充裕且烹飪需求多元的家庭",
       "msrp_twd": 36900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -253,12 +253,12 @@
         "infrared_sensor": true
       },
       "pros": [
-        "五合一多功能，一機抵多機",
-        "高階紅外線感測與變頻技術加熱精準"
+        "高規格 5in1 功能整合過熱水蒸氣與氣炸，減油健康",
+        "搭載紅外線自動定溫感測，溫控精準防過熱"
       ],
       "cons": [
-        "價格帶偏高，預算需充足",
-        "機身較大需預留擺放空間"
+        "單價較高，適合預算較高且常下廚的消費者",
+        "機身體積與重量較大，需注意擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -322,9 +322,9 @@
       "categoryId": "microwaves",
       "brand": "Sharp 夏普",
       "model": "AX-XW10T",
-      "name": "SHARP夏普 AIoT智慧連網30L水波爐 蒸氣烘烤微波爐 AX-XW10T",
-      "tagline": "結合AIoT智慧連網與過熱水蒸氣技術的高階旗艦水波爐",
-      "buyingTip": "適合喜愛遠端操控、追求健康減油蒸烤料理的科技家庭",
+      "name": "SHARP 夏普 AIoT智慧連網30L水波爐 AX-XW10T",
+      "tagline": "頂級 Healsio 過熱水蒸氣技術，AIoT雲端智慧連網料理",
+      "buyingTip": "採用全蒸氣無微波加熱模式可保留食材營養，支援智慧連網下載食譜，適合追求健康與創意的料理愛好者",
       "msrp_twd": 36800,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -343,12 +343,13 @@
         "infrared_sensor": true
       },
       "pros": [
-        "支援AIoT智慧連網與雲端食譜",
-        "過熱水蒸氣技術健康減油"
+        "專利 Healsio 高溫過熱水蒸氣技術，脫油減鹽保留食物營養",
+        "支援 AIoT 智慧連網，隨時下載豐富雲端自動食譜",
+        "高精度紅外線定溫感測，食材冷凍常溫可同時烹調"
       ],
       "cons": [
-        "高價位機種，入手門檻較高",
-        "連網設定對部分長輩可能較複雜"
+        "單價高昂且功能繁多，需要適應學習期",
+        "水箱與水蒸氣管路需定期清理護養"
       ],
       "links": {
         "shopee": null,
@@ -368,17 +369,17 @@
       "brand": "Sharp 夏普",
       "model": "AX-XS10T",
       "name": "SHARP 夏普 31L 極智烘烤系列水波爐 AX-XS10T",
-      "tagline": "31公升大容量極智烘烤水波爐，輕鬆搞定全家料理",
-      "buyingTip": "夏普水波爐中CP值與功能兼具的熱門系列，適合烘焙與蒸烤需求者",
-      "msrp_twd": 22900,
+      "tagline": "31L大容量極智烘烤水波爐，高CP值過熱水蒸氣健康調理",
+      "buyingTip": "具備 31L 超大容量與 Healsio 水蒸氣核心技術，是夏普中階水波爐中最具性價比的熱門機種",
+      "msrp_twd": 24900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "oven_type": "過熱水蒸氣水波爐",
@@ -388,12 +389,12 @@
         "infrared_sensor": true
       },
       "pros": [
-        "31L大容量爐腔空間寬敞",
-        "具備紅外線感測與過熱水蒸氣"
+        "31 公升大容量搭配雙層烘烤，滿足全家人大份量料理需求",
+        "擁有過熱水蒸氣健康減油去鹽效果，價格相對親民"
       ],
       "cons": [
-        "機身尺寸較深需注意擺放尺寸",
-        "操作面板選項較多需要時間熟悉"
+        "無 AIoT 無線連網擴充食譜功能",
+        "機器深度較大，挑選廚房放置位置時需特別注意"
       ],
       "links": {
         "shopee": null,
@@ -413,8 +414,8 @@
       "brand": "LG 樂金",
       "model": "MJ3965BCP",
       "name": "LG 樂金 39L智慧變頻蒸烘烤微波爐 MJ3965BCP 霧米色",
-      "tagline": "39公升大容量結合蒸、烘、烤與變頻微波，全方位滿足家庭日常料理需求。",
-      "buyingTip": "具備蒸烤與變頻微波功能，適合取代烤箱與微波爐，但體積較大需預留擺放空間。",
+      "tagline": "39公升大容量結合蒸、烘、烤與智慧變頻微波，全方位滿足家庭料理需求。",
+      "buyingTip": "功能齊全適合喜愛烘焙與蒸烤料理的家庭，擺放前請確認廚房空間尺寸。",
       "msrp_twd": 20900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -430,15 +431,15 @@
         "capacity_l": 39,
         "inverter_microwave": true,
         "flatbed_design": false,
-        "infrared_sensor": false
+        "infrared_sensor": null
       },
       "pros": [
-        "39L超大容量可容納全雞與大型烤盤",
+        "具備蒸、烘、烤與微波多合一功能",
         "智慧變頻技術加熱均勻且精準"
       ],
       "cons": [
-        "機身尺寸較大，購買前需確認檯面空間",
-        "價格相對一般純微波爐高"
+        "體積較大需要較多擺放空間",
+        "官方定價較高"
       ],
       "links": {
         "shopee": null,
@@ -458,8 +459,8 @@
       "brand": "LG 樂金",
       "model": "MS4295DIS",
       "name": "LG 樂金 42L智慧變頻微波爐 MS4295DIS 尊爵黑",
-      "tagline": "42L超大容量純微波爐，搭載智慧變頻技術，加熱均勻快速。",
-      "buyingTip": "適合需要大容量來加熱大碗盤或年節料理，且不需要烘烤功能的家庭。",
+      "tagline": "42L超大容量智慧變頻微波爐，滿足大家庭與大份量加熱需求。",
+      "buyingTip": "追求超大容量與變頻精準加熱的實惠選擇。",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -475,15 +476,15 @@
         "capacity_l": 42,
         "inverter_microwave": true,
         "flatbed_design": false,
-        "infrared_sensor": false
+        "infrared_sensor": null
       },
       "pros": [
-        "42L超大容量空間極佳",
-        "變頻控溫讓解凍與加熱更均勻"
+        "42L特大容量可放入大型容器",
+        "智慧變頻火力調節精準"
       ],
       "cons": [
-        "功能單一，僅具備純微波與解凍",
-        "機身深度較深"
+        "無燒烤或蒸氣功能，用途較單一",
+        "機身深度與寬度較大"
       ],
       "links": {
         "shopee": null,
@@ -503,8 +504,8 @@
       "brand": "LG 樂金",
       "model": "MS2535GIK",
       "name": "LG 樂金 25L智慧變頻微波爐 MS2535GIK 霧米色",
-      "tagline": "溫潤霧米色外觀搭配25L變頻微波，美型與效能兼具。",
-      "buyingTip": "若喜愛淺色系居家風格、注重美感，霧米色款式非常適合。",
+      "tagline": "質感霧米色外觀，25L智慧變頻微波滿足日常溫熱需求。",
+      "buyingTip": "重視居家美學與日系簡約風格的租屋或小家庭首選。",
       "msrp_twd": 5290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -520,15 +521,15 @@
         "capacity_l": 25,
         "inverter_microwave": true,
         "flatbed_design": false,
-        "infrared_sensor": false
+        "infrared_sensor": null
       },
       "pros": [
-        "霧米色外觀質感出眾",
-        "變頻微波加熱效率高"
+        "霧米色外型時尚耐看",
+        "變頻溫控加熱均勻"
       ],
       "cons": [
-        "純微波機種無其他複合烹調模式",
-        "淺色外殼需定期維護清潔"
+        "純微波功能無其他複合烹調",
+        "價格比一般傳統微波爐略高"
       ],
       "links": {
         "shopee": null,
@@ -548,8 +549,8 @@
       "brand": "LG 樂金",
       "model": "MS2535GIS",
       "name": "LG 樂金 25L智慧變頻微波爐 MS2535GIS 尊絕黑",
-      "tagline": "25公升小巧身形搭載變頻科技，精準控溫讓日常加熱更便利。",
-      "buyingTip": "適合小家庭或租屋族，兼具容量與變頻精準控溫的實惠選擇。",
+      "tagline": "25公升實用容量搭配智慧變頻，日常加熱高效率。",
+      "buyingTip": "小家庭或租屋族尋求高效能純微波爐的好選擇。",
       "msrp_twd": 4990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -565,15 +566,15 @@
         "capacity_l": 25,
         "inverter_microwave": true,
         "flatbed_design": false,
-        "infrared_sensor": false
+        "infrared_sensor": null
       },
       "pros": [
-        "智慧變頻加熱均勻不局部過熱",
-        "外型簡約時尚好搭配"
+        "變頻加熱均勻且節能",
+        "體積適中不佔空間"
       ],
       "cons": [
-        "無燒烤與蒸氣功能",
-        "轉盤式設計清洗時需拆卸盤子"
+        "無轉盤設計或蒸烤功能較基礎",
+        "操作面板需要習慣"
       ],
       "links": {
         "shopee": null,
@@ -593,8 +594,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NU-SC180B",
       "name": "Panasonic 國際牌 20L蒸氣烘烤爐 NU-SC180B",
-      "tagline": "蒸、烘、烤、炸四機一體，20L精巧設計輕鬆搞定多變料理。",
-      "buyingTip": "適合廚房空間有限但想嘗試蒸氣烘烤與氣炸多功能料理的使用者。",
+      "tagline": "蒸、烘、烤、炸多功能合一，20L精巧尺寸小家庭必備。",
+      "buyingTip": "適合廚房空間有限但想嘗試多樣化蒸烤炸料理的消費者。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -610,15 +611,15 @@
         "capacity_l": 20,
         "inverter_microwave": false,
         "flatbed_design": true,
-        "infrared_sensor": false
+        "infrared_sensor": null
       },
       "pros": [
-        "結合蒸氣、烘烤與氣炸功能CP值高",
-        "無轉盤平面設計好清潔"
+        "結合蒸氣、烘烤與氣炸多功能",
+        "平面爐腔清潔便利"
       ],
       "cons": [
-        "20L容量對大家庭而言稍小",
-        "不具備變頻微波功能"
+        "20L容量較小無法放入大型全雞",
+        "無變頻微波功能"
       ],
       "links": {
         "shopee": null,
@@ -638,8 +639,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NU-SC280W",
       "name": "Panasonic 國際牌 31L蒸氣烘烤爐 NU-SC280W",
-      "tagline": "31L大容量蒸氣烘烤爐，雙渦輪蒸氣與多段溫控實現大份量美味。",
-      "buyingTip": "適合經常烹調多人份料理、重視蒸氣烹調與烘烤品質的家庭。",
+      "tagline": "31L大容量過熱水蒸氣烘烤爐，健康蒸氣與烘焙隨心所欲。",
+      "buyingTip": "適合重視健康飲食、喜歡蒸魚烘焙且有一定容量需求的中小型家庭。",
       "msrp_twd": 16900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -655,15 +656,15 @@
         "capacity_l": 31,
         "inverter_microwave": false,
         "flatbed_design": true,
-        "infrared_sensor": false
+        "infrared_sensor": null
       },
       "pros": [
-        "31L大空間支援多層烘烤與大型食材",
-        "雙渦輪大蒸氣讓料理快速熟透"
+        "31L大空間可一次料理多道菜色",
+        "過熱水蒸氣鎖住營養美味"
       ],
       "cons": [
-        "機身較大且重量不輕",
-        "無微波加熱功能需留意"
+        "機身較大需預留散熱與擺放空間",
+        "價格相對較高"
       ],
       "links": {
         "shopee": null,
@@ -682,9 +683,9 @@
       "categoryId": "microwaves",
       "brand": "Panasonic 國際牌",
       "model": "NN-GF574",
-      "name": "Panasonic國際牌 27公升微電腦變頻燒烤微波爐 NN-GF574",
-      "tagline": "結合變頻微波與燒烤功能，滿足日常多變烹調需求",
-      "buyingTip": "具備變頻與燒烤，適合想嘗試簡單烘烤料理的小家庭",
+      "name": "Panasonic 國際牌 27L 微電腦變頻燒烤微波爐 NN-GF574",
+      "tagline": "27L無轉盤大空間設計，結合變頻微波與燒烤雙合一烹調",
+      "buyingTip": "無轉盤結構大幅擴充爐內可放入的容器形狀且極易清潔，適合需要微波加熱與簡易燒烤食物的家庭",
       "msrp_twd": 8390,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -692,23 +693,23 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "oven_type": "微烤爐 (微波+燒烤)",
         "capacity_l": 27,
         "inverter_microwave": true,
-        "flatbed_design": null,
-        "infrared_sensor": null
+        "flatbed_design": true,
+        "infrared_sensor": false
       },
       "pros": [
-        "搭載變頻微波技術，加熱均勻",
-        "具備燒烤功能增添料理變化"
+        "平面無轉盤設計，有效提升爐內可利用面積且便於拭清潔",
+        "具備變頻微波與燒烤組合功能，料理選擇更多元"
       ],
       "cons": [
-        "容量27公升對大家庭稍顯不足",
-        "無高階紅外線定溫感測"
+        "未配備過熱水蒸氣功能",
+        "無紅外線自動定溫感測器"
       ],
       "links": {
         "shopee": null,
@@ -727,9 +728,9 @@
       "categoryId": "microwaves",
       "brand": "Panasonic 國際牌",
       "model": "NN-SF564",
-      "name": "Panasonic國際27L微電腦變頻微波爐 NN-SF564",
-      "tagline": "無轉盤平面爐腔設計，大空間更好清理",
-      "buyingTip": "推薦給重視爐腔清潔難易度、常加熱大份量便當的使用者",
+      "name": "Panasonic 國際牌 27L 微電腦變頻微波爐 NN-SF564",
+      "tagline": "無轉盤平面底板設計，髒污一擦即淨，擺放空間更大",
+      "buyingTip": "偏好無轉盤平面爐腔且僅需純微波加熱者的優質中階首選",
       "msrp_twd": 6890,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -737,23 +738,23 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "oven_type": "純微波爐",
         "capacity_l": 27,
         "inverter_microwave": true,
         "flatbed_design": true,
-        "infrared_sensor": null
+        "infrared_sensor": false
       },
       "pros": [
-        "無轉盤平面設計，擦拭清潔超輕鬆",
-        "變頻微波加熱均勻穩定"
+        "平面無轉盤設計，大大簡化擦拭清潔流程",
+        "變頻微波技術，提供穩定均勻的微波輸出"
       ],
       "cons": [
-        "功能單純為純微波爐",
-        "價格比一般傳統轉盤微波爐稍高"
+        "缺少燒烤與蒸氣加熱功能",
+        "價格相較同容量轉盤式微波爐略高"
       ],
       "links": {
         "shopee": null,

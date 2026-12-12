@@ -1,6 +1,6 @@
 {
   "categoryId": "tvs",
-  "lastUpdated": "2026-12-12T22:29:06+08:00",
+  "lastUpdated": "2026-12-12T23:05:29+08:00",
   "products": [
     {
       "id": "lg-oled55c4pta",
@@ -188,8 +188,8 @@
       "brand": "LG 樂金",
       "model": "OLED65C5PTA",
       "name": "LG 65型 4K OLED 120Hz C5極緻系列智慧顯示器",
-      "tagline": "C系列經典極致 OLED，兼具頂級遊戲性能與卓越影音饗宴",
-      "buyingTip": "若有影音與次世代家機遊玩需求，C系列為性價比與規格兼具的最佳首選。",
+      "tagline": "極致對比 OLED 畫質搭配 AI 晶片，影音玩家首選",
+      "buyingTip": "組合包包含聲霸，適合一次購足頂級家庭劇院體驗的消費者。",
       "msrp_twd": 84990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -204,16 +204,16 @@
         "screen_size_inch": 65,
         "panel_type": "OLED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 4,
+        "hdmi_2_1_ports": null,
         "smart_os": "webOS"
       },
       "pros": [
-        "支援 120Hz 原生更新率與完整的 HDMI 2.1 規格",
-        "webOS 系統流暢且應用程式豐富"
+        "OLED 自體發光面板提供完美黑階與極佳對比",
+        "120Hz 原生更新率支援次世代遊戲主機"
       ],
       "cons": [
-        "內建喇叭表現中規中矩，建議搭配 Soundbar",
-        "極亮環境下反光需注意擺放位置"
+        "售價較高且為組合包裝",
+        "極亮環境下反光需注意"
       ],
       "links": {
         "shopee": null,
@@ -457,9 +457,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-75XR50",
-      "name": "Sony BRAVIA 5 75型 XR Mini LED 4K HDR Google TV 顯示器 Y-75XR50",
-      "tagline": "75吋大畫面搭載 Mini LED 與 XR 晶片，展現極致對比度。",
-      "buyingTip": "適合預算充足且追求頂級劇院大畫面的消費者。",
+      "name": "Sony BRAVIA 5 75吋 XR Mini LED 4K HDR Google TV 顯示器",
+      "tagline": "75吋超大視野 Mini LED 顯示器，細膩控光與極致對比。",
+      "buyingTip": "適合大坪數客廳，需注意壁掛牆面承重與安裝空間。",
       "msrp_twd": 69900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -478,12 +478,12 @@
         "smart_os": "Google TV"
       },
       "pros": [
-        "搭載 Mini LED 背光技術，控光表現出色",
-        "內建 Google TV，智慧影音串流資源豐富"
+        "Mini-LED 背光技術帶來優異的區域控光表現",
+        "搭載 Google TV 系統，影音串流資源豐富"
       ],
       "cons": [
-        "機身較大需預留安裝空間",
-        "價格定位偏高"
+        "75吋體積龐大，運送與安裝需專業評估",
+        "官方規格部分細節未完全公開"
       ],
       "links": {
         "shopee": null,
@@ -502,9 +502,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-75XR70",
-      "name": "SONY 75型 BRAVIA 7 Mini LED 4K 智慧電視",
-      "tagline": "XR 認知智慧晶片加持，精準控光與極致亮度的次世代劇院",
-      "buyingTip": "追求高亮度與控光表現的進階影迷，75吋黃金大尺寸首選。",
+      "name": "SONY BRAVIA 7 75型 XR Mini LED 4K 120Hz 智慧電視",
+      "tagline": "旗艦級 XR 認知晶片結合 Mini-LED 高亮度",
+      "buyingTip": "適合追求極致畫質與遊戲流暢度的影音玩家。",
       "msrp_twd": 76990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -519,16 +519,16 @@
         "screen_size_inch": 75,
         "panel_type": "Mini-LED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 2,
+        "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "BRAVIA 7 系列具備極佳的區域控光能力",
-        "支援 Google TV，操作介面直覺友善"
+        "支援 120Hz 高更新率與頂級 XR 晶片",
+        "Mini-LED 控光精準，對比度高"
       ],
       "cons": [
-        "體積龐大，安裝時需確認搬運與壁掛耐重",
-        "售價定位較高"
+        "價格偏高",
+        "機身厚度因背光模組較厚"
       ],
       "links": {
         "shopee": null,
@@ -592,9 +592,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-98XR50",
-      "name": "Sony BRAVIA 5 98型 XR Mini LED 4K HDR Google TV 顯示器",
-      "tagline": "98吋巨型劇院級面板，極致震撼的旗艦視覺體驗。",
-      "buyingTip": "專為豪宅或大型視听室設計，購買前務必確認電梯與樓梯運送動線。",
+      "name": "SONY BRAVIA 5 Mini LED 98吋4K智慧電視",
+      "tagline": "98吋巨幅 Mini-LED 劇院級視覺震撼",
+      "buyingTip": "購買前務必確認家中電梯與客廳壁面空間是否能容納巨大尺寸。",
       "msrp_twd": 249900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -606,19 +606,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "screen_size_inch": 85,
+        "screen_size_inch": null,
         "panel_type": "Mini-LED",
-        "refresh_rate_hz": 120,
+        "refresh_rate_hz": null,
         "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "98吋超大螢幕，無與倫比的沉浸感",
-        "頂級 XR 晶片與 Mini-LED 結合，大尺寸畫質依然細膩"
+        "98吋超大螢幕帶來無與倫比的沉浸感",
+        "Mini-LED 背光技術提供高亮度與區域控光"
       ],
       "cons": [
-        "價格極為高昂",
-        "體積與重量極大，安裝與搬運成本高"
+        "價格昂貴，安裝門檻高",
+        "耗電量與重量均十分驚人"
       ],
       "links": {
         "shopee": null,
@@ -638,8 +638,8 @@
       "brand": "Sony 索尼",
       "model": "Y-55XR70",
       "name": "Sony 4K BRAVIA 7 Mini LED 55吋智慧聯網電視 Y-55XR70",
-      "tagline": "Mini-LED背光技術，帶來深邃黑階與高亮度表現",
-      "buyingTip": "追求高對比畫質與 Mini-LED 精準控光的55吋首選。",
+      "tagline": "頂級 Mini-LED 顯示技術，帶來極致黑階與亮麗畫質",
+      "buyingTip": "適合追求旗艦級影音體驗與精準控光的家庭劇院愛好者。",
       "msrp_twd": 42888,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -654,16 +654,16 @@
         "screen_size_inch": 55,
         "panel_type": "Mini-LED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 2,
+        "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "Mini-LED 背光控光精準，對比度極佳",
-        "色彩表現飽和，支援 4K HDR 高畫質"
+        "採用高階 Mini-LED 背光技術",
+        "搭載 Google TV 系統，串流資源豐富"
       ],
       "cons": [
-        "價格比一般傳統 LED 電視稍高",
-        "內建音效表現中規中矩，建議搭配聲霸"
+        "價格相對昂貴",
+        "機身厚度可能較傳統 LED 稍厚"
       ],
       "links": {
         "shopee": null,
@@ -682,9 +682,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "XRM-85X90L",
-      "name": "Sony BRAVIA 85吋 XRM-85X90L 4K LED Google TV 高畫質電視",
-      "tagline": "超大85吋劇院級享受，極致對比與Google TV智慧體驗",
-      "buyingTip": "適合客廳空間寬敞、追求震撼大螢幕與頂級影音體驗的家庭。",
+      "name": "SONY BRAVIA 85吋 XRM-85X90L 4K LED Google TV",
+      "tagline": "經典直下式 LED 85吋大螢幕高畫質電視",
+      "buyingTip": "成熟的 LED 控光技術，提供大尺寸的穩定畫質與高可靠度。",
       "msrp_twd": 99900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -699,16 +699,16 @@
         "screen_size_inch": 85,
         "panel_type": "LED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 2,
+        "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "85吋超大螢幕，具備極佳視覺震撼感",
-        "搭載 Google TV，智慧串流應用豐富流暢"
+        "85吋大螢幕性價比高",
+        "XR 認知晶片影像處理能力出色"
       ],
       "cons": [
-        "體積龐大，購買前務必確認電梯與擺放空間尺寸",
-        "售價較高，對一般預算有限的消費者門檻較大"
+        "LED 區域控光數量較 Mini-LED 少",
+        "暗景可能出現輕微光暈"
       ],
       "links": {
         "shopee": null,
@@ -727,9 +727,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-85XR50",
-      "name": "Sony BRAVIA 5 85型 XR Mini LED 4K HDR Google TV 顯示器 Y-85XR50",
-      "tagline": "85吋巨幕 Mini LED，將頂級劇院搬進家中。",
-      "buyingTip": "購買前務必確認電梯與客廳通道尺寸是否能順利搬運。",
+      "name": "Sony BRAVIA 5 85吋 XR Mini LED 4K HDR Google TV 顯示器",
+      "tagline": "85吋巨幕 Mini LED，打造劇院級的震撼視覺享受。",
+      "buyingTip": "購買前務必確認電梯、樓梯與客廳擺放空間是否足夠。",
       "msrp_twd": 129900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -741,19 +741,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "screen_size_inch": null,
+        "screen_size_inch": 85,
         "panel_type": "Mini-LED",
         "refresh_rate_hz": null,
         "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "85吋震撼視覺體驗",
-        "Mini LED 控光細緻減少暈光"
+        "85吋超大螢幕提供身臨其境的沉浸感",
+        "Mini-LED 支援精準控光減少暈光"
       ],
       "cons": [
-        "機身重量與體積龐大",
-        "售價與安裝門檻較高"
+        "機身巨大且重量高，安裝限制較多",
+        "售價與後續維護成本較高"
       ],
       "links": {
         "shopee": null,
@@ -773,8 +773,8 @@
       "brand": "Sony 索尼",
       "model": "Y-43S20M2",
       "name": "Sony BRAVIA 2II 43型 4K Google TV 顯示器 Y-43S20M2",
-      "tagline": "小空間首選，Sony 4K 入門高畫質智慧電視",
-      "buyingTip": "適合房間、書房等小坪數空間，預算有限者的Sony入門款。",
+      "tagline": "小空間首選 4K 智慧顯示器，享受 Sony 經典畫質",
+      "buyingTip": "適合臥室、書房或小坪數空間的入門 4K 電視。",
       "msrp_twd": 17900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -793,12 +793,12 @@
         "smart_os": "Google TV"
       },
       "pros": [
-        "43吋小巧尺寸，適合臥室與書房",
-        "售價親民，享有大品牌品質保證"
+        "尺寸小巧不佔空間",
+        "價格親民好入手"
       ],
       "cons": [
-        "原生更新率僅 60Hz，不適合次世代主機高效能遊戲",
-        "無區域控光，暗部細節表現普通"
+        "僅支援 60Hz 更新率",
+        "無進階區域控光技術"
       ],
       "links": {
         "shopee": null,
@@ -817,9 +817,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-55XR50",
-      "name": "Sony BRAVIA 5 55型 XR Mini LED 4K Google TV 顯示器",
-      "tagline": "55吋 Mini-LED 強悍控光，畫質與流暢度完美平衡",
-      "buyingTip": "主流客廳的最佳尺寸與高階 Mini-LED 畫質組合。",
+      "name": "Sony BRAVIA 5 55吋 XR Mini LED 4K HDR Google TV 顯示器 Y-55XR50",
+      "tagline": "中階 Mini-LED 震撼登場，XR 認知晶片強化極致影音",
+      "buyingTip": "預算適中又想體驗 Mini-LED 高對比畫質的最佳選擇。",
       "msrp_twd": 36900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -834,16 +834,16 @@
         "screen_size_inch": 55,
         "panel_type": "Mini-LED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 2,
+        "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "採用 Mini-LED 技術，黑階與亮度表現極佳",
-        "支援 120Hz 更新率，滿足 PS5 等遊戲玩家需求"
+        "搭載 Mini-LED 背光與 XR 晶片",
+        "CP 值高的 55 吋大螢幕選擇"
       ],
       "cons": [
-        "價格略高於一般 LED 機種",
-        "厚度因背光模組比 OLED 略厚一些"
+        "價格高於一般 LED 機型",
+        "音效表現中等，建議搭配聲霸"
       ],
       "links": {
         "shopee": null,
@@ -862,9 +862,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-65XR50",
-      "name": "Sony BRAVIA 5 65吋 XR Mini LED 4K HDR Google TV 顯示器 Y-65XR50",
-      "tagline": "65吋黃金尺寸 Mini LED 顯示器，影音娛樂絕佳選擇。",
-      "buyingTip": "客廳觀賞距離約 2.5 至 3 公尺的理想配置。",
+      "name": "Sony BRAVIA 5 65吋 XR Mini LED 4K HDR Google TV 顯示器",
+      "tagline": "65吋黃金尺寸 Mini LED，兼具高畫質與智慧串流體驗。",
+      "buyingTip": "主流客廳升級 4K HDR 與 Mini LED 控光的極佳選擇。",
       "msrp_twd": 43900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -876,19 +876,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "screen_size_inch": null,
+        "screen_size_inch": 65,
         "panel_type": "Mini-LED",
         "refresh_rate_hz": null,
         "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "65吋主流規格適合多數台灣客廳",
-        "XR 晶片影像優化效果顯著"
+        "65吋適合多數現代家庭客廳配置",
+        "Sony XR 影像晶片帶來優秀的色彩還原"
       ],
       "cons": [
-        "未明確標示原生更新率細節",
-        "腳架設計需注意電視櫃寬度"
+        "原生更新率與連接埠詳細規格需進一步確認",
+        "價格定位略高於一般 LED 機型"
       ],
       "links": {
         "shopee": null,
@@ -907,9 +907,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-65XR80",
-      "name": "Sony BRAVIA 8 65吋 XR OLED 4K HDR Google TV 顯示器 Y-65XR80",
-      "tagline": "OLED 自發光面板帶來深邃黑階與極致對比。",
-      "buyingTip": "追求電影級真實色彩與黑階表現的發燒友首選。",
+      "name": "Sony BRAVIA 8 65吋 XR OLED 4K HDR Google TV 顯示器",
+      "tagline": "OLED 自體發光技術，呈現極致純黑與豐富色彩層次。",
+      "buyingTip": "適合追求電影級暗部表現與高階畫質的視聽玩家。",
       "msrp_twd": 93900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -921,19 +921,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "screen_size_inch": null,
+        "screen_size_inch": 65,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "OLED 面板無限對比度與完美黑階",
-        "Google TV 系統操作流暢直覺"
+        "OLED 面板帶來完美黑階與對比度",
+        "XR 晶片提供強大的智慧影像處理能力"
       ],
       "cons": [
-        "OLED 峰值亮度相較 Mini-LED 略低",
-        "價格定位偏高"
+        "OLED 面板價格相對高昂",
+        "高亮度環境下需注意反光問題"
       ],
       "links": {
         "shopee": null,
@@ -952,9 +952,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-65XR80M2",
-      "name": "SONY 65型 BRAVIA 8 II 4K QD-OLED 旗艦智慧顯示器",
-      "tagline": "QD-OLED 色彩革命，帶來更廣色域與極致亮度的旗艦畫質",
-      "buyingTip": "追求頂級發燒級畫質、色彩飽和度與完美黑階的視聽玩家首選。",
+      "name": "SONY BRAVIA 8 II 65型旗艦 QD-OLED 智慧電視",
+      "tagline": "次世代 QD-OLED 色彩與自體發光極致對比",
+      "buyingTip": "追求頂級電影院色彩還原度與完美黑階玩家的夢幻逸品。",
       "msrp_twd": 114900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -969,16 +969,16 @@
         "screen_size_inch": 65,
         "panel_type": "QD-OLED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 2,
+        "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "QD-OLED 面板帶來無與倫比的色彩表現與亮度",
-        "XR 晶片提供頂級的音效與畫質優化"
+        "QD-OLED 面板帶來更廣色域與高亮度表現",
+        "支援 120Hz 與頂級影音處理晶片"
       ],
       "cons": [
-        "價格昂貴，屬於旗艦級定位",
-        "極亮環境下黑色表現可能受量子點特性影響微幅降低"
+        "售價極高",
+        "日常使用需注意烙印預防機制"
       ],
       "links": {
         "shopee": null,
@@ -997,9 +997,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-65XR30M2",
-      "name": "SONY BRAVIA 3II 65型 4K 120Hz Google TV 智慧液晶顯示器",
-      "tagline": "Sony 影像處理技術下放，平易近人的 4K 智慧聯網大螢幕",
-      "buyingTip": "預算有限但堅持 Sony 品牌色彩科學與 Google TV 生態系的消費者必看。",
+      "name": "SONY BRAVIA 3II 65型 4K 120Hz 智慧電視",
+      "tagline": "高性價比的 65 吋 4K 娛樂大螢幕",
+      "buyingTip": "預算有限但堅持 Sony 品牌品質的入門好選擇。",
       "msrp_twd": 37900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1018,12 +1018,12 @@
         "smart_os": "Google TV"
       },
       "pros": [
-        "Sony 品牌價格相對親民",
-        "支援 120Hz 與 Google TV 系統"
+        "具備 120Hz 更新率與 Google TV 系統",
+        "價格相對親民好入手"
       ],
       "cons": [
-        "一般 LED 面板在暗室中的黑階表現不及 OLED",
-        "高階影像晶片功能有所閹割"
+        "一般 LED 面板對比度不及 OLED",
+        "HDR 峰值亮度有限"
       ],
       "links": {
         "shopee": null,
@@ -1042,9 +1042,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-55XR70M2",
-      "name": "SONY 索尼 BRAVIA 7II 55型 True RGB 4K 120Hz XR HDR Google TV 顯示器",
-      "tagline": "搭載 XR 晶片與 Mini-LED 技術，展現極致對比與真實色彩的旗艦智慧電視。",
-      "buyingTip": "適合追求頂級畫質影音體驗與次世代遊戲玩家的 55 吋高階首選。",
+      "name": "SONY 索尼 BRAVIA 7II 55型 4K 120Hz Google TV顯示器",
+      "tagline": "極致 XR 晶片與 Mini-LED 頂級畫質，影音玩家首選",
+      "buyingTip": "支援 120Hz 高更新率與 Google TV，適合追求頂級畫質的劇院與遊戲玩家。",
       "msrp_twd": 56900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1059,16 +1059,16 @@
         "screen_size_inch": 55,
         "panel_type": "Mini-LED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 2,
+        "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "搭載最新 XR 晶片，分區控光與色彩表現極佳",
-        "支援 120Hz 高更新率與 Google TV 豐富生態"
+        "搭載最新的 XR 認知晶片，控光與色彩表現極佳",
+        "內建 Google TV 系統，串流資源豐富操作流暢"
       ],
       "cons": [
-        "官方定價較高，入手門檻大",
-        "僅部分 HDMI 埠支援完整 2.1 規格"
+        "官方售價較高，CP 值考量需多加評估",
+        "機身重量與厚度因背光模組需注意安裝空間"
       ],
       "links": {
         "shopee": null,
@@ -1078,7 +1078,7 @@
         "official": "https://store.sony.com.tw/product/Y-55XR70M2"
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -1132,9 +1132,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-65XR70M2",
-      "name": "SONY 索尼 BRAVIA 7II 65型 XR RGB LED 4K HDR Google TV 顯示器",
-      "tagline": "65 吋大螢幕結合頂尖 XR 影像處理技術，打造劇院級的視聽震撼。",
-      "buyingTip": "適合客廳空間較大、追求大尺寸沈浸感與頂級畫質的家庭。",
+      "name": "SONY 索尼 BRAVIA 7II 65型 4K 120Hz Google TV顯示器",
+      "tagline": "65型大螢幕 Mini-LED 旗艦享受，沉浸式視聽體驗",
+      "buyingTip": "適合客廳空間較大、追求大畫面與極致對比度的消費者。",
       "msrp_twd": 66900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1149,16 +1149,16 @@
         "screen_size_inch": 65,
         "panel_type": "Mini-LED",
         "refresh_rate_hz": 120,
-        "hdmi_2_1_ports": 2,
+        "hdmi_2_1_ports": null,
         "smart_os": "Google TV"
       },
       "pros": [
-        "65 吋大視野搭配精準區域控光，黑階表現深邃",
-        "內建 Google TV 系統操作直覺流暢"
+        "65吋黃金大尺寸，完美營造家庭劇院氛圍",
+        "優異的區域控光與 XR 影像升頻技術"
       ],
       "cons": [
-        "機身重量與體積較大，安裝需預留足夠空間",
-        "價格定位偏高"
+        "價格帶偏高，對預算有限制的使用者門檻較高",
+        "搬運與壁掛需要專業安裝團隊協助"
       ],
       "links": {
         "shopee": null,
@@ -1168,7 +1168,7 @@
         "official": "https://store.sony.com.tw/product/Y-65XR70M2"
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -1177,9 +1177,9 @@
       "categoryId": "tvs",
       "brand": "Samsung 三星",
       "model": "55UA8500",
-      "name": "Samsung 三星 55型 4K 智慧顯示器液晶電視",
-      "tagline": "金屬纖薄邊框設計，結合智慧聯網，打造高 CP 值視聽體驗。",
-      "buyingTip": "預算有限又想要大品牌與美型外觀的入門消費者首選。",
+      "name": "Samsung 三星 55型 4K 金屬纖薄邊框智慧顯示器",
+      "tagline": "金屬纖薄外型結合智慧聯網，家庭娛樂超值首選",
+      "buyingTip": "附帶 K歌音響與無線麥克風組合，適合喜歡在家歡唱與日常追劇的家庭。",
       "msrp_twd": 15900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1198,12 +1198,12 @@
         "smart_os": "Tizen"
       },
       "pros": [
-        "價格親民，CP 值極高",
-        "金屬纖薄邊框外型時尚美觀"
+        "售價親民且搭贈 K歌音響組，娛樂性高",
+        "金屬纖薄外型，美觀且不佔空間"
       ],
       "cons": [
-        "原生更新率僅 60Hz，不適合高階競技遊戲玩家",
-        "面板基礎規格較陽春"
+        "原生更新率僅 60Hz，不適合高階次世代遊戲主機",
+        "標準 LED 面板在黑階表現與對比度較 OLED 遜色"
       ],
       "links": {
         "shopee": null,
@@ -1213,7 +1213,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -1222,9 +1222,9 @@
       "categoryId": "tvs",
       "brand": "Samsung 三星",
       "model": "75Q7F",
-      "name": "Samsung 三星 75型 QLED 4K 智慧顯示器",
-      "tagline": "QLED 量子點顯色技術，大尺寸 75 吋沉浸式震撼視野。",
-      "buyingTip": "適合寬敞客廳，追求大螢幕色彩飽和與廣視角的家庭。",
+      "name": "Samsung 三星 75型 QLED 4K Vision AI 智慧顯示器",
+      "tagline": "超大 75 吋 QLED 量子點顯色，AI 智慧畫質升級",
+      "buyingTip": "適合大坪數客廳，QLED 色彩表現鮮明且具備 AI 影像優化技術。",
       "msrp_twd": 36900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1243,12 +1243,12 @@
         "smart_os": "Tizen"
       },
       "pros": [
-        "QLED 量子點技術帶來豐富的色彩飽和度",
-        "75 吋大螢幕視覺震撼力十足"
+        "75 吋超大視野搭配 QLED 量子點技術，色彩飽和度高",
+        "內建 Vision AI 技術自動調整觀影畫質與音效"
       ],
       "cons": [
-        "擺放空間需求大，搬運與安裝較費力",
-        "動態更新率為基本款"
+        "螢幕尺寸極大，購買前務必確認電梯與客廳牆面尺寸",
+        "原生更新率為 60Hz"
       ],
       "links": {
         "shopee": null,
@@ -1258,7 +1258,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -1358,8 +1358,8 @@
       "brand": "Sony 索尼",
       "model": "Y-50XR30M2",
       "name": "Sony BRAVIA 3II 50型 4K 120Hz Google TV 顯示器",
-      "tagline": "50吋中型黃金尺寸，兼具120Hz高更新率與高CP值",
-      "buyingTip": "適合一般臥室或中小型客廳，遊戲與影音兼顧。",
+      "tagline": "支援高更新率與 Apple 認證，娛樂體驗全面升級",
+      "buyingTip": "50 吋黃金尺寸，適合中小坪數客廳或主臥室使用。",
       "msrp_twd": 26900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1378,12 +1378,12 @@
         "smart_os": "Google TV"
       },
       "pros": [
-        "50吋尺寸適中，擺放彈性高",
-        "支援 120Hz 更新率，日常娛樂與輕度遊戲流暢"
+        "原生 120Hz 高更新率流暢度佳",
+        "支援 Apple 認證與 Google TV"
       ],
       "cons": [
-        "對比度與控光表現不及 Mini-LED 機種",
-        "高階影音規格相對精簡"
+        "非 Mini-LED 或 OLED 面板",
+        "暗部對比表現中規中矩"
       ],
       "links": {
         "shopee": null,
