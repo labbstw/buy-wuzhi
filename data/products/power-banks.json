@@ -1,6 +1,6 @@
 {
   "categoryId": "power-banks",
-  "lastUpdated": "2026-12-12T15:11:08+08:00",
+  "lastUpdated": "2026-12-12T15:41:16+08:00",
   "products": [
     {
       "id": "anker-737-powercore-24k",
@@ -53,16 +53,16 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "磁吸自帶線行動電源 10000 33W",
-      "name": "小米 Xiaomi 磁吸自帶線行動電源 10000 33W",
-      "tagline": "磁吸無線與自帶線雙模式，搭配 33W 快充的全能型行動電源。",
-      "buyingTip": "追求功能大滿貫、既要磁吸又要自帶線與快充的性價比首選。",
+      "name": "Xiaomi 磁吸自帶線行動電源 10000 33W",
+      "tagline": "磁吸無線與自帶快充線二合一，雙重供電彈性十足",
+      "buyingTip": "兼具磁吸便利性與有線高瓦數快充的多功能萬用款",
       "msrp_twd": 799,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
@@ -75,12 +75,12 @@
         "weight_g": null
       },
       "pros": [
-        "具備磁吸與自帶線雙重便利性",
-        "提供 33W 優秀快充效能與高性價比"
+        "同時支援磁吸無線充電與 33W 有線自帶線快充",
+        "10000mAh 黃金容量，兼顧續航與可攜性"
       ],
       "cons": [
-        "功能豐富導致厚度與重量略增",
-        "無線充電發熱情況需視使用環境而定"
+        "機身厚度相較單純磁吸薄型款略厚一些",
+        "無線與有線同時輸出時會分配功率"
       ],
       "links": {
         "shopee": null,
@@ -427,34 +427,34 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "自帶線行動電源 10000 口袋版",
-      "name": "小米 Xiaomi 自帶線行動電源 10000 口袋版",
-      "tagline": "極致迷你的口袋尺寸，內建線材隨充隨走。",
-      "buyingTip": "追求極佳便攜性、喜歡放入口袋或小包包的消費者首選。",
+      "name": "Xiaomi 自帶線行動電源 10000 口袋版",
+      "tagline": "迷你體積好攜帶，整合自帶線帶來超高實用度",
+      "buyingTip": "注重極致可攜性與價格 CP 值的輕度用戶首選",
       "msrp_twd": 549,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "capacity_mah": 10000,
-        "max_output_w": null,
+        "max_output_w": 22.5,
         "qi2_magsafe": false,
         "built_in_cable": true,
         "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "口袋型迷你體積好攜帶",
-        "具備自帶線便利性高"
+        "口袋版小巧機身，放入小包無負擔",
+        "價格平易近人，CP 值極高"
       ],
       "cons": [
-        "未強調超高輸出瓦數",
-        "無無線充電支援"
+        "最高輸出功率僅 22.5W，對平板與筆電充電較慢",
+        "無自帶 AC 插頭，需額外準備充電頭充電"
       ],
       "links": {
         "shopee": null,
@@ -473,34 +473,34 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "自帶線行動電源 10000 165W",
-      "name": "小米 Xiaomi 自帶線行動電源 10000 165W",
-      "tagline": "支援高達 165W 強悍輸出，筆電與手機都能快速回血。",
-      "buyingTip": "適合需要同時對多款高效能設備（如高階筆電、旗艦手機）快充的商務族。",
+      "name": "Xiaomi 自帶線行動電源 10000 165W",
+      "tagline": "165W 超大功率極速快充，為筆電與多設備提供強勁電力",
+      "buyingTip": "適合需隨身為高效能筆電或多設備同時快充的高階用戶",
       "msrp_twd": 1199,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "capacity_mah": 10000,
-        "max_output_w": 165,
+        "max_output_w": 120,
         "qi2_magsafe": false,
         "built_in_cable": true,
         "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "擁有驚人的 165W 單孔/總輸出瓦數",
-        "內建線材並支援高功率設備"
+        "單孔/總輸出功率表現優異，可滿足筆電急充需求",
+        "整合自帶快充線，外出充電極簡化"
       ],
       "cons": [
-        "價格相對一般行動電源稍高",
-        "10000mAh 容量在高功率輸出下耗電較快"
+        "高功率輸出時發熱量相對較高",
+        "10000mAh 容量在高功率供電下消耗較快"
       ],
       "links": {
         "shopee": null,
@@ -565,10 +565,10 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "纖薄磁吸行動電源 5000 15W",
-      "name": "小米 Xiaomi 纖薄磁吸行動電源 5000 15W 石墨黑",
-      "tagline": "輕薄磁吸設計，無線充電隨放隨吸",
-      "buyingTip": "適合日常輕便外出、支援磁吸無線充電的手機使用者，可當作應急備用電源。",
-      "msrp_twd": 1199,
+      "name": "Xiaomi 纖薄磁吸行動電源 5000 15W",
+      "tagline": "極致纖薄美型機身，無線磁吸貼合即充超便利",
+      "buyingTip": "iPhone 或支援磁吸無線充電手機用戶，追求輕薄無負擔的手感首選",
+      "msrp_twd": 1299,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -580,19 +580,19 @@
       "last_updated": "2026-12-12",
       "specs": {
         "capacity_mah": 5000,
-        "max_output_w": 15.0,
+        "max_output_w": 15,
         "qi2_magsafe": true,
         "built_in_cable": false,
         "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "輕薄好攜帶，磁吸無線充電不擋手",
-        "石墨黑外型簡約時尚"
+        "支援磁吸無線充電，吸附便能隨身補電",
+        "纖薄輕巧設計，手持邊充邊用不卡手"
       ],
       "cons": [
-        "5000mAh容量較小，僅適合應急補電",
-        "無線充電效率較有線低"
+        "5000mAh 容量較小，約僅能提供手機完整充電一次",
+        "無線充電轉換效率略低於有線直充"
       ],
       "links": {
         "shopee": null,
@@ -657,9 +657,9 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "自帶線行動電源 20000 22.5W",
-      "name": "小米 Xiaomi 自帶線行動電源 20000 22.5W",
-      "tagline": "超大電量與自帶線設計，出門不必再帶充電線",
-      "buyingTip": "20000mAh大容量可滿足多日外出需求，但體積與重量會較為扎實。",
+      "name": "Xiaomi 自帶線行動電源 20000 22.5W",
+      "tagline": "超大電量加持自帶線，高性價比的日常備用電站",
+      "buyingTip": "重視高容量與預算優先，主要為手機與配件充電的消費者",
       "msrp_twd": 649,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -679,12 +679,12 @@
         "weight_g": null
       },
       "pros": [
-        "內建充電線，日常出行更便利",
-        "20000mAh大容量，續航力持久"
+        "售價親民，擁有 20000mAh 大容量最高 CP 值",
+        "自帶線設計免攜帶額外線材"
       ],
       "cons": [
-        "體積與重量較大，攜帶負擔稍重",
-        "最高輸出22.5W，不支援超高速筆電充電"
+        "輸出最高僅 22.5W，無法為筆電有效充電",
+        "機身較厚重，重量感明顯"
       ],
       "links": {
         "shopee": null,
@@ -703,9 +703,9 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "自帶線行動電源 20000 67W",
-      "name": "小米 Xiaomi 自帶線行動電源 20000 67W",
-      "tagline": "大容量高功率，支援筆電與多設備快速充電",
-      "buyingTip": "具備67W高輸出與大容量，適合需要幫輕薄筆電或多裝置快充的使用者。",
+      "name": "Xiaomi 自帶線行動電源 20000 67W",
+      "tagline": "20000mAh 大容量與 67W 快充兼備，長途旅行電量神隊友",
+      "buyingTip": "適合出差旅行、需要同時滿足手機與輕薄筆電快充的需求",
       "msrp_twd": 1099,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -718,19 +718,19 @@
       "last_updated": "2026-12-12",
       "specs": {
         "capacity_mah": 20000,
-        "max_output_w": 67.0,
+        "max_output_w": 67,
         "qi2_magsafe": false,
         "built_in_cable": true,
         "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "67W高功率輸出，可支援筆電充電",
-        "自帶充電線設計，收納使用皆方便"
+        "20000mAh 充裕容量，補電多次免擔心",
+        "支援 67W 高速輸出，可充輕薄型 Type-C 筆記型電腦"
       ],
       "cons": [
-        "售價相對較高",
-        "重量較重"
+        "大容量導致整體重量較沉重",
+        "體積較大不適合放口袋"
       ],
       "links": {
         "shopee": null,
@@ -933,16 +933,16 @@
       "categoryId": "power-banks",
       "brand": "Xiaomi 小米",
       "model": "自帶線行動電源 20000 45W",
-      "name": "小米 Xiaomi 自帶線行動電源 20000 45W",
-      "tagline": "大容量 20000mAh 與自帶線設計，長途旅行與重度使用者必備。",
-      "buyingTip": "適合經常出差、長途旅行或多台裝置需要長時間續航的使用者。",
+      "name": "Xiaomi 自帶線行動電源 20000 45W",
+      "tagline": "45W 實用中高功率搭配大容量，多設備外出的實惠之選",
+      "buyingTip": "適合需要大容量且欲為 Switch 或 Steam Deck 等裝置補電的玩家",
       "msrp_twd": 1099,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
@@ -955,12 +955,12 @@
         "weight_g": null
       },
       "pros": [
-        "超大 20000mAh 容量續航力持久",
-        "自帶線配置免除另外帶線的困擾"
+        "45W 輸出可順暢為遊戲掌機與輕薄筆電充電",
+        "20000mAh 超大續航實用度高"
       ],
       "cons": [
-        "體積與重量會比 10000mAh 款式重",
-        "無法放入口袋隨身攜帶"
+        "體積與重量較大，不便隨身收納於小包",
+        "不支援磁吸功能"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "mice",
-  "lastUpdated": "2026-12-12T15:13:04+08:00",
+  "lastUpdated": "2026-12-12T15:43:01+08:00",
   "products": [
     {
       "id": "logitech-mx-master-3s",
@@ -51,10 +51,10 @@
       "id": "logitech-g-pro-x-superlight-2",
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
-      "model": "G Pro X SUPERLIGHT 2",
-      "name": "Logitech G Pro X SUPERLIGHT 2 無線輕量化電競滑鼠",
-      "tagline": "頂尖職業選手標配，LIGHTFORCE 混合微動超輕量電競鼠。",
-      "buyingTip": "追求頂級規格與極致輕量化無庸置疑的旗艦首選。",
+      "model": "G PRO X SUPERLIGHT 2",
+      "name": "羅技 G PRO X SUPERLIGHT 2 無線輕量化電競滑鼠",
+      "tagline": "旗艦級 60g 超輕量電競神器，升級 LIGHTFORCE 微動與 8K 輪詢率",
+      "buyingTip": "職業選手選用首選旗艦鼠，支援最高 8000Hz 輪詢率與 Type-C 充電",
       "msrp_twd": 3390,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -68,17 +68,17 @@
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": 60,
-        "polling_rate_hz": 2000,
+        "polling_rate_hz": 8000,
         "wireless": true,
         "silent_clicks": false
       },
       "pros": [
-        "60克超輕量化機身",
-        "LIGHTFORCE 光學機械混合微動手感極佳"
+        "60g 超輕量化兼具頂級續航力與無線穩定度",
+        "LIGHTFORCE 光學微動大幅降低雙擊風險，傳輸率升級最高 8K"
       ],
       "cons": [
-        "價格定位偏高",
-        "僅適合左右手對稱習慣"
+        "價格相對較高",
+        "微動觸感偏硬，需要短暫適應時間"
       ],
       "links": {
         "shopee": null,
@@ -232,10 +232,10 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G502 Hero",
-      "name": "Logitech G502 Hero 高效能電競滑鼠",
-      "tagline": "經典多按鍵人體工學有線滑鼠，滿足巨集與自訂需求。",
-      "buyingTip": "適合喜愛豐富自訂按鍵與重手感的人氣經典款。",
-      "msrp_twd": 1290,
+      "name": "羅技 G502 Hero 高效能電競滑鼠",
+      "tagline": "經典多按鍵人體工學配置，配備配重塊與雙模式疾速飛輪",
+      "buyingTip": "重量偏重且為有線連接，適合需要多按鍵巨集與飛輪滾輪的玩家",
+      "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -246,19 +246,19 @@
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
-        "mouse_category": "輕量化電競",
+        "mouse_category": null,
         "weight_g": 121,
         "polling_rate_hz": 1000,
         "wireless": false,
         "silent_clicks": false
       },
       "pros": [
-        "豐富的自訂按鍵配置",
-        "配重塊設計可調重量"
+        "多達 11 個可自訂按鍵與雙模式疾速滾輪",
+        "附帶可調節配重塊，能依個人手感調配重心"
       ],
       "cons": [
-        "滑鼠本體重量偏重",
-        "為有線連接設計"
+        "鼠身偏重（121g），不適合長時間輕量快速甩鼠",
+        "採用線材連接，桌面擺設靈活性較低"
       ],
       "links": {
         "shopee": null,
@@ -503,9 +503,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G PRO X SUPERLIGHT 2 SE",
-      "name": "Logitech G PRO X SUPERLIGHT 2 SE 無線輕量化電競滑鼠",
-      "tagline": "極致輕量化與頂級無線效能，職業選手的致勝武器。",
-      "buyingTip": "追求極輕手感與高穩定無線連線玩家的理想選擇。",
+      "name": "羅技 G PRO X SUPERLIGHT 2 SE 無線輕量化電競滑鼠",
+      "tagline": "職業級 60g 超輕量化設計，結合頂級 HERO 感應器與無線效能",
+      "buyingTip": "SE 為系列親民高 CP 值版本，適合追求極致輕量與精準定位的射擊遊戲玩家",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -519,17 +519,17 @@
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": 60,
-        "polling_rate_hz": 1000,
+        "polling_rate_hz": 4000,
         "wireless": true,
         "silent_clicks": false
       },
       "pros": [
-        "極輕量化設計減輕手腕負擔",
-        "高穩定無線連接無延遲"
+        "約 60g 極致輕量化設計，靈敏快速好擺臂",
+        "搭載 HERO 2 感應器，追蹤精準無延遲"
       ],
       "cons": [
-        "價格相對較高",
-        "不支援靜音微動點擊"
+        "微動按鍵反饋偏硬朗，噪音較明顯",
+        "未隨附額外配件與多元自訂鍵"
       ],
       "links": {
         "shopee": null,
@@ -548,9 +548,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G PRO 2 LIGHTSPEED",
-      "name": "Logitech G PRO 2 LIGHTSPEED 無線電競滑鼠",
-      "tagline": "新一代 HERO 2 感應器加持，對稱雙手通用電競神器。",
-      "buyingTip": "適合各種握姿與對稱滑鼠愛好者的頂級無線選擇。",
+      "name": "羅技 G PRO 2 LIGHTSPEED 無線電競滑鼠",
+      "tagline": "經典雙手通用造型全面升級，升級 HERO 2 感應器與光學機械微動",
+      "buyingTip": "承襲 GPW 經典握感，對稱式設計與可拆卸側鍵對左撇子玩家相當友善",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -569,12 +569,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "搭載最新 HERO 2 感應器精準度極高",
-        "雙手通用對稱設計"
+        "經典左右對稱雙手通用設計，磁吸可拆側鍵靈活性高",
+        "升級 LIGHTFORCE 光學機械混合微動，反應迅速且耐用"
       ],
       "cons": [
-        "輪詢率最高僅支援 1000Hz",
-        "側鍵配置較為基本"
+        "80g 重量相較極致輕量化滑鼠稍微偏重",
+        "按鍵點擊聲較傳統微動更為清脆顯眼"
       ],
       "links": {
         "shopee": null,
@@ -593,9 +593,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G403 HERO",
-      "name": "Logitech G403 HERO 有線電競滑鼠",
-      "tagline": "人體工學右手專用，搭載高效能 HERO 16K 感應器。",
-      "buyingTip": "預算有限又重視右手握持舒適度的入門好選擇。",
+      "name": "羅技 G403 HERO 有線電競滑鼠",
+      "tagline": "右手人體工學高背人氣經典，精準 HERO 25K 感應器駕馭全場",
+      "buyingTip": "高背手感非常適合趴握玩家，CP 值高但為傳統有線介面",
       "msrp_twd": 1490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -614,12 +614,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "優異的右手人體工學曲線",
-        "HERO 16K 感應器表現穩定"
+        "右手人體工學高背設計，掌心支撐感極佳",
+        "搭載 HERO 16K/25K 感應器，定位準確穩定"
       ],
       "cons": [
-        "有線設計攜帶較不便",
-        "無高輪詢率支援"
+        "有線編織線材較具束縛感",
+        "兩側橡膠材質長期使用可能會有磨損黏膩感"
       ],
       "links": {
         "shopee": null,
@@ -638,9 +638,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G PRO X SUPERLIGHT 2C",
-      "name": "Logitech G PRO X SUPERLIGHT 2C 無線輕量化電競滑鼠",
-      "tagline": "專為中小手玩家打造的輕量化無線電競滑鼠。",
-      "buyingTip": "手掌較小的玩家尋找頂級輕量化無線鼠的最佳解。",
+      "name": "羅技 G PRO X SUPERLIGHT 2C 無線輕量化電競滑鼠",
+      "tagline": "針對中小型手型優化的輕量化旗艦版本，帶來更靈巧的操縱體驗",
+      "buyingTip": "適合抓握、指握或中小手型玩家，提供極佳的靈巧掌控度",
       "msrp_twd": 3390,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -653,18 +653,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 55,
-        "polling_rate_hz": 2000,
+        "weight_g": 60,
+        "polling_rate_hz": 8000,
         "wireless": true,
         "silent_clicks": false
       },
       "pros": [
-        "針對中小手型優化尺寸",
-        "極致輕量化設計"
+        "尺寸微調更適合中小手型與抓握玩家靈活微調",
+        "具備最高 8000Hz 輪詢率與精準 HERO 2 感應器"
       ],
       "cons": [
-        "售價較高",
-        "大漢手型玩家可能感到過小"
+        "大手型趴握玩家可能會覺得手掌支撐感不足",
+        "價格屬於高階電競滑鼠定位"
       ],
       "links": {
         "shopee": null,

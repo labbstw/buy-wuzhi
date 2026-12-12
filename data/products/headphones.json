@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-12T15:08:09+08:00",
+  "lastUpdated": "2026-12-12T15:38:53+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,9 +59,9 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "Sony WF-1000XM5 真無線主動式降噪藍牙耳機",
-      "tagline": "業界領先降噪與極真音質，極致輕巧舒適的旗艦真無線耳機",
-      "buyingTip": "追求頂級降噪、Hi-Res高解析音質與優異通話品質的商務與音樂愛好者首選。",
+      "name": "Sony WF-1000XM5 旗艦真無線藍牙耳機",
+      "tagline": "領先業界主動降噪，極真音質與舒適配戴的旗艦之選",
+      "buyingTip": "支援高解析音質與多點連線，適合追求頂級降噪與音質的商務及通勤族。",
       "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -69,8 +69,8 @@
       "image": "https://store.sony.com.tw/resource/product_files/WF-1000XM5-P/WF-1000XM5-P_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "form_factor": "真無線入耳式",
@@ -81,25 +81,26 @@
           "LDAC",
           "LC3"
         ],
-        "single_battery_hrs": 8.0,
-        "total_battery_hrs": 24.0,
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 24,
         "multipoint": true,
         "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "業界頂尖的主動降噪與AI通話降噪技術",
-        "體積與重量大幅縮減，配戴更加服貼舒適",
-        "支援LDAC高音質編碼與無線充電功能"
+        "業界頂尖的主動降噪能力，有效隔絕環境噪音",
+        "支援 LDAC 高音質藍牙編碼與 Hi-Res Wireless 認證",
+        "體積較前代更輕巧，長時間配戴舒適度提升",
+        "通話品質清晰，搭載 AI 雜訊抑制與骨傳導感應器"
       ],
       "cons": [
-        "官方定價較高",
-        "耳塞泡棉材質需定期耗材維護與清潔"
+        "原廠附贈的泡綿耳塞較挑選使用習慣，需注意清潔保養",
+        "官方定價偏高，入手門檻較大"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.th",
         "coupang": null,
         "official": "https://store.sony.com.tw/product/WF-1000XM5"
       },
