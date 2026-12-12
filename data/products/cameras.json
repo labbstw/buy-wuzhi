@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-11T21:18:18+08:00",
+  "lastUpdated": "2026-12-12T09:32:47+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -142,19 +142,19 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ZV-E10 II",
-      "name": "Sony ZV-E10 II Vlog相機 單機身 (公司貨)",
-      "tagline": "專為Vlog影音創作者打造的APS-C輕巧微單眼，對焦精準、畫質細膩。",
-      "buyingTip": "若為初次接觸微單眼的使用者，建議可考慮搭配鏡頭的組裝版本拍攝更具彈性。",
+      "name": "SONY ZV-E10 II Vlog相機 單機身 (公司貨)",
+      "tagline": "專為Vlog影音創作者打造的APS-C可換鏡頭微單眼",
+      "buyingTip": "若需日常隨拍可選購搭配電動鏡組的版本，單機身適合已有E接環鏡頭的玩家。",
       "msrp_twd": 29080,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "APS-C",
         "megapixels": 2600,
@@ -163,13 +163,13 @@
         "weight_g": 377
       },
       "pros": [
-        "搭載 2600 萬畫素 APS-C 感光元件，畫質大幅升級",
-        "支援 4K 60fps 高畫質錄影，滿足創作者流暢動態需求",
-        "機身輕巧便攜，長時間手持拍攝無負擔"
+        "支援 4K 60p 高畫質錄影",
+        "升級大容量 NP-FZ100 電池，續航力大幅提升",
+        "搭載 AI 輔助對焦與運鏡功能"
       ],
       "cons": [
-        "機身本身未具備五軸防手震 (IBIS)，需仰賴電子防手震",
-        "單機身不含鏡頭，初學者需另外選購鏡頭"
+        "機身本身無內建機械防手震（僅電子防手震）",
+        "取消了機械快門簾結構"
       ],
       "links": {
         "shopee": null,
@@ -188,19 +188,19 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-7CM2",
-      "name": "SONY A7C II 小型全片幅相機 單機身 (公司貨)",
-      "tagline": "輕巧便攜的全片幅微單眼，兼具優異畫質與先進AI對焦功能",
-      "buyingTip": "追求輕量化全片幅畫質與強大錄影功能的進階攝影愛好者首選。",
+      "name": "SONY A7C II A7C2 小型全片幅相機 單機身 (公司貨)",
+      "tagline": "輕巧便攜的全片幅微單眼，搭載AI處理元件與強悍對焦。",
+      "buyingTip": "追求高畫質與輕量化隨身攜帶者的絕佳選擇。",
       "msrp_twd": 54980,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-12",
       "image": "https://store.sony.com.tw/resource/product_files/ILCE-7CM2L-B/ILCE-7CM2L-B_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
         "megapixels": 33,
@@ -209,11 +209,11 @@
         "weight_g": 514
       },
       "pros": [
-        "搭載 AI 智能自動對焦晶片，追焦精準穩定",
-        "機身輕巧且具備強大的五軸防手震"
+        "搭載 AI 智慧對焦晶片，人眼動物辨識極為精準",
+        "輕量化全片幅機身，攜帶無負擔"
       ],
       "cons": [
-        "單記憶卡槽設計",
+        "單記憶卡插槽設計",
         "長時間 4K 60p 錄影可能會有過熱疑慮"
       ],
       "links": {

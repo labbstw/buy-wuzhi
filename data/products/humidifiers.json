@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-11T21:27:11+08:00",
+  "lastUpdated": "2026-12-12T09:38:02+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -138,34 +138,33 @@
       "id": "xiaomi-2",
       "categoryId": "humidifiers",
       "brand": "小米",
-      "model": "米家加濕器2",
+      "model": "加濕器2",
       "name": "米家加濕器2",
-      "tagline": "4L大容量水箱與銀離子抗菌，輕音低噪暢享水潤",
-      "buyingTip": "運轉音量低於38dB且具備上加水設計，日常清潔與注水非常便利。",
-      "msrp_twd": 749,
+      "tagline": "4L大容量水箱搭配銀離子抗菌，水潤舒適一整天",
+      "buyingTip": "大口徑設計方便伸手清潔，運轉音量低於38dB不擾眠。",
+      "msrp_twd": 738,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 4,
+        "tank_capacity_l": 4.0,
         "uv_or_antibacterial": true,
-        "noise_db_min": 38
+        "noise_db_min": 38.0
       },
       "pros": [
-        "4L大容量，補水一整天",
-        "銀離子抗菌材料，水源更衛生",
-        "大口徑設計方便伸手清洗"
+        "4L 大容量水箱，減少頻繁補水次數",
+        "大口徑水箱分離式設計，清洗十分方便"
       ],
       "cons": [
-        "無智慧App連動功能",
-        "超音波加濕可能挑選水質"
+        "超音波加濕長時間使用建議定期清洗水箱",
+        "無智慧聯網功能，純手動控制"
       ],
       "links": {
         "shopee": null,
@@ -228,32 +227,32 @@
       "categoryId": "humidifiers",
       "brand": "Quality 聚家",
       "model": "無霧加濕器",
-      "name": "【Quality 聚家】無霧加濕器 抗菌加濕器",
-      "tagline": "三檔濕度調節與藍光離子抑菌，3L無霧加濕守護居家好空氣。",
-      "buyingTip": "追求無霧健康加濕且需要多段濕度調整的家庭適用。",
+      "name": "【Quality 聚家】無霧加濕器",
+      "tagline": "氣化無霧蒸發式設計不留白粉，搭載3L水箱與三檔濕度調節",
+      "buyingTip": "追求不濕桌面、不留白粉的無霧氣化加濕首選。",
       "msrp_twd": 1679,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 3,
+        "tank_capacity_l": 3.0,
         "uv_or_antibacterial": true,
         "noise_db_min": null
       },
       "pros": [
-        "無霧加濕原理不濕地板不留白粉",
-        "具備藍光離子抑菌與三檔濕度調節"
+        "氣化無霧蒸發式，家具與桌面不易殘留白色粉末",
+        "具備三檔濕度調整與藍光離子抑菌"
       ],
       "cons": [
-        "價格比一般小型水霧機稍高",
-        "濾網或蒸發網需要定期清理維護"
+        "3L 容量中規中矩，大空間需頻繁補水",
+        "無霧式加濕速度通常比超音波式慢一些"
       ],
       "links": {
         "shopee": null,

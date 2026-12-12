@@ -1,44 +1,43 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-11T20:59:07+08:00",
+  "lastUpdated": "2026-12-12T09:33:47+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
       "categoryId": "tablets",
       "brand": "Apple 蘋果",
-      "model": "iPad Air 11 (M2)",
-      "name": "Apple iPad Air 11吋 M2 128GB Wi-Fi 平板電腦",
-      "tagline": "學生筆記與日常主力最均衡 iPad，M2 晶片＋支援 Apple Pencil Pro",
-      "buyingTip": "多數人買平板的黃金甜蜜點，128GB 起跳不再捉襟見肘。",
-      "msrp_twd": 19900,
+      "model": "iPad Air 11吋 (M2)",
+      "name": "Apple iPad Air 11吋 (M2) 5G/1T 星光色",
+      "tagline": "搭載強悍 M2 晶片的 11 吋輕薄效能平板，兼具行動力與頂級速度。",
+      "buyingTip": "若需大容量儲存且經常在外連線，1TB 5G 版本可滿足大量資料與行動辦公需求。",
+      "msrp_twd": 35990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-05",
+      "priceUpdatedAt": "2026-12-12",
       "image": "https://www.apple.com/v/ipad-air/ah/images/meta/ipad-air_overview__bc2fd15uec0y_og.png",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-12",
       "specs": {
         "os": "iPadOS",
         "screen_size_inch": 11.0,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 60,
+        "refresh_rate_hz": null,
         "stylus_included": false,
         "chipset": "Apple M2",
-        "storage_gb": 128,
+        "storage_gb": null,
         "weight_g": 462,
-        "battery_mah": 7606
+        "battery_mah": 7806
       },
       "pros": [
-        "M2 晶片效能充裕，搭配 GoodNotes / Procreate 筆記繪圖超流暢",
-        "橫向前置鏡頭視訊構圖自然，支援最新 Apple Pencil Pro",
-        "462g 輕巧好攜帶"
+        "搭載強大的 M2 晶片，多工處理與遊戲表現極佳",
+        "支援 5G 行動網路，隨時隨地保持高效連線"
       ],
       "cons": [
-        "螢幕仍維持 60Hz 更新率",
-        "觸控筆與巧控鍵盤皆需額外選購"
+        "官方售價較高，需衡量實際儲存需求",
+        "螢幕更新率仍維持 60Hz"
       ],
       "links": {
         "shopee": null,
@@ -48,8 +47,8 @@
         "official": "https://www.apple.com/tw/ipad-air/"
       },
       "sources": [
-        "Apple 台灣官網",
-        "PTT iOS / MobileComm 看板"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
