@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-11T00:04:52+08:00",
+  "lastUpdated": "2026-12-12T15:07:44+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -119,7 +119,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-10",
-      "image": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/SAMSUNG_Galaxy_S24_Ultra_%284%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -330,7 +330,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-10",
-      "image": null,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/About_iPhone_16_Plus_Teal.jpg/960px-About_iPhone_16_Plus_Teal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -357,6 +357,59 @@
       "cons": [
         "螢幕更新率仍維持 60Hz",
         "無獨立長焦鏡頭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-xperia-1-viii",
+      "categoryId": "smartphones",
+      "brand": "Sony 索尼",
+      "model": "Xperia 1 VIII",
+      "name": "SONY Xperia 1 VIII (12G/256G) 5G 6.5吋智慧型手機",
+      "tagline": "旗艦影像創作利器，兼具高效能與精緻手感",
+      "buyingTip": "若不需要 512GB 超大容量，256GB 版本為相對合理的入手選擇",
+      "msrp_twd": 42880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "chipset": null,
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.5,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": null,
+        "fast_charge_w": null,
+        "wireless_charging": true,
+        "ip_rating": "IP68",
+        "weight_g": null
+      },
+      "pros": [
+        "搭載獨立長焦鏡頭與旗艦級攝影功能",
+        "具備 IP68 防水防塵與無線充電",
+        "6.5 吋 120Hz 螢幕視野流暢"
+      ],
+      "cons": [
+        "單价仍處於高階旗艦水準",
+        "電池與快充數據未明"
       ],
       "links": {
         "shopee": null,

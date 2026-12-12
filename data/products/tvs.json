@@ -1,6 +1,6 @@
 {
   "categoryId": "tvs",
-  "lastUpdated": "2026-12-12T13:14:32+08:00",
+  "lastUpdated": "2026-12-12T15:15:06+08:00",
   "products": [
     {
       "id": "lg-oled55c4pta",
@@ -1044,9 +1044,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-55XR70M2",
-      "name": "SONY BRAVIA 7 II 55型 XR RGB LED 4K HDR Google TV 顯示器",
-      "tagline": "精巧 55 吋高階畫質，RGB LED 帶來出色明暗對比",
-      "buyingTip": "適合空間有限但對畫質有極高要求的質感小客廳或臥室。",
+      "name": "SONY 索尼 BRAVIA 7 II 55型 XR RGB LED 4K Google TV顯示器",
+      "tagline": "55吋黃金尺寸搭配 XR RGB LED 技術，演繹細膩 4K 畫質。",
+      "buyingTip": "適合一般客廳空間，對畫質與智慧功能有高要求的家庭。",
       "msrp_twd": 56900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1059,18 +1059,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "screen_size_inch": 55,
-        "panel_type": "Mini-LED",
-        "refresh_rate_hz": null,
-        "hdmi_2_1_ports": null,
+        "panel_type": "LED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": 2,
         "smart_os": "Google TV"
       },
       "pros": [
-        "55吋黃金小空間高階尺寸，擺放彈性高",
-        "具備新一代 RGB LED 背光與優異的智慧聯網功能"
+        "中大型客廳適用的絕佳 55 吋規格",
+        "頂級背光分區控光，黑階表現深邃"
       ],
       "cons": [
-        "以 55 吋機種而言價格偏高",
-        "音效表現受限於纖薄機身"
+        "價格定位偏高",
+        "音效表現中規中矩，建議搭配獨立聲霸"
       ],
       "links": {
         "shopee": null,
@@ -1134,9 +1134,9 @@
       "categoryId": "tvs",
       "brand": "Sony 索尼",
       "model": "Y-65XR70M2",
-      "name": "SONY BRAVIA 7 II 65型 XR RGB LED 4K HDR Google TV 顯示器",
-      "tagline": "新一代 XR RGB LED 技術，65吋高階精準控光代表作",
-      "buyingTip": "追求高亮度與優異色彩純度的進階影音買家首選。",
+      "name": "SONY 索尼 BRAVIA 7 II 65型 XR RGB LED 4K Google TV顯示器",
+      "tagline": "頂級 XR 認知智慧晶片，結合 RGB LED 背光，呈現精準色彩與極致對比。",
+      "buyingTip": "適合追求頂級劇院畫質與深度色彩表現的高階影音發燒友。",
       "msrp_twd": 66900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1149,18 +1149,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "screen_size_inch": 65,
-        "panel_type": "Mini-LED",
-        "refresh_rate_hz": null,
-        "hdmi_2_1_ports": null,
+        "panel_type": "LED",
+        "refresh_rate_hz": 120,
+        "hdmi_2_1_ports": 2,
         "smart_os": "Google TV"
       },
       "pros": [
-        "升級的 RGB LED 控光技術帶來更純淨色彩與高亮度",
-        "65吋主流規格搭配旗艦級影像晶片"
+        "搭載最新 XR 認知晶片，影像處理能力卓越",
+        "Google TV 系統豐富流暢，支援多元串流影音"
       ],
       "cons": [
-        "定價處於中高階帶，需衡量預算",
-        "詳細規格細節仍以官方公佈為準"
+        "官方參考定價較高，入手門檻大",
+        "機身重量較重，安裝需注意壁掛承重"
       ],
       "links": {
         "shopee": null,
@@ -1168,6 +1168,141 @@
         "pchome": null,
         "coupang": null,
         "official": "https://store.sony.com.tw/product/Y-65XR70M2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-55ua8500",
+      "categoryId": "tvs",
+      "brand": "Samsung 三星",
+      "model": "55UA8500",
+      "name": "Samsung 三星 55型 4K 智慧顯示器液晶電視",
+      "tagline": "金屬纖薄邊框設計，結合智慧聯網，打造高 CP 值視聽體驗。",
+      "buyingTip": "預算有限又想要大品牌與美型外觀的入門消費者首選。",
+      "msrp_twd": 15900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 55,
+        "panel_type": "LED",
+        "refresh_rate_hz": 60,
+        "hdmi_2_1_ports": null,
+        "smart_os": "Tizen"
+      },
+      "pros": [
+        "價格親民，CP 值極高",
+        "金屬纖薄邊框外型時尚美觀"
+      ],
+      "cons": [
+        "原生更新率僅 60Hz，不適合高階競技遊戲玩家",
+        "面板基礎規格較陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-75q7f",
+      "categoryId": "tvs",
+      "brand": "Samsung 三星",
+      "model": "75Q7F",
+      "name": "Samsung 三星 75型 QLED 4K 智慧顯示器",
+      "tagline": "QLED 量子點顯色技術，大尺寸 75 吋沉浸式震撼視野。",
+      "buyingTip": "適合寬敞客廳，追求大螢幕色彩飽和與廣視角的家庭。",
+      "msrp_twd": 36900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 75,
+        "panel_type": "QLED",
+        "refresh_rate_hz": 60,
+        "hdmi_2_1_ports": null,
+        "smart_os": "Tizen"
+      },
+      "pros": [
+        "QLED 量子點技術帶來豐富的色彩飽和度",
+        "75 吋大螢幕視覺震撼力十足"
+      ],
+      "cons": [
+        "擺放空間需求大，搬運與安裝較費力",
+        "動態更新率為基本款"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-55qn70f",
+      "categoryId": "tvs",
+      "brand": "Samsung 三星",
+      "model": "55QN70F",
+      "name": "Samsung 三星 55型 4K 144Hz Neo QLED Mini LED 智慧顯示器",
+      "tagline": "Mini LED 微型背光搭配 144Hz 極速更新率，滿足頂級電競與劇院需求。",
+      "buyingTip": "適合連接 PS5 或高階 PC 進行 4K 144Hz 遊戲的大玩家。",
+      "msrp_twd": 23900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 55,
+        "panel_type": "Mini-LED",
+        "refresh_rate_hz": 144,
+        "hdmi_2_1_ports": 4,
+        "smart_os": "Tizen"
+      },
+      "pros": [
+        "Mini LED 控光細緻，對比度與亮度表現優異",
+        "支援 144Hz 高更新率與 HDMI 2.1，電競體驗極佳"
+      ],
+      "cons": [
+        "價格略高於一般 LED 機型",
+        "Tizen 系統應用程式擴充性略遜於 Google TV"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
       },
       "sources": [
         "台灣電商公開規格",

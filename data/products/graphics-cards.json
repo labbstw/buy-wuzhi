@@ -1,6 +1,6 @@
 {
   "categoryId": "graphics-cards",
-  "lastUpdated": "2026-12-06T00:00:00+08:00",
+  "lastUpdated": "2026-12-12T15:14:30+08:00",
   "products": [
     {
       "id": "asus-dual-rtx4070-super",
@@ -11,7 +11,11 @@
       "tagline": "2K 遊戲與 AI 生圖甜點王者，雙風扇短卡好裝機＋低溫省電",
       "buyingTip": "核心規格具備 晶片陣營 NVIDIA、顯示記憶體 (VRAM) 12GB、建議電源瓦數 750W（參考定價 NT$ 21,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 21990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -52,7 +56,11 @@
       "tagline": "萬元內 1080p 遊戲與 DLSS 3 裝機首選，僅需 550W 電供超省電",
       "buyingTip": "核心規格具備 晶片陣營 NVIDIA、顯示記憶體 (VRAM) 8GB、建議電源瓦數 550W（參考定價 NT$ 9,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -93,7 +101,11 @@
       "tagline": "4K 光追遊戲＋16GB VRAM 本機跑大型 AI 模型首選，5 年註冊保固",
       "buyingTip": "核心規格具備 晶片陣營 NVIDIA、顯示記憶體 (VRAM) 16GB、建議電源瓦數 850W（參考定價 NT$ 36,990）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
       "msrp_twd": 36990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -123,6 +135,186 @@
       "sources": [
         "品牌台灣官網規格",
         "PTT PC_Shopping 看板討論"
+      ]
+    },
+    {
+      "id": "gigabyte-geforce-rtx-5050-oc-low-profile-8gb",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "GeForce RTX 5050 OC Low Profile 8GB",
+      "name": "技嘉 GeForce RTX 5050 OC Low Profile 8GB 顯示卡",
+      "tagline": "半高尺寸設計，適合窄機殼與HTPC的高效能升級選擇",
+      "buyingTip": "購買前請務必確認機殼內部空間與電源供應器瓦數是否支援。",
+      "msrp_twd": 14090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "Low Profile 半高短卡設計，適應性極佳",
+        "具備超頻版本，效能微幅提升"
+      ],
+      "cons": [
+        "散熱空間有限，需留意高負載下的噪音表現",
+        "售價相較一般標準版可能略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-geforce-rtx-5060-ti-aero-oc-8gd",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "GeForce RTX 5060 Ti AERO OC 8GD",
+      "name": "技嘉 GeForce RTX 5060 Ti AERO OC 8GD 顯示卡",
+      "tagline": "純白美學外觀，創作者與白化主機玩家的質感首選",
+      "buyingTip": "主機板與機殼建議選擇白色系，打造一致的視覺風格。",
+      "msrp_twd": 22590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "高顏值白色 AERO 系列散熱裝甲",
+        "支援最新光線追蹤與 DLSS 技術"
+      ],
+      "cons": [
+        "價格定位偏高",
+        "8GB VRAM 在極端特效下可能受限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-geforce-rtx-5050-gaming-oc-8g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "GeForce RTX 5050 GAMING OC 8G",
+      "name": "技嘉 GeForce RTX 5050 GAMING OC 8G 顯示卡",
+      "tagline": "三風扇強效散熱，主流級遊戲玩家的穩定效能夥伴",
+      "buyingTip": "確認機殼長度是否容納得下三風扇散熱系統。",
+      "msrp_twd": 14390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "GAMING OC 系列提供更出色的散熱效能",
+        "運作溫度與噪音控制表現良好"
+      ],
+      "cons": [
+        "卡身較長，小機殼安裝受限",
+        "VRAM 容量為 8GB"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "leadtek-winfast-geforce-rtx-5060-ti-hurricane-8g",
+      "categoryId": "graphics-cards",
+      "brand": "Leadtek 麗臺",
+      "model": "WinFast GeForce RTX 5060 Ti HURRICANE 8G",
+      "name": "麗臺 WinFast GeForce RTX 5060 Ti HURRICANE 8G 顯示卡",
+      "tagline": "颶風級風扇散熱，兼具效能與穩定性的平衡之選",
+      "buyingTip": "適合追求性價比與穩定運作的進階遊戲玩家。",
+      "msrp_twd": 19900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "HURRICANE 散熱系統具備良好風壓",
+        "麗臺品牌長年穩定口碑"
+      ],
+      "cons": [
+        "外觀設計相對樸素",
+        "高負載下風扇轉速提高時可能有些許音量"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
