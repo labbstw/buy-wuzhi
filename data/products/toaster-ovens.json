@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-12T22:36:38+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -272,8 +272,8 @@
       "brand": "Aladdin 阿拉丁",
       "model": "AET-G13T",
       "name": "日本千石阿拉丁 4枚燒復古多用途烤箱 AET-G13T",
-      "tagline": "專利0.2秒瞬熱技術，外酥內軟完美烤吐司",
-      "buyingTip": "適合小家庭及追求快速出爐的烘焙愛好者，4枚燒大容量更實用",
+      "tagline": "專利0.2秒瞬熱，外酥內嫩的頂級復古烘烤體驗",
+      "buyingTip": "容量適合一般小家庭，4枚燒設計可同時烘烤多片吐司",
       "msrp_twd": 5712,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -291,12 +291,12 @@
         "max_temp_c": 280
       },
       "pros": [
-        "0.2秒極速加熱免預熱",
-        "復古美型外觀，擺放質感佳"
+        "0.2秒極速瞬熱，省時免預熱",
+        "經典復古外型，擺拍質感滿分"
       ],
       "cons": [
         "價格偏高",
-        "無內建蒸氣補水機能"
+        "體積較大需預留擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -316,15 +316,15 @@
       "brand": "Aladdin 阿拉丁",
       "model": "AET-GS13T",
       "name": "日本千石阿拉丁 2枚焼復古多用途烤箱 AET-GS13T",
-      "tagline": "經典2枚燒瞬熱烤箱，迅速烤出外酥內軟吐司",
-      "buyingTip": "適合小家庭或單身貴族，節省廚房空間。",
-      "msrp_twd": 3690,
+      "tagline": "獨家石墨發熱技術，2枚燒精巧復古烤箱",
+      "buyingTip": "適合單身族或小兩口日常早餐烘烤使用",
+      "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
@@ -335,12 +335,12 @@
         "max_temp_c": 280
       },
       "pros": [
-        "專利石墨瞬熱0.2秒發熱",
-        "小巧不佔空間，顏值高"
+        "0.2秒瞬熱免預熱",
+        "機身小巧不佔空間"
       ],
       "cons": [
-        "容量較小，一次僅能烤2片吐司",
-        "無內建蒸氣補水功能"
+        "容量較小僅適合2枚吐司",
+        "無內建蒸氣補水機能"
       ],
       "links": {
         "shopee": null,
@@ -360,8 +360,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NB-H2001",
       "name": "Panasonic 國際牌 20L電烤箱 NB-H2001",
-      "tagline": "20公升實用大容量，滿足日常烘焙與燒烤需求",
-      "buyingTip": "性價比高的小家庭烘烤好幫手",
+      "tagline": "20公升實用容量，滿足一般家庭日常烘烤需求",
+      "buyingTip": "適合小家庭與烘焙新手，具備基本的烘烤溫控功能。",
       "msrp_twd": 2190,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -374,17 +374,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 20,
+        "capacity_l": 20.0,
         "steam_function": false,
         "max_temp_c": null
       },
       "pros": [
-        "20公升容量適中好運用",
-        "價格親民入手無負擔"
+        "20公升容量適中不佔空間",
+        "操作簡單直覺"
       ],
       "cons": [
-        "無蒸氣補水機能",
-        "加熱技術為傳統型"
+        "無蒸氣補水功能",
+        "控溫精準度一般"
       ],
       "links": {
         "shopee": null,
@@ -403,9 +403,9 @@
       "categoryId": "toaster-ovens",
       "brand": "Panasonic 國際牌",
       "model": "NB-F3200",
-      "name": "Panasonic國際牌 32L雙液脹式溫控電烤箱 NB-F3200",
-      "tagline": "32L大容量搭配雙液脹式溫控，烘焙愛好者必備",
-      "buyingTip": "適合經常烘焙糕點或需要大容量烹調的使用者",
+      "name": "Panasonic 國際牌 32L雙液脹式溫控電烤箱 NB-F3200",
+      "tagline": "32公升大容量與雙液脹式溫控，烘焙料理更得心應手",
+      "buyingTip": "大容量設計適合喜歡烘焙糕點或需烤整隻雞的消費者。",
       "msrp_twd": 3591,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -418,16 +418,16 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 32,
+        "capacity_l": 32.0,
         "steam_function": false,
         "max_temp_c": null
       },
       "pros": [
-        "32公升大容量可烤全雞",
-        "雙液脹式溫控精準度較佳"
+        "32公升大容量可放置多層食材",
+        "雙液脹式溫控提升控溫穩定度"
       ],
       "cons": [
-        "機身尺寸較大需要足夠擺放空間",
+        "體積較大需預留廚房擺放空間",
         "無現代蒸氣機能"
       ],
       "links": {
@@ -447,9 +447,9 @@
       "categoryId": "toaster-ovens",
       "brand": "Panasonic 國際牌",
       "model": "NT-H900",
-      "name": "Panasonic國際牌 9公升電烤箱 NT-H900",
-      "tagline": "9公升輕巧好收納，基礎烤箱入門首選",
-      "buyingTip": "適合僅需簡單加熱吐司、餐點的極簡使用者",
+      "name": "Panasonic 國際牌 9公升電烤箱 NT-H900",
+      "tagline": "輕巧小容量，單身族或小資族的早餐好幫手",
+      "buyingTip": "適合用來加熱吐司、麵包或少量食材，擺放不佔空間。",
       "msrp_twd": 1251,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -462,17 +462,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 9,
+        "capacity_l": 9.0,
         "steam_function": false,
         "max_temp_c": null
       },
       "pros": [
-        "價格極具競爭力",
-        "體積小巧不佔廚房空間"
+        "機身輕巧不佔空間",
+        "價格親民好入手"
       ],
       "cons": [
-        "容量較小無法處理大型食材",
-        "功能較為基礎"
+        "容量極小無法烘烤大型食材",
+        "功能陽春"
       ],
       "links": {
         "shopee": null,
@@ -492,8 +492,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NT-D700",
       "name": "Panasonic 國際牌 9L 智能小烤箱 NT-D700",
-      "tagline": "智能溫控技術，完美呈現吐司外酥內軟口感",
-      "buyingTip": "適合講求吐司口感與智慧烹調便利性的質感生活族群",
+      "tagline": "搭載先進智能溫控與蒸氣技術，打造外酥內軟完美口感",
+      "buyingTip": "追求頂級吐司與加熱口感的行家首選，具備智慧選單。",
       "msrp_twd": 5111,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -506,17 +506,17 @@
       "last_updated": "2026-12-12",
       "specs": {
         "heating_tech": "蒸氣＋精準溫控",
-        "capacity_l": 9,
+        "capacity_l": 9.0,
         "steam_function": true,
         "max_temp_c": null
       },
       "pros": [
-        "內建智能溫控與蒸氣機能",
-        "烤吐司效果極佳"
+        "具備蒸氣機能讓吐司外酥內軟",
+        "智能自動控溫免去繁雜設定"
       ],
       "cons": [
-        "單價以9L小烤箱來說偏高",
-        "容量有限"
+        "單價相對小烤箱偏高",
+        "容量較小不適合大份量料理"
       ],
       "links": {
         "shopee": null,
@@ -583,7 +583,11 @@
       "tagline": "上下火獨立溫控搭配熱風對流，兩千元內台灣家庭最親民實用的入門烤箱",
       "buyingTip": "租屋族或小家庭想烤吐司、氣炸雞塊與簡單烘焙蛋糕的超高 CP 值選擇。",
       "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -623,7 +627,11 @@
       "tagline": "台灣烘焙社團推爆的 45L 國民神機，發酵、上下獨立溫控與爐燈全配齊",
       "buyingTip": "有認真做麵包、戚風蛋糕與烤全雞的家庭烘焙族，四千元內幾乎沒有對手。",
       "msrp_twd": 3480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -663,7 +671,11 @@
       "tagline": "30L 黃金中容量配 6 根不鏽鋼發熱管與雙層防燙玻璃門，受熱更均勻",
       "buyingTip": "廚房空間放不下 45L 但又覺得 20L 太小的 3～4 人家庭折衷首選。",
       "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",

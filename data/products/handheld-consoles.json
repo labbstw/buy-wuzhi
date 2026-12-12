@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-12T22:31:02+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -142,33 +142,33 @@
       "categoryId": "handheld-consoles",
       "brand": "ASUS 華碩",
       "model": "ALLY-RC73XA-0031AZ2E",
-      "name": "Xbox Ally X 電競掌機黑色",
-      "tagline": "搭載強悍效能與大容量電池的 Windows 11 電競掌機",
-      "buyingTip": "適合追求高效能、遊玩 3A 大作且習慣 Windows 生態系的玩家。",
+      "name": "ASUS Xbox Ally X 電競掌機",
+      "tagline": "搭載 Windows 11 與強力硬體的全新世代電競掌機",
+      "buyingTip": "支援各大 PC 遊戲平台，電池續航力與效能表現均衡。",
       "msrp_twd": 32999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "platform_os": "Windows 11",
-        "screen_size_inch": 7.0,
+        "screen_size_inch": null,
         "oled_screen": false,
         "battery_wh": null,
         "weight_g": null
       },
       "pros": [
-        "搭載強效處理器，遊戲運行流暢",
-        "內建大容量記憶體與高速 SSD"
+        "預載 Windows 11 系統，相容性極佳",
+        "搭載大容量記憶體與高速 SSD"
       ],
       "cons": [
-        "Windows 系統介面相對複雜需適應",
-        "售價較高"
+        "機身重量較重",
+        "價格偏高"
       ],
       "links": {
         "shopee": null,
@@ -506,7 +506,11 @@
       "tagline": "AMD Z1 Extreme 滿血效能＋120Hz VRR 螢幕，降價後 CP 值極高的 Win11 掌機",
       "buyingTip": "預算壓在一萬七以內想玩 3A PC 遊戲與 Xbox Game Pass，這台性價比非常甜。",
       "msrp_twd": 16999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -547,7 +551,11 @@
       "tagline": "8.8 吋 2.5K 144Hz 震撼大螢幕＋可拆式類 Switch 手把與垂直滑鼠模式",
       "buyingTip": "嫌 7 吋掌機字太小、喜歡內建支架立在桌上當迷你筆電或玩 FPS 射擊遊戲首選。",
       "msrp_twd": 24990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -588,7 +596,11 @@
       "tagline": "改採一體式圓潤握把與 8 吋 120Hz VRR 螢幕，手把與重量更平衡",
       "buyingTip": "想要比 7 吋更大的 8 吋螢幕又嫌初代 Legion Go 太重者的折衷良選。",
       "msrp_twd": 21990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -629,7 +641,11 @@
       "tagline": "僅 275 克極致羽量＋一體式十字鍵，專為純掌上遊玩與隨身通勤打造",
       "buyingTip": "預算六千元內、完全不需要接電視、專門玩寶可夢／動森等掌機遊戲的首選。",
       "msrp_twd": 6180,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2019,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -670,7 +686,11 @@
       "tagline": "可掌機可接電視的經典混合主機，比 OLED 版更實惠的入門家庭派對機",
       "buyingTip": "主要接電視與親友同樂健身環或瑪利歐派對，省下差價多買遊戲片的實惠選擇。",
       "msrp_twd": 8980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2019,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -700,6 +720,96 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "msi-a2vm-002tw",
+      "categoryId": "handheld-consoles",
+      "brand": "MSI 微星",
+      "model": "A2VM-002TW",
+      "name": "MSI Claw 8 AI+ 電競遊戲掌機",
+      "tagline": "結合 Intel Core Ultra 處理器的智慧電競掌機",
+      "buyingTip": "適合追求強大 AI 運算與多工處理效能的玩家。",
+      "msrp_twd": 35999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 8.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 Intel Core Ultra 7 258V 處理器",
+        "配備 32GB 大容量記憶體"
+      ],
+      "cons": [
+        "Intel 平台在部分舊款遊戲相容性需調校",
+        "定價較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-a2vm-002tw-7",
+      "categoryId": "handheld-consoles",
+      "brand": "MSI 微星",
+      "model": "A2VM-002TW-7",
+      "name": "MSI Claw 7 AI+ 掌上型遊戲機",
+      "tagline": "七吋輕巧好攜帶的 AI 電競掌機",
+      "buyingTip": "適合重視機身攜帶性與 Intel 處理器效能的玩家。",
+      "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 7.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "相對七吋輕巧便攜",
+        "32G 記憶體配置相當大方"
+      ],
+      "cons": [
+        "儲存空間僅 512GB 稍嫌不足",
+        "續航力表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

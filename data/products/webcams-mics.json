@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-12T22:35:26+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -183,9 +183,9 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "BRIO 100",
-      "name": "羅技 BRIO 100 網路攝影機",
-      "tagline": "入門首選的 1080p 視訊鏡頭，內建隱私遮瑕蓋更安心",
-      "buyingTip": "預算有限且僅需基本視訊通話與線上課程的絕佳選擇。",
+      "name": "Logitech 羅技 BRIO 100 網路攝影機",
+      "tagline": "高畫質入門視訊鏡頭，滿足日常線上會議需求",
+      "buyingTip": "適合預算有限且僅需基本視訊畫質的辦公與上課族群。",
       "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -204,11 +204,11 @@
       },
       "pros": [
         "價格親民好入手",
-        "內建實體隱私遮板保障資安"
+        "隨插即用設定簡單"
       ],
       "cons": [
-        "解析度僅支援至 1080p",
-        "無進階 AI 自動追蹤功能"
+        "解析度僅支援基本水準",
+        "缺少高階自動追蹤與降噪功能"
       ],
       "links": {
         "shopee": null,
@@ -227,9 +227,9 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "BRIO 500",
-      "name": "羅技 BRIO 500 網路攝影機",
-      "tagline": "支援 Full HD 1080p 與自動光線補正，完美呈現專業視訊面貌",
-      "buyingTip": "適合經常需要開會、視訊面試的上班族與居家辦公者。",
+      "name": "Logitech 羅技 BRIO 500 網路攝影機",
+      "tagline": "Full HD 高畫質與自動光線補正，打造專業視訊質感",
+      "buyingTip": "支援 Show Mode 與多色選擇，適合注重外觀與視訊表現的商務人士。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -243,16 +243,16 @@
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
         "connection": "USB-C",
-        "ai_tracking_or_mute": true,
+        "ai_tracking_or_mute": false,
         "zero_latency_monitor": false
       },
       "pros": [
-        "具備 RightLight 自動光線校正技術",
-        "提供多種時尚色彩可供搭配"
+        "Full HD 1080p 高畫質",
+        "具備 HDR 與自動光線補正功能"
       ],
       "cons": [
-        "不支援 4K 錄影解析度",
-        "價格略高於入門款"
+        "定價略高於入門款",
+        "不支援 4K 錄影規格"
       ],
       "links": {
         "shopee": null,
@@ -271,9 +271,9 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "BRIO 300",
-      "name": "羅技 BRIO 300 網路攝影機",
-      "tagline": "USB-C 連接設計的 1080p 網路攝影機，時尚簡約好上手",
-      "buyingTip": "重視桌面美學與隨插即用便利性的使用者首選。",
+      "name": "Logitech 羅技 BRIO 300 網路攝影機",
+      "tagline": "USB-C 連接與隱私遮板，兼顧便利與安全",
+      "buyingTip": "搭載 USB-C 介面並內建隱私遮板，適合重視資安與簡約美學的使用者。",
       "msrp_twd": 1990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -291,12 +291,12 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "採用 USB-C 介面現代感十足",
-        "內建旋轉式隱私遮板"
+        "內建物理隱私遮板",
+        "現代化外觀設計搭配多種色彩"
       ],
       "cons": [
-        "無高階自動對焦功能",
-        "低光源環境下表現普通"
+        "畫質表現中規中矩",
+        "無自動對焦功能"
       ],
       "links": {
         "shopee": null,
@@ -539,7 +539,11 @@
       "tagline": "獨家 Clipguard 防爆音技術＋強大 Wave Link 數位混音軟體，實況主標配",
       "buyingTip": "遊戲實況主、YouTuber 需要把遊戲音、Discord 與人聲分軌混音的懶人神麥。",
       "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2020,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -579,7 +583,11 @@
       "tagline": "內建超低噪 Revolution Preamp 前級與 APHEX 語音處理，錄音室級清澈人聲",
       "buyingTip": "重視純淨人聲錄音、配音、翻唱或 Podcast 錄製，插上電腦手機即錄的專業之選。",
       "msrp_twd": 5600,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -619,7 +627,11 @@
       "tagline": "原生 1080p 60fps 絲滑流暢畫面，可免配件直接旋轉 9:16 直式直播",
       "buyingTip": "主打順暢 60fps 畫面與 Reels／Shorts 直式短影音錄製的創作者首選。",
       "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/streamcam/gallery/streamcam-gallery-1-white.png",
+      "imageAlt": null,
       "releaseYear": 2020,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -648,8 +660,7 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
-      ],
-      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/streamcam/gallery/streamcam-gallery-1-white.png"
+      ]
     },
     {
       "id": "shure-mv6",
@@ -660,7 +671,11 @@
       "tagline": "傳承 SM7B 動圈抗環境噪基因，五千元內即享自動電平與即時去噪",
       "buyingTip": "房間沒做吸音、身邊有電風扇或機械鍵盤聲的遊戲玩家，動圈麥比電容麥安靜太多。",
       "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",

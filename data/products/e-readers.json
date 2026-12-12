@@ -1,15 +1,15 @@
 {
   "categoryId": "e-readers",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-12T22:24:03+08:00",
   "products": [
     {
       "id": "kobo-libra-colour",
       "categoryId": "e-readers",
-      "brand": "樂天Kobo",
+      "brand": "Rakuten Kobo",
       "model": "Libra Colour",
-      "name": "樂天Kobo Libra Colour 7吋彩色電子書閱讀器 (32GB)",
-      "tagline": "色彩繽紛搭配人體工學側邊翻頁鍵，靈活閱讀與靈感手寫兼具",
-      "buyingTip": "若有大量畫線註記、閱讀彩圖書籍的需求，且喜好實體按鍵感，這款是最均衡的 7 吋彩色機種。",
+      "name": "樂天 Kobo Libra Colour 7吋彩色電子書閱讀器",
+      "tagline": "7吋 Kaleido 3 彩色螢幕，支援手寫與實體翻頁鍵的極佳閱讀體驗",
+      "buyingTip": "適合喜愛漫畫與有手寫需求的讀者，彩色螢幕對比黑白略降為正常現象。",
       "msrp_twd": 8799,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -29,13 +29,13 @@
         "weight_g": 199.5
       },
       "pros": [
-        "搭載 E Ink Kaleido 3 彩色螢幕，色彩展現豐富且兼顧畫質",
-        "配備人體工學實體翻頁鍵，單手握持翻頁體驗極佳",
-        "支援手寫筆功能，可直接在彩色書頁上記錄心得"
+        "搭載 Kaleido 3 彩色電子紙，漫畫色彩表現佳",
+        "配備實體翻頁鍵，單手操作更便利",
+        "支援手寫筆記功能，靈活性高"
       ],
       "cons": [
-        "彩色底色較純黑白機種略微偏灰暗，需適度調高閱讀燈亮度",
-        "手寫筆（Kobo Stylus 2）需要額外選購"
+        "彩色螢幕在閱讀純文字時白底較灰",
+        "手寫筆需額外選購（視組合而定）"
       ],
       "links": {
         "shopee": null,
@@ -54,9 +54,9 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Nana",
-      "name": "Readmoo 讀墨 7 吋 mooInk Nana 彩色電子書閱讀器",
-      "tagline": "Kaleido 3 彩色電子紙，享受豐富色彩的輕巧閱讀體驗",
-      "buyingTip": "喜歡圖文書、雜誌且追求輕便彩色的讀者首選。",
+      "name": "7 吋 mooInk Nana 彩色電子書閱讀器",
+      "tagline": "黃金 7 吋彩色螢幕，兼具便攜與舒適閱讀",
+      "buyingTip": "追求完美閱讀視野與便攜平衡點的讀者最佳選擇。",
       "msrp_twd": 8999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -68,7 +68,7 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "screen_size_inch": 7.0,
+        "screen_size_inch": 7,
         "color_eink": true,
         "open_android": false,
         "stylus_support": false,
@@ -76,12 +76,12 @@
         "weight_g": null
       },
       "pros": [
-        "搭載 Kaleido 3 彩色電子紙技術",
-        "7 吋黃金尺寸，攜帶方便兼顧視野"
+        "7 吋黃金尺寸，比 6 吋視野更大但依舊輕便",
+        "搭載彩色電子紙技術"
       ],
       "cons": [
-        "封閉式系統無法安裝其他閱讀 App",
-        "彩色解析度較黑白稍低"
+        "無實體翻頁鍵設計",
+        "封閉式系統無法安裝其他閱讀 App"
       ],
       "links": {
         "shopee": null,
@@ -91,8 +91,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "Readmoo 讀墨官網"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -144,11 +144,11 @@
     {
       "id": "kobo-clara-colour",
       "categoryId": "e-readers",
-      "brand": "樂天Kobo",
+      "brand": "Rakuten Kobo",
       "model": "Clara Colour",
-      "name": "樂天Kobo Clara Colour 6吋彩色電子書閱讀器 (16GB)",
-      "tagline": "口袋大小的彩色閱讀世界，輕鬆隨身帶走的色彩體驗",
-      "buyingTip": "想要輕巧攜帶又能看彩色封面與圖表，選 Clara Colour 比 Libra Colour 更省預算且便利。",
+      "name": "Kobo Clara Colour 6吋彩色電子書閱讀器",
+      "tagline": "6吋小巧機身結合彩色電子紙，隨身攜帶的彩漫神器",
+      "buyingTip": "喜歡 Clara 的輕便卻又想看彩色漫畫與繪本的讀者推薦。",
       "msrp_twd": 6299,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -168,13 +168,13 @@
         "weight_g": 174
       },
       "pros": [
-        "6 吋便攜尺寸搭配彩色 E Ink 螢幕，彩圖與畫線標記更生動",
-        "具備 IPX8 防水等級，在浴室或泳池邊也能安心閱讀",
-        "內建 ComfortLight PRO 調整色溫與亮度，減輕眼睛負擔"
+        "極致輕巧便攜卻具備彩色顯示能力",
+        "介面流暢，整合 Kobo 書店方便",
+        "性價比高的小尺寸彩機"
       ],
       "cons": [
-        "不支援手寫筆功能",
-        "無實體翻頁按鈕"
+        "螢幕尺寸較小，閱讀大型漫畫略顯喫力",
+        "無實體翻頁鍵"
       ],
       "links": {
         "shopee": null,
@@ -191,11 +191,11 @@
     {
       "id": "kobo-elipsa-2e",
       "categoryId": "e-readers",
-      "brand": "樂天Kobo",
+      "brand": "Rakuten Kobo",
       "model": "Elipsa 2E",
-      "name": "樂天Kobo Elipsa 2E 10.3吋電子書閱讀器 (32GB)",
-      "tagline": "大螢幕極致閱讀與專業手寫筆記，環保材質打造的智慧工作站",
-      "buyingTip": "適合有大量 PDF 文件審閱、繁重手寫筆記或看大尺寸圖表/漫畫需求的專業使用者。",
+      "name": "Kobo Elipsa 2E 10.3吋電子書閱讀器",
+      "tagline": "10.3吋大螢幕與流暢手寫筆記，PDF 與專業文件閱讀好幫手",
+      "buyingTip": "適合需要大量批改文件、PDF 閱讀以及手寫筆記的商務或學術人士。",
       "msrp_twd": 12990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -215,13 +215,13 @@
         "weight_g": 390
       },
       "pros": [
-        "10.3 吋超大螢幕，閱讀 PDF 文件與文件排版無需頻繁縮放",
-        "隨附 Kobo Stylus 2 觸控筆，提供流暢且精準的手寫筆記感",
-        "機身採用回收塑料製造，兼顧永續環保理念"
+        "10.3吋大螢幕瀏覽 PDF 與原版書非常舒適",
+        "內附觸控筆，筆記功能強大",
+        "使用環保回收材質製造"
       ],
       "cons": [
-        "黑白螢幕不支援彩色顯示",
-        "機身較大較重（390g），單手長時間拿取較為吃力"
+        "重量較重，不適合單手長時間手持",
+        "僅支援黑白顯示"
       ],
       "links": {
         "shopee": null,
@@ -238,11 +238,11 @@
     {
       "id": "kobo-clara-bw",
       "categoryId": "e-readers",
-      "brand": "樂天Kobo",
+      "brand": "Rakuten Kobo",
       "model": "Clara BW",
-      "name": "樂天Kobo Clara BW 6吋電子書閱讀器 (16GB)",
-      "tagline": "極致清晰的黑白純粹閱讀，輕巧攜帶的首選入門款",
-      "buyingTip": "主要閱讀純文字小說且注重清晰對比度的讀者，選 Clara BWCP 值最高。",
+      "name": "Kobo Clara BW 6吋電子書閱讀器",
+      "tagline": "6吋輕巧黑白電子書，隨身攜帶無負擔的純粹閱讀之選",
+      "buyingTip": "預算有限且專注於文字小說閱讀的入門者首選。",
       "msrp_twd": 5599,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -262,13 +262,13 @@
         "weight_g": 174
       },
       "pros": [
-        "採用最新 E Ink Carta 1300 螢幕，黑白對比度與翻頁速度顯著提升",
-        "174g 極輕巧機身配合 IPX8 防水設計，方便隨身攜帶與外出閱讀",
-        "封閉式系統耗電量極低，續航力表現優異"
+        "機身輕巧，單手久持不手痠",
+        "黑白對比清晰，文字銳利",
+        "價格親民好入手"
       ],
       "cons": [
-        "不支援彩色顯示與手寫筆功能",
-        "無實體翻頁鍵，需透過觸控螢幕翻頁"
+        "無實體翻頁鍵",
+        "不支援彩色顯示與手寫"
       ],
       "links": {
         "shopee": null,
@@ -287,9 +287,9 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Pro 2",
-      "name": "Readmoo 讀墨 mooInk Pro 2 10.3 吋 電子書閱讀器",
-      "tagline": "大螢幕輕薄手寫，專為深度閱讀與 PDF 文件批註而生",
-      "buyingTip": "適合有大量 PDF 閱讀、手寫筆記需求的讀墨書迷。",
+      "name": "10.3 吋 mooInk Pro 2 電子書閱讀器",
+      "tagline": "大視野黑白手寫專業閱讀器",
+      "buyingTip": "專注於純文字與 PDF 文件閱讀及手寫筆記的讀者首選。",
       "msrp_twd": 14888,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -306,15 +306,15 @@
         "open_android": false,
         "stylus_support": true,
         "physical_buttons": false,
-        "weight_g": 358
+        "weight_g": null
       },
       "pros": [
-        "10.3 吋大螢幕，閱讀 PDF 與漫畫極佳",
-        "支援手寫筆記，反應靈敏流暢"
+        "黑白電子紙對比度高，文字閱讀極度舒適",
+        "支援流暢的手寫筆記功能"
       ],
       "cons": [
-        "封閉式系統，僅限讀墨生態系使用",
-        "無彩色螢幕"
+        "無彩色顯示能力",
+        "封閉式系統限制第三方應用"
       ],
       "links": {
         "shopee": null,
@@ -324,8 +324,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "Readmoo 讀墨官網"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -333,9 +333,9 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Chill",
-      "name": "Readmoo 讀墨 6 吋 mooInk Chill 彩色電子書閱讀器",
-      "tagline": "專為繁體中文閱讀設計，一手掌握的彩色讀墨隨身書庫",
-      "buyingTip": "若主要藏書都在 Readmoo 讀墨書城，且喜好輕巧可口的彩色閱讀體驗，這款是原生支援的最佳解。",
+      "name": "6 吋 mooInk Chill 彩色電子書閱讀器",
+      "tagline": "輕巧攜帶、支援彩色的入門級 6 吋電子書閱讀器",
+      "buyingTip": "適合習慣 Readmoo 讀墨生態系且重視隨身攜帶便利性的讀者。",
       "msrp_twd": 7999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -352,16 +352,15 @@
         "open_android": false,
         "stylus_support": false,
         "physical_buttons": false,
-        "weight_g": 160
+        "weight_g": null
       },
       "pros": [
-        "深度整合 Readmoo 讀墨繁體中文生態圈，排版與字型支援度最高",
-        "採用 Kaleido 3 彩色電子紙，呈現精美封面與插圖",
-        "機身極度輕盈靈巧，適合一手抓握與隨身口袋攜帶"
+        "6 吋輕巧機身，攜帶極為方便",
+        "搭載彩色電子紙，漫畫與繪本表現更豐富"
       ],
       "cons": [
-        "封閉式系統無法自由安裝其他第三方書城 App",
-        "不支援觸控筆手寫註記功能"
+        "封閉式系統無法自行安裝其他 Android App",
+        "無實體翻頁鍵與手寫筆支援"
       ],
       "links": {
         "shopee": null,
@@ -380,16 +379,16 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Pro 2C",
-      "name": "Readmoo mooInk Pro 2C 10.3吋彩色電子書閱讀器",
-      "tagline": "大尺寸彩色電子紙結合手寫功能，滿足專業與多媒體閱讀",
-      "buyingTip": "推薦給需要彩色大螢幕檢視圖表並同時進行手寫標註的高階用戶",
+      "name": "10.3 吋 mooInk Pro 2C 彩色電子書閱讀器",
+      "tagline": "大螢幕彩色手寫，商務與閱讀的高效利器",
+      "buyingTip": "適合需要大尺寸閱讀 PDF、漫畫及大量手寫筆記的專業人士。",
       "msrp_twd": 16899,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -399,15 +398,15 @@
         "open_android": false,
         "stylus_support": true,
         "physical_buttons": false,
-        "weight_g": 395
+        "weight_g": null
       },
       "pros": [
-        "10.3吋大畫面搭配 Kaleido 3 彩色顯示",
-        "支援精準手寫筆記與PDF畫線標註"
+        "10.3 吋大螢幕並具備彩色顯示",
+        "支援手寫筆記，提升工作與學習效率"
       ],
       "cons": [
-        "價格昂貴，入手門檻較高",
-        "彩色螢幕在閱讀純文字時對比較黑白略低"
+        "價格相對高昂",
+        "機身尺寸較大，攜帶便利性略低"
       ],
       "links": {
         "shopee": null,
@@ -430,7 +429,11 @@
       "tagline": "手機尺寸單手握持＋指紋解鎖與開放 Android 13，通勤零負擔閱讀神器",
       "buyingTip": "捷運公車單手抓拉環也能輕鬆看書，支援 Kobo、讀墨、HyRead 全平台 App。",
       "msrp_twd": 9280,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_7fbd4ea0-de2c-4ccc-9564-dcaa507ab73c.jpg?v=1760685131",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -461,8 +464,7 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_7fbd4ea0-de2c-4ccc-9564-dcaa507ab73c.jpg?v=1760685131"
+      ]
     },
     {
       "id": "boox-go-color-7",
@@ -473,13 +475,17 @@
       "tagline": "僅 195 克超輕薄 7 吋彩機＋實體翻頁鍵＋開放式 Android 系統",
       "buyingTip": "跨平台買書（讀墨＋Kobo＋漫畫人）又想要實體翻頁鍵與彩漫顯示的全能首選。",
       "msrp_twd": 8680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_2038fe48-3c66-4904-9183-4ddf1ea94442.jpg?v=1745998619",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "screen_size_inch": 7.0,
+        "screen_size_inch": 7,
         "color_eink": true,
         "open_android": true,
         "stylus_support": false,
@@ -504,8 +510,7 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_2038fe48-3c66-4904-9183-4ddf1ea94442.jpg?v=1745998619"
+      ]
     },
     {
       "id": "boox-note-air4-c",
@@ -516,7 +521,11 @@
       "tagline": "10.3 吋彩漫 PDF 論文與手寫筆記旗艦，BSR 獨立顯示晶片流暢度頂尖",
       "buyingTip": "研究生看彩色 PDF 論文、上班族開會手寫筆記兼看全彩漫畫的最佳大尺寸選擇。",
       "msrp_twd": 16480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -558,7 +567,11 @@
       "tagline": "僅 4.6mm 超薄無前光設計，貼近真實紙張的 300ppi 極致純淨黑白對比",
       "buyingTip": "主要在明亮書桌或辦公室閱讀論文與寫筆記，追求極致輕薄與高對比紙感首選。",
       "msrp_twd": 12880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_e9869241-c355-4add-a64a-cb5b6aded083.jpg?v=1773627011",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -589,25 +602,28 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_e9869241-c355-4add-a64a-cb5b6aded083.jpg?v=1773627011"
+      ]
     },
     {
       "id": "amazon-kindle-paperwhite-12",
       "categoryId": "e-readers",
-      "brand": "Amazon",
+      "brand": "Amazon 亞馬遜",
       "model": "Kindle Paperwhite (第12代)",
       "name": "Amazon Kindle Paperwhite 第12代 7吋防水閱讀器",
       "tagline": "翻頁速度提升 25% 與 12 週超長續航，英文原版書與極致純粹閱讀標竿",
       "buyingTip": "主要閱讀英文書、日文書或自備 EPUB 檔案的讀者，翻頁與續航穩定度第一。",
       "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "screen_size_inch": 7.0,
+        "screen_size_inch": 7,
         "color_eink": false,
         "open_android": false,
         "stylus_support": false,
@@ -637,13 +653,17 @@
     {
       "id": "amazon-kindle-scribe",
       "categoryId": "e-readers",
-      "brand": "Amazon",
+      "brand": "Amazon 亞馬遜",
       "model": "Kindle Scribe",
       "name": "Amazon Kindle Scribe 10.2吋 300ppi 手寫閱讀器",
       "tagline": "10.2 吋超高對比 300ppi 大螢幕＋免充電手寫筆，英文論文與書籍批註利器",
       "buyingTip": "長年在 Kindle 生態系閱讀大量英文專業書並需要大螢幕手寫筆記的首選。",
       "msrp_twd": 13900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -685,7 +705,11 @@
       "tagline": "原生深度整合全台公共圖書館免費借書，7.8 吋彩屏兼支援手寫筆記",
       "buyingTip": "常借台灣各縣市圖書館電子書與雜誌、又想保留手寫畫重點功能的讀者首選。",
       "msrp_twd": 11800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -716,6 +740,747 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "readmoo-mooink-pro-2-10-3",
+      "categoryId": "e-readers",
+      "brand": "Readmoo 讀墨",
+      "model": "mooInk Pro 2 10.3",
+      "name": "Readmoo mooInk Pro 2 10.3 吋電子書閱讀器",
+      "tagline": "讀墨生態系大尺寸旗艦，極致輕薄與流暢手寫體驗",
+      "buyingTip": "讀墨重度使用者、需大螢幕看書與手寫筆記者的頂級選擇。",
+      "msrp_twd": 17688,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 10.3,
+        "color_eink": false,
+        "open_android": false,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": 358
+      },
+      "pros": [
+        "10.3 吋大尺寸對應 Readmoo 書庫極佳",
+        "手寫延遲低，筆觸自然",
+        "大容量 128GB 儲存空間，漫畫文件隨便裝"
+      ],
+      "cons": [
+        "價格帶偏高",
+        "封閉式系統無法安裝其他應用程式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "readmoo-mooink-pro-2c-13-3",
+      "categoryId": "e-readers",
+      "brand": "Readmoo 讀墨",
+      "model": "mooInk Pro 2C (13.3吋)",
+      "name": "13.3 吋 mooInk Pro 2C 彩色電子書平板",
+      "tagline": "極致寬廣的 13.3 吋彩色大螢幕旗艦閱讀器",
+      "buyingTip": "適合需要閱讀 A4 尺寸專業雜誌、原版 PDF 與精細手寫圖表的頂級用戶。",
+      "msrp_twd": 23988,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 13.3,
+        "color_eink": true,
+        "open_android": false,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "13.3 吋超大彩色螢幕，閱讀 A4 文件不用縮放",
+        "極佳的手寫筆觸與大面積書寫空間"
+      ],
+      "cons": [
+        "售價高昂，重量較重",
+        "攜帶性受限，較適合固定場域使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "readmoo-mooink-pro-2-13-3",
+      "categoryId": "e-readers",
+      "brand": "Readmoo 讀墨",
+      "model": "mooInk Pro 2 (13.3吋)",
+      "name": "13.3 吋 mooInk Pro 2 電子書平板",
+      "tagline": "大尺寸黑白專業文件閱讀與手寫平板",
+      "buyingTip": "適合經常審閱原文書、專業報告且不需要色彩的商務人士。",
+      "msrp_twd": 19688,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 13.3,
+        "color_eink": false,
+        "open_android": false,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "13.3 吋極大黑白螢幕，顯示細緻清晰",
+        "極佳的PDF檔案相容性與筆記手感"
+      ],
+      "cons": [
+        "僅支援黑白顯示",
+        "體積大且價格偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-go-7",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Go 7",
+      "name": "文石 BOOX Go 7 7吋電子書閱讀器 (爵士黑)",
+      "tagline": "7吋輕薄便攜黑白電子書閱讀器，單手掌握最佳選擇",
+      "buyingTip": "追求黑白純粹閱讀體驗與高攜帶性的讀者首選。",
+      "msrp_twd": 7581,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_8522778c-cfe2-4e85-9813-8839864fbc4c.jpg?v=1744859676",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 7,
+        "color_eink": false,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "開放式 Android 系統可自由安裝各類閱讀 App",
+        "7吋輕薄機身，單手握持輕鬆舒適"
+      ],
+      "cons": [
+        "無彩色顯示能力",
+        "無內建實體翻頁鍵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/go7"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-tab-x-c",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Tab X C",
+      "name": "文石 BOOX Tab X C 13.3吋彩色電子書閱讀器",
+      "tagline": "13.3吋超大螢幕結合彩色電子紙，專業文件與漫畫利器",
+      "buyingTip": "適合需要大面積閱讀 A4 PDF 檔案或彩色漫畫的專業商務與重度讀者。",
+      "msrp_twd": 23826,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_79f20abe-8898-417c-89e4-2bf08b7779a8.jpg?v=1744883863",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 13.3,
+        "color_eink": true,
+        "open_android": true,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "13.3吋超大彩色電子紙視野極佳",
+        "支援手寫筆記與專業圖文批註"
+      ],
+      "cons": [
+        "機身較大較重，不適合隨身單手攜帶",
+        "價格相對高昂"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/tabxc"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-go-color-7-gen-ii",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Go Color 7 Gen II",
+      "name": "文石 BOOX Go Color 7 二代 7吋彩色電子書閱讀器",
+      "tagline": "7吋 Kaleido 3 彩色電子紙，小巧身段呈現豐富色彩",
+      "buyingTip": "喜愛彩色漫畫、雜誌且重視攜帶便利性的使用者必備。",
+      "msrp_twd": 8151,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_2038fe48-3c66-4904-9183-4ddf1ea94442.jpg?v=1745998619",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 7,
+        "color_eink": true,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載彩色電子紙，呈現豐富封面與漫畫色彩",
+        "開放式 Android 系統支援多平台閱讀軟體"
+      ],
+      "cons": [
+        "彩色解析度較黑白略低",
+        "無實體翻頁鍵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/gocolor7-gen2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-go-10-3-gen-ii",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Go 10.3 (Gen II)",
+      "name": "BOOX Go 10.3 (Gen II) 10.3吋超薄電子書閱讀器",
+      "tagline": "10.3吋大容量與超薄機身，極致手寫與閱讀體驗",
+      "buyingTip": "追求大螢幕筆記、日常文件審閱與純粹黑白閱讀的理想選擇。",
+      "msrp_twd": 12141,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_e9869241-c355-4add-a64a-cb5b6aded083.jpg?v=1773627011",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 10.3,
+        "color_eink": false,
+        "open_android": true,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "10.3吋大螢幕適合閱讀教科書與 PDF",
+        "支援精準手寫筆記功能"
+      ],
+      "cons": [
+        "無彩色顯示功能",
+        "無實體翻頁鍵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/go103gen2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-palma-2-pro",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Palma 2 Pro",
+      "name": "BOOX Palma 2 Pro 6.13吋彩色手機型電子書閱讀器",
+      "tagline": "手機般大小的彩色電子書閱讀器，隨身口袋圖書館",
+      "buyingTip": "適合隨身攜帶、利用零碎時間閱讀各類圖文與社群內容的族群。",
+      "msrp_twd": 11191,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_7fbd4ea0-de2c-4ccc-9564-dcaa507ab73c.jpg?v=1760685131",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 6.13,
+        "color_eink": true,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "獨特手機尺寸設計，放口袋隨身攜帶超方便",
+        "具備彩色電子紙與開放式系統"
+      ],
+      "cons": [
+        "螢幕尺寸較小，不適合長時間閱讀 PDF 或專業圖表",
+        "價格相較同尺寸黑白機型偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/palma2pro"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-go-6-gen-ii",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Go 6 (Gen II)",
+      "name": "BOOX Go 6 (Gen II) 6吋掌上型電子書閱讀器",
+      "tagline": "極致輕巧6吋掌上閱讀器，純粹文字小說隨身帶著走",
+      "buyingTip": "專注於純文字小說、輕便攜帶與預算考量者的絕佳入門機。",
+      "msrp_twd": 5776,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/03_e5a26b25-7000-4b7c-acf6-bae264d6f6a1.jpg?v=1780560716",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 6,
+        "color_eink": false,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "6吋超輕巧設計，攜帶無負擔",
+        "開放式系統支援多種小說閱讀 App"
+      ],
+      "cons": [
+        "螢幕偏小且為黑白顯示",
+        "無手寫與實體按鍵支援"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/go6gen2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazon-kindle-gen11-2024",
+      "categoryId": "e-readers",
+      "brand": "Amazon 亞馬遜",
+      "model": "Kindle Gen11 (2024)",
+      "name": "Amazon Kindle Gen11 (2024) 6吋16GB電子書閱讀器",
+      "tagline": "300 ppi 高畫質黑白電子紙，輕巧長續航入門經典",
+      "buyingTip": "適合專注於 Amazon 系統與純文字閱讀、追求高續航與輕巧的讀者。",
+      "msrp_twd": 7090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 6,
+        "color_eink": false,
+        "open_android": false,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "300 ppi 高解析度文字清晰銳利",
+        "機身輕巧便攜且續航力極佳"
+      ],
+      "cons": [
+        "封閉式系統，僅限 Kindle 繁中/英文生態系",
+        "無防水與實體翻頁鍵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazon-kindle-colorsoft",
+      "categoryId": "e-readers",
+      "brand": "Amazon 亞馬遜",
+      "model": "Kindle Colorsoft",
+      "name": "Amazon Kindle Colorsoft 7吋IPX8防水彩色電子書閱讀器",
+      "tagline": "Kindle 首款彩色電子書閱讀器，IPX8 防水與豐富色彩",
+      "buyingTip": "Kindle 愛好者想體驗彩色封面與繪本、漫畫的最佳選擇。",
+      "msrp_twd": 10999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 7,
+        "color_eink": true,
+        "open_android": false,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 Colorsoft 高清彩色電子紙技術",
+        "具備 IPX8 高規格防水能力"
+      ],
+      "cons": [
+        "封閉式 Kindle 系統限制較多",
+        "價格相對標準黑白版高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazon-kindle-paperwhite-6",
+      "categoryId": "e-readers",
+      "brand": "Amazon 亞馬遜",
+      "model": "Kindle Paperwhite 6",
+      "name": "Amazon Kindle Paperwhite 6 7吋32GB防水電子書閱讀器",
+      "tagline": "7吋大螢幕與 32GB 大容量，IPX8 防水全方位閱讀幫手",
+      "buyingTip": "追求大容量儲存漫畫與有聲書、重視閱讀燈柔和度與防水機能者的不二之選。",
+      "msrp_twd": 11090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 7,
+        "color_eink": false,
+        "open_android": false,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "內建 17 個閱讀燈，光線分佈均勻柔和",
+        "32GB 超大容量與 IPX8 防水機能"
+      ],
+      "cons": [
+        "封閉式系統無法安裝第三方 App",
+        "不支援手寫筆記"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hyread-gaze-pro-x",
+      "categoryId": "e-readers",
+      "brand": "HyRead",
+      "model": "Gaze Pro X",
+      "name": "HyRead Gaze Pro X 10.3吋電子紙閱讀器",
+      "tagline": "大螢幕專業閱讀器，適合專業文件與PDF閱讀",
+      "buyingTip": "適合需要大螢幕閱讀論文、PDF文件與手寫筆記的使用者。",
+      "msrp_twd": 16588,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 10.3,
+        "color_eink": false,
+        "open_android": true,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "10.3吋大螢幕，閱讀 PDF 與文件極佳",
+        "支援手寫功能，方便隨手做筆記",
+        "開放式 Android 系統，可安裝多種閱讀 App"
+      ],
+      "cons": [
+        "機身尺寸較大，攜帶性不如 6 吋機種",
+        "無實體翻頁鍵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hyread-gaze-mini-cc",
+      "categoryId": "e-readers",
+      "brand": "HyRead",
+      "model": "Gaze Mini CC",
+      "name": "HyRead Gaze Mini CC 6吋幾米彩色電子紙閱讀器",
+      "tagline": "輕巧彩色電子紙閱讀器，搭配幾米風格外觀",
+      "buyingTip": "適合喜歡彩色漫畫、繪本且追求隨身攜帶便利性的讀者。",
+      "msrp_twd": 11288,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 6,
+        "color_eink": true,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載彩色電子紙技術，適合漫畫與繪本",
+        "6 吋輕巧機身，攜帶非常方便",
+        "獨特的幾米聯名設計外觀"
+      ],
+      "cons": [
+        "彩色螢幕解析度與色彩飽和度不及一般平板",
+        "螢幕尺寸較小，長時間閱讀 A4 PDF 較吃力"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hyread-gaze-pro-note",
+      "categoryId": "e-readers",
+      "brand": "HyRead",
+      "model": "Gaze Pro Note",
+      "name": "HyRead Gaze Pro Note 7.8吋電子紙閱讀器",
+      "tagline": "黃金比例 7.8 吋，兼具閱讀視野與攜帶性",
+      "buyingTip": "最適合一般書籍與輕量筆記的均衡型尺寸。",
+      "msrp_twd": 11590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 7.8,
+        "color_eink": false,
+        "open_android": true,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "7.8 吋黃金閱讀尺寸，兼顧大小與便攜度",
+        "支援手寫筆記功能",
+        "開放式系統支援多種電子書平台"
+      ],
+      "cons": [
+        "無實體翻頁鍵",
+        "黑白螢幕不適合彩色繪本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hyread-gaze-mini",
+      "categoryId": "e-readers",
+      "brand": "HyRead",
+      "model": "Gaze Mini+",
+      "name": "HyRead Gaze Mini+ 6吋電子紙閱讀器",
+      "tagline": "高 CP 值入門 6 吋純白黑白電子書閱讀器",
+      "buyingTip": "適合預算有限且主要閱讀純文字小說的使用者。",
+      "msrp_twd": 7190,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "screen_size_inch": 6,
+        "color_eink": false,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "價格親民，入門門檻低",
+        "6 吋輕巧好攜帶",
+        "開放式 Android 系統支援度佳"
+      ],
+      "cons": [
+        "螢幕較小，不適合看漫畫與複雜圖表",
+        "無手寫與實體按鍵支援"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

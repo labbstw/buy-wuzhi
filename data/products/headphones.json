@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-12T22:20:09+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,10 +59,10 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "Sony WF-1000XM5 旗艦真無線藍牙耳機",
-      "tagline": "領先業界主動降噪，極真音質與舒適配戴的旗艦之選",
-      "buyingTip": "支援高解析音質與多點連線，適合追求頂級降噪與音質的商務及通勤族。",
-      "msrp_twd": 8990,
+      "name": "SONY WF-1000XM5 旗艦真無線主動式降噪藍牙耳機",
+      "tagline": "業界領先降噪技術，結合極真音質與舒適配戴體驗",
+      "buyingTip": "追求頂級降噪與高音質表現的商務與通勤族首選。",
+      "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -88,14 +88,13 @@
         "water_resistance": "IPX4"
       },
       "pros": [
-        "業界頂尖的主動降噪能力，有效隔絕環境噪音",
-        "支援 LDAC 高音質藍牙編碼與 Hi-Res Wireless 認證",
-        "體積較前代更輕巧，長時間配戴舒適度提升",
-        "通話品質清晰，搭載 AI 雜訊抑制與骨傳導感應器"
+        "業界頂尖的主動降噪與AI通話品質",
+        "支援LDAC與高解析音質表現",
+        "體積輕巧且隨附多尺寸噪音隔離耳塞"
       ],
       "cons": [
-        "原廠附贈的泡綿耳塞較挑選使用習慣，需注意清潔保養",
-        "官方定價偏高，入手門檻較大"
+        "官方定價較高",
+        "觸控操作需要一段時間適應"
       ],
       "links": {
         "shopee": null,
@@ -114,10 +113,10 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "Sony WH-1000XM5 主動式降噪旗艦藍牙耳機",
-      "tagline": "頂級降噪與極真音質，打造全天候沉浸且舒適的無干擾聆聽體驗。",
-      "buyingTip": "業界頂尖降噪表現與支援 LDAC 高音質，需注意不可摺疊收納但配戴極為舒適。",
-      "msrp_twd": 11900,
+      "name": "SONY WH-1000XM5 無線藍牙降噪耳罩式耳機",
+      "tagline": "旗艦級主動降噪與超凡音質，全天候舒適配戴。",
+      "buyingTip": "支援 PD 快充與多點連線，適合商務辦公與通勤族。",
+      "msrp_twd": 8900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -132,29 +131,26 @@
         "anc_support": true,
         "transparency_mode": true,
         "bluetooth_codecs": [
-          "AAC",
-          "LDAC"
+          "AAC"
         ],
         "single_battery_hrs": 30,
-        "total_battery_hrs": null,
+        "total_battery_hrs": 30,
         "multipoint": true,
         "wireless_charging": false,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "業界頂尖的主動降噪與環境音效果",
-        "支援 LDAC 高解析藍牙編碼與優異音質",
-        "柔軟貼合皮革與輕量化設計，長時間配戴舒適",
-        "優異的通話降噪與多點連線能力"
+        "業界頂尖的主動降噪能力與AI通話減噪",
+        "30小時長效續航並支援USB PD快充"
       ],
       "cons": [
-        "耳罩無法摺疊，收納體積較大",
-        "不支援無線充電與防水認證"
+        "耳罩無法像前代一樣完全摺疊收納",
+        "無防水防塵認證，戶外運動需小心汗水"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": "https://store.sony.com.tw/product/WH-1000XM5"
       },
@@ -175,6 +171,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
@@ -330,7 +327,11 @@
       "tagline": "首款開放式半入耳結合主動降噪與適應性音訊，不愛耳塞異物感首選",
       "buyingTip": "戴不住入耳式耳塞但又想在捷運咖啡廳隔絕低頻噪音的 iPhone 用戶必看。",
       "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -377,7 +378,11 @@
       "tagline": "鋁合金耳罩質感＋頂級通透模式，新版換裝 USB-C 充電孔與新色系",
       "buyingTip": "果粉追求居家影音空間音訊與頂級金屬工藝的耳罩首選，久戴需留意重量。",
       "msrp_twd": 17990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -424,7 +429,11 @@
       "tagline": "保留可折疊收納結構與 LDAC 高解析，降價後 CP 值極高的長青神機",
       "buyingTip": "常搭飛機或重視輕便折疊收納者，XM4 的收納體積比 XM5 更小且價格更甜。",
       "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": "https://store.sony.com.tw/resource/product_files/WH-1000XM4-L/WH-1000XM4-L_pi.jpg",
+      "imageAlt": null,
       "releaseYear": 2020,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
@@ -461,8 +470,7 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
-      ],
-      "image": "https://store.sony.com.tw/resource/product_files/WH-1000XM4-L/WH-1000XM4-L_pi.jpg"
+      ]
     },
     {
       "id": "sony-linkbuds-s",
@@ -473,7 +481,11 @@
       "tagline": "單耳僅 4.8 克羽量級配戴感，支援 LDAC 與自然環境音適合整天配戴",
       "buyingTip": "小耳道或容易耳痛的族群首選，五千元內兼具 LDAC 與不錯的日常降噪。",
       "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": "https://store.sony.com.tw/resource/product_files/WF-LS900N-L/WF-LS900N-L_pi.jpg",
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -510,8 +522,7 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
-      ],
-      "image": "https://store.sony.com.tw/resource/product_files/WF-LS900N-L/WF-LS900N-L_pi.jpg"
+      ]
     },
     {
       "id": "bose-qc-ultra-earbuds",
@@ -522,7 +533,11 @@
       "tagline": "真無線入耳式公認最強主動降噪王者，配戴穩固並加入沉浸空間音訊",
       "buyingTip": "對通勤捷運、高鐵與機艙降噪有最高要求者，Bose 降噪強度難以取代。",
       "msrp_twd": 9500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -570,7 +585,11 @@
       "tagline": "支援 aptX Lossless 無損與 Auracast，德系發燒級調音細膩通透",
       "buyingTip": "重視純粹音質解析與樂器分離度、並使用高通 Snapdragon Sound 手機者首選。",
       "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -620,7 +639,11 @@
       "tagline": "驚人 60 小時超長續航搭配 42mm 發燒動圈，音質表現領先同價位耳罩",
       "buyingTip": "長途出差不想頻繁充電、同時把音質排在第一順位的耳罩首選。",
       "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -668,7 +691,11 @@
       "tagline": "充電盒內建觸控螢幕且支援 Auracast 音訊發射器，搭機接娛樂系統超方便",
       "buyingTip": "常搭飛機想把無線耳機直接連機上螢幕，Tour Pro 3 的發射器充電盒非常實用。",
       "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -717,7 +744,11 @@
       "tagline": "開放式不入耳設計大幅改善低頻震動感，路跑單車聽見環境車聲最安全",
       "buyingTip": "馬拉松路跑、戶外單車與健身房重度流汗運動者的開放式標竿。",
       "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": "https://cdn.shopify.com/s/files/1/0857/5574/files/LunarWhiteStandard_1.webp?v=1783562552",
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -753,8 +784,7 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
-      ],
-      "image": "https://cdn.shopify.com/s/files/1/0857/5574/files/LunarWhiteStandard_1.webp?v=1783562552"
+      ]
     },
     {
       "id": "nothing-ear-2024",
@@ -765,7 +795,11 @@
       "tagline": "標誌性透明美學與 11mm 陶瓷振膜，支援 LDAC 與進階 8 段參數 EQ",
       "buyingTip": "五千元內兼具設計辨識度、雙高解析編碼與高度自訂調音的高人氣機型。",
       "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",

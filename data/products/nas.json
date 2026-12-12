@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-12T13:13:07+08:00",
+  "lastUpdated": "2026-12-12T22:27:24+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -682,16 +682,16 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-253E-8G",
-      "name": "QNAP TS-253E-8G 2槽 NAS 網路儲存伺服器",
-      "tagline": "長效支援承諾與雙 2.5GbE 的高效能雙槽 NAS",
-      "buyingTip": "內建 8GB 記憶體與 M.2 插槽，適合小型工作室的虛擬化應用。",
-      "msrp_twd": 31688,
+      "name": "QNAP TS-253E-8G 2Bay 網路儲存伺服器",
+      "tagline": "長效支援高效能 2Bay NAS，雙 2.5GbE 與 4K 輸出",
+      "buyingTip": "適合追求長效穩定、需要高效能多媒體與虛擬化支援的使用者。",
+      "msrp_twd": 16900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -703,12 +703,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "內建雙 M.2 NVMe SSD 快取插槽",
-        "原廠提供長期供貨與韌體支援"
+        "長效供貨支援保證",
+        "具備雙 2.5GbE 及 M.2 NVMe 插槽"
       ],
       "cons": [
-        "記憶體板載無法升級",
-        "僅有兩槽容量擴充受限"
+        "僅有 2 個硬碟槽",
+        "記憶體無法自行升級"
       ],
       "links": {
         "shopee": null,
@@ -773,33 +773,33 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-233",
-      "name": "QNAP 威聯通 TS-233 2Bay NAS 網路儲存伺服器",
-      "tagline": "高性價比入門款 2Bay NAS，支援 AI 影像辨識與多媒體轉檔",
-      "buyingTip": "適合預算有限、主要用於檔案備份與基礎多媒體串流的入門使用者。",
-      "msrp_twd": 8999,
+      "name": "QNAP TS-233 網路儲存伺服器",
+      "tagline": "入門首選 2Bay NAS，省電靜音，輕鬆打造個人與家庭私有雲",
+      "buyingTip": "預算有限、主要用於相片備份與檔案分享的入門使用者推薦選擇。",
+      "msrp_twd": 5990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "drive_bays": 2,
         "lan_speed_gbps": 1,
         "m2_nvme_slots": null,
         "ram_expandable": false,
-        "warranty_years": null
+        "warranty_years": 2
       },
       "pros": [
-        "價格親民入手門檻低",
-        "支援快照功能與 ARM 影片硬體解檔轉檔"
+        "入手價格親民，耗電量低",
+        "介面直覺好上手，適合新手"
       ],
       "cons": [
-        "網路孔僅支援 1Gbps",
-        "記憶體僅 2GB 且不可擴充"
+        "僅支援 1GbE 網路孔",
+        "無 M.2 快取插槽且記憶體無法擴充"
       ],
       "links": {
         "shopee": null,
@@ -818,9 +818,9 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-364-8G",
-      "name": "QNAP 威聯通 TS-364-8G 3Bay NAS 網路儲存伺服器",
-      "tagline": "最經濟的 3Bay RAID 5 配置，兼具效能與資料安全",
-      "buyingTip": "以三顆硬碟即可組成 RAID 5，兼顧儲存空間利用率與資料保護。",
+      "name": "QNAP 威聯通 TS-364-8G 3Bay 網路儲存伺服器",
+      "tagline": "最經濟的 3Bay RAID 5 架構 NAS，兼顧資料安全與高速傳輸",
+      "buyingTip": "利用 3 顆硬碟就能建立 RAID 5，在容量與資料保護之間取得最佳平衡。",
       "msrp_twd": 21999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -839,12 +839,13 @@
         "warranty_years": null
       },
       "pros": [
-        "支援 3 顆硬碟建立 RAID 5 經濟又安全",
-        "具備 M.2 PCIe 雙插槽可做快取加速"
+        "以最少 3 顆硬碟支援 RAID 5 安全防護",
+        "內建雙 M.2 NVMe PCIe 插槽可做 SSD 快取加速",
+        "配備 2.5GbE 網路埠與 USB 3.2 Gen 2 高速介面"
       ],
       "cons": [
-        "8GB 記憶體板載不可擴充",
-        "非標準 2 或 4 槽的硬碟擴充規劃"
+        "8GB 記憶體為板載形式，無法擴充",
+        "硬碟槽數非傳統偶數規格"
       ],
       "links": {
         "shopee": null,
@@ -908,9 +909,9 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-473A-8G",
-      "name": "QNAP 威聯通 TS-473A-8G 4Bay NAS 網路儲存伺服器",
-      "tagline": "高效能 AMD 四核心處理器，支援雙 M.2 NVMe SSD 與彈性作業系統切換",
-      "buyingTip": "適合需要強悍運算效能、虛擬化應用與高速傳輸的高階使用者與中小企業。",
+      "name": "QNAP 威聯通 TS-473A-8G 4Bay NAS網路儲存伺服器",
+      "tagline": "高效能 4Bay NAS，支援 AMD 四核心處理器與 PCIe 擴充",
+      "buyingTip": "適合需要高效能運算、虛擬化應用與高速傳輸的高階玩家及中小企業。",
       "msrp_twd": 32500,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -930,11 +931,12 @@
       },
       "pros": [
         "搭載 AMD Ryzen 四核心處理器，效能強悍",
-        "具備雙 2.5GbE 網路孔與 PCIe 擴充槽，彈性極高"
+        "內建雙 M.2 NVMe SSD 槽可做快取或儲存池",
+        "支援 PCIe 擴充槽，可升級 10GbE 網路卡"
       ],
       "cons": [
-        "價格相對較高",
-        "風扇運作時噪音可能較明顯"
+        "機身價格較高，適合進階需求",
+        "運轉時噪音可能較明顯"
       ],
       "links": {
         "shopee": null,
@@ -953,10 +955,10 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-464-8G",
-      "name": "QNAP TS-464-8G 4槽 NAS 網路儲存伺服器",
-      "tagline": "Intel 處理器與雙 2.5GbE 埠的全方位 4 槽 NAS",
-      "buyingTip": "效能強勁且支援記憶體擴充，是進階玩家與SOHO族的熱門首選。",
-      "msrp_twd": 57988,
+      "name": "QNAP TS-464-8G 網路儲存伺服器",
+      "tagline": "高效能四核心 4Bay NAS，支援 2.5GbE 與 M.2 插槽，適合家庭與工作室",
+      "buyingTip": "內建雙 2.5GbE 網路埠與 M.2 NVMe 快取插槽，效能與擴充性均衡的 4Bay 好選擇。",
+      "msrp_twd": 18500,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -970,16 +972,16 @@
         "drive_bays": 4,
         "lan_speed_gbps": 2.5,
         "m2_nvme_slots": 2,
-        "ram_expandable": true,
+        "ram_expandable": false,
         "warranty_years": 3
       },
       "pros": [
-        "支援記憶體自行擴充彈性高",
-        "Intel 處理器硬體轉碼能力優秀"
+        "支援雙 2.5GbE 網路埠，傳輸速度快",
+        "具備 M.2 NVMe 插槽可作為快取加速"
       ],
       "cons": [
-        "單機定價較高",
-        "高負載下風扇轉速較明顯"
+        "記憶體板載 8GB 無法自行擴充",
+        "價格定位相對進階"
       ],
       "links": {
         "shopee": null,
@@ -998,10 +1000,10 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-264-8G",
-      "name": "QNAP TS-264-8G 2槽 NAS 網路儲存伺服器",
-      "tagline": "Intel 四核心高階雙槽 NAS，兼具速度與擴充性",
-      "buyingTip": "適合追求高效能與豐富擴充彈性的雙槽 NAS 使用者。",
-      "msrp_twd": 52688,
+      "name": "QNAP TS-264-8G 2Bay 網路儲存伺服器",
+      "tagline": "效能導向 2Bay NAS，雙 2.5GbE 與 M.2 插槽一次滿足",
+      "buyingTip": "適合追求高效能、多媒體串流與資料備份的專業個人使用者。",
+      "msrp_twd": 15900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -1015,16 +1017,16 @@
         "drive_bays": 2,
         "lan_speed_gbps": 2.5,
         "m2_nvme_slots": 2,
-        "ram_expandable": true,
+        "ram_expandable": false,
         "warranty_years": 3
       },
       "pros": [
-        "配備雙 2.5GbE 網路埠與 M.2 插槽",
-        "支援記憶體升級以應付多工需求"
+        "搭載四核心處理器與雙 2.5GbE 網路",
+        "支援 M.2 NVMe SSD 快取加速"
       ],
       "cons": [
-        "雙硬碟槽在資料安全性與擴充性上有限",
-        "價格區間偏高"
+        "僅有 2 個硬碟槽，擴充性有限",
+        "記憶體板載無法擴充"
       ],
       "links": {
         "shopee": null,
@@ -1043,10 +1045,10 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-673A-8G",
-      "name": "QNAP TS-673A-8G 6槽 NAS 網路儲存伺服器",
-      "tagline": "搭載 AMD Ryzen 處理器與 PCIe 擴充槽的高效能 NAS",
-      "buyingTip": "適合需要強大虛擬化與 PCIe 擴充的高階工作室或中小企業。",
-      "msrp_twd": 46988,
+      "name": "QNAP TS-673A-8G 網路儲存伺服器",
+      "tagline": "AMD Ryzen 四核心高效能 6Bay NAS，支援 PCIe 擴充與雙 2.5GbE",
+      "buyingTip": "適合需執行虛擬機、容器或高階多媒體轉檔應用的專業使用者與中小企業。",
+      "msrp_twd": 31000,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -1064,12 +1066,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "搭載 AMD Ryzen 四核心處理器效能強悍",
-        "具備 M.2 NVMe SSD 插槽與 PCIe 擴充能力"
+        "搭載 AMD Ryzen 處理器，運算效能強悍",
+        "具備 PCIe 擴充槽可升級 10GbE 網卡"
       ],
       "cons": [
-        "價格相對高昂且耗電量較大",
-        "體積較大需預留擺放空間"
+        "機體較大且功耗相對較高",
+        "售價較高適合商用或重度玩家"
       ],
       "links": {
         "shopee": null,
@@ -1088,33 +1090,33 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-216G",
-      "name": "QNAP TS-216G 2槽 NAS 網路儲存伺服器",
-      "tagline": "高CP值的入門雙槽 NAS，滿足日常備份與影音串流",
-      "buyingTip": "適合預算有限且著重基礎檔案備份與雲端同步的個人或家庭用戶。",
-      "msrp_twd": 39488,
+      "name": "QNAP TS-216G 2Bay 網路儲存伺服器",
+      "tagline": "高性價比入門 2Bay NAS，滿足基本檔案備份與分享",
+      "buyingTip": "預算有限且主要用於檔案存放與輕量備份的入門首選。",
+      "msrp_twd": 6900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "drive_bays": 2,
-        "lan_speed_gbps": 2.5,
+        "lan_speed_gbps": 1,
         "m2_nvme_slots": null,
         "ram_expandable": false,
         "warranty_years": 2
       },
       "pros": [
-        "具備 2.5GbE 網路孔提升傳輸速度",
-        "運作安靜且價格平實好入手"
+        "入手價格親民，CP 值高",
+        "操作介面直覺友善"
       ],
       "cons": [
-        "記憶體無法自行擴充",
-        "雙槽僅支援基礎 RAID 1"
+        "網路孔僅支援 1Gbps",
+        "不支援 M.2 SSD 快取插槽"
       ],
       "links": {
         "shopee": null,
@@ -1133,9 +1135,9 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TVS-675-8G",
-      "name": "QNAP 威聯通 TVS-675-8G 6Bay NAS 網路儲存伺服器",
-      "tagline": "x86 架構八核心處理器，支援虛擬化與豐富擴充能力",
-      "buyingTip": "適合需運行多個虛擬機、容器服務與高效能運算的專業工作者。",
+      "name": "QNAP 威聯通 TVS-675-8G 6-Bay NAS 網路儲存伺服器",
+      "tagline": "x86 架構八核心處理器，支援虛擬化與雙 M.2 插槽的高階 NAS",
+      "buyingTip": "適合需要執行多個虛擬機、軟體容器或高負載企業應用的進階使用者。",
       "msrp_twd": 44500,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1154,12 +1156,13 @@
         "warranty_years": 3
       },
       "pros": [
-        "強悍的 x86 八核心處理器效能",
-        "支援 PCIe 擴充槽與雙 M.2 NVMe SSD 插槽"
+        "強悍的 x86 八核心處理器，支援虛擬化服務",
+        "記憶體最高可擴充至 64GB",
+        "內建雙 2.5GbE 埠與雙 PCIe Gen 3 擴充槽"
       ],
       "cons": [
-        "價格帶較高，適合進階與企業應用",
-        "體積與功耗相對較大"
+        "價格帶較高，屬於專業或企業級定位",
+        "耗電量與運作音量相對較大"
       ],
       "links": {
         "shopee": null,
@@ -1179,8 +1182,8 @@
       "brand": "QNAP 威聯通",
       "model": "TS-873A-8G",
       "name": "QNAP 威聯通 TS-873A-8G 8Bay NAS 網路儲存伺服器",
-      "tagline": "可彈性轉換系統與擴充顯示卡的 8Bay 高效能 NAS",
-      "buyingTip": "適合需要強大運算能力、可擴充獨立顯示卡以執行 AI 運算或轉檔的使用者。",
+      "tagline": "可彈性轉換作業系統與擴充顯示卡的高效能 8Bay NAS",
+      "buyingTip": "適合需要強大運算效能、可外接獨立顯卡進行 AI 運算或影片剪輯的工作室。",
       "msrp_twd": 44500,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1199,12 +1202,13 @@
         "warranty_years": null
       },
       "pros": [
-        "具備 8 個硬碟槽與 2.5GbE 高速網路",
-        "支援 PCIe 擴充可安裝顯示卡或高速網卡"
+        "支援 PCIe 擴充槽可安裝顯示卡或 10GbE 網卡",
+        "具備 8 個 3.5 吋硬碟槽，容量擴充性極佳",
+        "支援 QTS 與 QuTS hero 雙作業系統切換"
       ],
       "cons": [
-        "機身較大且價格偏高",
-        "預設未配置 10GbE 網卡（需另外擴充）"
+        "機身尺寸較大且重量不輕",
+        "擴充顯卡需注意功耗與尺寸相容性"
       ],
       "links": {
         "shopee": null,
@@ -1269,19 +1273,19 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-664-8G",
-      "name": "QNAP 威聯通 TS-664-8G 6-Bay NAS 網路儲存伺服器",
-      "tagline": "強效 6 槽式多媒體與備份中心，具備雙 2.5GbE 埠與 M.2 NVMe 插槽",
-      "buyingTip": "適合需要較高硬碟槽擴充性、影音實時轉碼與高速傳輸的多媒體工作室或家庭使用者。",
-      "msrp_twd": 21499,
+      "name": "QNAP TS-664-8G 網路儲存伺服器",
+      "tagline": "大容量 6Bay 網路儲存伺服器，滿足中小企業與影音創作者的海量備份需求",
+      "buyingTip": "6Bay 大容量配置，適合需要建置 RAID 5/6 兼顧容量與安全性的使用者。",
+      "msrp_twd": 25500,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "drive_bays": 6,
         "lan_speed_gbps": 2.5,
@@ -1290,12 +1294,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "內建雙 2.5GbE 網路埠支援 Port Trunking 網路聚合",
-        "配備 2 槽 M.2 NVMe SSD 作快取或高速儲存池"
+        "高達 6 顆硬碟槽，擴充空間寬裕",
+        "雙 2.5GbE 網路埠支援連接聚合"
       ],
       "cons": [
-        "板載 8GB 記憶體無法自行擴充容量",
-        "相比 4 槽機型機身體積與運作功耗較大"
+        "機身較重且運作時音量需注意擺放位置",
+        "記憶體無法自行升級"
       ],
       "links": {
         "shopee": null,
@@ -1314,16 +1318,16 @@
       "categoryId": "nas",
       "brand": "QNAP 威聯通",
       "model": "TS-453E-8G",
-      "name": "QNAP TS-453E-8G 4槽 NAS 網路儲存伺服器",
-      "tagline": "四核心處理器與四硬碟槽的中小企業高效儲存中心",
-      "buyingTip": "具備雙 2.5GbE 與 HDMI 輸出，適合兼顧備份與多媒體播放的玩家。",
-      "msrp_twd": 36088,
+      "name": "QNAP TS-453E-8G 網路儲存伺服器",
+      "tagline": "長效供應 4Bay NAS，內建雙 2.5GbE 與 M.2 插槽，商用監控穩定首選",
+      "buyingTip": "原廠承諾長期供應，非常適合企業不斷電系統與長時間運作的監控備份需求。",
+      "msrp_twd": 21900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1335,12 +1339,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "4槽配置兼具容量與 RAID 5 安全性",
-        "內建雙 HDMI 輸出可直連螢幕"
+        "長效供貨期，確保企業系統生命週期穩定",
+        "雙 HDMI 輸出與雙 2.5GbE 網路孔"
       ],
       "cons": [
-        "記憶體無法擴充較為可惜",
-        "滿載時硬碟運轉噪音需注意"
+        "記憶體板載 8GB 無法擴充",
+        "對一般純家用略顯殺雞用牛刀"
       ],
       "links": {
         "shopee": null,

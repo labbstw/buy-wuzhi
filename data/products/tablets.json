@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-12T15:10:08+08:00",
+  "lastUpdated": "2026-12-12T22:21:40+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -8,8 +8,8 @@
       "brand": "Apple 蘋果",
       "model": "iPad Air 11吋 (M2)",
       "name": "Apple iPad Air 11吋 (M2) 5G 1TB 星光色 A2903",
-      "tagline": "搭載強悍 M2 晶片的 11 吋全方位輕巧平板，兼具效能與行動力",
-      "buyingTip": "若需要大容量與隨時隨地的行動網路連線，1TB 5G 版本是理想選擇。",
+      "tagline": "搭載強悍 M2 晶片的高效能輕薄平板，滿足各類創作與多工需求。",
+      "buyingTip": "容量高達 1TB 適合存放大量影片與專業檔案，若非特殊需求可考慮較低容量。",
       "msrp_twd": 35990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -22,22 +22,22 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os": "iPadOS",
-        "screen_size_inch": 11.0,
+        "screen_size_inch": 11,
         "panel_type": "IPS / LCD",
         "refresh_rate_hz": null,
         "stylus_included": false,
         "chipset": "Apple M2",
-        "storage_gb": 512,
+        "storage_gb": null,
         "weight_g": 462,
         "battery_mah": 7806
       },
       "pros": [
-        "搭載高效能 M2 晶片，輕鬆應付多工與專業繪圖",
-        "支援 5G 行動網路，外出辦公不斷線"
+        "搭載 M2 晶片，效能強勁",
+        "支援 5G 行動網路，隨時隨地連線"
       ],
       "cons": [
-        "儲存容量選項在 Schema 中受限，實際 1TB 版本容量較大但此處標準化呈現",
-        "螢幕更新率維持 60Hz 未升級 ProMotion"
+        "螢幕更新率僅 60Hz",
+        "官方售價較高，配件需另購"
       ],
       "links": {
         "shopee": null,
@@ -71,7 +71,7 @@
       "last_updated": "2026-12-05",
       "specs": {
         "os": "iPadOS",
-        "screen_size_inch": 11.0,
+        "screen_size_inch": 11,
         "panel_type": "OLED / AMOLED",
         "refresh_rate_hz": 120,
         "stylus_included": false,
@@ -155,23 +155,23 @@
       "id": "samsung-galaxy-tab-s9",
       "categoryId": "tablets",
       "brand": "Samsung 三星",
-      "model": "Galaxy Tab S9 (128GB)",
-      "name": "Samsung 三星 Galaxy Tab S9 11吋 120Hz AMOLED 防水旗艦平板",
-      "tagline": "盒裝直接送 S Pen＋IP68 全機防水＋120Hz AMOLED，Android 旗艦首選",
-      "buyingTip": "不用額外花四千塊買筆，16:10 比例看 Netflix 與漫畫比 iPad 黑邊更少。",
-      "msrp_twd": 23990,
+      "model": "Galaxy Tab S9",
+      "name": "SAMSUNG Galaxy Tab S9 WiFi SM-X710 (8G/128GB) 11吋平板",
+      "tagline": "旗艦級 11 吋 Dynamic AMOLED 2X 螢幕，隨附 S Pen 效能卓越。",
+      "buyingTip": "具備 IP68 防水防塵，日常使用或戶外工作更加安心。",
+      "msrp_twd": 19980,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-05",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-12",
       "specs": {
         "os": "Android",
-        "screen_size_inch": 11.0,
+        "screen_size_inch": 11,
         "panel_type": "OLED / AMOLED",
         "refresh_rate_hz": 120,
         "stylus_included": true,
@@ -181,13 +181,12 @@
         "battery_mah": 8400
       },
       "pros": [
-        "隨盒標配免充電低延遲 S Pen，開箱直接做筆記",
-        "平板界極罕見 IP68 防水防塵，泡澡追劇也安心",
-        "120Hz Dynamic AMOLED 2X 螢幕＋AKG 四揚聲器＋支援 microSD 擴充"
+        "頂級 Dynamic AMOLED 2X 螢幕並支援 120Hz 更新率",
+        "隨機附贈 S Pen 觸控筆，CP 值高"
       ],
       "cons": [
-        "部分專業創作 App 生態仍略少於 iPadOS",
-        "498g 重量略重於 iPad Pro 11"
+        "128GB 儲存空間對於重度使用者可能稍嫌不足",
+        "原廠鍵盤配件價格昂貴"
       ],
       "links": {
         "shopee": null,
@@ -197,8 +196,8 @@
         "official": "https://www.samsung.com/tw/tablets/galaxy-tab-s/"
       },
       "sources": [
-        "三星台灣官網",
-        "PTT MobileComm 看板"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -271,7 +270,7 @@
       "last_updated": "2026-12-05",
       "specs": {
         "os": "Android",
-        "screen_size_inch": 11.0,
+        "screen_size_inch": 11,
         "panel_type": "IPS / LCD",
         "refresh_rate_hz": 144,
         "stylus_included": false,
@@ -453,16 +452,16 @@
       "categoryId": "tablets",
       "brand": "Samsung 三星",
       "model": "Galaxy Tab S10 Lite WiFi",
-      "name": "SAMSUNG Galaxy Tab S10 Lite WiFi 10.9吋平板電腦 (6G/128GB)",
-      "tagline": "輕巧平價的 10.9 吋美型平板，滿足日常學習與基礎娛樂",
-      "buyingTip": "主打高 CP 值日常學習與觀影，預算有限者的好選擇。",
+      "name": "Samsung Galaxy Tab S10 Lite WiFi SM-X400 10.9吋平板電腦 (6G/128GB)",
+      "tagline": "親民好入手的 10.9 吋大螢幕平板，滿足日常娛樂與學習需求。",
+      "buyingTip": "適合預算有限且主要用於追劇與網頁瀏覽的消費者。",
       "msrp_twd": 13490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -472,18 +471,18 @@
         "panel_type": "IPS / LCD",
         "refresh_rate_hz": 90,
         "stylus_included": true,
-        "chipset": null,
+        "chipset": "Exynos 1380",
         "storage_gb": 128,
-        "weight_g": null,
-        "battery_mah": null
+        "weight_g": 520,
+        "battery_mah": 8000
       },
       "pros": [
-        "親民價格入手大螢幕三星平板",
-        "支援手寫筆功能，適合學生族群"
+        "價格實惠，入手門檻低",
+        "隨附 S Pen，適合學生筆記"
       ],
       "cons": [
-        "螢幕面板為 LCD 規格",
-        "記憶體僅 6GB，重度遊戲較不適合"
+        "螢幕為 LCD 面板，對比度不及 OLED",
+        "6GB RAM 執行大型遊戲較吃力"
       ],
       "links": {
         "shopee": null,
@@ -502,9 +501,9 @@
       "categoryId": "tablets",
       "brand": "Samsung 三星",
       "model": "Galaxy Tab S10 FE WiFi",
-      "name": "SAMSUNG Galaxy Tab S10 FE WiFi 10.9吋平板電腦 (8G/128GB)",
-      "tagline": "兼具效能與性價比的 10.9 吋全能中階平板",
-      "buyingTip": "升級 8GB 記憶體，對於多工作業與筆記應用比 Lite 版更加順暢。",
+      "name": "Samsung Galaxy Tab S10FE WiFi SM-X520 10.9吋平板電腦 (8G/128GB)",
+      "tagline": "兼具效能與實用性的 FE 系列平板，提供流暢的影音與手寫體驗。",
+      "buyingTip": "8GB 記憶體讓多工表現比 Lite 版本更為出色。",
       "msrp_twd": 13490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -521,18 +520,18 @@
         "panel_type": "IPS / LCD",
         "refresh_rate_hz": 90,
         "stylus_included": true,
-        "chipset": null,
+        "chipset": "Exynos 1380",
         "storage_gb": 128,
-        "weight_g": null,
-        "battery_mah": null
+        "weight_g": 520,
+        "battery_mah": 8000
       },
       "pros": [
-        "配置 8GB 記憶體，系統運作更為順暢",
-        "隨機附贈 S Pen，CP 值極佳"
+        "8GB RAM 提升日常多工流暢度",
+        "具備防水防塵與 S Pen 支援"
       ],
       "cons": [
-        "非 AMOLED 面板，對比度稍遜旗艦款",
-        "儲存容量 128GB 對重度用戶較少"
+        "螢幕為 LCD 非 AMOLED",
+        "充電功率較旗艦款稍慢"
       ],
       "links": {
         "shopee": null,
@@ -551,9 +550,9 @@
       "categoryId": "tablets",
       "brand": "Samsung 三星",
       "model": "Galaxy Tab S10+ WiFi",
-      "name": "SAMSUNG Galaxy Tab S10+ WiFi 12.4吋平板電腦 (12G/256GB)",
-      "tagline": "12.4 吋 Dynamic AMOLED 2X 大螢幕旗艦，搭載旗艦晶片與 Galaxy AI",
-      "buyingTip": "12.4 吋視野廣闊且效能頂尖，適合專業繪圖、多視窗辦公與影音娛樂。",
+      "name": "Samsung Galaxy Tab S10+ WiFi SM-X820 12.4吋平板電腦 (12G/256GB)",
+      "tagline": "12.4 吋超大高畫質螢幕與頂級效能，行動辦公與娛樂的絕佳首選。",
+      "buyingTip": "大螢幕搭配 12GB RAM，適合追求高畫質與高效能的使用者。",
       "msrp_twd": 32900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -576,12 +575,12 @@
         "battery_mah": 10090
       },
       "pros": [
-        "12.4 吋大尺寸 120Hz AMOLED 顯示極佳",
-        "搭載萬毫安培超大容量電池與旗艦處理器"
+        "12.4 吋 Dynamic AMOLED 2X 頂級大螢幕",
+        "大容量電池，續航力優異"
       ],
       "cons": [
-        "機身尺寸較大，單手拿握不便利",
-        "單機價格較高"
+        "機身較大較重，單手手持負擔較重",
+        "價格偏高"
       ],
       "links": {
         "shopee": null,
@@ -600,9 +599,9 @@
       "categoryId": "tablets",
       "brand": "Samsung 三星",
       "model": "Galaxy Tab S10 Ultra 5G",
-      "name": "SAMSUNG Galaxy Tab S10 Ultra 5G 14.6吋平板鍵盤組 (16G/1TB)",
-      "tagline": "14.6 吋極致大螢幕巨獸，附鍵盤組與 S Pen 的頂級行動工作站",
-      "buyingTip": "單價較高且機身較大，適合追求頂級替代筆電體驗的重度商務與創作用戶。",
+      "name": "Samsung Galaxy Tab S10 Ultra 5G SM-X926B 14.6吋平板鍵盤組 (16G/1TB)",
+      "tagline": "14.6 吋極致巨幕與頂級旗艦規格，內含鍵盤組完美取代筆電。",
+      "buyingTip": "頂規 1TB 與 16GB RAM 配置，適合極致效能與專業行動工作需求者。",
       "msrp_twd": 52900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -621,16 +620,16 @@
         "stylus_included": true,
         "chipset": "MediaTek Dimensity 9300+",
         "storage_gb": null,
-        "weight_g": 723,
+        "weight_g": 718,
         "battery_mah": 11200
       },
       "pros": [
-        "14.6 吋超大 AMOLED 螢幕，附鍵盤組與 5G 功能",
-        "配置 16GB 記憶體與 11200mAh 極大電池容量"
+        "14.6 吋超大 OLED 螢幕，視野無與倫比",
+        "隨附專屬鍵盤組，生產力倍增"
       ],
       "cons": [
-        "機身重達 723g，攜帶性較接近輕薄筆電",
-        "整體套裝定價高昂"
+        "體積龐大且重量較重，便攜性普通",
+        "售價相當高昂"
       ],
       "links": {
         "shopee": null,
@@ -647,12 +646,12 @@
     {
       "id": "redmi-pad-2-pro",
       "categoryId": "tablets",
-      "brand": "Redmi 紅米",
-      "model": "Pad 2 Pro 柔光版",
-      "name": "Redmi Pad 2 Pro 柔光版 8GB/256GB 石墨灰",
-      "tagline": "防眩光護眼柔光螢幕，打造舒適閱讀與 12.1 吋大螢幕娛樂體驗",
-      "buyingTip": "柔光版螢幕可有效減少反射光，適合長時間閱讀或手寫筆記的使用者。",
-      "msrp_twd": 11999,
+      "brand": "紅米 Redmi",
+      "model": "Pad 2 Pro",
+      "name": "紅米 Redmi Pad 2 Pro WiFi 12.1吋平板電腦 (6G/128G)",
+      "tagline": "大螢幕大視野的影音娛樂新體驗",
+      "buyingTip": "適合喜歡大螢幕追劇、看電子書的輕量使用者。",
+      "msrp_twd": 8490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -666,20 +665,20 @@
         "os": "Android",
         "screen_size_inch": 12.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 120,
+        "refresh_rate_hz": null,
         "stylus_included": false,
-        "chipset": "Qualcomm Snapdragon 7s Gen 2",
-        "storage_gb": 256,
-        "weight_g": 571,
-        "battery_mah": 10000
+        "chipset": null,
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
       },
       "pros": [
-        "柔光護眼防眩光處理，閱讀舒適度高",
-        "12.1 吋 120Hz 大螢幕配合 10000mAh 大電池"
+        "12.1 吋超大螢幕視覺爽快",
+        "價格實惠的大螢幕平板"
       ],
       "cons": [
-        "手寫筆需另行購買",
-        "柔光鍍膜稍微影響螢幕通透感"
+        "機身尺寸較大，攜帶性稍弱",
+        "充電速度中規中矩"
       ],
       "links": {
         "shopee": null,
@@ -698,16 +697,16 @@
       "categoryId": "tablets",
       "brand": "Xiaomi 小米",
       "model": "Pad Mini",
-      "name": "Xiaomi 小米 Pad Mini 8GB/256GB",
-      "tagline": "輕巧便攜高效能小尺寸平板電腦",
-      "buyingTip": "適合喜歡小螢幕手感與單手握持使用的使用者",
-      "msrp_twd": 14999,
+      "name": "小米 Xiaomi Pad Mini 12GB/512GB 小尺寸旗艦平板",
+      "tagline": "極致效能與海量空間的小鋼砲平板",
+      "buyingTip": "適合喜愛小尺寸、強悍效能且有重度儲存需求的玩家。",
+      "msrp_twd": 16999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -716,19 +715,19 @@
         "screen_size_inch": null,
         "panel_type": null,
         "refresh_rate_hz": null,
-        "stylus_included": null,
+        "stylus_included": false,
         "chipset": null,
-        "storage_gb": 256,
+        "storage_gb": 512,
         "weight_g": null,
         "battery_mah": null
       },
       "pros": [
-        "配備 256GB 大容量儲存空間",
-        "機身小巧便攜，方便隨身攜帶閱讀或娛樂"
+        "12GB RAM 頂級多工處理能力",
+        "512GB 超大儲存空間"
       ],
       "cons": [
-        "螢幕尺寸較小，不適合長時間多工作業",
-        "未隨附觸控筆與專屬鍵盤"
+        "單價較高",
+        "小螢幕不適合大圖表文書處理"
       ],
       "links": {
         "shopee": null,
@@ -747,16 +746,16 @@
       "categoryId": "tablets",
       "brand": "Xiaomi 小米",
       "model": "Pad 8 Pro",
-      "name": "Xiaomi 小米 Pad 8 Pro 12GB/512GB",
-      "tagline": "旗艦級高效能大容量娛樂工作平板",
-      "buyingTip": "需要高負載處理能力與大量檔案儲存空間的首選",
-      "msrp_twd": 21999,
+      "name": "小米 Xiaomi Pad 8 Pro 8GB/256GB 平板電腦",
+      "tagline": "旗艦級高效能表現，滿足專業與娛樂需求",
+      "buyingTip": "追求高效能、強悍影音與遊戲體驗的高階玩家首選。",
+      "msrp_twd": 18999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -765,19 +764,19 @@
         "screen_size_inch": null,
         "panel_type": null,
         "refresh_rate_hz": null,
-        "stylus_included": null,
+        "stylus_included": false,
         "chipset": null,
-        "storage_gb": 512,
+        "storage_gb": 256,
         "weight_g": null,
         "battery_mah": null
       },
       "pros": [
-        "頂級 512GB 大容量與 12GB 記憶體搭配",
-        "效能表現優異，滿足遊戲與輕辦公需求"
+        "搭載旗艦級晶片，效能強悍",
+        "256GB 大容量可儲存大量檔案"
       ],
       "cons": [
-        "價格較一般款式高",
-        "機身重量與體積相對較大"
+        "價格相對較高",
+        "隨附配件較少"
       ],
       "links": {
         "shopee": null,
@@ -794,7 +793,7 @@
     {
       "id": "redmi-redmi-pad-2",
       "categoryId": "tablets",
-      "brand": "Redmi 紅米",
+      "brand": "紅米 Redmi",
       "model": "Redmi Pad 2",
       "name": "Redmi 紅米 Pad 2 8GB/256GB",
       "tagline": "超高 CP 值日常影音娛樂平板",
@@ -845,37 +844,37 @@
       "categoryId": "tablets",
       "brand": "Xiaomi 小米",
       "model": "Pad 7",
-      "name": "Xiaomi 小米 Pad 7 8GB/128GB",
-      "tagline": "均衡全能型中階娛樂平板",
-      "buyingTip": "注重螢幕顯示品質與順暢度，預算萬元的最佳平衡選擇",
+      "name": "Xiaomi 小米 Pad 7 8GB/128GB 平板電腦",
+      "tagline": "高效能旗艦平板，極致影音與生產力隨身攜帶",
+      "buyingTip": "適合預算有限但對效能有高要求的日常娛樂與辦公族群。",
       "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Android",
-        "screen_size_inch": null,
-        "panel_type": null,
-        "refresh_rate_hz": null,
-        "stylus_included": null,
-        "chipset": null,
-        "storage_gb": 128,
-        "weight_g": null,
-        "battery_mah": null
+        "screen_size_inch": 11.2,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 144,
+        "stylus_included": false,
+        "chipset": "Snapdragon 7+ Gen 3",
+        "storage_gb": null,
+        "weight_g": 500,
+        "battery_mah": 8850
       },
       "pros": [
-        "性價比高，規格配置均衡",
-        "運行順暢，適合追劇與學習使用"
+        "支援高達 144Hz 螢幕更新率",
+        "性價比高，搭載強悍中階處理器"
       ],
       "cons": [
-        "儲存容量為 128GB，需注意空間管理",
-        "不支援行動網路插卡"
+        "儲存容量僅 128GB 且不支援記憶卡擴充",
+        "隨盒未附贈觸控筆"
       ],
       "links": {
         "shopee": null,
@@ -892,7 +891,7 @@
     {
       "id": "redmi-redmi-pad-se-8-7-4g",
       "categoryId": "tablets",
-      "brand": "Redmi 紅米",
+      "brand": "紅米 Redmi",
       "model": "Redmi Pad SE 8.7 4G",
       "name": "Redmi 紅米 Pad SE 8.7 4G 6GB/128GB",
       "tagline": "入門隨身 4G 上網小平板",
@@ -925,6 +924,447 @@
       "cons": [
         "8.7 吋螢幕解析度與面板規格較基礎",
         "硬體效能僅適合輕度使用與看影片"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-s11",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab S11",
+      "name": "SAMSUNG Galaxy Tab S11 Wifi SM-X730 11吋平板電腦 (12G/256GB)",
+      "tagline": "新一代處理器與智慧升級 S Pen，極致流暢的 Android 平板體驗。",
+      "buyingTip": "12GB 記憶體與 256GB 儲存空間組合，多工處理更順暢。",
+      "msrp_twd": 32490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11,
+        "panel_type": "OLED / AMOLED",
+        "refresh_rate_hz": 120,
+        "stylus_included": true,
+        "chipset": "MediaTek Dimensity 9400+",
+        "storage_gb": 256,
+        "weight_g": 465,
+        "battery_mah": 8400
+      },
+      "pros": [
+        "升級版處理器效能極佳",
+        "高達 12GB RAM 讓多工處理輕鬆應對"
+      ],
+      "cons": [
+        "定價偏高",
+        "機身重量與前代相比差異不大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-s10-lite-5g",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab S10 Lite 5G",
+      "name": "Samsung Galaxy Tab S10 Lite 5G SM-X406B 10.9吋平板電腦 (6G/128GB)",
+      "tagline": "支援 5G 行動上網的輕巧平板，隨時保持連線不中斷。",
+      "buyingTip": "適合需要在戶外移動辦公或隨時查資料的使用者。",
+      "msrp_twd": 15490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 10.9,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 90,
+        "stylus_included": true,
+        "chipset": "Exynos 1380",
+        "storage_gb": 128,
+        "weight_g": 524,
+        "battery_mah": 8000
+      },
+      "pros": [
+        "支援 5G 網路，行動力十足",
+        "附贈觸控筆，性價比高"
+      ],
+      "cons": [
+        "6GB 記憶體規格偏基本",
+        "充電速度中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-redmi-pad-2-pro",
+      "categoryId": "tablets",
+      "brand": "小米",
+      "model": "Redmi Pad 2 Pro",
+      "name": "小米 紅米 Redmi Pad 2 Pro 8G/256G",
+      "tagline": "高性價比 12.1 吋大螢幕娛樂平板，大電量滿足全天候需求。",
+      "buyingTip": "追求高性價比與大螢幕影音娛樂的經濟實惠之選。",
+      "msrp_twd": 10999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 12.1,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 120,
+        "stylus_included": false,
+        "chipset": "Snapdragon 7s Gen 2",
+        "storage_gb": 256,
+        "weight_g": 590,
+        "battery_mah": 10000
+      },
+      "pros": [
+        "12.1 吋大螢幕與 120Hz 更新率，追劇順暢",
+        "10000mAh 超大電池，續航持久"
+      ],
+      "cons": [
+        "不支援行動網路 (僅 WiFi 版)",
+        "充電速度普通"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-pad-8",
+      "categoryId": "tablets",
+      "brand": "Xiaomi 小米",
+      "model": "Pad 8",
+      "name": "小米 Xiaomi Pad 8 8GB/128GB 平板電腦",
+      "tagline": "效能與影音兼具的高水準主流平板選擇",
+      "buyingTip": "適合日常多媒體娛樂及文書需求的主流消費者。",
+      "msrp_twd": 12999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": null,
+        "panel_type": null,
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": null,
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "8GB RAM 提供順暢的多工處理",
+        "128GB 儲存空間滿足日常應用需求"
+      ],
+      "cons": [
+        "儲存空間無法額外擴充",
+        "未隨附觸控筆需另外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "redmi-pad-2",
+      "categoryId": "tablets",
+      "brand": "紅米 Redmi",
+      "model": "Pad 2",
+      "name": "紅米 Redmi Pad 2 9.7吋平板電腦 (4G/128G)",
+      "tagline": "小尺寸與充足容量的實惠選擇",
+      "buyingTip": "適合想要單手掌握、兼顧一定儲存空間的使用者。",
+      "msrp_twd": 6699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 9.7,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": null,
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "128GB 容量升級有感",
+        "輕巧便攜好收納"
+      ],
+      "cons": [
+        "4GB 記憶體限制了多工表現",
+        "螢幕尺寸偏小不適合長時間辦公"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "redmi-pad-se-8-7-4g",
+      "categoryId": "tablets",
+      "brand": "紅米 Redmi",
+      "model": "Pad SE 8.7 4G",
+      "name": "小米 Redmi Pad SE 8.7 4G 石墨灰 6GB/128GB 平板電腦",
+      "tagline": "輕巧隨身 4G 聯網，通勤閱讀與追劇的經濟首選",
+      "buyingTip": "適合有行動上網需求、主要用於輕度閱讀與追劇的小資族。",
+      "msrp_twd": 4699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 8.7,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 90,
+        "stylus_included": false,
+        "chipset": "MediaTek Helio G85",
+        "storage_gb": 128,
+        "weight_g": 373,
+        "battery_mah": 6650
+      },
+      "pros": [
+        "支援 4G LTE 行動網路",
+        "機身輕巧好攜帶，價格親民"
+      ],
+      "cons": [
+        "效能偏向入門，不適合大型手遊",
+        "充電速度較慢"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lenovo-tb336fu",
+      "categoryId": "tablets",
+      "brand": "Lenovo 聯想",
+      "model": "TB336FU",
+      "name": "Lenovo Idea Tab TB336FU 11吋平板電腦 (8G/128G)北極藍",
+      "tagline": "兼具效能與大螢幕的 11 吋高 CP 值日常娛樂平板。",
+      "buyingTip": "適合追劇與日常文書，若需大量儲存空間可注意記憶卡擴充規格。",
+      "msrp_twd": 10121,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": null,
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "11 吋大螢幕適合影音娛樂",
+        "8GB RAM 多工處理更順暢"
+      ],
+      "cons": [
+        "螢幕更新率僅基本水準",
+        "未隨附觸控筆"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lenovo-tb361fu",
+      "categoryId": "tablets",
+      "brand": "Lenovo 聯想",
+      "model": "TB361FU",
+      "name": "Lenovo Idea Tab Plus TB361FU 12吋平板電腦 Paperlike類紙護眼版 (8G/256G)",
+      "tagline": "搭載 12 吋類紙護眼螢幕，專為閱讀與手寫繪圖打造。",
+      "buyingTip": "類紙屏能有效減少反光，適合長時間閱讀或有書寫需求的學生與上班族。",
+      "msrp_twd": 11990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 12,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": null,
+        "storage_gb": 256,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "12 吋大視野與護眼類紙螢幕",
+        "256GB 大容量儲存空間"
+      ],
+      "cons": [
+        "類紙螢幕可能稍微影響畫質銳利度",
+        "未隨附專用觸控筆"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lenovo-tb311fu",
+      "categoryId": "tablets",
+      "brand": "Lenovo 聯想",
+      "model": "TB311FU",
+      "name": "Lenovo Tab TB311FU 10吋平板電腦 WiFi版 (4G/128G) 北極藍",
+      "tagline": "輕巧入門 10 吋平板，輕鬆滿足基本網頁瀏覽與影片播放。",
+      "buyingTip": "適合預算有限且僅需輕度使用的使用者或兒童遠距學習。",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 10,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": null,
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "價格親民好入手",
+        "具備 128GB 儲存容量"
+      ],
+      "cons": [
+        "4GB RAM 效能較為基礎",
+        "不適合執行大型 3D 遊戲"
       ],
       "links": {
         "shopee": null,

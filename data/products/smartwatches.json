@@ -1,6 +1,6 @@
 {
   "categoryId": "smartwatches",
-  "lastUpdated": "2026-12-12T15:40:33+08:00",
+  "lastUpdated": "2026-12-12T22:22:14+08:00",
   "products": [
     {
       "id": "apple-watch-series-10",
@@ -14,6 +14,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -154,6 +155,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
@@ -200,6 +202,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2026,
       "isEvergreen": false,
@@ -246,6 +249,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2026,
       "isEvergreen": false,
@@ -292,6 +296,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-06",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2026,
       "isEvergreen": false,
@@ -332,8 +337,8 @@
       "brand": "Apple 蘋果",
       "model": "Watch SE 3 40mm",
       "name": "Apple Watch SE 3 GPS 40mm 星光色鋁金屬錶殼搭配沙色運動錶帶",
-      "tagline": "精巧尺寸與輕量設計的實惠智慧手錶",
-      "buyingTip": "適合手腕較細的小巧身形使用者或預算先決者。",
+      "tagline": "平易近人的 Apple 智慧手錶，滿足日常健康與運動追蹤需求。",
+      "buyingTip": "適合預算有限且主要使用 iOS 系統的入門使用者。",
       "msrp_twd": 7900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -346,20 +351,20 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os_compat": "僅限 iOS",
-        "battery_days": 1.5,
+        "battery_days": 1,
         "dual_band_gps": false,
         "ecg_spo2": false,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 26.4
+        "weight_g": null
       },
       "pros": [
-        "重量極輕，配戴無負擔",
-        "價格親民好入手"
+        "價格相對親民，CP 值高",
+        "具備流暢的 watchOS 系統體驗"
       ],
       "cons": [
-        "無進階健康感測器（如心電圖）",
-        "缺少隨顯螢幕功能"
+        "不支援心電圖與血氧偵測",
+        "續航力維持一天一充"
       ],
       "links": {
         "shopee": null,
@@ -802,8 +807,8 @@
       "brand": "Garmin 佳明",
       "model": "Tactix 8 AMOLED",
       "name": "Garmin Tactix 8 AMOLED 全方位進階軍事戰術 GPS 智慧手錶",
-      "tagline": "頂級軍事戰術規格配備亮彩螢幕與全方位戶外導航",
-      "buyingTip": "適合具備專業戰術需求、極限戶外運動與對續航表現有高要求的旗艦用戶。",
+      "tagline": "頂級軍事戰術設計，結合高畫質 AMOLED 與強悍定位機能。",
+      "buyingTip": "適合戶外極限運動愛好者及專業軍事需求者，具備高規定位與堅固耐用特質。",
       "msrp_twd": 46990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -816,7 +821,7 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os_compat": "iOS / Android 雙系統",
-        "battery_days": 31,
+        "battery_days": 14,
         "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
@@ -824,12 +829,12 @@
         "weight_g": null
       },
       "pros": [
-        "具備專屬軍事戰術功能與高亮度 AMOLED 彩色螢幕",
-        "支援多頻多衛星定位系統，提供精確路徑追蹤"
+        "頂規雙頻 GPS 定位精準",
+        "強悍軍規防護與 AMOLED 亮眼螢幕"
       ],
       "cons": [
-        "單價極高，非專業戰術或極限運動使用者CP值較低",
-        "錶體尺寸較大，手腕較細者佩戴負擔較重"
+        "價格昂貴，非一般大眾市場定位",
+        "錶體較為笨重"
       ],
       "links": {
         "shopee": null,
@@ -942,10 +947,10 @@
       "id": "samsung-galaxy-watch8-bt-44mm",
       "categoryId": "smartwatches",
       "brand": "Samsung 三星",
-      "model": "Galaxy Watch 8 BT 44mm",
-      "name": "Samsung Galaxy Watch 8 BT 44mm 智慧手錶 L330",
-      "tagline": "日常智慧生活良伴，藍牙版大錶面高性價比之選",
-      "buyingTip": "透過藍牙連接手機使用，適合重視大螢幕閱讀體驗的日常佩戴者。",
+      "model": "Galaxy Watch8 BT 44mm",
+      "name": "Samsung Galaxy Watch8 BT 44mm 智慧手錶",
+      "tagline": "大螢幕大視野，全天候健康守護的智慧夥伴",
+      "buyingTip": "適合手腕較粗或偏好大螢幕視覺的使用者。",
       "msrp_twd": 9111,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -959,19 +964,19 @@
       "specs": {
         "os_compat": "僅限 Android",
         "battery_days": 2,
-        "dual_band_gps": false,
+        "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 31
+        "weight_g": null
       },
       "pros": [
-        "售價相對親民，CP 值高",
-        "具備實用的行動支付與健康偵測"
+        "大尺寸螢幕閱讀更舒適",
+        "具備完整健康與運動追蹤"
       ],
       "cons": [
-        "不支援獨立 LTE 通話",
-        "僅限 Android 系統使用"
+        "僅限 Android 裝置使用",
+        "日常充電頻率較高"
       ],
       "links": {
         "shopee": null,
@@ -981,7 +986,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -1131,22 +1136,22 @@
       "categoryId": "smartwatches",
       "brand": "Samsung 三星",
       "model": "Galaxy Watch9 LTE 44mm",
-      "name": "SAMSUNG Galaxy Watch9 LTE 44mm 智慧手錶 (SM-L355)",
-      "tagline": "支援獨立 LTE 行動網路與新一代健康管理功能",
-      "buyingTip": "支援 eSIM 獨立通話與連網，外出運動不攜帶手機也能保持通訊。",
+      "name": "Samsung Galaxy Watch9 LTE 44mm 智慧手錶 L355",
+      "tagline": "獨立聯網 LTE 版本，隨時隨地保持聯繫與健康監測",
+      "buyingTip": "支援 eSIM 功能，適合需要脫離手機通話的使用者。",
       "msrp_twd": 15900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os_compat": "僅限 Android",
-        "battery_days": null,
+        "battery_days": 2,
         "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
@@ -1154,12 +1159,12 @@
         "weight_g": null
       },
       "pros": [
-        "支援獨立 LTE 連線，外出通話與串流音樂免帶手機",
-        "大螢幕設計顯示清晰，操作體驗靈敏"
+        "支援 LTE 獨立通話與上網",
+        "高精準雙頻 GPS 定位"
       ],
       "cons": [
-        "開啟 LTE 獨立連網時耗電量較快",
-        "僅支援 Android 手機連線使用"
+        "價格相對較高",
+        "開啟 LTE 較耗電"
       ],
       "links": {
         "shopee": null,
@@ -1177,10 +1182,10 @@
       "id": "samsung-galaxy-watch8-bt-40mm",
       "categoryId": "smartwatches",
       "brand": "Samsung 三星",
-      "model": "Galaxy Watch 8 BT 40mm",
-      "name": "Samsung Galaxy Watch 8 BT 40mm 智慧手錶 L320",
-      "tagline": "輕巧舒適的日常智慧手環/手錶，完美貼合手腕",
-      "buyingTip": "適合手腕較細的使用者或女性消費者，佩戴無負擔。",
+      "model": "Galaxy Watch8 BT 40mm",
+      "name": "Samsung Galaxy Watch8 BT 40mm 智慧手錶",
+      "tagline": "輕巧時尚兼具全方位健康追蹤的日常智慧手錶",
+      "buyingTip": "僅支援 Android 系統，iOS 用戶請留意相容性。",
       "msrp_twd": 8111,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1193,20 +1198,20 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os_compat": "僅限 Android",
-        "battery_days": 1.5,
-        "dual_band_gps": false,
+        "battery_days": 2,
+        "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 26
+        "weight_g": null
       },
       "pros": [
-        "錶身輕巧，長時間配戴舒適",
-        "價格實惠好入手"
+        "支援 ECG 與血氧監測",
+        "內建 NFC 行動支付功能"
       ],
       "cons": [
-        "電池容量較小，續航稍短",
-        "不支援 iOS"
+        "不支援 iOS 系統",
+        "續航力表現中規中矩"
       ],
       "links": {
         "shopee": null,
@@ -1216,7 +1221,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -1506,10 +1511,10 @@
       "id": "samsung-galaxy-watch8-classic-46mm-lte",
       "categoryId": "smartwatches",
       "brand": "Samsung 三星",
-      "model": "Galaxy Watch 8 Classic 46mm LTE",
-      "name": "Samsung Galaxy Watch 8 Classic 46mm LTE 智慧手錶 L505",
-      "tagline": "經典實體錶圈設計，兼具商務質感與旗艦效能",
-      "buyingTip": "喜愛傳統機械錶外型與實體旋轉錶圈操作感的商務人士首選。",
+      "model": "Galaxy Watch8 Classic 46mm LTE",
+      "name": "Samsung Galaxy Watch8 Classic 46mm LTE 智慧手錶",
+      "tagline": "經典實體錶圈設計，兼具商務質感與強悍運動功能",
+      "buyingTip": "實體旋轉錶圈操作直覺，喜愛機械錶外觀者首選。",
       "msrp_twd": 19990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1527,15 +1532,15 @@
         "ecg_spo2": true,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 52
+        "weight_g": null
       },
       "pros": [
-        "實體旋轉錶圈操作直覺",
-        "質感精緻，商務休閒兩相宜"
+        "實體旋轉錶圈操作手感極佳",
+        "高階旗艦質感與 LTE 獨立連線"
       ],
       "cons": [
-        "錶身較重且大，不適合極細手腕",
-        "價格較高"
+        "錶身重量較重",
+        "價格偏高且不支援 iOS"
       ],
       "links": {
         "shopee": null,
@@ -1545,7 +1550,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -1553,11 +1558,11 @@
       "id": "samsung-galaxy-watch-ultra2-lte-47mm",
       "categoryId": "smartwatches",
       "brand": "Samsung 三星",
-      "model": "Galaxy Watch Ultra 2 LTE 47mm",
-      "name": "Samsung Galaxy Watch Ultra 2 LTE 47mm 鈦霧灰 智慧手錶 SM-L715F",
-      "tagline": "極限戶外運動旗艦，軍規防護與超長續航霸主",
-      "buyingTip": "專為三鐵、登山等戶外極限運動愛好者打造的頂規智慧手錶。",
-      "msrp_twd": 20990,
+      "model": "Galaxy Watch Ultra2 LTE 47mm",
+      "name": "Samsung Galaxy Watch Ultra2 LTE 47mm 鈦霧灰 智慧手錶",
+      "tagline": "極限戶外運動霸主，頂規防護與長效續航",
+      "buyingTip": "專為三鐵與極限運動員打造，具備極佳耐用度。",
+      "msrp_twd": 21990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -1574,15 +1579,15 @@
         "ecg_spo2": true,
         "nfc_payment": true,
         "water_rating": "10ATM (100m)",
-        "weight_g": 60
+        "weight_g": null
       },
       "pros": [
-        "10ATM 高防水與軍規等級防護",
-        "雙頻 GPS 定位極度精準"
+        "10ATM 防水與軍規防護",
+        "雙頻 GPS 與極佳戶外續航"
       ],
       "cons": [
-        "體積龐大且重量較重",
-        "價格為系列最高"
+        "體積大，手腕細者需試戴",
+        "售價高昂"
       ],
       "links": {
         "shopee": null,
@@ -1592,7 +1597,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -1937,9 +1942,9 @@
       "categoryId": "smartwatches",
       "brand": "Samsung 三星",
       "model": "SM-L500",
-      "name": "Samsung Galaxy Watch8 Classic SM-L500 46mm 藍牙版",
-      "tagline": "經典實體錶圈設計，Android 用戶的質感智慧穿戴首選。",
-      "buyingTip": "明確標示不支援 iOS 系統，僅適合 Android 手機用戶購買。",
+      "name": "Samsung Galaxy Watch8 Classic 46mm (藍牙)",
+      "tagline": "經典實體錶圈回歸，兼具質感商務與全方位健康管理。",
+      "buyingTip": "注意僅支援 Android 系統，iOS 用戶無法使用。",
       "msrp_twd": 16990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1956,16 +1961,16 @@
         "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
-        "water_rating": "IP68",
+        "water_rating": "5ATM (50m)",
         "weight_g": null
       },
       "pros": [
-        "經典實體錶圈操作直覺流暢",
-        "完整健康監測包含心電圖與血氧"
+        "經典實體旋轉錶圈操作直覺",
+        "支援完整心電圖與血氧健康偵測"
       ],
       "cons": [
-        "完全不支援 iOS 系統",
-        "續航力相對較短，需經常充電"
+        "不支援 iOS 系統",
+        "續航力相對有限"
       ],
       "links": {
         "shopee": null,
@@ -1985,8 +1990,8 @@
       "brand": "Samsung 三星",
       "model": "SM-L340",
       "name": "Samsung Galaxy Watch9 BT 40mm 智慧手錶",
-      "tagline": "輕巧時尚設計，新一代三星智慧手錶日常健康管家。",
-      "buyingTip": "40mm 錶徑適合手腕較細的使用者，具備全面健康追蹤功能。",
+      "tagline": "輕巧洗鍊，日常穿搭與健康管理的時尚輕奢選擇。",
+      "buyingTip": "適合手腕較細之使用者，提供舒適的日常佩戴體驗。",
       "msrp_twd": 11990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2003,16 +2008,16 @@
         "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
-        "water_rating": "IP68",
+        "water_rating": "5ATM (50m)",
         "weight_g": null
       },
       "pros": [
-        "輕量化 40mm 錶身佩戴無負擔",
-        "支援完整行動支付與健康感測"
+        "輕巧錶身長時間佩戴無負擔",
+        "具備完整高階健康偵測功能"
       ],
       "cons": [
-        "僅限 Android 系統相容",
-        "電池續航天數有限"
+        "電池容量較 44mm 款式小",
+        "不支援 iOS 裝置連線"
       ],
       "links": {
         "shopee": null,
@@ -2078,10 +2083,10 @@
       "categoryId": "smartwatches",
       "brand": "Apple 蘋果",
       "model": "Watch Series 12 42mm",
-      "name": "Apple Watch Series 12 GPS 42mm 鋁金屬錶殼搭配運動型錶帶",
-      "tagline": "輕巧鋁金屬機身搭配全面升級的日常健康與運動追蹤",
-      "buyingTip": "適合大多數 Apple 用戶作為日常健康與運動的黃金組合。",
-      "msrp_twd": 14400,
+      "name": "Apple Watch Series 12 GPS 42mm 鋁金屬錶殼 深古銅色錶面-深古銅色米蘭錶帶",
+      "tagline": "兼具時尚與智慧的精緻手錶，搭配典雅米蘭錶帶更顯品味。",
+      "buyingTip": "適合注重穿搭美學、經常出席正式場合的使用者。",
+      "msrp_twd": 15400,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -2093,20 +2098,20 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os_compat": "僅限 iOS",
-        "battery_days": 1.5,
+        "battery_days": 1,
         "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 30.0
+        "weight_g": null
       },
       "pros": [
-        "具備完整的心電圖與血氧健康偵測",
-        "雙頻 GPS 提供更精準定位"
+        "深古銅色米蘭錶帶外型高雅時尚",
+        "搭載完整高階健康與雙頻 GPS 追蹤"
       ],
       "cons": [
-        "續航時間仍受限於一日一充",
-        "鋁金屬抗刮能力略遜於鈦金屬"
+        "米蘭錶帶運動時可能較不服貼",
+        "價格較一般運動錶帶款式稍高"
       ],
       "links": {
         "shopee": null,
@@ -2126,9 +2131,9 @@
       "brand": "Apple 蘋果",
       "model": "Watch SE 3 44mm",
       "name": "Apple Watch SE 3 GPS 44mm 午夜色鋁金屬錶殼搭配海軍色運動錶帶",
-      "tagline": "高性價比的入門首選智慧手錶，滿足日常健康與通知需求",
-      "buyingTip": "預算有限但想體驗完整 Apple 智慧手錶生態系的絕佳選擇。",
-      "msrp_twd": 8900,
+      "tagline": "大尺寸高CP值的 Apple 智慧手錶，滿足基本健康與運動追蹤。",
+      "buyingTip": "預算有限又想要大螢幕尺寸使用者的理想選擇。",
+      "msrp_twd": 8199,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -2140,20 +2145,20 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os_compat": "僅限 iOS",
-        "battery_days": 1.5,
+        "battery_days": 1,
         "dual_band_gps": false,
         "ecg_spo2": false,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 32.9
+        "weight_g": null
       },
       "pros": [
-        "價格親民，CP 值高",
-        "具備流暢的日常操作與通知功能"
+        "價格實惠且擁有 44mm 大螢幕",
+        "支援 Apple Pay 行動支付"
       ],
       "cons": [
-        "缺少心電圖與血氧監測",
-        "未搭載雙頻 GPS"
+        "缺乏進階感測器如心電圖與血氧",
+        "日常續航力有限"
       ],
       "links": {
         "shopee": null,
@@ -2172,10 +2177,10 @@
       "categoryId": "smartwatches",
       "brand": "Apple 蘋果",
       "model": "Watch Series 12 46mm",
-      "name": "Apple Watch Series 12 GPS 46mm 鋁金屬錶殼 深古銅色錶面-深古銅色米蘭錶帶",
-      "tagline": "大螢幕大視野，兼具時尚米蘭錶帶的旗艦智慧手錶",
-      "buyingTip": "手腕較粗或喜歡大螢幕顯示文字與資訊的使用者首選。",
-      "msrp_twd": 17400,
+      "name": "Apple Watch Series 12 GPS 46mm 鋁金屬錶殼搭配運動型錶帶",
+      "tagline": "大螢幕主流智慧手錶，提供清晰視野與強大日常追蹤功能。",
+      "buyingTip": "適合喜歡大錶面操作體驗與完整健康紀錄的使用者。",
+      "msrp_twd": 15900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -2187,20 +2192,20 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os_compat": "僅限 iOS",
-        "battery_days": 1.5,
+        "battery_days": 1,
         "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 36.5
+        "weight_g": null
       },
       "pros": [
-        "46mm 大螢幕視野開闊，操作更輕鬆",
-        "搭配米蘭錶帶，商務穿搭質感出眾"
+        "46mm 螢幕視野更開闊易讀",
+        "支援 ECG 與血氧等完整健康功能"
       ],
       "cons": [
-        "錶體較大對纖細手腕可能稍顯突兀",
-        "價格較 42mm 版本高"
+        "大錶面對於細手腕可能略顯笨重",
+        "續航力維持一天一充"
       ],
       "links": {
         "shopee": null,
@@ -2219,9 +2224,9 @@
       "categoryId": "smartwatches",
       "brand": "Amazfit 華米",
       "model": "Bip 6",
-      "name": "Amazfit Bip 6 46mm 智慧手錶",
-      "tagline": "長效續航與全天候健康偵測的高CP值智慧手錶",
-      "buyingTip": "適合預算有限但重視續航力與基本健康追蹤的使用者。",
+      "name": "Amazfit Bip 6 46mm智慧手錶",
+      "tagline": "長效續航與全天候健康偵測的超值選擇",
+      "buyingTip": "適合預算有限但需要長續航與基本藍牙通話功能的日常使用者。",
       "msrp_twd": 2499,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2237,17 +2242,17 @@
         "battery_days": 14,
         "dual_band_gps": false,
         "ecg_spo2": true,
-        "nfc_payment": null,
+        "nfc_payment": false,
         "water_rating": "5ATM (50m)",
         "weight_g": null
       },
       "pros": [
-        "具備14天超長續航力，減少頻繁充電困擾",
-        "支援藍牙通話與24小時健康偵測"
+        "擁有長達 14 天的超長續航力",
+        "支援 24 小時健康偵測與藍牙通話"
       ],
       "cons": [
-        "未搭載雙頻 GPS 定位",
-        "防水等級僅支援 5ATM"
+        "無雙頻 GPS 定位功能",
+        "不支援 NFC 行動支付"
       ],
       "links": {
         "shopee": null,
@@ -2267,8 +2272,8 @@
       "brand": "Amazfit 華米",
       "model": "T-Rex 3",
       "name": "Amazfit T-Rex 3 48mm 軍規運動智慧手錶",
-      "tagline": "專為戶外探險打造的軍規級高耐用運動智慧手錶",
-      "buyingTip": "適合喜愛登山、戶外運動且需要極佳防水與GPS定位的使用者。",
+      "tagline": "專為戶外探險與極限運動打造的軍規智慧手錶",
+      "buyingTip": "適合喜愛登山、戶外運動且需要高防水與精準定位的發燒玩家。",
       "msrp_twd": 6199,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2289,12 +2294,12 @@
         "weight_g": null
       },
       "pros": [
-        "具備 10ATM 防水等級，適合各類水上與戶外活動",
-        "內建精準 GPS 定位，滿足登山與戶外運動需求"
+        "具備 10ATM 高防水與軍規防護等級",
+        "內建 GPS 定位適合戶外登山運動"
       ],
       "cons": [
-        "48mm 錶徑較大，手腕較細者需注意配戴感",
-        "售價相對入門款較高"
+        "錶身尺寸較大，可能不適合手腕較細的使用者",
+        "價格相對入門款高一些"
       ],
       "links": {
         "shopee": null,
@@ -2577,6 +2582,194 @@
       "cons": [
         "錶徑 47mm 較大，手腕較細者配戴略顯厚重",
         "價格昂貴且不支援 iOS 裝置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-watch-series-12-46mm-lte",
+      "categoryId": "smartwatches",
+      "brand": "Apple 蘋果",
+      "model": "Watch Series 12 46mm LTE",
+      "name": "Apple Watch Series 12 GPS+LTE 46mm 鈦金屬錶殼搭配運動型錶帶",
+      "tagline": "頂級旗艦智慧手錶，結合鈦金屬質感與 LTE 獨立通訊能力。",
+      "buyingTip": "追求頂級質感、全功能健康監測與行動網路連線的最佳選擇。",
+      "msrp_twd": 26400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 1,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "鈦金屬錶殼兼具輕量與高耐用度",
+        "支援 LTE 獨立通訊與完整健康偵測功能"
+      ],
+      "cons": [
+        "價格昂貴",
+        "電池續航力仍需每日充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-watch-ultra-4-49mm-lte",
+      "categoryId": "smartwatches",
+      "brand": "Apple 蘋果",
+      "model": "Watch Ultra 4 49mm LTE",
+      "name": "Watch Ultra 4 GPS + LTE 49mm 黑色鈦金屬錶殼搭配黑色鈦金屬米蘭式錶環",
+      "tagline": "低調沉穩的黑色鈦金屬極限手錶，展現不凡科技工藝。",
+      "buyingTip": "偏愛全黑沉穩風格並需要頂規戶外運動功能的進階用戶。",
+      "msrp_twd": 30900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os_compat": "僅限 iOS",
+        "battery_days": 3,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "黑色鈦金屬外觀神祕帥氣且耐刮",
+        "擁有 Ultra 等級的強悍續航與防水防塵"
+      ],
+      "cons": [
+        "價格處於頂峰",
+        "體積偏大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-l350",
+      "categoryId": "smartwatches",
+      "brand": "Samsung 三星",
+      "model": "L350",
+      "name": "Samsung Galaxy Watch9 BT 44mm 智慧手錶",
+      "tagline": "大螢幕大視野，時尚與日常運動追蹤的最佳夥伴。",
+      "buyingTip": "適合手腕較粗或偏好大螢幕視覺體驗的 Android 用戶。",
+      "msrp_twd": 13900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os_compat": "僅限 Android",
+        "battery_days": 3,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "44mm 大螢幕顯示清晰舒適",
+        "支援全方位健康及運動數據紀錄"
+      ],
+      "cons": [
+        "僅支援 Android 手機",
+        "日常續航仍需定期充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-l345",
+      "categoryId": "smartwatches",
+      "brand": "Samsung 三星",
+      "model": "L345",
+      "name": "Samsung Galaxy Watch9 LTE 40mm 智慧手錶",
+      "tagline": "獨立通訊隨時連線，享受不帶手機也能接聽電話的便利。",
+      "buyingTip": "支援 eSIM 獨立行動網路，適合需要隨時保持連線的商務人士。",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os_compat": "僅限 Android",
+        "battery_days": 2,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "支援 LTE 獨立通訊功能",
+        "40mm 輕巧好戴且功能齊全"
+      ],
+      "cons": [
+        "LTE 功能需額外申辦電信資費",
+        "僅限 Android 系統使用"
       ],
       "links": {
         "shopee": null,

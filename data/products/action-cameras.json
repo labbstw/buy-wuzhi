@@ -1,19 +1,20 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-12T22:30:46+08:00",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 3",
-      "name": "DJI Osmo Pocket 3 全能套裝",
-      "tagline": "搭載 1 英吋 CMOS 感光元件的旗艦手持口袋雲台相機",
-      "buyingTip": "若有長時間Vlog拍攝或收音需求，建議直接選擇包含無線麥克風的全能套裝。",
-      "msrp_twd": 13990,
+      "name": "DJI Osmo Pocket 3 手持口袋攝影機",
+      "tagline": "搭載 1 英吋大型感光元件，帶來旗艦級畫質與三軸穩定拍攝體驗",
+      "buyingTip": "追求高畫質與日常 VLOG 拍攝的首選，建議優先考慮全能套裝以獲得完整配件。",
+      "msrp_twd": 13150,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
@@ -27,13 +28,13 @@
         "weight_g": 179
       },
       "pros": [
-        "1 英吋大感光元件，夜拍表現優異",
-        "三軸機械雲台帶來極佳的穩定度",
-        "支援橫直拍無縫切換"
+        "1 英吋 CMOS 感光元件，暗光畫質表現極佳",
+        "三軸機械雲台帶來流暢穩定的運鏡效果",
+        "旋轉螢幕設計可快速切換橫直拍"
       ],
       "cons": [
-        "裸機無防水設計，需額外加裝防水殼",
-        "單機續航力在 4K 錄影時消耗較快"
+        "裸機不具備防水能力，水下使用需加裝防水殼",
+        "單機續航力在長時間 4K 錄影時略顯不足"
       ],
       "links": {
         "shopee": null,
@@ -52,32 +53,33 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Action 5 Pro",
-      "name": "DJI 大疆 Osmo Action 5 Pro 運動相機／口袋雲台",
-      "tagline": "20 公尺裸機防水＋4 小時超長續航＋超級夜景，潛水與機車紀錄首選",
-      "buyingTip": "核心規格具備 機型類型 傳統運動相機、最高錄影規格 4K 120fps、裸機防水深度 20 公尺（參考定價 NT$ 13,290）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 13290,
+      "name": "DJI Osmo Action 5 Pro 暢拍套裝",
+      "tagline": "旗艦級畫質與超強續航力的運動相機，日夜皆清晰",
+      "buyingTip": "推薦追求極致畫質與長時間續航的戶外運動愛好者選購。",
+      "msrp_twd": 12790,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-12",
       "specs": {
         "camera_type": "傳統運動相機",
-        "max_video_res": "4K 120fps",
+        "max_video_res": "4K/120fps",
         "waterproof_m": 20,
         "mechanical_gimbal": false,
         "weight_g": 146
       },
       "pros": [
-        "20 公尺裸機防水＋4 小時超長續航＋超級夜景，潛水與機車紀錄首選",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "搭載 1/1.3 英吋感光元件，夜拍表現大幅提升",
+        "裸機防水深度達 20 公尺，潛水更方便"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "不具備三軸機械雲台，主要依賴電子防手震",
+        "高畫質長時間錄影仍有機會發生發熱現象"
       ],
       "links": {
         "shopee": null,
@@ -87,42 +89,42 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT DC 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
       "id": "insta360-x4",
       "categoryId": "action-cameras",
       "brand": "Insta360",
-      "model": "X4 8K 全景運動相機",
-      "name": "Insta360 X4 8K 全景運動相機 運動相機／口袋雲台",
-      "tagline": "8K 360 度先拍後取景＋隱形自拍棒，滑雪騎車旅遊零死角紀錄",
-      "buyingTip": "核心規格具備 機型類型 360度全景相機、最高錄影規格 8K 30fps、裸機防水深度 10 公尺（參考定價 NT$ 16,999）；選購前建議搭配同級機型並排比對實際尺寸與保固條件。",
-      "msrp_twd": 16999,
+      "model": "X4",
+      "name": "Insta360 X4 8K全景運動相機",
+      "tagline": "支援 8K 畫質的頂級全景運動相機，捕捉無死角精彩畫面",
+      "buyingTip": "適合需要 360 度全景拍攝與後製彈性的創作者與極限運動者。",
+      "msrp_twd": 13322,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-06",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-12",
       "specs": {
         "camera_type": "360度全景相機",
-        "max_video_res": "8K 30fps",
+        "max_video_res": "8K",
         "waterproof_m": 10,
         "mechanical_gimbal": false,
         "weight_g": 203
       },
       "pros": [
-        "8K 360 度先拍後取景＋隱形自拍棒，滑雪騎車旅遊零死角紀錄",
-        "台灣主流通路（PChome／momo／酷澎）供貨與保固支援度高"
+        "支援高達 8K 解析度全景影片拍攝",
+        "具備 2.29 吋大螢幕與更強大電池續航力"
       ],
       "cons": [
-        "實際促銷價浮動較大，建議比價後再入手",
-        "選購前請依個人使用環境確認尺寸與相容性"
+        "全景檔案較大，對電腦後製剪輯效能要求較高",
+        "機身重量與體積比傳統運動相機稍大"
       ],
       "links": {
         "shopee": null,
@@ -132,8 +134,8 @@
         "official": null
       },
       "sources": [
-        "品牌台灣官網規格",
-        "PTT DC 看板討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -141,13 +143,14 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 4",
-      "name": "DJI Osmo Pocket 4 全能套裝",
-      "tagline": "新一代旗艦三軸口袋雲台相機，帶來更強悍的拍攝效能",
-      "buyingTip": "追求最新一代影音規格與升級性能的創作者可優先考慮。",
+      "name": "DJI Osmo Pocket 4 三軸雲台相機",
+      "tagline": "新一代口袋旗艦雲台相機，效能與畫質全面升級",
+      "buyingTip": "適合追求最新科技與極致手持拍攝效能的進階影音創作者。",
       "msrp_twd": 19990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -155,18 +158,18 @@
       "last_updated": "2026-12-12",
       "specs": {
         "camera_type": "三軸口袋雲台",
-        "max_video_res": "4K/120fps",
+        "max_video_res": "4K",
         "waterproof_m": null,
         "mechanical_gimbal": true,
         "weight_g": null
       },
       "pros": [
-        "升級的雲台穩定技術",
-        "更智慧的追蹤與拍攝模式"
+        "更強大的三軸機械增穩技術",
+        "升級的影像處理晶片與對焦系統"
       ],
       "cons": [
-        "價格相對高昂",
-        "裸機依舊不具備深水防水能力"
+        "官方定價較高",
+        "裸機同樣不具備防水設計"
       ],
       "links": {
         "shopee": null,
@@ -234,7 +237,11 @@
       "tagline": "支援 HB 系列自動偵測鏡頭模組與磁吸快拆，5.3K60 旗艦運動首選",
       "buyingTip": "常換微距、超廣角或 ND 濾鏡的戶外玩家首選，搭配 Enduro 電池續航明顯提升。",
       "msrp_twd": 15300,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -275,7 +282,11 @@
       "tagline": "支援 10-bit GP-Log 與藍牙耳機收音，性價比極高的 5.3K 機型",
       "buyingTip": "若不需要磁吸快拆與 GPS，HERO12 Black 價差明顯且畫質同樣具備 5.3K60。",
       "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -316,7 +327,11 @@
       "tagline": "僅 86 克極致輕巧入門運動相機，單鍵開錄零學習門檻",
       "buyingTip": "適合當作安全帽行車紀錄或輕量旅遊副機，不建議重度專業剪輯玩家。",
       "msrp_twd": 6900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -353,29 +368,33 @@
       "categoryId": "action-cameras",
       "brand": "Insta360",
       "model": "Ace Pro 2",
-      "name": "Insta360 Ace Pro 2 徠卡聯名 8K 運動相機",
-      "tagline": "雙 AI 晶片搭配 1/1.3 吋徠卡鏡頭，夜拍純淨度與翻轉螢幕一次到位",
-      "buyingTip": "夜拍與 Vlog 自拍比例高者優先考慮，2.5 吋上翻螢幕構圖非常直覺。",
-      "msrp_twd": 14990,
+      "name": "Insta360 Ace Pro 2 運動相機",
+      "tagline": "旗艦級運動相機，搭載雙晶片與頂級畫質表現。",
+      "buyingTip": "有多種套裝可依個人拍攝需求與預算選擇，單機或雙電版本性價比較高。",
+      "msrp_twd": 12400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "camera_type": "傳統運動相機",
-        "max_video_res": "8K 30fps",
+        "max_video_res": "8K",
         "waterproof_m": 12,
         "mechanical_gimbal": false,
-        "weight_g": 177
+        "weight_g": 177.3
       },
       "pros": [
-        "1/1.3 吋大底配雙 AI 晶片，PureVideo 夜拍領先同級",
-        "2.5 吋上翻觸控螢幕＋裸機 12 公尺防水"
+        "支援超高解析度錄影畫質",
+        "強大的夜景降噪與防手震表現"
       ],
       "cons": [
-        "機身重量 177 克略重於傳統運動相機",
-        "8K30 錄影對記憶卡寫入速度與散熱要求較高"
+        "長時間高畫質錄影機身較易發熱",
+        "體積與重量比前代略增"
       ],
       "links": {
         "shopee": null,
@@ -385,8 +404,8 @@
         "official": null
       },
       "sources": [
-        "品牌官方規格",
-        "台灣市售規格與社群評價彙整"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -398,7 +417,11 @@
       "tagline": "經典徠卡聯名 1/1.3 吋大底運動相機，翻轉自拍與低光表現兼具",
       "buyingTip": "預算一萬初想入手大底翻轉螢幕運動相機的實惠選擇。",
       "msrp_twd": 11500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -439,7 +462,11 @@
       "tagline": "僅 39 克拇指大小可磁吸胸前第一人稱視角，升級 4K30 畫質",
       "buyingTip": "親子紀錄、寵物視角或不想手持相機的旅遊 Vlog 唯一解，支援 Apple Find My。",
       "msrp_twd": 13999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -480,7 +507,11 @@
       "tagline": "入門價位享完整 5.7K 360 度隱形自拍棒特效，旅遊滑雪高 CP 值",
       "buyingTip": "想體驗先拍後構圖但預算壓在萬元出頭，X3 仍是非常成熟的選擇。",
       "msrp_twd": 10990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -521,7 +552,11 @@
       "tagline": "雙 1/1.28 吋大底與可自行更換鏡片設計，夜拍 8K 全景全面進化",
       "buyingTip": "重度機車騎行、滑雪與夜間全景拍攝者首選，鏡片刮傷可自行快換省維修費。",
       "msrp_twd": 19490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -562,7 +597,11 @@
       "tagline": "1/1.3 吋感光元件與磁吸快拆，裸機 18 公尺防水＋抗低溫長續航",
       "buyingTip": "預算萬元內想買大底防手震運動相機，Action 4 的畫質與磁吸生態極具競爭力。",
       "msrp_twd": 9290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -603,7 +642,11 @@
       "tagline": "磁吸快拆與雙觸控螢幕入門長青款，極地抗寒續航表現穩定",
       "buyingTip": "預算七千元左右、主打白天騎行或潛水紀錄的超高 CP 值入門機。",
       "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -644,7 +687,11 @@
       "tagline": "保留內建 GPS 與 8:7 感光元件，適合重度騎行疊加數據儀表",
       "buyingTip": "特別需要內建 GPS 速度與海拔軌跡疊加、同時想省預算的車友首選。",
       "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
@@ -674,6 +721,51 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "dji-osmo-pocket-4p",
+      "categoryId": "action-cameras",
+      "brand": "DJI 大疆",
+      "model": "Osmo Pocket 4P",
+      "name": "DJI Osmo Pocket 4P 標準套裝",
+      "tagline": "專業級口袋雲台相機標準套裝，滿足全方位拍攝需求",
+      "buyingTip": "適合需要開箱即用且包含大容量記憶卡組合的專業用戶。",
+      "msrp_twd": 23880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "camera_type": "三軸口袋雲台",
+        "max_video_res": "4K",
+        "waterproof_m": null,
+        "mechanical_gimbal": true,
+        "weight_g": null
+      },
+      "pros": [
+        "包含高容量記憶卡，免去另外選購的煩惱",
+        "頂級手持雲台防手震表現"
+      ],
+      "cons": [
+        "整體套裝價格偏高",
+        "體積比一般運動相機略長"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

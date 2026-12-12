@@ -1,6 +1,6 @@
 {
   "categoryId": "laptops",
-  "lastUpdated": "2026-12-12T15:37:59+08:00",
+  "lastUpdated": "2026-12-12T22:19:07+08:00",
   "products": [
     {
       "id": "apple-macbook-air-13-m3",
@@ -120,6 +120,7 @@
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-05",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
@@ -131,7 +132,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 32,
         "ssd_gb": 1024,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": 120,
         "weight_kg": 1.2,
@@ -184,7 +185,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 512,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "IPS",
         "refresh_rate_hz": 60,
         "weight_kg": 1.32,
@@ -237,7 +238,7 @@
         "gpu_type": "RTX 4050/4060 獨顯",
         "ram_gb": 32,
         "ssd_gb": 1024,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": 120,
         "weight_kg": 1.5,
@@ -343,7 +344,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 32,
         "ssd_gb": 4096,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -395,7 +396,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 2048,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -447,7 +448,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 2048,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -499,7 +500,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 24,
         "ssd_gb": 4096,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -551,7 +552,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 4096,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -603,7 +604,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 4096,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -655,7 +656,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 24,
         "ssd_gb": 512,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -707,7 +708,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 32,
         "ssd_gb": 4096,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -759,7 +760,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 4096,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -811,7 +812,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 2048,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -863,7 +864,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 4096,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -915,7 +916,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 512,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": "OLED",
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -967,7 +968,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 32,
         "ssd_gb": 4096,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -1019,7 +1020,7 @@
         "gpu_type": "內建顯示晶片",
         "ram_gb": 16,
         "ssd_gb": 4096,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -1052,40 +1053,40 @@
       "categoryId": "laptops",
       "brand": "ASUS 華碩",
       "model": "FA506NCG-0202B155H",
-      "name": "ASUS 華碩 TUF Gaming A15 FA506NCG-0202B155H 15.6吋電競筆電",
-      "tagline": "入門軍規電競首選，配備 Ryzen 7 處理器與獨顯",
-      "buyingTip": "適合預算有限且主要遊玩入門等級 3A 遊戲或輕度創作者選購",
+      "name": "ASUS TUF Gaming A15 15.6吋電競筆電",
+      "tagline": "高性價比入門電競筆電，144Hz 流暢畫面。",
+      "buyingTip": "預算有限又想遊玩主流線上游戲的學生或入門玩家首選。",
       "msrp_twd": 33999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "os": null,
-        "cpu_series": "AMD Ryzen 7 155",
-        "gpu_type": null,
+        "os": "Windows 11",
+        "cpu_series": "Ryzen 7 155",
+        "gpu_type": "RTX 4050/4060 獨顯",
         "ram_gb": 16,
         "ssd_gb": 512,
         "screen_size_inch": 15.6,
-        "panel_type": null,
-        "refresh_rate_hz": null,
+        "panel_type": "IPS",
+        "refresh_rate_hz": 144,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": false,
+        "warranty_years": 2
       },
       "pros": [
-        "軍規等級耐用機身設計",
-        "價格親民，入門電競高 CP 值選購選項"
+        "價格實惠的入門電競選擇",
+        "144Hz 高更新率螢幕"
       ],
       "cons": [
-        "512GB 儲存空間較緊湊，可能需要額外擴充",
-        "入門顯卡在高畫質遊戲下性能較有限"
+        "RTX 3050 顯示卡規格較舊",
+        "512GB SSD 容量偏小"
       ],
       "links": {
         "shopee": null,
@@ -1104,23 +1105,23 @@
       "categoryId": "laptops",
       "brand": "ASUS 華碩",
       "model": "FX607VJG-0123A205H",
-      "name": "ASUS 華碩 TUF Gaming F16 FX607VJG-0123A205H 16吋電競筆電",
-      "tagline": "16吋大螢幕入門軍規電競，提供充沛視覺視野",
-      "buyingTip": "大螢幕視野適合長時間遊戲與日常文書兼顧的使用者",
+      "name": "TUF Gaming F16 16吋電競筆電",
+      "tagline": "軍規耐用 16 吋大螢幕電競筆電。",
+      "buyingTip": "適合重視耐用度與 16 吋大視野的入門玩家。",
       "msrp_twd": 33999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "Intel Core 5 205H",
-        "gpu_type": null,
+        "cpu_series": "Core 5 205H",
+        "gpu_type": "RTX 4050/4060 獨顯",
         "ram_gb": 16,
         "ssd_gb": 512,
         "screen_size_inch": 16,
@@ -1128,16 +1129,15 @@
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": false,
+        "warranty_years": 2
       },
       "pros": [
-        "16 吋大螢幕帶來更佳的遊戲與工作視野",
-        "搭載 Windows 11 作業系統，開機即用"
+        "16 吋寬螢幕視野",
+        "軍規等級機身堅固耐用"
       ],
       "cons": [
-        "機身尺寸稍大，攜帶性略受限制",
-        "儲存容量僅 512GB，裝載多款 3A 大作容易不足"
+        "硬碟與記憶體配置基本，未來可能需自行升級"
       ],
       "links": {
         "shopee": null,
@@ -1156,40 +1156,39 @@
       "categoryId": "laptops",
       "brand": "ASUS 華碩",
       "model": "FX610JH-0031D14450HX",
-      "name": "ASUS 華碩 TUF Gaming 16 FX610JH-0031D14450HX 16吋電競筆電",
-      "tagline": "搭載 14 代 HX 處理器與 144Hz 高刷螢幕的高效能電競",
-      "buyingTip": "重視 CPU 運算效能與畫面順暢度的射擊遊戲玩家首選",
+      "name": "TUF Gaming 16 16吋電競筆電",
+      "tagline": "新世代高效能電競筆電，搭載強效獨顯。",
+      "buyingTip": "適合追求最新獨顯規格與流暢遊戲體驗的玩家。",
       "msrp_twd": 41999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
         "cpu_series": "Intel Core i5-14450HX",
-        "gpu_type": null,
+        "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 512,
         "screen_size_inch": 16,
-        "panel_type": null,
+        "panel_type": "IPS",
         "refresh_rate_hz": 144,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": false,
+        "warranty_years": 2
       },
       "pros": [
-        "採用 Intel 14 代 HX 系列高效能處理器",
-        "144Hz 畫面更新率，動態畫面無殘影流暢度高"
+        "搭载 RTX 5050 高階獨顯",
+        "144Hz 16 吋大螢幕"
       ],
       "cons": [
-        "散熱風扇高效運轉時噪音較為明顯",
-        "SSD 僅 512GB，建議後續自行升級容量"
+        "512GB SSD 容量較小"
       ],
       "links": {
         "shopee": null,
@@ -1208,40 +1207,39 @@
       "categoryId": "laptops",
       "brand": "ASUS 華碩",
       "model": "FA608UHI-0111A260H",
-      "name": "ASUS 華碩 TUF Gaming A16 FA608UHI-0111A260H 16吋電競筆電",
-      "tagline": "大容量 1TB SSD 配備 144Hz 螢幕，兼具效能與空間",
-      "buyingTip": "在意硬碟大容量免擴充且注重大螢幕遊戲體驗的玩家選擇",
+      "name": "TUF Gaming A16 16吋電競筆電",
+      "tagline": "AMD 處理器與高效獨顯的強悍電競組合。",
+      "buyingTip": "適合喜歡 AMD 平台且需要 1TB 大容量儲存的玩家。",
       "msrp_twd": 44999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen 7 260",
-        "gpu_type": null,
+        "cpu_series": "Ryzen 7 260",
+        "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 1024,
         "screen_size_inch": 16,
-        "panel_type": null,
+        "panel_type": "IPS",
         "refresh_rate_hz": 144,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": false,
+        "warranty_years": 2
       },
       "pros": [
-        "直上 1TB 大容量 SSD，安心下載多款大型遊戲",
-        "16 吋 144Hz 高刷新率大螢幕，遊戲視覺體驗佳"
+        "1TB SSD 配置免去頻繁清理空間的煩惱",
+        "搭載新一代獨顯與效能強勁的 Ryzen 處理器"
       ],
       "cons": [
-        "機身重感較為明顯，外出隨身攜帶負擔較大",
-        "記憶體預裝 16GB，若有重度多工需求建議再升級"
+        "16GB RAM 應對極限多工時稍顯不足"
       ],
       "links": {
         "shopee": null,
@@ -1279,7 +1277,7 @@
         "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 512,
-        "screen_size_inch": 18.0,
+        "screen_size_inch": 18,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -1312,40 +1310,39 @@
       "categoryId": "laptops",
       "brand": "ASUS 華碩",
       "model": "FA608PMR-0041A8940HX",
-      "name": "ASUS 華碩 TUF Gaming A16 FA608PMR-0041A8940HX 16吋電競筆電",
-      "tagline": "搭載旗艦級 Ryzen 9 處理器，極致運算性能爆發",
-      "buyingTip": "適合需要強悍處理器效能進行複雜運算與遊戲的重度使用者",
+      "name": "TUF Gaming A16 16吋電競筆電",
+      "tagline": "頂級 Ryzen 9 處理器與 2.5K 高刷螢幕的電競猛獸。",
+      "buyingTip": "適合追求頂級遊戲畫質與高效能運算的重度玩家。",
       "msrp_twd": 54999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen 9 8940HX",
-        "gpu_type": null,
+        "cpu_series": "Ryzen 9 8940HX",
+        "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 512,
         "screen_size_inch": 16,
         "panel_type": null,
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 165,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": false,
+        "warranty_years": 2
       },
       "pros": [
-        "旗艦級 Ryzen 9 8940HX 處理器，多工作業與遊戲效能極佳",
-        "軍規防護結構，耐用度與可靠性優異"
+        "Ryzen 9 處理器效能頂尖",
+        "2.5K 解析度與 165Hz 高更新率螢幕，畫質細膩流暢"
       ],
       "cons": [
-        "預設僅給 512GB SSD，對中高階筆電來說略顯偏小",
-        "高效能運作下發熱量與風扇聲音較大"
+        "512GB SSD 對 2.5K 遊戲大作稍嫌不足，建議自行擴充"
       ],
       "links": {
         "shopee": null,
@@ -1364,25 +1361,25 @@
       "categoryId": "laptops",
       "brand": "ASUS 華碩",
       "model": "FA808UM-0031A260H",
-      "name": "ASUS 華碩 TUF Gaming A18 FA808UM-0031A260H 18吋電競筆電",
-      "tagline": "18 吋巨幅大螢幕，打造震撼桌機替代型電競體驗",
-      "buyingTip": "追求極致視覺大螢幕衝擊、多定點定點使用的玩家最佳選擇",
+      "name": "ASUS TUF Gaming A18 18吋電競筆電 御鐵灰",
+      "tagline": "18吋大螢幕沉浸體驗，搭載最新強悍處理器與獨立顯示卡。",
+      "buyingTip": "適合追求大螢幕視野與穩定遊戲效能的玩家。",
       "msrp_twd": 59999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen 7 260",
-        "gpu_type": null,
+        "cpu_series": "Ryzen 7 260",
+        "gpu_type": "RTX 4050/4060 獨顯",
         "ram_gb": 16,
-        "ssd_gb": 1024,
+        "ssd_gb": 1000,
         "screen_size_inch": 18,
         "panel_type": null,
         "refresh_rate_hz": 144,
@@ -1392,12 +1389,12 @@
         "warranty_years": null
       },
       "pros": [
-        "超大 18 吋 144Hz 畫面視野，絕佳遊戲沉浸感",
-        "配備 1TB 高速 SSD，可儲存大量遊戲資料"
+        "18吋大螢幕提供極佳視野",
+        "配備 144Hz 高更新率流暢顯示"
       ],
       "cons": [
-        "18 吋機身尺寸巨大且沉重，非常不便攜帶",
-        "需要較大的桌面空間收納與放置"
+        "機身較大較重，攜帶性有限",
+        "預載 16GB RAM 建議未來自行擴充"
       ],
       "links": {
         "shopee": null,
@@ -1416,22 +1413,22 @@
       "categoryId": "laptops",
       "brand": "ASUS 華碩",
       "model": "FA608PP-0071A8940HX",
-      "name": "ASUS 華碩 TUF Gaming A16 FA608PP-0071A8940HX 16吋電競筆電",
-      "tagline": "頂級 Ryzen 9 搭配強悍獨顯，挑戰高效能遊戲流暢度",
-      "buyingTip": "適合重視顯示性能與多核心處理器能力的進階電競玩家",
+      "name": "ASUS TUF Gaming A16 16吋電競筆電 灰色",
+      "tagline": "強悍 Ryzen 9 處理器搭配次世代獨顯，效能全面釋放。",
+      "buyingTip": "著重處理器運算能力與遊戲效能平衡的好選擇。",
       "msrp_twd": 59999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen 9 8940HX",
+        "cpu_series": "Ryzen 9 8940HX",
         "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 512,
@@ -1444,12 +1441,12 @@
         "warranty_years": null
       },
       "pros": [
-        "搭載強大高階獨顯與 Ryzen 9 處理器，3A 大作順暢無阻",
-        "TUF 系列硬派軍規機身，耐用可靠"
+        "搭載高效能 Ryzen 9 8940HX 處理器",
+        "配備高階 RTX 5070 顯示卡"
       ],
       "cons": [
-        "預設僅配置 512GB 儲存空間，略嫌不夠使用",
-        "高負載下充電器變壓器體積與重量較大"
+        "512GB SSD 容量偏小，可能需自行升級",
+        "16GB RAM 稍顯基本"
       ],
       "links": {
         "shopee": null,
@@ -1466,42 +1463,42 @@
     {
       "id": "asus-g614pm-0044c8940hx-nbl",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "G614PM-0044C8940HX-NBL",
-      "name": "ASUS ROG Strix G16 G614PM-0044C8940HX-NBL 16吋電競筆電",
-      "tagline": "300Hz 頂級超高刷 2.5K 螢幕，競速電子競技專業神器",
-      "buyingTip": "專為射擊遊戲與極速電競打造，推薦給對螢幕流暢度有苛求的玩家",
+      "name": "ROG Strix G16 16吋電競筆電 幻潮黑",
+      "tagline": "電競潮流美學，強悍效能與極速反應兼具。",
+      "buyingTip": "適合追求品牌信仰與穩定遊戲體驗的玩家。",
       "msrp_twd": 65999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen 9 8940HX",
-        "gpu_type": null,
+        "cpu_series": "Ryzen 9 8940HX",
+        "gpu_type": "RTX 4050/4060 獨顯",
         "ram_gb": 16,
-        "ssd_gb": 1024,
+        "ssd_gb": 1000,
         "screen_size_inch": 16,
         "panel_type": null,
-        "refresh_rate_hz": 300,
+        "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
         "usb_c_pd_charging": null,
         "warranty_years": null
       },
       "pros": [
-        "驚人的 300Hz 超高更新率與 2.5K 高解析度螢幕",
-        "ROG 旗艦級散熱設計與潮酷電競外觀"
+        "ROG 經典電競外型設計",
+        "1TB 大容量 SSD 儲存空間"
       ],
       "cons": [
-        "價位較高，需較充裕預算",
-        "續航力較短，主要依賴電源變壓器供電"
+        "16GB 記憶體面對重度多工稍有不足",
+        "重量較重不便於頻繁攜帶"
       ],
       "links": {
         "shopee": null,
@@ -1570,18 +1567,18 @@
     {
       "id": "asus-g614pw-0034c8940hx-nbl",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "G614PW-0034C8940HX-NBL",
-      "name": "ASUS ROG Strix G16 16吋黑武士電競筆電 (R9-8940HX/16G/1TB/RTX5080/W11)",
-      "tagline": "搭載重磅 RTX5080 獨顯，黑武士風格效能旗艦",
-      "buyingTip": "追求高階光追遊戲效能，同時喜歡 Strix 系列狂暴散熱的玩家首選。",
+      "name": "ROG Strix G16 16吋電競筆電 黑 (R9-8940HX/16G/1TB/RTX5080)",
+      "tagline": "強悍效能怪獸，搭載 RTX 5080 頂級獨顯與 16 吋 2.5K 顯示器",
+      "buyingTip": "適合對 3A 大作畫質與光線追蹤有極高要求的發燒級玩家。",
       "msrp_twd": 99999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1591,21 +1588,21 @@
         "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 1000,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
         "usb_c_pd_charging": null,
-        "warranty_years": null
+        "warranty_years": 2
       },
       "pros": [
-        "配備 RTX5080 16G 頂級顯示卡",
-        "R9 處理器搭配強悍散熱模組，效能發揮淋漓盡致"
+        "內建 RTX 5080 16G 頂級顯示卡",
+        "強大散熱設計確保高效穩定輸出"
       ],
       "cons": [
-        "價格逼近十萬大關",
-        "16GB 記憶體與 1TB SSD 規格相對顯示卡等級稍低，需自行升級"
+        "價格逼近十萬大關，預算需求較高",
+        "變壓器體積大且重量不輕"
       ],
       "links": {
         "shopee": null,
@@ -1622,27 +1619,27 @@
     {
       "id": "asus-gz302ea-0161a395-nbl",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "GZ302EA-0161A395-NBL",
-      "name": "ASUS ROG Flow Z13 GZ302EA-0161A395-NBL 13.4吋 AI 觸控電競筆電",
-      "tagline": "64GB 記憶體加持，創新可拆式 AI 觸控二合一電競平版",
-      "buyingTip": "適合追求極限便攜性、AI 運算開發與多元平板筆電雙型態切換的創作者與玩家",
+      "name": "ROG Flow Z13 13.4吋AI觸控電競筆電 黑色",
+      "tagline": "地表最強電競平板，結合極致便攜與 AI 強悍算力。",
+      "buyingTip": "適合需要隨身攜帶、進行高效能 AI 運算與觸控創作的專業人士。",
       "msrp_twd": 109999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen AI MAX+ 395",
+        "cpu_series": "Ryzen AI MAX+ 395",
         "gpu_type": "內建顯示晶片",
         "ram_gb": 64,
-        "ssd_gb": 1024,
+        "ssd_gb": 1000,
         "screen_size_inch": 13.4,
         "panel_type": null,
         "refresh_rate_hz": null,
@@ -1652,12 +1649,12 @@
         "warranty_years": null
       },
       "pros": [
-        "高達 64GB 記憶體與最強 AI 晶片，AI 運算與多工無懈可擊",
-        "13.4 吋可拆式觸控設計，兼具極致輕薄攜帶與平板彈性"
+        "搭載 64GB 超大容量記憶體，多工處理極強",
+        "二合一平板設計，攜帶極具靈活性"
       ],
       "cons": [
-        "單機售價破十萬，門檻極高",
-        "受限輕薄機身，極限散熱與擴充彈性較傳統厚重電競筆電有限"
+        "價格昂貴",
+        "僅配備內顯，若玩 3D 大作需外接顯卡擴充盒"
       ],
       "links": {
         "shopee": null,
@@ -1674,18 +1671,18 @@
     {
       "id": "asus-gu606ar-0058i386h-nblo",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "GU606AR-0058I386H-NBLO",
-      "name": "ASUS ROG Zephyrus G16 16吋電競筆電 灰色 (Ultra 9/64G/1TB/RTX5070Ti/W11)",
-      "tagline": "極致輕薄與旗艦效能兼具的頂級 16 吋電競筆電",
-      "buyingTip": "搭載高階 RTX5070Ti 與大容量記憶體，適合專業創作者與高階玩家。",
+      "name": "ROG Zephyrus G16 16吋電競筆電 (Ultra 9 386H/64G/1TB/RTX5070Ti)",
+      "tagline": "頂級 64GB 記憶體配置，為高負載創作與遊戲提供無縫流暢體驗",
+      "buyingTip": "適合專業影音創作者、程式開發者與重度多工需求者。",
       "msrp_twd": 139999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1695,21 +1692,21 @@
         "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 64,
         "ssd_gb": 1000,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
       },
       "pros": [
-        "配備 64GB 超大容量記憶體，多工處理極為流暢",
-        "搭載最新 Intel Core Ultra 9 與高階獨顯效能強悍"
+        "直接配備 64GB 超大記憶體，免去後續升級煩惱",
+        "兼具輕薄機身與 RTX 5070Ti 高階獨顯效能"
       ],
       "cons": [
-        "官方售價偏高，預算需十分充足",
-        "重量與續航力在輕薄電競中仍受物理限制"
+        "價格偏高，一般遊戲玩家可能用不到這麼大的記憶體",
+        "1TB 儲存空間對專業創作者而言稍嫌不足"
       ],
       "links": {
         "shopee": null,
@@ -1726,11 +1723,11 @@
     {
       "id": "asus-gu606aw-0068i386h-nblo",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "GU606AW-0068I386H-NBLO",
-      "name": "ASUS ROG Zephyrus G16 16吋電競筆電 灰色 (Ultra 9/64G/1TB/RTX5080/W11)",
-      "tagline": "頂規 RTX5080 獨顯結合輕薄美型，釋放極限遊戲潛能",
-      "buyingTip": "追求隨身攜帶也能有頂級光追與遊戲體驗玩家的首選。",
+      "name": "ROG Zephyrus G16 16吋電競筆電 灰色",
+      "tagline": "極致纖薄美型，內蘊 RTX 5080 旗艦級強悍戰力。",
+      "buyingTip": "適合追求大螢幕質感且對顯卡效能有極高要求的專業玩家與創作者。",
       "msrp_twd": 165999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1742,12 +1739,12 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "os": "Windows 11",
-        "cpu_series": "Intel Core Ultra 9 386H",
+        "os": null,
+        "cpu_series": "Ultra 9 386H",
         "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 64,
         "ssd_gb": 1000,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -1756,12 +1753,12 @@
         "warranty_years": null
       },
       "pros": [
-        "搭載旗艦級 RTX5080 16G 顯示卡",
-        "64GB RAM 與 Ultra 9 處理器提供頂級運算實力"
+        "搭載 RTX 5080 16G 頂級顯示卡",
+        "64GB 記憶體容量應對各種極端負載"
       ],
       "cons": [
-        "價格極高，屬於金字塔頂端客群",
-        "高負載下風扇噪音與發熱需要留意"
+        "價格極高",
+        "1TB 儲存空間對旗艦定位來說稍嫌精簡"
       ],
       "links": {
         "shopee": null,
@@ -1778,18 +1775,18 @@
     {
       "id": "asus-gu606ax-0048h386h-nblo",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "GU606AX-0048H386H-NBLO",
-      "name": "ASUS ROG Zephyrus G16 16吋電競筆電 銀色 (Ultra 9/64GB/1TB/RTX5090/W11)",
-      "tagline": "地表最強行動力之作，ROG 頂規 RTX5090 旗艦電競",
-      "buyingTip": "預算無上限、追求絕對效能與精緻工藝的終極玩家必買。",
+      "name": "ROG Zephyrus G16 16吋旗艦電競筆電 (Ultra 9 386H/64G/1TB/RTX5090)",
+      "tagline": "夢幻級 RTX 5090 獨顯結合輕薄美型機身，顛覆你對行動工作站的想像",
+      "buyingTip": "適合預算無上限、追求行動效能巔峰的頂級科技玩家。",
       "msrp_twd": 189999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1799,21 +1796,21 @@
         "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 64,
         "ssd_gb": 1000,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
       },
       "pros": [
-        "配備當代最強 RTX5090 顯示晶片",
-        "銀色外觀質感出眾且具備頂尖硬體規格"
+        "搭載目前筆電最強 RTX 5090 24G 顯示卡",
+        "兼具頂級運算實力與纖薄流線外型"
       ],
       "cons": [
-        "入手門檻極高",
-        "1TB SSD 容量對於旗艦定位而言稍顯不足，建議自行擴充"
+        "近二十萬的售價極度考驗口袋深度",
+        "高效能發熱量大，需注意散熱環境"
       ],
       "links": {
         "shopee": null,
@@ -1830,11 +1827,11 @@
     {
       "id": "asus-g814pp-0034c8940hx-nbl",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "G814PP-0034C8940HX-NBL",
-      "name": "ASUS ROG Strix G18 18吋電競筆電 (R9-8940HX/16G/1TB/RTX5070/W11)",
-      "tagline": "大螢幕視覺震撼，R9 處理器與 RTX5070 效能全開",
-      "buyingTip": "適合追求寬廣視野與強悍桌機替代方案的遊戲玩家。",
+      "name": "ROG Strix G18 18吋電競筆電",
+      "tagline": "18吋 2.5K 240Hz 頂級巨幕，沉浸感滿點的電競旗艦。",
+      "buyingTip": "追求極致大螢幕與高更新率視覺饗宴的玩家不容錯過。",
       "msrp_twd": 70888,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1847,25 +1844,25 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen 9 8940HX",
-        "gpu_type": "RTX 4050/4060 獨顯",
+        "cpu_series": "R9-8940HX",
+        "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 1000,
-        "screen_size_inch": 18.0,
+        "screen_size_inch": 18,
         "panel_type": null,
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 240,
         "weight_kg": null,
         "battery_wh": null,
         "usb_c_pd_charging": null,
         "warranty_years": null
       },
       "pros": [
-        "18 吋超大螢幕帶來極佳的沉浸感",
-        "強大的 AMD Ryzen 9 HX 系列處理器"
+        "18吋 2.5K 240Hz 頂級電競螢幕",
+        "液態金屬散熱技術提供卓越散熱表現"
       ],
       "cons": [
-        "機身巨大且重，攜帶相對不便",
-        "出廠僅配置 16GB RAM 稍嫌陽春"
+        "機身巨大且重，攜帶極為不便",
+        "16GB RAM 建議後續升級"
       ],
       "links": {
         "shopee": null,
@@ -1882,11 +1879,11 @@
     {
       "id": "asus-g814pp-0064c8940hx-nbl",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "G814PP-0064C8940HX-NBL",
-      "name": "ASUS ROG Strix G18 18吋 2.5K 電競筆電 (R9-8940HX/16G/1TB/RTX5070/W11)",
-      "tagline": "高解析度 18 吋巨幕，電競與多工的效能怪獸",
-      "buyingTip": "喜歡大螢幕又要求 2.5K 細緻畫質的玩家可以考慮。",
+      "name": "ROG Strix G18 18吋2.5K電競筆電",
+      "tagline": "大螢幕高更新率戰神，極致規格滿足全方位需求。",
+      "buyingTip": "適合尋求高效能且偏好大尺寸沉浸畫面的硬派玩家。",
       "msrp_twd": 75999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1899,11 +1896,11 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "AMD Ryzen 9 8940HX",
-        "gpu_type": "RTX 4050/4060 獨顯",
+        "cpu_series": "R9-8940HX",
+        "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 1000,
-        "screen_size_inch": 18.0,
+        "screen_size_inch": 18,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
@@ -1912,12 +1909,12 @@
         "warranty_years": null
       },
       "pros": [
-        "2.5K 高畫質 18 吋大螢幕",
-        "高階 Ryzen 9 處理器提供穩定幀率"
+        "18吋 2.5K 高解析度大螢幕",
+        "強悍的處理器與獨顯組合"
       ],
       "cons": [
-        "體積龐大，佔用桌面空間較多",
-        "標準 16GB 記憶體建議後續自行升級"
+        "體積龐大，佔用桌面空間且不易攜帶",
+        "標準配備記憶體為 16GB"
       ],
       "links": {
         "shopee": null,
@@ -1934,18 +1931,18 @@
     {
       "id": "asus-g614pr-0074c8940hx-nbl",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "G614PR-0074C8940HX-NBL",
-      "name": "ASUS ROG Strix G16 16吋 2.5K 電競筆電 (R9-8940HX/16G/1TB/RTX5070Ti/W11)",
-      "tagline": "黃金尺寸 16 吋搭配強效 RTX5070Ti，效能全面解放",
-      "buyingTip": "追求高畫格率與極佳散熱表現的中高階電競首選。",
+      "name": "ROG Strix G16 16吋電競筆電 (R9-8940HX/16G/1TB/RTX5070Ti)",
+      "tagline": "搭載強悍 R9 處理器與新世代高階獨顯，打造極致沉浸的 2.5K 遊戲體驗",
+      "buyingTip": "適合追求頂級效能與流暢高幀率畫面的重度電競玩家。",
       "msrp_twd": 78999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -1955,21 +1952,21 @@
         "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 1000,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
         "usb_c_pd_charging": null,
-        "warranty_years": null
+        "warranty_years": 2
       },
       "pros": [
-        "RTX5070Ti 12G 獨顯效能強勁",
-        "16 吋 2.5K 規格平衡了攜帶性與畫面細緻度"
+        "搭載 AMD Ryzen 9 8940HX 強效處理器",
+        "配備新世代 RTX 5070Ti 高階獨立顯示卡"
       ],
       "cons": [
-        "變壓器與機身重量不輕",
-        "記憶體配置為 16GB 稍嫌保守"
+        "標準記憶體容量為 16GB，未來可能需自行升級",
+        "電競定位機型，機身重量與續航力相對受限"
       ],
       "links": {
         "shopee": null,
@@ -1986,42 +1983,42 @@
     {
       "id": "asus-g815lp-0071c290hx-nbl",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "G815LP-0071C290HX-NBL",
-      "name": "ASUS ROG Strix SCAR 18 18吋電競筆電 (Ultra 9 290HX/16G/1TB/RTX5070/W11)",
-      "tagline": "SCAR 頂級信仰電競，Ultra 9 結合 18 吋旗艦巨幕",
-      "buyingTip": "電競重度玩家、追求極致信仰外觀與旗艦散熱者的頂級配備。",
+      "name": "ROG Strix SCAR 18 18吋旗艦電競筆電 (Ultra 9 290HX/16G/1TB/RTX5070)",
+      "tagline": "超大 18 吋 2.5K 廣視角螢幕，結合旗艦效能為玩家帶來身歷其境的震撼視覺",
+      "buyingTip": "適合尋求桌機替代方案、追求極致大螢幕視野的頂級玩家。",
       "msrp_twd": 81999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "Intel Core Ultra 9 290HX Plus",
-        "gpu_type": "RTX 4050/4060 獨顯",
+        "cpu_series": "Intel Ultra 9 290HX Plus",
+        "gpu_type": "RTX 4070+ 高階獨顯",
         "ram_gb": 16,
         "ssd_gb": 1000,
-        "screen_size_inch": 18.0,
+        "screen_size_inch": 18,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
         "usb_c_pd_charging": null,
-        "warranty_years": null
+        "warranty_years": 2
       },
       "pros": [
-        "SCAR 系列獨有高階電競外觀與燈效",
-        "Intel Ultra 9 290HX Plus 提供強大運算力"
+        "18 吋超大 2.5K 螢幕視野極佳",
+        "搭載最新 Intel Ultra 9 旗艦處理器"
       ],
       "cons": [
-        "價格較高且體積大",
-        "16GB RAM 建議日後擴充以發揮極限效能"
+        "18 吋機身笨重，攜帶外出較為不便",
+        "初始配置 16GB 記憶體偏小，建議直上更高規格"
       ],
       "links": {
         "shopee": null,
@@ -2038,18 +2035,18 @@
     {
       "id": "asus-ga403gm-0092h465h-nblo",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "GA403GM-0092H465H-NBLO",
-      "name": "ASUS ROG Zephyrus G14 14吋 AI 電競筆電 (Ryzen AI 9 465/32G/2TB/RTX5060/3K)",
-      "tagline": "AI 算力滿載的 14 吋輕薄創作者筆電，極致工藝美學",
-      "buyingTip": "適合需要強大行動力、高畫質螢幕與 AI 效能的行動工作者與輕度玩家。",
+      "name": "ROG Zephyrus G14 14吋電競筆電 (Ryzen AI 9 465/32G/2TB/RTX5060)",
+      "tagline": "輕薄美型 AI 電競筆電，結合 14 吋 3K 高畫質面板與長效續航",
+      "buyingTip": "適合需要兼顧強大效能與日常高行動力的內容創作者與玩家。",
       "msrp_twd": 99999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -2059,21 +2056,21 @@
         "gpu_type": "RTX 4050/4060 獨顯",
         "ram_gb": 32,
         "ssd_gb": 2000,
-        "screen_size_inch": 14.0,
+        "screen_size_inch": 14,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
       },
       "pros": [
-        "搭載 Ryzen AI 9 處理器與 32GB RAM，多工與 AI 運算極強",
-        "3K 高畫質 14 吋螢幕且內建 2TB 大容量 SSD"
+        "內建 32GB RAM 與 2TB 大容量 SSD",
+        "14 吋輕薄機身便於攜帶且具備 AI 運算能力"
       ],
       "cons": [
-        "顯示卡為 RTX5060，對於極限 3K 遊戲大作可能需調整畫質",
-        "售價偏高"
+        "搭載 RTX 5060 顯示卡，對極高效能需求者略顯保守",
+        "售價定位偏高"
       ],
       "links": {
         "shopee": null,
@@ -2090,18 +2087,18 @@
     {
       "id": "asus-gu606am-0032i386h-nblo",
       "categoryId": "laptops",
-      "brand": "ASUS ROG",
+      "brand": "ROG 玩家共和國",
       "model": "GU606AM-0032I386H-NBLO",
-      "name": "ASUS ROG Zephyrus G16 16吋電競筆電 (Ultra 9 386H/32G/1TB/RTX5060/2.5K)",
-      "tagline": "輕薄美型結合 Ultra 9 與 RTX5060，全方位潮流電競",
-      "buyingTip": "兼顧商務辦公外型與主流遊戲娛樂的平衡之作。",
+      "name": "ROG Zephyrus G16 16吋電競筆電 (Ultra 9 386H/32G/1TB/RTX5060)",
+      "tagline": "極致纖薄的 16 吋大螢幕創作者筆電，效能與質感兼具",
+      "buyingTip": "適合重視外型質感、需要大螢幕但又不想攜帶笨重電競機的使用者。",
       "msrp_twd": 109999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
@@ -2111,21 +2108,21 @@
         "gpu_type": "RTX 4050/4060 獨顯",
         "ram_gb": 32,
         "ssd_gb": 1000,
-        "screen_size_inch": 16.0,
+        "screen_size_inch": 16,
         "panel_type": null,
         "refresh_rate_hz": null,
         "weight_kg": null,
         "battery_wh": null,
-        "usb_c_pd_charging": null,
-        "warranty_years": null
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
       },
       "pros": [
-        "Zephyrus 系列精緻輕薄金屬機身",
-        "32GB RAM 與 Ultra 9 處理器提供流暢體驗"
+        "Intel Core Ultra 9 處理器兼具效能與省電",
+        "32GB 記憶體提供順暢的多工處理體驗"
       ],
       "cons": [
-        "以 RTX5060 配置而言，定價略微偏高",
-        "1TB 儲存空間對於創作者稍嫌不足"
+        "以十萬價格帶配置 RTX 5060 顯示卡性價比普通",
+        "高負載下風扇運轉音量較明顯"
       ],
       "links": {
         "shopee": null,
@@ -2352,10 +2349,10 @@
       "categoryId": "laptops",
       "brand": "Acer 宏碁",
       "model": "SFE14-I51-77SW",
-      "name": "Acer Swift Edge 14 SFE14-I51-77SW 14吋輕薄筆電 (Ultra 7 355/32G/2TB SSD/Win11)",
-      "tagline": "頂規 32GB + 2TB 儲存配置，極致輕薄高效能商務艦",
-      "buyingTip": "適合需要最高規格多工與儲存空間，且對重量便攜性有極高標準的使用者",
-      "msrp_twd": 63900,
+      "name": "ACER Swift Edge 14吋 輕薄AI筆電 (Ultra 7/32G/512G/W11)",
+      "tagline": "極致輕薄的 AI 協同辦公利器，具備高效能與長效續航。",
+      "buyingTip": "搭載 Intel Core Ultra 處理器與 32GB 記憶體，適合商務差旅及日常高效多工處理。",
+      "msrp_twd": 62900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -2367,9 +2364,318 @@
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "cpu_series": "Intel Core Ultra 7 355",
+        "cpu_series": "Intel Core Ultra 7",
         "gpu_type": "內建顯示晶片",
         "ram_gb": 32,
+        "ssd_gb": 512,
+        "screen_size_inch": 14,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "搭載最新 Intel Core Ultra 7 AI 處理器",
+        "配備 32GB 大容量記憶體，多工處理更順暢"
+      ],
+      "cons": [
+        "價格定位偏高",
+        "擴充性相對受限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ux3607qa-0062g26100",
+      "categoryId": "laptops",
+      "brand": "ASUS 華碩",
+      "model": "UX3607QA-0062G26100",
+      "name": "ASUS Zenbook A16 UX3607QA-0062G26100 AI筆電",
+      "tagline": "輕薄長效 AI 筆電，兼具高效能與極致便攜性。",
+      "buyingTip": "適合需要長時間在外移動、處理輕度 AI 運算的商務人士。",
+      "msrp_twd": 55900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "X X1 26 100",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 16,
+        "ssd_gb": 1024,
+        "screen_size_inch": 16,
+        "panel_type": null,
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "16吋大螢幕視野開闊",
+        "具備 AI 運算能力，提升辦公效率"
+      ],
+      "cons": [
+        "記憶體為 16GB，無法應對極高效能需求",
+        "無獨立顯示卡，不適合大型 3D 遊戲"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ux3405ca-0202b255h",
+      "categoryId": "laptops",
+      "brand": "ASUS 華碩",
+      "model": "UX3405CA-0202B255H",
+      "name": "ASUS Zenbook 14 OLED UX3405CA-0202B255H AI筆電",
+      "tagline": "頂級 OLED 螢幕與超大容量儲存的極致隨身 AI 筆電。",
+      "buyingTip": "適合追求頂級影音畫質與極大檔案儲存空間的專業工作者。",
+      "msrp_twd": 91900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 7-255H",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 16,
+        "ssd_gb": 4096,
+        "screen_size_inch": 14,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "配備 4TB 超大容量 SSD",
+        "OLED 螢幕色彩表現極佳"
+      ],
+      "cons": [
+        "價格昂貴",
+        "RAM 僅 16GB，對高階多工稍顯不足"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ux3607oa-0022d94100",
+      "categoryId": "laptops",
+      "brand": "ASUS 華碩",
+      "model": "UX3607OA-0022D94100",
+      "name": "ASUS Zenbook A16 UX3607OA-0022D94100 AI筆電",
+      "tagline": "頂規大容量 AI 旗艦輕薄筆電，滿足極致效能想像。",
+      "buyingTip": "適合預算充足、追求頂級大容量與高記憶體的專業創作者。",
+      "msrp_twd": 139900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "X2E94100",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 48,
+        "ssd_gb": 4096,
+        "screen_size_inch": 16,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "48GB 超大記憶體與 4TB SSD",
+        "頂級 OLED 螢幕與旗艦規格"
+      ],
+      "cons": [
+        "價格極高，一般消費者較難入手"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ux3405ca-0192s255h",
+      "categoryId": "laptops",
+      "brand": "ASUS 華碩",
+      "model": "UX3405CA-0192S255H",
+      "name": "ASUS Zenbook 14 OLED UX3405CA-0192S255H AI筆電",
+      "tagline": "Intel Evo 認證行動工作站，兼顧續航與效能。",
+      "buyingTip": "適合需要高行動力與均衡效能的商務辦公族群。",
+      "msrp_twd": 60900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 7-255H",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 16,
+        "ssd_gb": 2048,
+        "screen_size_inch": 14,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "2TB 儲存空間充裕",
+        "獲得 Intel Evo 認證，喚醒迅速、續航優異"
+      ],
+      "cons": [
+        "記憶體為 16GB 無法擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-um5606ga-0062w445h",
+      "categoryId": "laptops",
+      "brand": "ASUS 華碩",
+      "model": "UM5606GA-0062W445H",
+      "name": "ASUS Zenbook S 16 UM5606GA-0062W445H AI筆電",
+      "tagline": "超薄美型大螢幕 AI 筆電，結合 AMD 高效能處理器。",
+      "buyingTip": "適合重視機身質感、大螢幕且需要高多工處理的使用者。",
+      "msrp_twd": 109999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "AMD AI 7-445",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 32,
+        "ssd_gb": 2048,
+        "screen_size_inch": 16,
+        "panel_type": null,
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "32GB 大容量記憶體，多工處理順暢",
+        "AMD AI 處理器效能強悍"
+      ],
+      "cons": [
+        "定價偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "rog-gu405ar-0028h386h-nblo",
+      "categoryId": "laptops",
+      "brand": "ROG 玩家共和國",
+      "model": "GU405AR-0028H386H-NBLO",
+      "name": "ROG Zephyrus G14 14吋電競筆電 (Ultra 9 386H/64G/2TB/RTX5070Ti)",
+      "tagline": "14 吋頂級規格天花板，集 64GB RAM、2TB SSD 與高階獨顯於一身",
+      "buyingTip": "適合追求極致便攜但又要求頂天效能的商務人士與頂級玩家。",
+      "msrp_twd": 139999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 9 386H",
+        "gpu_type": "RTX 4070+ 高階獨顯",
+        "ram_gb": 64,
         "ssd_gb": 2000,
         "screen_size_inch": 14,
         "panel_type": null,
@@ -2380,12 +2686,324 @@
         "warranty_years": 2
       },
       "pros": [
-        "攻頂 32GB 記憶體與 2TB SSD 大容量，效能規格一步到位",
-        "14 吋輕薄羽量級機身設計，極具行動力"
+        "14 吋小巧機身塞入 64GB 記憶體與 2TB SSD",
+        "支援 Type-C PD 充電，行動辦公更便利"
       ],
       "cons": [
-        "售價逼近六萬元級距，投資預算較高",
-        "極薄機身設計在長載運行時散熱風扇運轉音較明顯"
+        "售價相當高昂",
+        "小體積機型在高負載下的廢熱排除較為嚴苛"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "rog-g815lw-0071g290hx-nblm",
+      "categoryId": "laptops",
+      "brand": "ROG 玩家共和國",
+      "model": "G815LW-0071G290HX-NBLM",
+      "name": "ROG Strix G18 18吋電光綠電競筆電 (Ultra 9 290HX/16G/1TB/RTX5080)",
+      "tagline": "獨特電光綠潮流外觀，結合 18 吋大螢幕與 RTX 5080 頂尖效能",
+      "buyingTip": "適合追求獨特外觀視覺、追求頂級遊戲畫質的硬派玩家。",
+      "msrp_twd": 125999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 9 290HX",
+        "gpu_type": "RTX 4070+ 高階獨顯",
+        "ram_gb": 16,
+        "ssd_gb": 1000,
+        "screen_size_inch": 18,
+        "panel_type": null,
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "搶眼的電光綠專屬配色極具辨識度",
+        "配置 RTX 5080 與 18 吋大螢幕，遊戲沉浸感滿分"
+      ],
+      "cons": [
+        "體積龐大且重量極重，不適合頻繁攜帶",
+        "售價高昂且標配記憶體偏小"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "rog-g835lxg-0181a290hx-nblm",
+      "categoryId": "laptops",
+      "brand": "ROG 玩家共和國",
+      "model": "G835LXG-0181A290HX-NBLM",
+      "name": "ROG Strix SCAR 18 18吋頂級旗艦電競筆電 (Ultra 9 290HX/64G/1TB/RTX5090)",
+      "tagline": "地表最強效能怪獸，18 吋旗艦規格與 RTX 5090 頂峰顯示晶片",
+      "buyingTip": "適合追求無妥協效能、將筆電當作桌機使用的終極玩家。",
+      "msrp_twd": 199999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 9 290HX Plus",
+        "gpu_type": "RTX 4070+ 高階獨顯",
+        "ram_gb": 64,
+        "ssd_gb": 1000,
+        "screen_size_inch": 18,
+        "panel_type": null,
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "集結最強處理器與 RTX 5090 顯示卡",
+        "18 吋頂級大螢幕提供無與倫比的視覺震撼"
+      ],
+      "cons": [
+        "價格高達二十萬，屬於頂級奢侈定位",
+        "體積巨大重手，幾乎失去攜帶外出之可能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-sfe14-i51-574014",
+      "categoryId": "laptops",
+      "brand": "Acer 宏碁",
+      "model": "SFE14-I51-574014",
+      "name": "Acer Swift Edge 14吋 輕薄筆電 銀 (Ultra 5/32G/512G/W11)",
+      "tagline": "兼具輕薄機身與極佳顯示效果的質感日常筆電。",
+      "buyingTip": "擁有 32GB 記憶體與 14 吋輕薄設計，行動辦公的絕佳選擇。",
+      "msrp_twd": 55900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 5",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 32,
+        "ssd_gb": 512,
+        "screen_size_inch": 14,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "32GB RAM 配置日常使用非常充裕",
+        "外型時尚輕巧便於攜帶"
+      ],
+      "cons": [
+        "連接埠配置可能需要轉接頭",
+        "內顯效能不適合重度 3D 遊戲"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-sfe14-i51-54rz",
+      "categoryId": "laptops",
+      "brand": "Acer 宏碁",
+      "model": "SFE14-I51-54RZ",
+      "name": "Acer Swift Edge 14吋 輕薄筆電 銀 (Ultra 5/32G/512G/W11)",
+      "tagline": "高效能與輕薄平衡的商務行動新選擇。",
+      "buyingTip": "配置平衡，適合經常需要外出開會、文書處理的商務族群。",
+      "msrp_twd": 53900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Intel Core Ultra 5",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 32,
+        "ssd_gb": 512,
+        "screen_size_inch": 14,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "高容量 32GB 記憶體",
+        "極致輕薄好攜帶"
+      ],
+      "cons": [
+        "內建硬容量僅 512GB，大檔案需求者需另購外接硬碟",
+        "無獨立顯示卡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-sfa16-62m-r9bq",
+      "categoryId": "laptops",
+      "brand": "Acer 宏碁",
+      "model": "SFA16-62M-R9BQ",
+      "name": "Acer Swift Air 16吋 輕薄筆電 灰 (AI 5/16G/2TB SSD/W11)",
+      "tagline": "大螢幕與超大容量儲存的效能輕薄筆電。",
+      "buyingTip": "具備 2TB 超大容量 SSD，非常適合需要存放大量影音檔案與工作資料的使用者。",
+      "msrp_twd": 40900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "AI 5",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 16,
+        "ssd_gb": 2048,
+        "screen_size_inch": 16,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "內建 2TB 超大容量 SSD",
+        "16 吋大螢幕視野寬廣舒適"
+      ],
+      "cons": [
+        "16 吋機身重量相對 14 吋重一些",
+        "記憶體為 16GB，若有極重度多工需求稍嫌基本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-sfa14-56m-57kv",
+      "categoryId": "laptops",
+      "brand": "Acer 宏碁",
+      "model": "SFA14-56M-57KV",
+      "name": "Acer Swift Air 14吋 輕薄筆電 灰 (Core 5/12G/1TB SSD/W11)",
+      "tagline": "兼具實惠價格與 1TB 大容量的高CP值輕薄筆電。",
+      "buyingTip": "1TB 儲存空間搭配 14 吋輕巧機身，滿足日常文書與娛樂的多功能需求。",
+      "msrp_twd": 33900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "cpu_series": "Core 5",
+        "gpu_type": "內建顯示晶片",
+        "ram_gb": 12,
+        "ssd_gb": 1024,
+        "screen_size_inch": 14,
+        "panel_type": "OLED",
+        "refresh_rate_hz": null,
+        "weight_kg": null,
+        "battery_wh": null,
+        "usb_c_pd_charging": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "配備 1TB SSD 儲存空間充足",
+        "價格親民，CP 值表現優異"
+      ],
+      "cons": [
+        "12GB 記憶體容量較為特殊且無法大幅擴充",
+        "不適合高效能電競或 3D 渲染"
       ],
       "links": {
         "shopee": null,

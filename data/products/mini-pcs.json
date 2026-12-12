@@ -1,19 +1,20 @@
 {
   "categoryId": "mini-pcs",
-  "lastUpdated": "2026-12-12T13:13:56+08:00",
+  "lastUpdated": "2026-12-12T22:28:27+08:00",
   "products": [
     {
       "id": "apple-mac-mini-m4",
       "categoryId": "mini-pcs",
       "brand": "Apple 蘋果",
       "model": "Mac mini M4",
-      "name": "Apple Mac mini M4 晶片 (10核心CPU/10核心GPU/16GB/256GB SSD)",
-      "tagline": "極致精巧與強大效能兼具的全新世代 Apple 迷你電腦",
-      "buyingTip": "適合需要極佳能耗比與 macOS 影音文書處理的使用者，但 SSD 容量較小需注意外接擴充。",
+      "name": "Mac mini M4 晶片 (10核心CPU/10核心GPU/16GB/256GB)",
+      "tagline": "全新極致精巧設計，搭載強悍 M4 晶片與 Apple Intelligence",
+      "buyingTip": "適合日常文書、影音剪輯與開發工作，但 256GB 容量較小，建議依需求升級。",
       "msrp_twd": 26900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
+      "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
@@ -27,12 +28,12 @@
         "lan_2_5g_plus": true
       },
       "pros": [
-        "全新 M4 晶片效能強悍且極為省電",
-        "體積小巧，金屬質感外觀精美"
+        "搭載全新 M4 晶片，效能與功耗表現極佳",
+        "機身極度小巧，連接埠配置豐富且支援 Thunderbolt/USB4"
       ],
       "cons": [
-        "內建記憶體與 SSD 皆無法自行升級",
-        "連接埠配置全改至正面與背面，需適應"
+        "記憶體與 SSD 皆無法自行升級",
+        "僅支援 macOS，不適用 Windows 專屬應用程式"
       ],
       "links": {
         "shopee": null,
@@ -142,10 +143,10 @@
       "categoryId": "mini-pcs",
       "brand": "ASUS 華碩",
       "model": "NUC 13 PRO",
-      "name": "ASUS NUC 13 PRO 迷你電腦 (i5-13420H/8G/1TB/FD)",
-      "tagline": "大容量 1TB SSD 配置，滿足檔案存放需求的商務迷你主機",
-      "buyingTip": "搭配 1TB 大容量硬碟但出廠不含作業系統（FD），適合擁有自備授權的使用者。",
-      "msrp_twd": 22399,
+      "name": "ASUS NUC 13 PRO i5-13420H 迷你電腦 (8G/500GB/W11H)",
+      "tagline": "華碩平台商務首選，結合高效八核心處理器與穩定連線能力",
+      "buyingTip": "出廠配置 8GB 記憶體偏小，建議購買後自行加裝擴充以發揮最佳效能。",
+      "msrp_twd": 22899,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-12",
@@ -156,19 +157,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-12",
       "specs": {
-        "os": "準系統 (不含OS)",
+        "os": "Windows 11",
         "ram_gb": 8,
-        "ssd_gb": 1000,
+        "ssd_gb": 500,
         "thunderbolt_usb4": true,
         "lan_2_5g_plus": true
       },
       "pros": [
-        "配備 1TB 高速固態硬碟，儲存空間充裕",
-        "Intel i5 處理器效能平衡"
+        "搭載 Intel 第 13 代 i5 八核心處理器，效能扎實",
+        "支援高速 2.5G 網路孔與 Thunderbolt 介面"
       ],
       "cons": [
-        "無內建作業系統需自行安裝",
-        "8GB 記憶體稍低"
+        "標配僅 8GB 記憶體與 DDR4 規格，稍嫌不足",
+        "高負載下風扇運作聲音較明顯"
       ],
       "links": {
         "shopee": null,
@@ -187,9 +188,9 @@
       "categoryId": "mini-pcs",
       "brand": "ASUS 華碩",
       "model": "NUC 15 PRO AIN3-026W",
-      "name": "ASUS NUC 15 PRO 迷你電腦 (C3-100U/8G D5/512G/WIN11)",
-      "tagline": "新一代華碩 NUC 迷你主機，兼具 AI 運算與高效文書表現",
-      "buyingTip": "適合追求最新平台技術與省電文書應用的辦公族群。",
+      "name": "ASUS NUC 15 PRO 迷你電腦 (C3-100U/8G/512G/WIN11)",
+      "tagline": "新一代華碩 NUC 迷你電腦，兼具 AI 運算與商務文書需求",
+      "buyingTip": "適合一般辦公與輕度多媒體應用，記憶體與儲存空間建議視日後需求升級。",
       "msrp_twd": 22879,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -208,12 +209,12 @@
         "lan_2_5g_plus": true
       },
       "pros": [
-        "採用最新世代 DDR5 記憶體架構",
-        "內建 Windows 11 作業系統，開機即用"
+        "採用新一代華碩 NUC 平台，穩定性高",
+        "配備 512GB SSD 與 Windows 11 作業系統，開機即用"
       ],
       "cons": [
-        "8GB 記憶體容量建議後續再行擴充",
-        "處理器定位偏向基礎文書"
+        "8GB 記憶體容量對多工處理較為吃緊",
+        "處理器定位偏向文書輕量級"
       ],
       "links": {
         "shopee": null,
@@ -232,9 +233,9 @@
       "categoryId": "mini-pcs",
       "brand": "ASUS 華碩",
       "model": "NUC 15 PRO AIN3-031",
-      "name": "ASUS NUC 15 PRO 迷你電腦 (C3-100U/16G D5/512G/FD)",
-      "tagline": "16GB DDR5 記憶體配置，高效穩定的無作業系統特仕機",
-      "buyingTip": "記憶體一步到位配置 16GB，適合具備 OS 安裝能力的進階商務用戶。",
+      "name": "ASUS NUC 15 PRO 迷你電腦 (C3-100U/16G/512G/FD)",
+      "tagline": "16GB 記憶體配置免升級，無系統自由裝機特仕版",
+      "buyingTip": "適合擁有現成 Windows 授權且想要直接享有 16GB 記憶體的進階用戶。",
       "msrp_twd": 21999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -253,12 +254,12 @@
         "lan_2_5g_plus": true
       },
       "pros": [
-        "內建 16GB DDR5 記憶體，多工更順暢",
-        "高性價比的華碩 NUC 平台選擇"
+        "直接給予 16GB RAM，多開網頁與辦公軟體更流暢",
+        "512GB SSD 容量適中，性價比合理"
       ],
       "cons": [
-        "無附帶作業系統",
-        "處理器定位文書取向"
+        "不含作業系統，對電腦新手較不友善",
+        "處理器效能偏向日常文書導向"
       ],
       "links": {
         "shopee": null,
@@ -367,34 +368,33 @@
       "categoryId": "mini-pcs",
       "brand": "ASUS 華碩",
       "model": "NUC 13 PRO AIN5-015",
-      "name": "(DIY) ASUS NUC 13 PRO【AIN5-015】迷你電腦(i5-13420H/8G D4/1TB/FD)",
-      "tagline": "Intel 13代強效核心，配備 1TB 大容量 SSD，滿足日常文書與多工處理。",
-      "buyingTip": "此機型為無作業系統版本（FD），需自行安裝 Windows 系統。",
+      "name": "ASUS NUC 13 PRO 迷你電腦 (i5-13420H/8G/1TB/FD)",
+      "tagline": "大容量 1TB 儲存空間特仕機，滿足商務檔案存放需求",
+      "buyingTip": "此版本為 FreeDOS (FD) 不含作業系統，購買後需自行安裝 Windows。",
       "msrp_twd": 22399,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-12",
       "specs": {
         "os": "準系統 (不含OS)",
         "ram_gb": 8,
-        "ssd_gb": 1024,
-        "thunderbolt_usb4": false,
+        "ssd_gb": 1000,
+        "thunderbolt_usb4": true,
         "lan_2_5g_plus": true
       },
       "pros": [
-        "搭載 i5-13420H 八核心處理器，運算速度快",
-        "內建 1TB SSD，省去後續擴充硬碟的麻煩",
-        "支援 2.5G 高速有線網路連線"
+        "內建 1TB 大容量 SSD，免去頻繁清理空間的煩惱",
+        "搭載 i5-13420H 處理器，效能表現水準之上"
       ],
       "cons": [
-        "不含作業系統，需另購授權",
-        "僅配置 DDR4 記憶體世代"
+        "無內建作業系統，需具備自行灌系統的能力",
+        "僅配置 8GB 記憶體，建議後續再加一條"
       ],
       "links": {
         "shopee": null,
@@ -818,33 +818,33 @@
       "categoryId": "mini-pcs",
       "brand": "MSI 微星",
       "model": "Cubi AI+ 3MG",
-      "name": "MSI Cubi AI+ 3MG AI文書迷你電腦 (U9-386H/32G/2TB/FD)",
-      "tagline": "旗艦級十六核心 AI 迷你電腦，極致效能一次到位",
-      "buyingTip": "頂規配置，適合需要強大運算與大量儲存的專業工作者。",
-      "msrp_twd": 50499,
+      "name": "微星 Cubi AI+ 3MG U7-335 特仕版商務迷你電腦",
+      "tagline": "八核心強悍效能搭配 1TB 高速 M.2 SSD 與專業版系統的商務小鋼炮",
+      "buyingTip": "規格均衡的特仕版本，適合日常高效文書與商務應用。",
+      "msrp_twd": 32099,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
-        "os": "準系統 (不含OS)",
-        "ram_gb": 32,
-        "ssd_gb": 2000,
-        "thunderbolt_usb4": false,
+        "os": "Windows 11",
+        "ram_gb": null,
+        "ssd_gb": 1024,
+        "thunderbolt_usb4": true,
         "lan_2_5g_plus": true
       },
       "pros": [
-        "旗艦級 16 核處理器，運算實力頂尖",
-        "32GB RAM 與 2TB 大容量 SSD"
+        "內建 1TB 高速 M.2 固態硬碟",
+        "預載 Windows 11 專業版"
       ],
       "cons": [
-        "價格昂貴",
-        "無預載作業系統"
+        "未明確標註內建記憶體大小",
+        "價格略高於一般準系統機型"
       ],
       "links": {
         "shopee": null,
@@ -854,8 +854,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h 商品規格"
       ]
     },
     {
@@ -863,33 +862,33 @@
       "categoryId": "mini-pcs",
       "brand": "MSI 微星",
       "model": "Cubi Z 8M",
-      "name": "MSI Cubi Z 8M AI文書商務迷你電腦 (R7-255/16G/2TB/W11H)",
-      "tagline": "高效能八核心商務迷你主機，內建 Windows 11",
-      "buyingTip": "效能強勁，適合多工處理及商務應用需求。",
-      "msrp_twd": 37899,
+      "name": "微星 Cubi Z 8M R5-220 特仕版商務迷你電腦",
+      "tagline": "內建大容量記憶體與 Windows 11 專業版，開機即用的高效辦公首選",
+      "buyingTip": "特仕機已配置好記憶體與系統，適合不想動手組裝的商務族群。",
+      "msrp_twd": 34199,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
-        "ram_gb": 16,
-        "ssd_gb": 2000,
+        "ram_gb": 32,
+        "ssd_gb": null,
         "thunderbolt_usb4": false,
         "lan_2_5g_plus": true
       },
       "pros": [
-        "搭載八核心處理器，運算流暢",
-        "配備 2TB 高速 M.2 SSD 與 Win11 家用版"
+        "內建 32GB 高速 DDR5 記憶體",
+        "預載 Windows 11 專業版作業系統"
       ],
       "cons": [
-        "價格相對較高",
-        "無 Thunderbolt 介面"
+        "價格相對準系統稍高",
+        "未標註內建 SSD 容量規格"
       ],
       "links": {
         "shopee": null,
@@ -899,8 +898,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h 商品規格"
       ]
     },
     {
@@ -999,9 +997,9 @@
       "categoryId": "mini-pcs",
       "brand": "MSI 微星",
       "model": "Cubi NUC AI 1UMG-040BTW",
-      "name": "MSI Cubi NUC AI 1UMG-040BTW 迷你電腦 (Ultra 7/32G/2TB/Win11)",
-      "tagline": "搭載 Intel Core Ultra 7 處理器的強效 AI 迷你商務電腦",
-      "buyingTip": "適合需要高效能文書處理與輕度 AI 運算的商務人士與辦公室環境。",
+      "name": "MSI Cubi NUC AI 1UMG-040BTW 迷你電腦 (Ultra 7 155H/32G/2TB/Win11)",
+      "tagline": "搭載 Intel Core Ultra 7 的高效能商務 AI 迷你電腦",
+      "buyingTip": "有多種容量配置可選，若需作業系統請確認購買帶 Win11 的版本。",
       "msrp_twd": 43490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1020,12 +1018,12 @@
         "lan_2_5g_plus": true
       },
       "pros": [
-        "搭載 Intel Core Ultra 7 155H 效能強悍",
-        "內建 32GB 記憶體與 2TB 高速 SSD，開箱即用"
+        "搭載 Intel Core Ultra 7 155H 處理器，效能強悍",
+        "內建 32GB RAM 與 2TB 大容量 SSD，開機即用"
       ],
       "cons": [
         "價格相對一般文書機偏高",
-        "高負載下風扇噪音可能較明顯"
+        "特仕改裝機需注意原廠保固細節"
       ],
       "links": {
         "shopee": null,
@@ -1135,8 +1133,8 @@
       "brand": "MSI 微星",
       "model": "Cubi N ADL-265BTW",
       "name": "MSI Cubi N ADL-265BTW 迷你電腦 (N100/16G/2TB/Win11)",
-      "tagline": "高CP值省電文書迷你電腦，滿足日常基本需求",
-      "buyingTip": "適合僅需文書處理、網頁瀏覽與輕度影音撥放的預算導向買家。",
+      "tagline": "入門文書首選，具備大容量儲存空間的省電迷你主機",
+      "buyingTip": "採用 N100 處理器，適合輕度文書、網頁瀏覽與多媒體撥放。",
       "msrp_twd": 27670,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1144,8 +1142,8 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-12",
       "specs": {
         "os": "Windows 11",
@@ -1155,12 +1153,12 @@
         "lan_2_5g_plus": true
       },
       "pros": [
-        "採用 N100 處理器，極低功耗表現",
-        "配備 2TB 大容量儲存空間"
+        "配備 16G 記憶體與 2TB 大容量",
+        "運作安靜且極具省電效益"
       ],
       "cons": [
-        "處理器效能較弱，無法勝任重度遊戲或專業繪圖",
-        "記憶體規格受限"
+        "處理器效能僅限文書與輕量應用",
+        "不適合3D遊戲或高負載運算"
       ],
       "links": {
         "shopee": null,
@@ -1224,33 +1222,77 @@
       "categoryId": "mini-pcs",
       "brand": "MSI 微星",
       "model": "Cubi 5 1M-448BTW",
-      "name": "MSI CUBI 5 1M-448BTW 迷你電腦 (C7-150U/8G/1TB/FD)",
-      "tagline": "效能均衡的 Cubi 5 辦公迷你電腦",
-      "buyingTip": "無作業系統版本，適合可自行處理軟體安裝的用戶。",
-      "msrp_twd": 26900,
+      "name": "微星 Cubi 5 1M-448BTW 迷你電腦",
+      "tagline": "配備 2TB 超大容量儲存與新世代記憶體，滿足多工文書與資料存放",
+      "buyingTip": "配置大容量 2TB 硬碟，適合需要存放大量檔案的商務環境。",
+      "msrp_twd": 31900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-12",
       "specs": {
         "os": "準系統 (不含OS)",
         "ram_gb": 8,
-        "ssd_gb": 1000,
+        "ssd_gb": 2048,
         "thunderbolt_usb4": false,
         "lan_2_5g_plus": true
       },
       "pros": [
-        "搭載 1TB SSD，容量適中",
-        "體積精巧且具備 2.5G 網路孔"
+        "內建 2TB 大容量儲存空間",
+        "搭載 8GB DDR5 記憶體"
       ],
       "cons": [
-        "不含作業系統",
-        "僅配備 8GB RAM"
+        "作業系統為 FD (FreeDOS/無作業系統)",
+        "記憶體容量偏小，未來可能需自行升級"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h 商品規格"
+      ]
+    },
+    {
+      "id": "asus-u13bp-n150",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "瑤光 U13BP N150",
+      "name": "ASUS 瑤光 U13BP NUC 迷你電腦 (N150/16G/512GB/Win11Pro)",
+      "tagline": "商務專業導向，內建 16GB 記憶體與 Windows 11 專業版",
+      "buyingTip": "預載 16GB 記憶體與專業版系統，省去自行升級與授權煩惱。",
+      "msrp_twd": 22290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "直接標配 16GB RAM 與 512GB SSD，規格完整",
+        "搭載 Windows 11 專業版，支援豐富網域與資安功能"
+      ],
+      "cons": [
+        "入門文書處理定位，不適合高效能遊戲或 3D 渲染",
+        "價格相較同級處理器略高"
       ],
       "links": {
         "shopee": null,
@@ -1262,6 +1304,314 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "istyle-super-minipc",
+      "categoryId": "mini-pcs",
+      "brand": "iStyle",
+      "model": "Super MiniPC",
+      "name": "iStyle 超級迷你電腦 (i7-14700F/RTX4060)",
+      "tagline": "結合 i7 處理器與獨立顯示卡的極致效能迷你主機，滿足遊戲與創作需求",
+      "buyingTip": "內建獨顯與雙硬碟配置，適合追求高效能但空間有限的使用者。",
+      "msrp_twd": 59900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 32,
+        "ssd_gb": 1536,
+        "thunderbolt_usb4": false,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "配備 RTX 4060 獨立顯示卡，效能強悍",
+        "32G 記憶體與 1TB+512G 雙 SSD 配置"
+      ],
+      "cons": [
+        "體積較一般純文書迷你電腦大",
+        "價格偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h 商品規格"
+      ]
+    },
+    {
+      "id": "istyle-m3",
+      "categoryId": "mini-pcs",
+      "brand": "Generic",
+      "model": "M3",
+      "name": "M3 intel迷你電腦 (U9-285H/64G/4TB SSD)",
+      "tagline": "新世代 Intel 處理器加持，頂級大容量配置的迷你工作站",
+      "buyingTip": "針對追求最新 Intel 運算架構與極大儲存空間的用戶設計",
+      "msrp_twd": 94900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 64,
+        "ssd_gb": 4000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "搭載最新世代 Intel U9-285H 處理器",
+        "64GB 記憶體與 4TB SSD 提供頂級效能與容量"
+      ],
+      "cons": [
+        "價格不斐",
+        "體積與功耗相對一般文書迷你機稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "istyle-m1",
+      "categoryId": "mini-pcs",
+      "brand": "iStyle",
+      "model": "M1",
+      "name": "iStyle M1 AMD迷你電腦 (R9-5900HX/16G/1TB SSD)",
+      "tagline": "效能與平衡兼具的精巧主機，滿足日常多工與輕度遊戲需求",
+      "buyingTip": "搭載 R9 處理器，效能扎實且性價比較高",
+      "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 16,
+        "ssd_gb": 1000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "內建 R9-5900HX 處理器，多工表現優異",
+        "標配 16GB RAM 與雙 1TB SSD 組合"
+      ],
+      "cons": [
+        "處理器世代較舊",
+        "記憶體容量對重度工作可能需自行升級"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "istyle-m2",
+      "categoryId": "mini-pcs",
+      "brand": "iStyle",
+      "model": "M2",
+      "name": "iStyle M2 AMD R7-7840HS 迷你電腦",
+      "tagline": "配備高效能 R7 處理器與雙 1TB 硬碟的高規格迷你主機",
+      "buyingTip": "效能強勁且容量充足，開機即用適合全方位高負載任務。",
+      "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 16,
+        "ssd_gb": 2048,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "搭載強效 AMD R7-7840HS 處理器",
+        "內建 1TB+1TB 雙 SSD 與 Win11 專業版"
+      ],
+      "cons": [
+        "長時間高負載運作風扇音量可能較明顯",
+        "價格偏中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h 商品規格"
+      ]
+    },
+    {
+      "id": "istyle-super-mini-workstation",
+      "categoryId": "mini-pcs",
+      "brand": "Generic",
+      "model": "Super Mini WorkStation",
+      "name": "Super Mini WorkStation 迷你電腦 (R7-7800X3D/32G/1TB SSD)",
+      "tagline": "極致遊戲與工作站效能，配備 R7 處理器與大容量記憶體",
+      "buyingTip": "內建高效能處理器與完整大容量配置，開機即可使用",
+      "msrp_twd": 78900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "搭載強悍的 AMD Ryzen 7 7800X3D 處理器",
+        "內建 32GB 記憶體與高速 SSD 雙硬碟配置"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "體積因高效能散熱需求可能稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "generic-m9",
+      "categoryId": "mini-pcs",
+      "brand": "Generic",
+      "model": "M9",
+      "name": "M9 Intel i9-13900HK 準系統迷你電腦",
+      "tagline": "搭載 Intel i9 強悍效能，提供彈性擴充空間的準系統迷你主機",
+      "buyingTip": "此機型為準系統規格，記憶體與硬碟及作業系統需另行配置",
+      "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": null,
+        "ssd_gb": null,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "搭載高效能 Intel i9-13900HK 處理器",
+        "準系統設計，零組件自由搭配度高"
+      ],
+      "cons": [
+        "不含作業系統，需額外購買與安裝",
+        "記憶體與 SSD 需另外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "generic-m4",
+      "categoryId": "mini-pcs",
+      "brand": "Generic",
+      "model": "M4",
+      "name": "M4 AMD迷你電腦 (AI9-HX470/64G/4TB SSD)",
+      "tagline": "旗艦級 AI 運算效能，超大容量記憶體與雙 SSD 儲存空間",
+      "buyingTip": "適合專業創作者與需要大量資料存取的高階使用者",
+      "msrp_twd": 109900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-12",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-12",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 64,
+        "ssd_gb": 4000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "頂級 AI9-HX470 處理器，效能強大",
+        "具備 64GB 記憶體與 4TB 巨大儲存容量"
+      ],
+      "cons": [
+        "單價極高，適合專業極致需求",
+        "功耗與發熱量需良好散熱支援"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]
