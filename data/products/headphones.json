@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-13T10:25:57+08:00",
+  "lastUpdated": "2026-12-13T16:36:44+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,9 +59,9 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "Sony WF-1000XM5 旗艦真無線主動式降噪藍牙耳機",
-      "tagline": "業界領先降噪技術與高解析音質，極致輕巧舒適配戴",
-      "buyingTip": "追求頂級降噪與高音質表現的真無線耳機首選，支援 LDAC 與多點連線",
+      "name": "SONY WF-1000XM5 旗艦真無線主動式降噪藍牙耳機",
+      "tagline": "業界領先降噪與極真音質，極致輕巧舒適的旗艦真無線耳機",
+      "buyingTip": "追求頂級降噪、高音質以及長時間舒適配戴者的不二之選。",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -78,21 +78,24 @@
         "transparency_mode": true,
         "bluetooth_codecs": [
           "AAC",
-          "LDAC"
+          "LDAC",
+          "LC3"
         ],
-        "single_battery_hrs": 8,
-        "total_battery_hrs": 24,
+        "single_battery_hrs": 8.0,
+        "total_battery_hrs": 24.0,
         "multipoint": true,
         "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "業界頂尖的主動降噪與通話品質",
-        "支援 LDAC 高解析藍牙編碼與無線充電"
+        "業界頂尖的主動式降噪表現與AI通話降噪",
+        "支援LDAC與高解析音質，音色細膩真實",
+        "體積與重量較前代大幅縮減，配戴更無負擔",
+        "支援無線充電與多點連線功能"
       ],
       "cons": [
-        "價格定位較高",
-        "耳塞泡棉材質需定期清潔與耗損更換"
+        "官方定價偏高",
+        "特殊泡棉耳塞需定期清潔與消耗更換"
       ],
       "links": {
         "shopee": null,
@@ -111,10 +114,10 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "SONY WH-1000XM5 無線藍牙降噪耳罩式耳機",
-      "tagline": "業界頂級的主動降噪與極真音質，帶來無干擾沉浸聆聽",
-      "buyingTip": "適合長時間辦公、通勤與重視降噪表現的耳罩式耳機使用者。",
-      "msrp_twd": 9400,
+      "name": "Sony WH-1000XM5 主動式降噪旗艦藍牙耳機",
+      "tagline": "頂級降噪與極真音質，提供全天候舒適配戴體驗",
+      "buyingTip": "追求頂級降噪效果與舒適耳罩式設計的旗艦首選，支援高解析藍牙編碼。",
+      "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
@@ -129,7 +132,8 @@
         "anc_support": true,
         "transparency_mode": true,
         "bluetooth_codecs": [
-          "AAC"
+          "AAC",
+          "LDAC"
         ],
         "single_battery_hrs": 30,
         "total_battery_hrs": null,
@@ -138,13 +142,14 @@
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "頂級的 HD 降噪處理器 QN1 與 V1 晶片，降噪效果極佳",
-        "30小時長效續航，支援快充功能",
-        "柔軟貼合皮革設計，長時間配戴舒適"
+        "業界頂級的主動降噪水準",
+        "支援 LDAC 高音質傳輸",
+        "單次續航高達 30 小時",
+        "配戴輕量舒適"
       ],
       "cons": [
-        "耳罩無法像前代 XM4 一樣摺疊收納，攜帶體積較大",
-        "不支援高階的 aptX 或 LDAC 以外多元發燒編碼（僅支援 SBC、AAC、LDAC）"
+        "耳罩無法進行摺疊收納",
+        "價格定位較高"
       ],
       "links": {
         "shopee": null,

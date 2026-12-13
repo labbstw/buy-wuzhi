@@ -1,15 +1,15 @@
 {
   "categoryId": "mice",
-  "lastUpdated": "2026-12-13T10:30:57+08:00",
+  "lastUpdated": "2026-12-13T16:41:37+08:00",
   "products": [
     {
       "id": "logitech-mx-master-3s",
       "categoryId": "mice",
       "brand": "Logitech 羅技",
       "model": "MX Master 3S",
-      "name": "羅技 MX Master 3S 無線藍牙人體工學滑鼠",
-      "tagline": "旗艦商務生產力工具，極致靜音與高精準度",
-      "buyingTip": "辦公室與創作者首選，具備橫向滾輪與靜音按鍵。",
+      "name": "羅技 MX Master 3S 無線藍牙滑鼠",
+      "tagline": "頂級商務生產力人體工學滑鼠",
+      "buyingTip": "辦公與剪輯族的旗艦首選，具備靜音按鍵與無段滾輪。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -28,12 +28,12 @@
         "silent_clicks": true
       },
       "pros": [
-        "按鍵靜音設計在辦公室使用不吵雜",
+        "靜音點擊設計，辦公不擾人",
         "MagSpeed 電磁滾輪滾動極度滑順"
       ],
       "cons": [
-        "體積較大且重量偏重",
-        "不適合激烈遊戲使用"
+        "重量較重，不適合快速移動的遊戲",
+        "價格偏高"
       ],
       "links": {
         "shopee": null,
@@ -51,10 +51,10 @@
       "id": "logitech-g-pro-x-superlight-2",
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
-      "model": "G PRO X SUPERLIGHT 2",
-      "name": "Logitech G Pro X SUPERLIGHT 2 無線輕量化電競滑鼠",
-      "tagline": "頂級電競賽事標配，極致輕量與超高輪詢率",
-      "buyingTip": "職業選手與頂尖玩家的無冕之王。",
+      "model": "G Pro X SUPERLIGHT 2",
+      "name": "羅技 G Pro X SUPERLIGHT 2 無線輕量化電競滑鼠",
+      "tagline": "次世代電競標竿，結合極致輕量與超高輪詢率。",
+      "buyingTip": "追求頂級電競表現與極致速度的硬核玩家必備。",
       "msrp_twd": 3390,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -68,17 +68,17 @@
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": 60,
-        "polling_rate_hz": 4000,
+        "polling_rate_hz": 2000,
         "wireless": true,
         "silent_clicks": false
       },
       "pros": [
-        "60g 超輕量機身",
-        "支援高達 4000Hz 輪詢率"
+        "極致輕量化本體",
+        "支援高輪詢率與光學微動開關"
       ],
       "cons": [
-        "價格高昂",
-        "針對特定握姿設計"
+        "官方定價較高",
+        "缺少藍牙連線功能"
       ],
       "links": {
         "shopee": null,
@@ -88,8 +88,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -232,9 +232,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G502 HERO",
-      "name": "Logitech G502 HERO 高效能電競滑鼠",
-      "tagline": "經典多按鍵人體工學有線電競滑鼠",
-      "buyingTip": "適合喜愛多巨集按鍵與扎實手感的玩家。",
+      "name": "羅技 G502 HERO 高效能電競滑鼠",
+      "tagline": "經典多按鍵配置與高階感應器，滿足豐富巨集需求。",
+      "buyingTip": "適合喜歡紮實手感與多自訂按鍵的玩家。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -253,12 +253,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "多達 11 個可自訂按鍵",
-        "附帶配重塊調整系統"
+        "豐富的自訂按鍵配置",
+        "支援重量調節系統"
       ],
       "cons": [
-        "滑鼠本身重量較重",
-        "有線設計受線材牽絆"
+        "滑鼠本體重量較重",
+        "有線設計限制桌面擺設"
       ],
       "links": {
         "shopee": null,
@@ -268,8 +268,8 @@
         "official": "https://www.logitech.com/zh-tw/shop/p/g502-hero-gaming-mouse"
       },
       "sources": [
-        "PChome 24h",
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -277,33 +277,33 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "PRO 2 LIGHTSPEED",
-      "name": "Logitech G PRO 2 LIGHTSPEED 無線電競滑鼠",
-      "tagline": "新一代HERO 2感應器加持，頂級對稱電競滑鼠",
-      "buyingTip": "對稱手感愛好者與職業選手的熱門選擇",
+      "name": "羅技 PRO 2 LIGHTSPEED 無線電競滑鼠",
+      "tagline": "新一代 HERO 2 感應器加持，對稱雙手通用的電競神器。",
+      "buyingTip": "適合各種握姿與左右手玩家的頂級無線滑鼠。",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-13",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-2-lightspeed/gallery/pro2-lightspeed-pink-gallery1.png",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-13",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": null,
+        "weight_g": 80,
         "polling_rate_hz": 1000,
         "wireless": true,
         "silent_clicks": false
       },
       "pros": [
-        "搭載新一代HERO 2感應器",
+        "HERO 2 精準感應器",
         "雙手通用對稱設計"
       ],
       "cons": [
-        "價格定位偏高",
-        "無靜音微動開關"
+        "側鍵配置較為基本",
+        "價格偏高"
       ],
       "links": {
         "shopee": null,
@@ -414,8 +414,8 @@
       "brand": "Logitech G 羅技",
       "model": "G PRO X SUPERLIGHT 2 DEX",
       "name": "羅技 G PRO X SUPERLIGHT 2 DEX 無線輕量化電競滑鼠",
-      "tagline": "專為頂尖FPS玩家打造的非對稱輕量化無線電競滑鼠",
-      "buyingTip": "非對稱右手專用設計，適合習慣右手握持的玩家。",
+      "tagline": "專為右手玩家設計的頂級非對稱輕量化電競滑鼠",
+      "buyingTip": "適合追求極致手感與右手專屬人體工學的 FPS 玩家。",
       "msrp_twd": 3390,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -434,12 +434,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "非對稱手感服貼右手掌心",
-        "支援最高 8000Hz 輪詢率反應極速"
+        "右手專用非對稱人體工學設計，長時間抓握更舒適",
+        "支援 8000Hz 超高輪詢率，反應速度極快"
       ],
       "cons": [
-        "售價偏高",
-        "僅限右手專用左撇子不適用"
+        "價格偏高",
+        "左手玩家無法使用"
       ],
       "links": {
         "shopee": null,
@@ -457,10 +457,10 @@
       "id": "logitech-g903-lightspeed",
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
-      "model": "G903 LIGHTSPEED",
-      "name": "羅技 G903 LIGHTSPEED 專業級無線電競滑鼠",
-      "tagline": "經典雙手通用旗艦無線電競滑鼠",
-      "buyingTip": "支援 POWERPLAY 無線充電，適合重度玩家。",
+      "model": "G903 Lightspeed",
+      "name": "羅技 G903 Lightspeed 專業級無線電競滑鼠",
+      "tagline": "經典旗艦雙手通用無線電競滑鼠",
+      "buyingTip": "適合喜愛多按鍵配置與對稱手感的玩家。",
       "msrp_twd": 3290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -479,12 +479,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "雙手通用對稱設計",
-        "模組化側鍵配置彈性高"
+        "模組化側鍵設計，雙手通用",
+        "支援 POWERPLAY 無線充電"
       ],
       "cons": [
-        "重量以現代電競滑鼠標準偏重",
-        "Micro-USB 充電介面較舊"
+        "重量以現代電競滑鼠來說偏重",
+        "推出時間較早"
       ],
       "links": {
         "shopee": null,
@@ -503,9 +503,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G PRO X SUPERLIGHT 2 SE",
-      "name": "Logitech G PRO X SUPERLIGHT 2 SE 無線輕量化電競滑鼠",
-      "tagline": "極致輕量化與職業選手同級的精準無線電競滑鼠",
-      "buyingTip": "追求無負擔手感與極速無線反應的玩家首選。",
+      "name": "羅技 G PRO X SUPERLIGHT 2 SE 無線輕量化電競滑鼠",
+      "tagline": "極致輕量化與頂級無線效能，為職業電競而生。",
+      "buyingTip": "追求無負擔手感與精準定位的玩家首選。",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -524,12 +524,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "極輕量化設計，長時間遊玩不手痠",
-        "穩定可靠的無線連接技術"
+        "極輕量化設計減輕手腕負擔",
+        "高穩定性無線連線技術"
       ],
       "cons": [
-        "價格相對高昂",
-        "僅支援基本標準輪詢率"
+        "價格相對較高",
+        "不支援高於1000Hz的輪詢率設定"
       ],
       "links": {
         "shopee": null,
@@ -539,8 +539,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -593,9 +593,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G403 HERO",
-      "name": "Logitech G403 HERO 有線電競滑鼠",
-      "tagline": "經典人體工學右手設計與精準感應器",
-      "buyingTip": "適合預算有限且偏好右手人體工學握感的玩家。",
+      "name": "羅技 G403 HERO 有線電競滑鼠",
+      "tagline": "右手專用人體工學設計，搭載 16K 高效能感應器。",
+      "buyingTip": "預算有限又想要優異握感的右手玩家好選擇。",
       "msrp_twd": 1490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -607,19 +607,19 @@
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
       "specs": {
-        "mouse_category": "輕量化電競",
+        "mouse_category": "商務人體工學",
         "weight_g": 87,
         "polling_rate_hz": 1000,
         "wireless": false,
         "silent_clicks": false
       },
       "pros": [
-        "優秀的右手人體工學曲線",
-        "高性價比的 HERO 16K 感應器"
+        "出色的右手人體工學曲線",
+        "性價比高"
       ],
       "cons": [
-        "有線連接",
-        "無模組化配重"
+        "有線連接線材有束縛感",
+        "外型設計較為保守"
       ],
       "links": {
         "shopee": null,
@@ -629,8 +629,8 @@
         "official": "https://www.logitech.com/zh-tw/shop/p/g403-hero-gaming-mouse"
       },
       "sources": [
-        "PChome 24h",
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -639,18 +639,18 @@
       "brand": "Logitech G 羅技",
       "model": "G PRO X SUPERLIGHT 2C",
       "name": "羅技 G PRO X SUPERLIGHT 2C 無線輕量化電競滑鼠",
-      "tagline": "旗艦輕量化滑鼠精巧版，完美適應中小手型玩家",
-      "buyingTip": "適合手型較小且追求頂級無線電競規格的玩家",
+      "tagline": "專為中小手玩家打造的輕量化無線電競滑鼠。",
+      "buyingTip": "手掌較小的玩家尋求旗艦效能的絕佳解答。",
       "msrp_twd": 3390,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": 55,
@@ -659,11 +659,11 @@
         "silent_clicks": false
       },
       "pros": [
-        "針對中小手型優化的外型尺寸",
-        "維持旗艦級的輕量與感應效能"
+        "針對中小手型優化尺寸",
+        "重量比前代更輕盈"
       ],
       "cons": [
-        "售價與標準版相同，定位較特定",
+        "售價維持高檔",
         "大手玩家可能感到過小"
       ],
       "links": {
@@ -683,9 +683,9 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G309 LIGHTSPEED",
-      "name": "羅技 G309 LIGHTSPEED 雙模無線電競滑鼠",
-      "tagline": "支援乾電池與雙模連線的高CP值無線電競滑鼠",
-      "buyingTip": "可透過三號電池或搭配電力系統使用，續航力表現極佳。",
+      "name": "Logitech 羅技 G309 LIGHTSPEED 雙模無線電競滑鼠",
+      "tagline": "支援雙模連線與高續航力的輕巧電競滑鼠",
+      "buyingTip": "支援乾電池與超長續航，適合日常與遊戲兼顧的玩家。",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -704,12 +704,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "支援藍牙與 LIGHTSPEED 雙模",
-        "超長電池續航力免去頻繁充電困擾"
+        "支援藍牙與 2.4GHz 雙模連線",
+        "續航力表現極佳"
       ],
       "cons": [
-        "需放入電池導致配重隨電池位置改變",
-        "未內建充電鋰電池"
+        "需要使用三號或四號電池供電",
+        "最高輪詢率僅到 1000Hz"
       ],
       "links": {
         "shopee": null,
@@ -728,33 +728,33 @@
       "categoryId": "mice",
       "brand": "Razer 雷蛇",
       "model": "DeathAdder Essential",
-      "name": "Razer DeathAdder Essential 有線電競滑鼠 黑色",
-      "tagline": "經典右手人體工學，歷久彌新的入門電競首選。",
-      "buyingTip": "適合預算極低、手型較大且僅需基本穩定效能的玩家。",
+      "name": "Razer DeathAdder Essential 蝰蛇標準版電競滑鼠",
+      "tagline": "經典右手人體工學入門電競滑鼠",
+      "buyingTip": "預算有限且偏好大手右手人體工學的入門好選擇。",
       "msrp_twd": 518,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2018,
+      "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
       "specs": {
-        "mouse_category": "商務人體工學",
+        "mouse_category": "輕量化電競",
         "weight_g": 96,
         "polling_rate_hz": 1000,
         "wireless": false,
         "silent_clicks": false
       },
       "pros": [
-        "價格極具親民優勢",
-        "經典右手人體工學外型手感極佳"
+        "價格極具競爭力，CP值高",
+        "經典人體工學外型，握感舒適"
       ],
       "cons": [
-        "規格較為老舊",
-        "無編織線材且無燈效自定義"
+        "有線設計，線材有存在感",
+        "規格較為陽春"
       ],
       "links": {
         "shopee": null,
@@ -773,9 +773,9 @@
       "categoryId": "mice",
       "brand": "Razer 雷蛇",
       "model": "Basilisk V3",
-      "name": "Razer 巴塞利斯蛇 V3 電競滑鼠",
-      "tagline": "經典人體工學設計與絢麗 RGB 燈效的頂級有線電競滑鼠。",
-      "buyingTip": "喜歡舒適拇指托與多功能自定義按鍵的右手玩家首選。",
+      "name": "Razer Basilisk V3 巴賽利斯蛇 V3 電競滑鼠",
+      "tagline": "功能豐富的旗艦右手人體工學電競滑鼠",
+      "buyingTip": "適合需要多功能快捷鍵與炫砲 RGB 燈效的玩家。",
       "msrp_twd": 1312,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -794,12 +794,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "具備舒適的拇指托人體工學設計",
-        "HyperScroll 傾斜滾輪功能強大"
+        "多功能發射鍵與智慧滾輪設計",
+        "優秀的 Chroma RGB 燈光效果"
       ],
       "cons": [
-        "有線設計，線材可能會有些許干擾",
-        "重量對極致輕量化需求者稍重"
+        "有線滑鼠重量稍重",
+        "體積較大，小手玩家需適應"
       ],
       "links": {
         "shopee": null,
@@ -819,8 +819,8 @@
       "brand": "Razer 雷蛇",
       "model": "Basilisk V3 Pro 35K",
       "name": "Razer Basilisk 巴塞利斯蛇 V3 Pro 35K 無線電競滑鼠",
-      "tagline": "旗艦級多功能無線電競滑鼠，極致效能與舒適握感兼具",
-      "buyingTip": "適合追求頂級規格、多按鍵自定義與旗艦無線體驗的重度玩家。",
+      "tagline": "旗艦級多功能無線電競滑鼠，搭載頂尖感測器與豐富自訂按鍵。",
+      "buyingTip": "適合需要高度自訂快捷鍵與頂級手感的玩家，預算充足者的最佳選擇。",
       "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -839,12 +839,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "搭載 35K 高精準度光學感測器",
-        "支援 2.4GHz 無線與藍牙多模連線"
+        "支援 35K 光學感測器，定位精準",
+        "具備多功能滾輪與豐富自訂按鍵"
       ],
       "cons": [
-        "滑鼠本體重量相對較重",
-        "官方定價偏高"
+        "重量較重，不屬於極致輕量化滑鼠",
+        "價格相對高昂"
       ],
       "links": {
         "shopee": null,
@@ -854,7 +854,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -864,8 +864,8 @@
       "brand": "Razer 雷蛇",
       "model": "Viper V3 HyperSpeed",
       "name": "Razer Viper V3 HyperSpeed 毒蝰 V3 極速版 無線電競滑鼠",
-      "tagline": "對稱輕量化無線電競滑鼠，電池續航力表現優異",
-      "buyingTip": "適合習慣對稱鼠型且重視乾電池續航力的FPS射擊遊戲玩家。",
+      "tagline": "採用 3A 電池供電的輕量化無線電競滑鼠，兼顧續航與效能。",
+      "buyingTip": "習慣乾電池供電且喜愛對稱手感輕量化滑鼠的玩家可優先考慮。",
       "msrp_twd": 1812,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -884,12 +884,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "優異的無線低延遲技術",
-        "人體工學對稱鼠型手感出色"
+        "無線連線穩定且反應靈敏",
+        "對稱手感適合多種握姿"
       ],
       "cons": [
-        "需要使用三號(AA)電池供電",
-        "未內建充電鋰電池"
+        "需額外替換電池",
+        "最高輪詢率僅支援 1000Hz"
       ],
       "links": {
         "shopee": null,
@@ -899,7 +899,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -909,8 +909,8 @@
       "brand": "Razer 雷蛇",
       "model": "Basilisk V3 35K",
       "name": "Razer Basilisk 巴塞利斯蛇 V3 35K 電競滑鼠(黑)",
-      "tagline": "經典右手人體工學有線電競滑鼠，具備多功能滾輪",
-      "buyingTip": "適合預算有限但想要頂級感測器與多按鍵配置的有線滑鼠玩家。",
+      "tagline": "頂級有線人體工學電競滑鼠，帶來零延遲的精準操控體驗。",
+      "buyingTip": "適合追求穩定有線連接、不需擔心充電問題的重度遊戲玩家。",
       "msrp_twd": 2290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -929,12 +929,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "升級 35K 感測器，追蹤精準",
-        "具備實用的多向傾斜滾輪"
+        "有線連接無延遲且免除續航焦慮",
+        "右手人體工學握感舒適"
       ],
       "cons": [
-        "有線設計攜帶較不便",
-        "重量偏向扎實路線"
+        "受限於有線設計，理線較麻煩",
+        "重量偏重"
       ],
       "links": {
         "shopee": null,
@@ -944,7 +944,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -954,8 +954,8 @@
       "brand": "Razer 雷蛇",
       "model": "DeathAdder V3",
       "name": "Razer DeathAdder V3 煉獄奎蛇 V3 電競滑鼠",
-      "tagline": "極致輕量化右手專用電競滑鼠，專為FPS而生",
-      "buyingTip": "適合追求極輕量手感與頂級右手人體工學的人氣競技滑鼠首選。",
+      "tagline": "經典右手人體工學電競滑鼠，極致輕量化設計與頂級感測器。",
+      "buyingTip": "FPS 玩家與習慣趴握（Palm grip）使用者的絕佳利器。",
       "msrp_twd": 1990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -974,12 +974,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "59g 極致輕量化設計",
-        "經典煉獄奎蛇右手握感再進化"
+        "超輕量 59 克設計，移動毫無負擔",
+        "經典人體工學曲線服貼手掌"
       ],
       "cons": [
-        "有線款式無無線自由度",
-        "側鍵數量較為基本"
+        "為有線滑鼠版本",
+        "側鍵數量較少"
       ],
       "links": {
         "shopee": null,
@@ -989,7 +989,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },

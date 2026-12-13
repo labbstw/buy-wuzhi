@@ -1,16 +1,16 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-13T10:40:16+08:00",
+  "lastUpdated": "2026-12-13T16:37:53+08:00",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 3",
-      "name": "DJI Osmo Pocket 3 全能套裝 手持口袋雲台相機",
-      "tagline": "1吋 CMOS 旋轉螢幕，強大暗光表現與三軸防手震口袋攝影神器",
-      "buyingTip": "若有影音創作者需求，建議直接購買包含麥克風與續航握把的全能套裝。",
-      "msrp_twd": 17990,
+      "name": "DJI Osmo Pocket 3 手持口袋攝影機",
+      "tagline": "配備一吋大感光元件，帶來旗艦級畫質與三軸穩定拍攝體驗。",
+      "buyingTip": "推薦購買全能套裝，配件更齊全且續航與收音都有顯著提升。",
+      "msrp_twd": 13990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
@@ -28,12 +28,13 @@
         "weight_g": 179
       },
       "pros": [
-        "搭載 1 吋感光元件，夜拍與畫質表現極為優異",
-        "2 吋可旋轉觸控螢幕，橫直拍切換流暢直覺"
+        "搭載 1 吋 CMOS 感光元件，夜拍畫質優異",
+        "具備實用的三軸機械雲台增穩",
+        "旋轉螢幕設計切換橫直拍極為方便"
       ],
       "cons": [
-        "機身無防水能力，雨天或水上活動需額外保護",
-        "體積相較前代略大，口袋收納感較為明顯"
+        "裸機本身不防水，需額外加購防水殼",
+        "機身相對前代較大一些"
       ],
       "links": {
         "shopee": null,
@@ -53,8 +54,8 @@
       "brand": "DJI 大疆",
       "model": "Osmo Action 5 Pro",
       "name": "DJI Osmo Action 5 Pro 暢拍套裝",
-      "tagline": "新一代旗艦級運動相機，極致感光與強勁續航",
-      "buyingTip": "裸機防水高達 20 公尺，夜拍能力與電池續航較前代顯著提升，適合水下運動與各類極限紀錄。",
+      "tagline": "搭載全新 1/1.3 吋感光元件，日夜皆出彩的專業運動相機",
+      "buyingTip": "建議挑選包含官方保固與實用配件的暢拍套裝，滿足長時間戶外拍攝需求。",
       "msrp_twd": 12790,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -73,13 +74,12 @@
         "weight_g": 146
       },
       "pros": [
-        "裸機防水達 20 公尺，潛水紀錄無須額外防水殼",
-        "感光元件升級，暗光與夜間拍攝畫質大幅改善",
-        "雙 OLED 觸控螢幕，前螢幕取景與操作更方便"
+        "全新 1/1.3 吋感光元件，夜拍表現顯著提升",
+        "裸機防水深度達 20 公尺，更適合水上活動"
       ],
       "cons": [
-        "未採用三軸機械雲台，極端晃動仍需依賴電子防手震運算",
-        "高速高畫質錄影時機身發熱相對較明顯"
+        "不具備機械雲台，純靠電子增穩",
+        "高畫質長時間錄影仍有發熱疑慮"
       ],
       "links": {
         "shopee": null,
@@ -99,8 +99,8 @@
       "brand": "Insta360 影石",
       "model": "X4",
       "name": "Insta360 X4 8K全景運動相機",
-      "tagline": "高清 8K 全景紀錄，後製取景無限可能",
-      "buyingTip": "支援 8K 高畫質全景錄影與單鏡頭廣角模式，非常適合騎行、旅遊紀錄與全方位視角拍攝。",
+      "tagline": "支援 8K 畫質與全新 2.29 吋觸控螢幕的旗艦全景相機",
+      "buyingTip": "追求頂級全景畫質與豐富創意玩法的拍片創作者首選。",
       "msrp_twd": 13322,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -113,19 +113,18 @@
       "last_updated": "2026-12-13",
       "specs": {
         "camera_type": "360度全景相機",
-        "max_video_res": "8K/30fps",
+        "max_video_res": "8K",
         "waterproof_m": 10,
         "mechanical_gimbal": false,
         "weight_g": 203
       },
       "pros": [
-        "支援 8K 30fps 全景影片拍攝，畫質細節極佳",
-        "2.29 英吋大觸控螢幕，構圖與選單操作更順手",
-        "具備隱形自拍棒效果，輕鬆拍出第三人稱空拍視角"
+        "支援 8K 高畫質全景拍攝與 360 度運動 HDR",
+        "升級 2.29 吋大螢幕，操作更加直覺方便"
       ],
       "cons": [
-        "機身重量逾 200g，頭戴裝備時體感較為沈重",
-        "8K 全景影片剪輯對手機與電腦硬體效能要求較高"
+        "機身重量較重，長時間手持負擔較大",
+        "全景檔案後期剪輯較花費效能與時間"
       ],
       "links": {
         "shopee": null,
@@ -144,9 +143,9 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 4",
-      "name": "DJI Osmo Pocket 4 全能套裝 手持口袋雲台相機",
-      "tagline": "新一代三軸雲台口袋相機，極致可攜與影像防手震升級",
-      "buyingTip": "適合追求最新一代畫質處理與智慧跟焦功能的影音創作者。",
+      "name": "DJI Osmo Pocket 4 三軸雲台相機",
+      "tagline": "新一代口袋雲台相機，帶來更強悍的拍攝效能與旗艦影像規格。",
+      "buyingTip": "上市初期價格較高，適合追求最新影像科技與高階拍攝需求的玩家。",
       "msrp_twd": 19990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -159,18 +158,18 @@
       "last_updated": "2026-12-13",
       "specs": {
         "camera_type": "三軸口袋雲台",
-        "max_video_res": null,
+        "max_video_res": "4K/120fps",
         "waterproof_m": null,
         "mechanical_gimbal": true,
         "weight_g": null
       },
       "pros": [
-        "配備專業級三軸機械增穩雲台，手持運鏡極度平穩",
-        "輕巧便攜，單手即可完成拍攝與控制"
+        "升級的雲台與影像處理能力",
+        "便攜性極佳的Vlog拍攝利器"
       ],
       "cons": [
-        "機身不支援裸機防水",
-        "官方詳細硬體參數以實際公告為準"
+        "官方定價較高",
+        "裸機無防水設計"
       ],
       "links": {
         "shopee": null,
@@ -369,10 +368,10 @@
       "categoryId": "action-cameras",
       "brand": "Insta360 影石",
       "model": "Ace Pro 2",
-      "name": "Insta360 Ace Pro 2 廣角運動相機",
-      "tagline": "搭載旗艦影像感光元件與翻轉觸控螢幕，提供卓越畫質與直覺操作體驗的頂級運動相機",
-      "buyingTip": "建議依據拍攝需求與配件組合（如雙電版或創作者套裝）選擇適合的銷售版本",
-      "msrp_twd": 13000,
+      "name": "Insta360 Ace Pro 2 翻轉螢幕運動相機",
+      "tagline": "旗艦級運動相機，搭載AI晶片與翻轉觸控螢幕，畫質再升級",
+      "buyingTip": "建議依據拍攝需求與配件組合（如大師套裝、創作者套裝）選擇最適合的版本。",
+      "msrp_twd": 19500,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
@@ -387,15 +386,16 @@
         "max_video_res": "8K",
         "waterproof_m": 12,
         "mechanical_gimbal": false,
-        "weight_g": 177.3
+        "weight_g": 177.2
       },
       "pros": [
-        "支援超高畫質 8K 錄影與強悍的低光夜景拍攝表現",
-        "配備實用的翻轉觸控螢幕，Vlog 自拍構圖更便利"
+        "支援高達 8K 超高畫質錄影",
+        "配備實用的 2.5 吋翻轉觸控螢幕",
+        "搭載雙晶片架構，提升夜拍與AI處理能力"
       ],
       "cons": [
-        "裸機防水深度為 12 公尺，深潛需額外加購防水殼",
-        "機身重量與體積相較前代略有增加"
+        "裸機防水深度一般，深潛需額外購買防水殼",
+        "高解析度模式下檔案較大，對儲存卡寫入速度要求高"
       ],
       "links": {
         "shopee": null,

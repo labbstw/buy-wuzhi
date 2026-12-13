@@ -1,6 +1,6 @@
 {
   "categoryId": "robot-vacuums",
-  "lastUpdated": "2026-12-13T10:26:38+08:00",
+  "lastUpdated": "2026-12-13T16:45:14+08:00",
   "products": [
     {
       "id": "roborock-qrevo-master",
@@ -356,9 +356,9 @@
       "categoryId": "robot-vacuums",
       "brand": "Roborock 石頭科技",
       "model": "Qrevo L",
-      "name": "Roborock 石頭科技 Qrevo L 全能掃拖機器人",
-      "tagline": "萬級大吸力搭配全自動雙旋洗烘拖，性價比極高的全能清掃助手。",
-      "buyingTip": "預算一萬元左右即可擁有自動洗烘與集塵的全能清掃體驗。",
+      "name": "Roborock Qrevo L 全能掃拖機器人",
+      "tagline": "配備 10000Pa 強勁吸力與全自動洗烘拖布基站，高 CP 值的全能清潔選擇。",
+      "buyingTip": "適合預算有限但又希望享受全自動基站免手洗拖布的消費者。",
       "msrp_twd": 9999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -372,20 +372,20 @@
       "specs": {
         "suction_pa": 10000,
         "mop_auto_lift": true,
-        "edge_mop_arm": null,
+        "edge_mop_arm": false,
         "anti_tangle_brush": true,
         "auto_empty_dust": true,
-        "hot_water_mop_wash": null,
+        "hot_water_mop_wash": false,
         "hot_air_drying": true,
-        "ai_obstacle_avoidance": true,
+        "ai_obstacle_avoidance": null,
         "body_height_mm": null
       },
       "pros": [
-        "10000Pa 強勁吸力",
-        "具備自動集塵與熱風烘乾拖布"
+        "具備 10000Pa 大吸力，日常灰塵毛髮輕鬆清掃",
+        "擁有自動集塵與熱風烘乾基站，維護更省心"
       ],
       "cons": [
-        "缺少機械臂貼邊拖地",
+        "未搭載高階 AI 避障鏡頭",
         "無熱水洗抹布功能"
       ],
       "links": {
@@ -405,9 +405,9 @@
       "categoryId": "robot-vacuums",
       "brand": "Roborock 石頭科技",
       "model": "Qrevo Curv 2 Flow",
-      "name": "Roborock 石頭科技 Qrevo Curv 2 Flow 搖滾巨星掃拖機器人",
-      "tagline": "搭載滾筒活水拖地與高達 20000Pa 的旗艦級強悍吸力。",
-      "buyingTip": "適合追求滾筒活水洗地與超大吸力的旗艦家電買家。",
+      "name": "Roborock Qrevo Curv 2 Flow 搖滾巨星掃拖機器人",
+      "tagline": "採用滾筒拖地設計與 20000Pa 超大吸力，挑戰極致清潔力。",
+      "buyingTip": "針對重度髒污與喜歡滾筒活水洗地機制的旗艦機種。",
       "msrp_twd": 17912,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -430,12 +430,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "20000Pa 超大吸力",
-        "滾筒活水洗地與自動洗烘"
+        "高達 20000Pa 的旗艦級強勁吸力",
+        "滾筒拖地與自動洗烘功能齊全"
       ],
       "cons": [
-        "價格相對較高",
-        "體積與基站占地空間較大"
+        "價格定位較高",
+        "機身相對複雜需要定期清理滾筒結構"
       ],
       "links": {
         "shopee": null,
@@ -454,9 +454,9 @@
       "categoryId": "robot-vacuums",
       "brand": "Roborock 石頭科技",
       "model": "Qrevo Edge 2 Flow",
-      "name": "Roborock 石頭科技 Qrevo Edge 2 Flow 搖滾天王掃拖機器人",
-      "tagline": "8.98cm 超薄機身搭配活水滾筒拖布與多孔出水設計。",
-      "buyingTip": "低矮家具底部清潔與活水滾筒洗地的完美平衡點。",
+      "name": "Roborock Qrevo Edge 2 Flow 搖滾天王掃拖機器人",
+      "tagline": "8.98cm 超薄機身搭配活水滾筒與 16 個出水孔，深入低矮死角。",
+      "buyingTip": "適合家中有較多低矮家具需要機器人鑽入清理的家庭。",
       "msrp_twd": 23912,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -479,12 +479,12 @@
         "body_height_mm": 89.8
       },
       "pros": [
-        "8.98cm 超薄機身進出家具底座更順暢",
-        "活水滾筒拖布清潔力強"
+        "8.98cm 超薄機身設計，低矮空間通過率高",
+        "16孔均勻出水活水滾筒，拖地不留水痕"
       ],
       "cons": [
-        "官方定價較高",
-        "具體吸力數值未明確標示"
+        "官方定價偏高",
+        "吸力規格未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -503,9 +503,9 @@
       "categoryId": "robot-vacuums",
       "brand": "Roborock 石頭科技",
       "model": "Qrevo L Pro",
-      "name": "Roborock 石頭科技 Qrevo L Pro 全能掃拖機器人",
-      "tagline": "升級 18500Pa 狂暴吸力與全自動洗烘集塵機能。",
-      "buyingTip": "尋求高吸力與完整自動化基站功能的升級首選。",
+      "name": "Roborock Qrevo L Pro 全能掃拖機器人",
+      "tagline": "升級 18500Pa 吸力與全功能基站，滿足更高標準的日常清潔。",
+      "buyingTip": "介於基礎與旗艦之間的高效能升級版。",
       "msrp_twd": 12112,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -519,21 +519,21 @@
       "specs": {
         "suction_pa": 18500,
         "mop_auto_lift": true,
-        "edge_mop_arm": null,
+        "edge_mop_arm": true,
         "anti_tangle_brush": true,
         "auto_empty_dust": true,
-        "hot_water_mop_wash": null,
+        "hot_water_mop_wash": false,
         "hot_air_drying": true,
         "ai_obstacle_avoidance": true,
         "body_height_mm": null
       },
       "pros": [
-        "高達 18500Pa 吸力表現",
-        "具備自動集塵與熱風烘乾"
+        "18500Pa 超大吸力表現優異",
+        "具備零纏繞邊刷與自動集塵烘乾"
       ],
       "cons": [
-        "無熱水洗抹布功能",
-        "邊拖臂設計從缺"
+        "缺少熱水洗抹布功能",
+        "機身高度未特別主打極薄"
       ],
       "links": {
         "shopee": null,
@@ -552,9 +552,9 @@
       "categoryId": "robot-vacuums",
       "brand": "Roborock 石頭科技",
       "model": "Qrevo Edge 2 Pro",
-      "name": "Roborock 石頭科技 Qrevo Edge 2 Pro 白馬王子掃拖機器人",
-      "tagline": "7.98cm 超薄機身、25000Pa 巨獸級吸力與 100 度高溫洗。",
-      "buyingTip": "追求極致薄型機身、強悍越障與高溫殺菌的頂級旗艦。",
+      "name": "Roborock Qrevo Edge 2 Pro 白馬王子掃拖機器人",
+      "tagline": "7.98cm 極致纖薄、25000Pa 狂暴吸力與 100 度高溫洗淨的頂規王者。",
+      "buyingTip": "追求極致規格、強大越障與高溫殺菌的旗艦買家首選。",
       "msrp_twd": 24912,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -577,12 +577,12 @@
         "body_height_mm": 79.8
       },
       "pros": [
-        "7.98cm 極致纖薄高度",
-        "25000Pa 超強吸力與 100 度高溫熱水洗"
+        "高達 7.98cm 的極薄機身，沙發底輕鬆穿梭",
+        "25000Pa 吸力搭配 100 度高溫洗抹布與強悍越障能力"
       ],
       "cons": [
-        "價格定位偏高",
-        "功能繁多需花時間熟悉設定"
+        "價格昂貴，適合重度科技家電愛好者",
+        "基站體積相對較大"
       ],
       "links": {
         "shopee": null,
@@ -602,9 +602,9 @@
       "brand": "Xiaomi 小米",
       "model": "掃拖機器人 5 Pro",
       "name": "小米 Xiaomi 掃拖機器人 5 Pro",
-      "tagline": "小米旗艦級掃拖機器人，提供全方位智慧清潔體驗。",
-      "buyingTip": "適合追求品牌生態系與高效清掃的使用者。",
-      "msrp_twd": 14999,
+      "tagline": "AI 三攝與升降 dToF 避障，結合 20000Pa 吸力與 80 度熱水洗全能基站。",
+      "buyingTip": "小米生態系中兼具智慧避障與高溫洗淨的高階主力款。",
+      "msrp_twd": 15999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
@@ -615,22 +615,23 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-13",
       "specs": {
-        "suction_pa": null,
-        "mop_auto_lift": null,
-        "edge_mop_arm": null,
-        "anti_tangle_brush": null,
-        "auto_empty_dust": null,
-        "hot_water_mop_wash": null,
-        "hot_air_drying": null,
-        "ai_obstacle_avoidance": null,
+        "suction_pa": 20000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
         "body_height_mm": null
       },
       "pros": [
-        "小米官方生態系整合流暢",
-        "旗艦級清掃效能"
+        "AI 三攝及升降 dToF 導航避障極為精準",
+        "20000Pa 大吸力與 80 度熱水洗抹布配置全面"
       ],
       "cons": [
-        "詳細硬體規格需依官方公布為準"
+        "米家 App 需維持穩定的網路連線",
+        "基站佔用空間較大"
       ],
       "links": {
         "shopee": null,
@@ -640,17 +641,18 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
       "id": "xiaomi-h40",
       "categoryId": "robot-vacuums",
       "brand": "Xiaomi 小米",
-      "model": "H40",
+      "model": "掃拖機器人 H40",
       "name": "小米 Xiaomi 掃拖機器人 H40",
-      "tagline": "10000Pa 吸力與 4L 大容量塵袋，精巧尺寸輕鬆融入居家。",
-      "buyingTip": "預算有限又希望享有大容量集塵袋與基本智慧清掃的入門款。",
+      "tagline": "精巧尺寸搭配 10000Pa 吸力與 4L 大容量塵袋，小資族高CP值首選。",
+      "buyingTip": "適合空間有限、預算在一萬元以下的入門全能清掃需求。",
       "msrp_twd": 6499,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -663,22 +665,22 @@
       "last_updated": "2026-12-13",
       "specs": {
         "suction_pa": 10000,
-        "mop_auto_lift": null,
-        "edge_mop_arm": null,
-        "anti_tangle_brush": true,
+        "mop_auto_lift": false,
+        "edge_mop_arm": false,
+        "anti_tangle_brush": false,
         "auto_empty_dust": true,
-        "hot_water_mop_wash": null,
-        "hot_air_drying": null,
-        "ai_obstacle_avoidance": null,
+        "hot_water_mop_wash": false,
+        "hot_air_drying": false,
+        "ai_obstacle_avoidance": false,
         "body_height_mm": null
       },
       "pros": [
-        "價格親民高 CP 值",
-        "4L 大容量塵袋減少清理頻率"
+        "售價親民好入手，性價比極高",
+        "具備自動集塵與 10000Pa 吸力，日常清掃夠力"
       ],
       "cons": [
-        "缺少熱風烘乾與熱水洗功能",
-        "高階 AI 避障與自動升降較缺乏"
+        "缺少自動熱風烘乾與熱水洗功能",
+        "無高階 AI 避障模組"
       ],
       "links": {
         "shopee": null,
@@ -698,8 +700,8 @@
       "brand": "Xiaomi 小米",
       "model": "H50",
       "name": "小米 Xiaomi 掃拖機器人 H50",
-      "tagline": "全能基站自動清洗搭配 10000Pa 吸力與抗糾結設計。",
-      "buyingTip": "一萬元有找即可入手具備全能清洗基站與自動集塵的便利機種。",
+      "tagline": "10000Pa 超強吸力與抗糾結設計，輕鬆應對日常灰塵與毛髮",
+      "buyingTip": "適合家中有養寵物且預算有限的消費者。",
       "msrp_twd": 8999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -712,27 +714,27 @@
       "last_updated": "2026-12-13",
       "specs": {
         "suction_pa": 10000,
-        "mop_auto_lift": true,
+        "mop_auto_lift": null,
         "edge_mop_arm": null,
         "anti_tangle_brush": true,
         "auto_empty_dust": true,
         "hot_water_mop_wash": null,
-        "hot_air_drying": true,
+        "hot_air_drying": null,
         "ai_obstacle_avoidance": null,
         "body_height_mm": null
       },
       "pros": [
-        "萬元內享有全能基站與自動洗拖布",
-        "10000Pa 吸力日常清潔綽綽有餘"
+        "10000Pa 大吸力清潔力強",
+        "具備抗糾結設計與自動清洗基站"
       ],
       "cons": [
-        "無高階 AI 結構光避障",
-        "不支援熱水洗抹布"
+        "缺少詳細的避障與烘乾規格描述",
+        "機身高度未明確標示"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
@@ -745,10 +747,10 @@
       "id": "xiaomi-6-pro",
       "categoryId": "robot-vacuums",
       "brand": "Xiaomi 小米",
-      "model": "6 Pro",
+      "model": "掃拖機器人 6 Pro",
       "name": "小米 Xiaomi 掃拖機器人 6 Pro",
-      "tagline": "滾筒掃拖結合 30000Pa 恐怖吸力與 85°C 熱水洗滌。",
-      "buyingTip": "追求頂級滾筒活水拖地與超強吸力的小米旗艦愛好者。",
+      "tagline": "鷹眼級避障、AI 識髒複拖與 30000Pa 吸力、85°C 熱水洗的旗艦之作。",
+      "buyingTip": "適合對地面清潔細緻度要求極高，且家中障礙物較多的智慧家庭。",
       "msrp_twd": 18999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -771,12 +773,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "30000Pa 頂規級超大吸力",
-        "85°C 熱水洗與滾筒智慧複拖"
+        "AI 識髒複拖能針對重污區域自動加強清潔",
+        "85°C 熱水洗與 30000Pa 吸力規格攻頂"
       ],
       "cons": [
-        "價格在小米系列中偏高",
-        "基站功能完整但體積較大"
+        "價格在小米系列中屬相對高價位",
+        "高溫洗淨與滾筒運作耗電量較大"
       ],
       "links": {
         "shopee": null,
@@ -794,10 +796,10 @@
       "id": "xiaomi-6",
       "categoryId": "robot-vacuums",
       "brand": "Xiaomi 小米",
-      "model": "6",
+      "model": "掃拖機器人 6",
       "name": "小米 Xiaomi 掃拖機器人 6",
-      "tagline": "9cm 超薄機身與 30000Pa 吸力，支援 80°C 熱水洗。",
-      "buyingTip": "想要極致 30000Pa 吸力與薄型機身但不需要 Pro 級全部功能的折衷選擇。",
+      "tagline": "滾筒掃拖結合 30000Pa 狂暴吸力與 80°C 熱水洗，9cm 超薄設計。",
+      "buyingTip": "追求超大吸力與滾筒活水拖地，且預算適中的好選擇。",
       "msrp_twd": 14999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -817,15 +819,15 @@
         "hot_water_mop_wash": true,
         "hot_air_drying": true,
         "ai_obstacle_avoidance": true,
-        "body_height_mm": 90.0
+        "body_height_mm": 90
       },
       "pros": [
-        "30000Pa 頂級吸力下放",
-        "9cm 輕薄機身與 80°C 熱水洗"
+        "高達 30000Pa 的頂級吸力表現",
+        "滾筒活水拖地與 80°C 熱水洗淨"
       ],
       "cons": [
-        "高階 AI 避障精細度略遜 Pro",
-        "機身高度對極低家具仍有挑戰"
+        "機身高度 9cm 略高於極薄款",
+        "功能繁多需花時間熟悉米家 App 設定"
       ],
       "links": {
         "shopee": null,
@@ -843,10 +845,10 @@
       "id": "xiaomi-h50-pro",
       "categoryId": "robot-vacuums",
       "brand": "Xiaomi 小米",
-      "model": "掃拖機器人 H50 Pro",
+      "model": "H50 Pro",
       "name": "小米 Xiaomi 掃拖機器人 H50 Pro",
-      "tagline": "高性價比掃拖機器人，滿足日常基本清潔需求。",
-      "buyingTip": "適合預算有限但希望擁有智慧掃拖功能的小資族。",
+      "tagline": "旗艦級智慧掃拖，全能基站一手包辦日常清潔",
+      "buyingTip": "追求全面自動化與高性價比的智慧家庭首選。",
       "msrp_twd": 9499,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -862,38 +864,40 @@
         "mop_auto_lift": null,
         "edge_mop_arm": null,
         "anti_tangle_brush": null,
-        "auto_empty_dust": null,
+        "auto_empty_dust": true,
         "hot_water_mop_wash": null,
         "hot_air_drying": null,
         "ai_obstacle_avoidance": null,
         "body_height_mm": null
       },
       "pros": [
-        "價格親民好入手",
-        "日常清掃功能齊全"
+        "搭載全能清潔基站",
+        "價格定位具備高 CP 值"
       ],
       "cons": [
-        "進階自動化功能較少"
+        "部分進階規格官方未完全公開",
+        "熱風烘乾或熱水洗規格需確認"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
       "id": "xiaomi-1s",
       "categoryId": "robot-vacuums",
-      "brand": "米家 Mijia",
+      "brand": "小米米家",
       "model": "全能掃拖機器人1S",
       "name": "米家全能掃拖機器人1S 自動上下水 掃拖一體機",
-      "tagline": "具備自動上下水與自動集塵功能的全能旗艦掃拖機。",
-      "buyingTip": "購買前需確認家中是否有合適的自動上下水安裝管線。",
+      "tagline": "支援自動上下水與自動集塵，解放雙手的全能選擇",
+      "buyingTip": "購買前須確認家中是否有預留自動上下水管線空間。",
       "msrp_twd": 15990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -911,26 +915,28 @@
         "anti_tangle_brush": null,
         "auto_empty_dust": true,
         "hot_water_mop_wash": null,
-        "hot_air_drying": null,
+        "hot_air_drying": true,
         "ai_obstacle_avoidance": null,
         "body_height_mm": null
       },
       "pros": [
-        "支援自動上下水省去換水麻煩",
-        "具備自動集塵與拖布抬升功能"
+        "支援全自動上下水免倒水",
+        "拖布具備自動抬升功能"
       ],
       "cons": [
-        "上下水安裝需要專業評估與空間"
+        "安裝自動上下水需要專業施工評估",
+        "機身高度與吸力數據未完整標示"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -939,8 +945,8 @@
       "brand": "ECOVACS 科沃斯",
       "model": "DEEBOT mini2",
       "name": "ECOVACS 科沃斯 DEEBOT mini2 全台首款光彩全能掃拖機器人",
-      "tagline": "超窄小機身任意穿梭，結合全能基站與防纏繞技術。",
-      "buyingTip": "適合狹窄空間與多毛髮家庭使用。",
+      "tagline": "超窄小巧機身搭配全能基站，輕鬆穿梭狹窄家具底部",
+      "buyingTip": "非常適合空間較小或家具底部低矮的台灣小坪數住宅。",
       "msrp_twd": 9999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -963,11 +969,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "機身小巧可穿梭狹窄區域",
-        "具備防毛髮纏繞與全能基站"
+        "小巧機身具備強大穿梭能力",
+        "具備毛髮不纏繞設計與全能基站"
       ],
       "cons": [
-        "集塵與水箱容量可能受限於小巧機身"
+        "吸力與避障細節規格較少",
+        "集塵袋容量可能受限於小體積"
       ],
       "links": {
         "shopee": null,
@@ -977,7 +984,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -986,58 +994,9 @@
       "brand": "ECOVACS 科沃斯",
       "model": "DEEBOT mini",
       "name": "ECOVACS 科沃斯 DEEBOT mini 全能掃拖機器人",
-      "tagline": "精巧身形兼具全能基站，小坪數空間的智慧清潔首選",
-      "buyingTip": "適合空間有限或預算中等的家庭，配置全能基站省去手動維護的麻煩。",
+      "tagline": "迷你尺寸大功能，全能基站洗拖集塵一次滿足",
+      "buyingTip": "重視空間利用率與高性價比的入門全能機好選擇。",
       "msrp_twd": 8800,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
-      "specs": {
-        "suction_pa": null,
-        "mop_auto_lift": null,
-        "edge_mop_arm": null,
-        "anti_tangle_brush": null,
-        "auto_empty_dust": true,
-        "hot_water_mop_wash": null,
-        "hot_air_drying": null,
-        "ai_obstacle_avoidance": null,
-        "body_height_mm": null
-      },
-      "pros": [
-        "體積精巧不佔空間",
-        "具備自動集塵全能基站"
-      ],
-      "cons": [
-        "詳細吸力與導航規格未公開",
-        "高階清潔功能較為陽春"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "ecovacs-deebot-x12s-pro",
-      "categoryId": "robot-vacuums",
-      "brand": "ECOVACS 科沃斯",
-      "model": "DEEBOT X12S PRO",
-      "name": "ECOVACS 科沃斯 DEEBOT X12S PRO 上下水款 增壓滾筒 掃拖機器人",
-      "tagline": "頂級增壓滾筒設計，提供極致的地面清潔表現。",
-      "buyingTip": "高階旗艦機種，適合大坪數與對清潔要求極高的家庭。",
-      "msrp_twd": 32999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
@@ -1059,22 +1018,72 @@
         "body_height_mm": null
       },
       "pros": [
-        "頂規增壓滾筒清掃力強",
-        "支援自動上下水配置"
+        "體積小巧不佔空間",
+        "價格親民且具備全能基站功能"
       ],
       "cons": [
-        "價格帶較高",
-        "不含標準安裝服務需注意"
+        "缺少進階清潔與烘乾規格說明",
+        "續航力可能因體積有所取捨"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ecovacs-deebot-x12s-pro",
+      "categoryId": "robot-vacuums",
+      "brand": "ECOVACS 科沃斯",
+      "model": "DEEBOT X12S PRO",
+      "name": "ECOVACS 科沃斯 DEEBOT X12S PRO 增壓滾筒 掃拖機器人",
+      "tagline": "頂級旗艦滾筒增壓技術，極致清潔體驗",
+      "buyingTip": "預算充足且追求頂尖清掃效果與自動化科技的頂級買家首選。",
+      "msrp_twd": 29999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "suction_pa": null,
+        "mop_auto_lift": null,
+        "edge_mop_arm": null,
+        "anti_tangle_brush": null,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": null
+      },
+      "pros": [
+        "旗艦級滾筒增壓拖地系統",
+        "完整頂規自動化基站配置"
+      ],
+      "cons": [
+        "售價高昂",
+        "基站體積龐大需要較多擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1083,8 +1092,8 @@
       "brand": "ECOVACS 科沃斯",
       "model": "DEEBOT T90S PRO",
       "name": "ECOVACS 科沃斯 DEEBOT T90S PRO 熱水滾筒洗地掃拖機器人",
-      "tagline": "搭載熱水滾筒洗地與大吸力增壓，徹底瓦解頑固污漬。",
-      "buyingTip": "適合家中常有油漬或重度髒污需要熱水洗淨的使用者。",
+      "tagline": "熱水滾筒強力洗地，重度髒污與油漬的剋星",
+      "buyingTip": "適合家中常有在地板用餐或有頑固汙漬需求的家庭。",
       "msrp_twd": 20999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1100,28 +1109,30 @@
         "mop_auto_lift": null,
         "edge_mop_arm": null,
         "anti_tangle_brush": null,
-        "auto_empty_dust": null,
+        "auto_empty_dust": true,
         "hot_water_mop_wash": true,
-        "hot_air_drying": null,
-        "ai_obstacle_avoidance": null,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
         "body_height_mm": null
       },
       "pros": [
-        "熱水滾筒洗地去油污能力強",
-        "大吸力增壓設計"
+        "搭載熱水滾筒洗地功能，清潔力極佳",
+        "具備熱風烘乾與高階避障"
       ],
       "cons": [
-        "基站體積可能較大"
+        "價格較高，屬於高階旗艦定位",
+        "機身重量與體積相對較大"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1130,8 +1141,8 @@
       "brand": "ECOVACS 科沃斯",
       "model": "DEEBOT N30 PRO",
       "name": "ECOVACS 科沃斯 DEEBOT N30 PRO 全能掃拖機器人",
-      "tagline": "高溫熱洗搭配防纏繞技術，全方位守護居家地面清潔",
-      "buyingTip": "適合預算有限但追求自動集塵與熱水洗抹布的高 CP 值選擇。",
+      "tagline": "萬元級全能掃拖，具備防纏繞與熱水洗烘功能",
+      "buyingTip": "適合預算有限但想要全自動熱水洗烘與防纏繞功能的租屋或一般家庭。",
       "msrp_twd": 7999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1158,13 +1169,13 @@
         "擁有防毛髮纏繞滾刷設計"
       ],
       "cons": [
-        "機身確切高度未標示",
-        "強效吸力運作時噪音可能較明顯"
+        "主機詳細高度數據未提供",
+        "高階 AI 避障精細度中規中矩"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
@@ -1179,8 +1190,8 @@
       "brand": "ECOVACS 科沃斯",
       "model": "T80S PLUS",
       "name": "ECOVACS 科沃斯 T80S PLUS 大吸力增壓滾筒洗地掃拖機器人",
-      "tagline": "40000Pa 級超強吸力，搭配滾筒活水洗地給您極致潔淨",
-      "buyingTip": "適合家中有重度髒污或大面積硬質地板的家庭。",
+      "tagline": "40000Pa 超大吸力與滾筒活水洗地，極致清潔表現",
+      "buyingTip": "適合家中有重度髒污、大量寵物毛髮且追求滾筒活水洗地效果的家庭。",
       "msrp_twd": 14999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1203,12 +1214,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "40000Pa 超大吸力與滾筒活水洗地",
-        "支援 100 度熱水洗淨"
+        "高達 40000Pa 的極致大吸力",
+        "滾筒活水洗地與 100 度熱水洗淨"
       ],
       "cons": [
-        "機身價格較高",
-        "機身高度與體積偏大"
+        "價格帶較高，基站體積可能較大",
+        "主機實際高度未明標示"
       ],
       "links": {
         "shopee": null,
@@ -1228,8 +1239,8 @@
       "brand": "iRobot",
       "model": "Roomba 115 Combo",
       "name": "iRobot Roomba 115 Combo 自動集塵纖薄延邊掃拖機器人",
-      "tagline": "纖薄機身搭配自動集塵，靈活穿梭低矮家具底部",
-      "buyingTip": "適合低矮家具多、需要纖薄機身穿梭的空間。",
+      "tagline": "纖薄機身搭配自動集塵，靈活穿梭低矮家具",
+      "buyingTip": "適合低矮家具多、需要靈活延邊清掃與自動集塵便利性的空間。",
       "msrp_twd": 10912,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1242,8 +1253,8 @@
       "last_updated": "2026-12-13",
       "specs": {
         "suction_pa": null,
-        "mop_auto_lift": false,
-        "edge_mop_arm": false,
+        "mop_auto_lift": null,
+        "edge_mop_arm": null,
         "anti_tangle_brush": true,
         "auto_empty_dust": true,
         "hot_water_mop_wash": false,
@@ -1256,8 +1267,8 @@
         "具備自動集塵功能減少清理頻率"
       ],
       "cons": [
-        "無熱水洗及自動烘乾功能",
-        "避障能力相對陽春"
+        "不支援熱水洗抹布與熱風烘乾",
+        "官方未提供明確的 Pa 吸力數據"
       ],
       "links": {
         "shopee": null,
@@ -1277,8 +1288,8 @@
       "brand": "iRobot",
       "model": "Roomba 105 Combo",
       "name": "iRobot Roomba 105 Combo 掃拖機器人 極夜黑",
-      "tagline": "簡約實用入門掃拖，輕鬆搞定日常地面清潔",
-      "buyingTip": "適合小資族或預算有限的入門使用者。",
+      "tagline": "經典品牌入門掃拖，輕巧好上手",
+      "buyingTip": "適合預算有限、首次體驗知名品牌掃拖機器人的小坪數空間使用者。",
       "msrp_twd": 5712,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1291,8 +1302,8 @@
       "last_updated": "2026-12-13",
       "specs": {
         "suction_pa": null,
-        "mop_auto_lift": false,
-        "edge_mop_arm": false,
+        "mop_auto_lift": null,
+        "edge_mop_arm": null,
         "anti_tangle_brush": false,
         "auto_empty_dust": false,
         "hot_water_mop_wash": false,
@@ -1301,12 +1312,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "價格親民入手門檻低",
-        "操作簡單直覺"
+        "價格親民，入手門檻低",
+        "知名品牌品質保障"
       ],
       "cons": [
-        "缺乏自動集塵與全自動基站",
-        "規格配置較為基本"
+        "無自動集塵與熱水洗烘等進階基站功能",
+        "規格配置較為基礎"
       ],
       "links": {
         "shopee": null,
@@ -1325,9 +1336,9 @@
       "categoryId": "robot-vacuums",
       "brand": "iRobot",
       "model": "Roomba Plus 675 Combo",
-      "name": "iRobot Roomba Plus 675 Combo AI高壓噴灑滾筒掃拖機器人",
-      "tagline": "AI 智慧避障結合高壓噴灑滾筒，旗艦級的潔淨體驗",
-      "buyingTip": "適合追求高階 AI 避障與滾筒洗地效果的科技家庭。",
+      "name": "iRobot Roomba Plus 675 Combo AI高壓噴灑滾筒掃拖機器人 極夜黑",
+      "tagline": "2026 全新旗艦，AI 智慧避障與高壓滾筒洗地",
+      "buyingTip": "適合追求最新科技、高階 AI 避障與旗艦級洗地性能的現代智慧家庭。",
       "msrp_twd": 21212,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1350,12 +1361,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "搭載 AI 結構光避障",
-        "具備高壓噴灑與滾筒清潔技術"
+        "搭載 AI 結構光或鏡頭避障，辨識能力強",
+        "具備高壓噴灑與滾筒洗地構造，清潔力極佳"
       ],
       "cons": [
-        "價格帶偏高",
-        "機身重量與體積較大"
+        "價格偏高，屬於高單價旗艦定位",
+        "具體 Pa 數原廠規格未公開"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "gan-chargers",
-  "lastUpdated": "2026-12-13T10:28:52+08:00",
+  "lastUpdated": "2026-12-13T16:43:08+08:00",
   "products": [
     {
       "id": "innergie-c6-duo-63w",
@@ -284,15 +284,15 @@
       "brand": "Allite",
       "model": "65W",
       "name": "Allite 65W 氮化鎵快充 焦糖奶茶色",
-      "tagline": "極致輕巧與大功率兼具的熱銷65W氮化鎵快充",
-      "buyingTip": "多色可選且體積小巧，適合日常通勤攜帶筆電與手機。",
+      "tagline": "地表最強快充，多孔輸出支援筆電與手機快速充電",
+      "buyingTip": "限量焦糖奶茶色外型吸睛，體積小巧便於攜帶",
       "msrp_twd": 990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
@@ -302,15 +302,15 @@
         "usb_a_ports": null,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "65W 高功率可充筆電",
-        "外型時尚討喜"
+        "65W 高功率輸出可充筆電",
+        "時尚焦糖奶茶色外觀"
       ],
       "cons": [
-        "詳細孔位配置未標註",
-        "重量規格未明"
+        "確切孔數與重量官方未標註",
+        "限量款式售完可能不易購得"
       ],
       "links": {
         "shopee": null,
@@ -329,9 +329,9 @@
       "categoryId": "gan-chargers",
       "brand": "Innergie 台達電",
       "model": "C6",
-      "name": "Innergie C6 60W USB-C 快充充電器(折疊版)",
-      "tagline": "正版授權台灣製造，支援折疊插腳與多裝置充電。",
-      "buyingTip": "支援折疊插腳方便攜帶，需注意TYPE-C輸入孔不支援PD充電器。",
+      "name": "Innergie C6 60W USB-C 快充充電器 (折疊版)",
+      "tagline": "台灣製造正版授權，具備摺疊插腳與60W輸出的便利快充",
+      "buyingTip": "適合日常攜帶外出，兼顧手機與平板的多裝置充電需求",
       "msrp_twd": 890,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -344,20 +344,19 @@
       "last_updated": "2026-12-13",
       "specs": {
         "max_output_w": 60,
-        "usb_c_ports": 2,
-        "usb_a_ports": 1,
+        "usb_c_ports": 1,
+        "usb_a_ports": 0,
         "foldable_plug": true,
         "weight_g": null,
-        "warranty_years": null
+        "warranty_years": 3
       },
       "pros": [
-        "台灣製造，正版授權品質有保障",
-        "具備折疊插腳設計，收納攜帶方便",
-        "可同時為多達三台設備進行充電"
+        "台灣製造，品質穩定",
+        "折疊插腳設計，收納方便不刮傷其他物品"
       ],
       "cons": [
-        "TYPE-C輸入孔不支援PD充電器",
-        "詳細重量規格未公開"
+        "僅有一個USB-C孔",
+        "瓦數固定於60W，無法應付高階大瓦數筆電"
       ],
       "links": {
         "shopee": null,
@@ -367,7 +366,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -376,55 +376,9 @@
       "brand": "Allite",
       "model": "A1 PRO",
       "name": "Allite A1 PRO 70W 1A+2C 氮化鎵三孔快充",
-      "tagline": "支援 AVS 60W 動態分配，旅遊好夥伴三孔快充。",
-      "buyingTip": "附贈三合一萬國轉接頭，適合常出國旅遊或有多設備同時充電需求的族群。",
+      "tagline": "三孔大功率輸出，附贈萬國轉接頭的環球旅行好夥伴",
+      "buyingTip": "經常出國旅遊或有多裝置同時充電需求者首選",
       "msrp_twd": 990,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": null,
-      "isEvergreen": true,
-      "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
-      "specs": {
-        "max_output_w": 70,
-        "usb_c_ports": 2,
-        "usb_a_ports": 1,
-        "foldable_plug": null,
-        "weight_g": null,
-        "warranty_years": null
-      },
-      "pros": [
-        "總輸出達 70W 並具備 1A2C 三孔配置",
-        "支援 AVS 60W 動態分配電源",
-        "附贈萬國轉接頭適合旅行使用"
-      ],
-      "cons": [
-        "詳細重量與折疊插腳規格未詳列",
-        "多孔同時輸出時功率會進行分流"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格"
-      ]
-    },
-    {
-      "id": "allite-b2-32w",
-      "categoryId": "gan-chargers",
-      "brand": "Allite",
-      "model": "B2 32W",
-      "name": "Allite B2 32W 氮化鎵雙孔快充 寶寶藍/寶寶粉",
-      "tagline": "粉嫩色系搭配摺疊插腳，輕巧便攜雙孔充電器",
-      "buyingTip": "擁有摺疊插腳設計，適合隨身攜帶充手機與平板。",
-      "msrp_twd": 690,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
@@ -435,20 +389,66 @@
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
       "specs": {
-        "max_output_w": 32,
-        "usb_c_ports": 1,
+        "max_output_w": 70,
+        "usb_c_ports": 2,
         "usb_a_ports": 1,
         "foldable_plug": true,
         "weight_g": null,
         "warranty_years": 1
       },
       "pros": [
-        "雙孔設計支援多裝置",
-        "折疊插腳收納方便不易刮傷背包"
+        "具備三孔輸出（2C1A），擴充性高",
+        "支援AVS 60W動態分配，附贈萬國轉接頭"
       ],
       "cons": [
-        "32W功率較不適合大型筆電",
-        "重量規格未提供"
+        "多孔全開時需留意各孔最高輸出限制",
+        "體積比雙孔充電器稍大一些"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "allite-b2-32w",
+      "categoryId": "gan-chargers",
+      "brand": "Allite",
+      "model": "B2 32W",
+      "name": "Allite B2 32W 氮化鎵雙孔快充 寶寶藍/寶寶粉",
+      "tagline": "輕巧可愛的 32W 雙孔氮化鎵快充，折疊插角設計收納方便",
+      "buyingTip": "適合日常手機與小型行動裝置充電，帶有折疊插腳好攜帶",
+      "msrp_twd": 690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "max_output_w": 32,
+        "usb_c_ports": 1,
+        "usb_a_ports": 1,
+        "foldable_plug": true,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "具備 USB-C 與 USB-A 雙孔設計",
+        "折疊插角設計不刮傷包包"
+      ],
+      "cons": [
+        "功率僅 32W，無法支援高耗電筆電",
+        "確切重量規格未提供"
       ],
       "links": {
         "shopee": null,
@@ -468,15 +468,15 @@
       "brand": "Allite",
       "model": "Mini Go 45W",
       "name": "Allite Mini Go 45W 2C 氮化鎵雙孔快充頭",
-      "tagline": "雙C孔輕巧配置，輕薄筆電與手機的好夥伴",
-      "buyingTip": "適合攜帶 MacBook Air 或輕薄筆電與手機的使用者。",
+      "tagline": "雙 Type-C 45W 氮化鎵快充，小體積大能量",
+      "buyingTip": "適合需要同時幫兩臺 Type-C 裝置充電的使用者",
       "msrp_twd": 590,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
@@ -486,15 +486,15 @@
         "usb_a_ports": 0,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "雙 Type-C 孔配置",
-        "45W 體積小巧價格實惠"
+        "雙 Type-C 孔配置符合主流",
+        "45W 功率支援平板與輕薄筆電"
       ],
       "cons": [
-        "無 USB-A 孔",
-        "詳細重量與插腳規格未明"
+        "無 USB-A 孔，舊線材可能需要轉接",
+        "重量與保固資訊未提供"
       ],
       "links": {
         "shopee": null,
@@ -514,15 +514,15 @@
       "brand": "Allite",
       "model": "A1 PRO 70W",
       "name": "Allite A1 PRO 70W 1A2C 氮化鎵三孔快充頭",
-      "tagline": "三孔強悍輸出，滿足多設備同時快充需求",
-      "buyingTip": "三孔設計能同時為筆電、平板與手機補血。",
+      "tagline": "70W 三孔輸出電源供應器，多裝置同時快充首選",
+      "buyingTip": "出差或旅行一顆搞定多個設備的好選擇",
       "msrp_twd": 891,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
@@ -532,15 +532,15 @@
         "usb_a_ports": 1,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "70W大功率輸出",
-        "1A2C配置彈性高"
+        "三孔輸出（1A2C）配置彈性高",
+        "70W 高功率滿足多樣裝置需求"
       ],
       "cons": [
-        "未標註是否支援摺疊插腳",
-        "重量未提供"
+        "體積因多孔配置會稍大一些",
+        "重量與折疊插腳資訊未明"
       ],
       "links": {
         "shopee": null,
@@ -559,16 +559,16 @@
       "categoryId": "gan-chargers",
       "brand": "Xiaomi 小米",
       "model": "45W 2C",
-      "name": "小米 Xiaomi GaN 充電器 45W 2C 版",
-      "tagline": "性價比極高的小米雙C口氮化鎵充電器",
-      "buyingTip": "追求高CP值且擁有雙Type-C孔需求的消費者首選。",
+      "name": "小米 GaN 充電器 45W 2C 版",
+      "tagline": "小米推出的高性價比雙 Type-C 氮化鎵充電器",
+      "buyingTip": "追求品牌信賴與高 CP 值的入門好選擇",
       "msrp_twd": 569,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
@@ -578,15 +578,15 @@
         "usb_a_ports": 0,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "小米品牌品質保證",
-        "售價親民好入手"
+        "價格親民，CP 值高",
+        "雙 Type-C 孔實用"
       ],
       "cons": [
-        "無 USB-A 支援傳統線材",
-        "插腳與重量細節未提供"
+        "未標配 USB-A 接口",
+        "具體細節規格需依小米官方為準"
       ],
       "links": {
         "shopee": null,
@@ -606,15 +606,15 @@
       "brand": "倍思 Baseus",
       "model": "GaN5S 20W",
       "name": "Baseus倍思 Type-C 20W GaN5S 氮化鎵迷你充電豆腐頭",
-      "tagline": "極致迷你的單孔快充豆腐頭，蘋果手機良伴",
-      "buyingTip": "適合僅需幫 iPhone 進行 20W 快充的極簡主義者。",
+      "tagline": "極致迷你的 20W 單孔氮化鎵快充豆腐頭",
+      "buyingTip": "適合輕度使用者或主要為 iPhone 進行日常快充的隨身小物",
       "msrp_twd": 399,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-13",
@@ -624,15 +624,15 @@
         "usb_a_ports": 0,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "體積極小如同原廠豆腐頭",
-        "支援 20W PD 快充"
+        "體積極小，攜帶無負擔",
+        "價格實惠的氮化鎵選擇"
       ],
       "cons": [
-        "僅單孔輸出",
-        "瓦數較低無法充筆電"
+        "僅單孔輸出且功率僅 20W",
+        "無法對筆電等高功率設備充電"
       ],
       "links": {
         "shopee": null,
@@ -789,19 +789,19 @@
       "categoryId": "gan-chargers",
       "brand": "亞果元素",
       "model": "OMNIA C1+",
-      "name": "亞果元素 OMNIA C1+ USB-C PD & QC 45W 雙孔極速車用充電器",
-      "tagline": "45W大功率雙孔車充，支援PD與QC快充技術",
-      "buyingTip": "適用於車用環境，支援雙孔同時輸出與智慧判斷裝置。",
+      "name": "亞果元素 OMNIA C1+ USB-C PD & QC 45W 雙孔極速車用充電器 黑",
+      "tagline": "45W大功率雙孔車充，支援獨立供電與智能晶片自動判斷裝置",
+      "buyingTip": "適用於車內多裝置同時充電需求，注意車充形式非一般插座式GaN充電器。",
       "msrp_twd": 590,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "max_output_w": 45,
         "usb_c_ports": 2,
@@ -811,12 +811,12 @@
         "warranty_years": null
       },
       "pros": [
-        "45W大功率雙孔獨立供電",
-        "V0等級防火材質安全可靠"
+        "45W大功率且支援雙孔獨立供電",
+        "採用V0等級防火材質，車內使用更安全"
       ],
       "cons": [
-        "車用充電器無折疊插腳",
-        "未明確標示原廠保固年限"
+        "無原廠保固明確年限資訊",
+        "雙孔同時輸出時功率會進行分配"
       ],
       "links": {
         "shopee": null,
@@ -826,17 +826,18 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
       "id": "item-nx45",
       "categoryId": "gan-chargers",
-      "brand": "未提供",
+      "brand": "NX",
       "model": "NX45",
       "name": "NX45 GaN 45W 雙USB-C 迷你充電器",
-      "tagline": "45W 雙 Type-C 氮化鎵迷你充電器，雙孔同時供電不排隊",
-      "buyingTip": "適合擁有雙裝置同時充電需求的日常通勤與旅遊族群。",
+      "tagline": "輕巧便攜的氮化鎵充電器，雙Type-C孔位滿足日常快充需求",
+      "buyingTip": "適合隨身攜帶，支援雙孔輸出，注意插腳是否為折疊設計。",
       "msrp_twd": 590,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -856,12 +857,12 @@
         "warranty_years": null
       },
       "pros": [
-        "配備雙 USB-C 充電孔",
-        "體積迷你具備 GaN 氮化鎵省空間優勢"
+        "體積小巧，採用GaN氮化鎵技術",
+        "配備雙USB-C孔位"
       ],
       "cons": [
-        "未標註是否具備可折疊插腳",
-        "詳細重量與瓦數分配需視官方說明"
+        "重量與保固等詳細規格資訊較少",
+        "不包含USB-A連接埠"
       ],
       "links": {
         "shopee": null,
@@ -871,7 +872,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1154,9 +1156,9 @@
       "categoryId": "gan-chargers",
       "brand": "Innergie 台達電",
       "model": "C14 Lite",
-      "name": "台達 Innergie C14 Lite 140W USB-C 專業筆電充電器",
-      "tagline": "大功率專業級筆電充電器，滿足高效能供電需求。",
-      "buyingTip": "適合需要大瓦數輸出以驅動高階筆電的使用者。",
+      "name": "Innergie C14 Lite 140W USB-C 專業筆電充電器",
+      "tagline": "台達高品質打造，支援140W大功率輸出的專業筆電充電器",
+      "buyingTip": "適合需要大功率為高效能筆電充電的專業工作者",
       "msrp_twd": 1590,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1169,19 +1171,19 @@
       "last_updated": "2026-12-13",
       "specs": {
         "max_output_w": 140,
-        "usb_c_ports": null,
-        "usb_a_ports": null,
+        "usb_c_ports": 1,
+        "usb_a_ports": 0,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": null
+        "warranty_years": 3
       },
       "pros": [
-        "高達 140W 的強悍輸出能力",
-        "台達電旗下品牌，電源技術水準優異"
+        "提供高達140W的強悍輸出",
+        "台達電品質保證，使用安全安心"
       ],
       "cons": [
-        "詳細接口數與重量規格未完整標示",
-        "價格相對一般手機充電器高"
+        "僅配備單一USB-C孔",
+        "體積與重量相對較大"
       ],
       "links": {
         "shopee": null,
@@ -1191,7 +1193,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1244,20 +1247,20 @@
       "id": "baseus-cj21",
       "categoryId": "gan-chargers",
       "brand": "倍思 Baseus",
-      "model": "靈動充 CJ21",
-      "name": "Baseus 倍思 靈動充系列 雙快充伸縮線 67W 充電器 CJ21",
-      "tagline": "內建雙伸縮線設計，67W 大功率氮化鎵充電器。",
-      "buyingTip": "內建線材設計免去額外帶線的麻煩，適合商務差旅。",
+      "model": "CJ21",
+      "name": "Baseus倍思 靈動充系列 雙快充伸縮線67W充電器",
+      "tagline": "內建雙快充伸縮線的 67W 氮化鎵充電器",
+      "buyingTip": "內建線材設計免去額外帶線的麻煩，適合商務出差",
       "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "max_output_w": 67,
         "usb_c_ports": null,
@@ -1267,12 +1270,12 @@
         "warranty_years": null
       },
       "pros": [
-        "內建伸縮線，收納極為方便",
-        "67W 高瓦數支援筆電與多設備"
+        "內建伸縮線設計，收納超便利",
+        "67W 高功率支援筆電快充"
       ],
       "cons": [
-        "體積可能較一般純充電頭龐大",
-        "若內建線材損壞維修較麻煩"
+        "體積可能較一般純充電頭大",
+        "內建線材若損壞維修較麻煩"
       ],
       "links": {
         "shopee": null,
@@ -1282,7 +1285,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
