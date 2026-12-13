@@ -46,7 +46,7 @@ export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
   );
 
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-30 border-b border-slate-200/75 bg-white/85 backdrop-blur-md transition-colors">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-5">
           <Link href="/" className="flex items-center gap-2.5 group">

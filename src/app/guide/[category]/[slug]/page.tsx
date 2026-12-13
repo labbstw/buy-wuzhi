@@ -193,7 +193,7 @@ export default async function GuidePage({
           {matched.map((p) => (
             <article
               key={p.id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-brand-300 hover:shadow-md"
+              className="surface-interactive flex flex-col justify-between p-5"
             >
               <div>
                 <ProductImage
@@ -242,7 +242,7 @@ export default async function GuidePage({
                     return (
                       <div
                         key={specId}
-                        className="rounded-lg bg-slate-50 px-2.5 py-2"
+                        className="rounded-lg bg-slate-50/90 px-2.5 py-2 ring-1 ring-inset ring-slate-200/50"
                       >
                         <span className="block text-[11px] text-slate-600">
                           {f.label}

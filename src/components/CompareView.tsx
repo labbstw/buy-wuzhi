@@ -322,10 +322,10 @@ export function CompareView({
           </Link>
         </div>
       ) : (
-        <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div className="surface-card mt-6 overflow-x-auto">
           <table className="w-full min-w-[680px] border-collapse text-left">
             <thead>
-              <tr className="border-b border-slate-200 bg-slate-50/90">
+              <tr className="border-b border-slate-200/80 bg-slate-50/90">
                 <th className="sticky left-0 z-10 w-48 bg-slate-50/95 p-4 align-bottom text-xs font-bold text-slate-600 shadow-[1px_0_0_0_#e2e8f0]">
                   規格項目
                 </th>

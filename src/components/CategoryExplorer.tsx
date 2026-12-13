@@ -842,7 +842,7 @@ export function CategoryExplorer({
           <div
             id="category-filter-sidebar"
             tabIndex={-1}
-            className={`no-scrollbar sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200 bg-slate-50/70 p-5 outline-none focus:ring-2 focus:ring-brand-400/50 ${
+            className={`no-scrollbar sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain rounded-2xl border border-slate-200/80 bg-slate-50/80 p-5 shadow-[0_1px_2px_rgba(15,23,42,0.03)] outline-none focus:ring-2 focus:ring-brand-400/50 ${
               hasVisibleBar && !collapsed ? "pb-28" : ""
             }`}
           >
@@ -999,12 +999,12 @@ export function CategoryExplorer({
                 return (
                   <article
                     key={product.id}
-                    className={`group flex flex-col justify-between rounded-2xl border bg-white p-4 transition ${
+                    className={`group flex flex-col justify-between p-5 ${
                       idx >= 4 ? "product-card-deferred" : ""
                     } ${
                       selected
-                        ? "border-brand-500 ring-2 ring-brand-500/15 shadow-md"
-                        : "border-slate-200 shadow-sm hover:border-brand-300 hover:shadow-md"
+                        ? "rounded-2xl border border-brand-500 bg-white ring-2 ring-brand-500/15 shadow-md transition-all duration-200"
+                        : "surface-interactive"
                     }`}
                   >
                     <div>
@@ -1056,19 +1056,19 @@ export function CategoryExplorer({
                       </p>
 
                       {/* 4~5 個關鍵規格標籤（緊湊單次呈現） */}
-                      <div className="mt-3 grid grid-cols-2 gap-1.5 sm:grid-cols-3">
+                      <div className="mt-3.5 grid grid-cols-2 gap-1.5 sm:grid-cols-3">
                         {schema.cardSpecIds.map((specId) => {
                           const field = fieldMap.get(specId);
                           if (!field) return null;
                           return (
                             <div
                               key={specId}
-                              className="rounded-md bg-slate-50/90 px-2.5 py-1.5"
+                              className="rounded-lg bg-slate-50/90 px-2.5 py-2 ring-1 ring-inset ring-slate-200/50"
                             >
-                              <span className="block text-[11px] font-medium text-slate-600">
+                              <span className="block text-[11px] font-medium text-slate-500">
                                 {field.label}
                               </span>
-                              <span className="mt-0.5 block font-mono text-xs font-bold text-slate-800">
+                              <span className="mt-0.5 block font-mono text-xs font-bold text-slate-900">
                                 {formatSpecValue(product.specs[specId], field)}
                               </span>
                             </div>
@@ -1077,7 +1077,7 @@ export function CategoryExplorer({
                       </div>
 
                       {/* 1 句選購建議／注意點 */}
-                      <div className="mt-3 rounded-lg bg-brand-50/60 px-3 py-2 text-xs leading-relaxed text-slate-700">
+                      <div className="mt-3.5 rounded-lg border-l-2 border-brand-500 bg-brand-50/50 px-3 py-2 text-xs leading-relaxed text-slate-700">
                         <span className="font-bold text-brand-700">選購重點：</span>
                         {product.buyingTip}
                       </div>

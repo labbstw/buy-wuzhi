@@ -35,8 +35,8 @@ export function ProductImage({
   if (showImage && src) {
     return (
       <div
-        className={`relative flex items-center justify-center overflow-hidden rounded-xl border border-slate-100 bg-white ${
-          variant === "hero" ? "mb-5 h-48 p-4 sm:h-56" : "mb-3 h-36 p-2.5"
+        className={`studio-stage group/img relative flex items-center justify-center overflow-hidden rounded-xl ${
+          variant === "hero" ? "mb-5 h-52 p-5 sm:h-64" : "mb-3.5 h-40 p-3.5"
         }`}
       >
         <img
@@ -48,7 +48,7 @@ export function ProductImage({
           decoding="async"
           referrerPolicy="no-referrer"
           onError={() => setImgFailed(true)}
-          className="max-h-full max-w-full object-contain"
+          className="max-h-full max-w-full object-contain transition-transform duration-300 ease-out group-hover/img:scale-[1.03]"
         />
       </div>
     );

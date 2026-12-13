@@ -215,7 +215,7 @@ export default async function ProductDetailPage({
       </div>
 
       {/* 頂部總覽卡片 */}
-      <section className="mt-5 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <section className="surface-card mt-5 rounded-3xl p-6 sm:p-8">
         <ProductImage
           product={product}
           schema={schema}
@@ -259,7 +259,7 @@ export default async function ProductDetailPage({
           </div>
 
           {/* 價格與比較按鈕區塊 */}
-          <div className="flex shrink-0 flex-col gap-3 rounded-xl bg-slate-50 p-5 lg:min-w-[260px]">
+          <div className="flex shrink-0 flex-col gap-3 rounded-2xl bg-slate-50/90 p-5 ring-1 ring-inset ring-slate-200/70 lg:min-w-[270px]">
             <div>
               <span className="block text-xs font-semibold text-slate-500">
                 官方參考定價
@@ -294,7 +294,7 @@ export default async function ProductDetailPage({
             return (
               <div
                 key={specId}
-                className="rounded-lg bg-slate-50/90 p-3.5"
+                className="rounded-xl bg-slate-50/90 p-3.5 ring-1 ring-inset ring-slate-200/50"
               >
                 <span className="block text-[11px] font-medium text-slate-500">
                   {field.label}
@@ -415,7 +415,7 @@ export default async function ProductDetailPage({
       </section>
 
       {/* 完整分組規格表 */}
-      <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <section className="surface-card mt-8 rounded-3xl p-6 sm:p-8">
         <h2 className="text-xl font-extrabold text-slate-900">完整深度規格表</h2>
         <p className="mt-1 text-xs text-slate-500">
           所有欄位均依據「{schema.name}」標準 Schema 結構化整理，未標示代表原廠未公開該項數據。

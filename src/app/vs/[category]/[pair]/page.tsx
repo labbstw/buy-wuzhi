@@ -232,7 +232,7 @@ export default async function VsComparePage({
         </span>
       </div>
 
-      <header className="mt-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <header className="surface-card mt-4 rounded-3xl p-6 sm:p-8">
         <div className="inline-flex items-center gap-1.5 rounded-full bg-brand-50 px-3 py-1 text-xs font-bold text-brand-700">
           <Scale className="h-3.5 w-3.5" />
           <span>{schema.name}雙機深度對決</span>

@@ -414,11 +414,11 @@ export function AiRecommender({
       : null;
 
   return (
-    <div className="rounded-2xl border border-brand-200/80 bg-gradient-to-br from-brand-50/60 via-white to-white p-4 shadow-sm sm:p-5">
+    <div className="surface-card bg-gradient-to-br from-brand-50/50 via-white to-white p-4 ring-1 ring-brand-600/10 sm:p-5">
       <div className="flex items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white shadow-sm">
-            <Sparkles className="h-4 w-4" />
+        <div className="flex items-center gap-2.5">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-900 text-white shadow-sm ring-2 ring-brand-500/20">
+            <Sparkles className="h-4 w-4 text-brand-300" />
           </div>
           <div>
             <div className="flex flex-wrap items-center gap-2">
