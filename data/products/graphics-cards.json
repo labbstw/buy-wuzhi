@@ -1,6 +1,6 @@
 {
   "categoryId": "graphics-cards",
-  "lastUpdated": "2026-12-13T03:41:51+08:00",
+  "lastUpdated": "2026-12-13T10:33:01+08:00",
   "products": [
     {
       "id": "asus-dual-rtx4070-super",
@@ -142,19 +142,19 @@
       "categoryId": "graphics-cards",
       "brand": "GIGABYTE 技嘉",
       "model": "GeForce RTX 5050 OC Low Profile 8GB",
-      "name": "技嘉 GeForce RTX 5050 OC Low Profile 8GB 顯示卡",
-      "tagline": "半高尺寸設計，適合小型機殼與窄版主機的入門顯示卡",
-      "buyingTip": "購買前請務必確認機殼內部空間與隨附的半高檔板是否符合需求。",
+      "name": "技嘉 GeForce RTX 5050 OC Low Profile 8G 顯示卡",
+      "tagline": "半高刀卡設計，適合小尺寸機殼的效能之選",
+      "buyingTip": "購買前請務必確認機殼內部空間與隨附的半高擋板是否符合需求。",
       "msrp_twd": 14090,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "gpu_vendor": "NVIDIA",
         "vram_gb": 8,
@@ -163,12 +163,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "Low Profile 半高尺寸，相容於窄版小型機殼",
-        "配備 8GB VRAM，滿足基本遊戲與多媒體需求"
+        "尺寸精巧支援 Low Profile 半高設計",
+        "具備 8GB VRAM 應對主流遊戲與輕度創作"
       ],
       "cons": [
-        "散熱表現受限於體積，高負載下風扇轉速較高",
-        "價格相較同級產品可能稍高"
+        "散熱空間有限高負載下風扇轉速較高",
+        "售價相較一般標準尺寸略高"
       ],
       "links": {
         "shopee": null,
@@ -186,20 +186,20 @@
       "id": "gigabyte-geforce-rtx-5060-ti-aero-oc-8gd",
       "categoryId": "graphics-cards",
       "brand": "GIGABYTE 技嘉",
-      "model": "GeForce RTX 5060 Ti AERO OC-8GD",
+      "model": "GeForce RTX 5060 Ti AERO OC 8GD",
       "name": "技嘉 GeForce RTX 5060 Ti AERO OC-8GD 顯示卡",
-      "tagline": "絕美純白美學外觀，效能與顏值兼具的中階首選。",
-      "buyingTip": "白色系組機的極佳搭配，注意機殼長度相容性。",
+      "tagline": "絕美純白美學設計，創作者與白化主機首選",
+      "buyingTip": "AERO 系列主打白色系組裝，適合搭配白色主機板與機殼展現一致外觀。",
       "msrp_twd": 22590,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "gpu_vendor": "NVIDIA",
         "vram_gb": 8,
@@ -208,12 +208,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "絕佳的白色系外觀設計",
-        "具備超頻調校，效能表現更突出"
+        "質感出眾的純白外觀與金屬背板",
+        "出廠超頻設定帶來更強勁的效能表現"
       ],
       "cons": [
-        "價格較一般版本略高",
-        "8GB VRAM 在極高效負作下可能較為緊繃"
+        "白色零件通常溢價較高",
+        "長卡設計需留意機殼相容性"
       ],
       "links": {
         "shopee": null,
@@ -233,32 +233,32 @@
       "brand": "GIGABYTE 技嘉",
       "model": "GeForce RTX 5050 GAMING OC 8G",
       "name": "技嘉 GeForce RTX 5050 GAMING OC 8G 顯示卡",
-      "tagline": "三風扇強效散熱，主流玩家的穩定遊戲夥伴",
-      "buyingTip": "確認機殼長度足夠容納三風扇散熱模組。",
+      "tagline": "三風扇強效散熱，主流遊戲穩定暢玩",
+      "buyingTip": "具備 Windforce 三風扇散熱系統，適合追求低溫與安靜的玩家。",
       "msrp_twd": 14390,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "gpu_vendor": "NVIDIA",
         "vram_gb": 8,
         "recommended_psu_w": null,
         "card_length_mm": null,
-        "warranty_years": 4
+        "warranty_years": 3
       },
       "pros": [
-        "搭載 Windforce 三風扇散熱系統，溫度表現出色",
-        "具備 RGB 燈效，支援軟體同步"
+        "三風扇散熱表現優異",
+        "Gaming OC 系列體質穩定"
       ],
       "cons": [
-        "卡身較長，需注意小型機殼相容性",
-        "定位入門級距，高負載效能有其極限"
+        "卡身較長需注意機殼空間限制",
+        "價格略高於單風扇或雙風扇版本"
       ],
       "links": {
         "shopee": null,
@@ -276,20 +276,20 @@
       "id": "leadtek-winfast-geforce-rtx-5060-ti-hurricane-8g",
       "categoryId": "graphics-cards",
       "brand": "麗臺 LEADTEK",
-      "model": "WinFast GEFORCE RTX 5060 TI HURRICANE 8G",
+      "model": "WinFast GeForce RTX 5060 Ti HURRICANE 8G",
       "name": "麗臺 WinFast GEFORCE RTX 5060 TI HURRICANE 8G 顯示卡",
-      "tagline": "經典颶風散熱風扇設計，提供穩定可靠的運作效能",
-      "buyingTip": "專業與遊戲兼顧的穩定選擇，享有麗臺品牌保固支援。",
+      "tagline": "颶風雙風扇散熱，穩定耐用的實務之選",
+      "buyingTip": "麗臺顯示卡在工作站與穩定性上有良好口碑，適合兼顧遊戲與生產力使用者。",
       "msrp_twd": 19900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "gpu_vendor": "NVIDIA",
         "vram_gb": 8,
@@ -298,12 +298,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "颶風系列散熱風扇，解熱能力優異",
-        "做工紮實，運作穩定度高"
+        " HURRICANE 颶風散熱風扇配置",
+        "專業品牌背景，運作穩定"
       ],
       "cons": [
-        "外觀設計相對樸素",
-        "知名度與通路能見度較三大廠略低"
+        "外觀設計相對樸實",
+        "燈光效果較為低調"
       ],
       "links": {
         "shopee": null,
@@ -1043,32 +1043,32 @@
       "brand": "ZOTAC",
       "model": "RTX 5060 SOLO 8G",
       "name": "ZOTAC GAMING GeForce RTX 5060 SOLO 8G 顯示卡",
-      "tagline": "單風扇精巧尺寸設計，適合主流裝機玩家的 RTX 5060 顯示卡",
-      "buyingTip": "單風扇版本需注意機殼散熱與長度相容性，適合中小型機殼。",
+      "tagline": "單風扇精巧設計，滿足主流遊戲與日常創作需求。",
+      "buyingTip": "適合機殼空間有限的小型主機升級使用。",
       "msrp_twd": 16990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "gpu_vendor": "NVIDIA",
         "vram_gb": 8,
-        "recommended_psu_w": 550,
+        "recommended_psu_w": null,
         "card_length_mm": null,
         "warranty_years": 3
       },
       "pros": [
-        "體積小巧，相容多種主流與小型機殼",
-        "支援最新 NVIDIA RTX 50 系列光追與DLSS技術"
+        "單風扇尺寸小巧，相容性佳",
+        "具備新一代架構效能"
       ],
       "cons": [
-        "單風扇散熱極限較低",
-        "僅配備 8GB VRAM"
+        "散熱能力受限於單風扇配置",
+        "VRAM 容量為 8GB 稍顯保守"
       ],
       "links": {
         "shopee": null,
@@ -1088,32 +1088,32 @@
       "brand": "ZOTAC",
       "model": "RTX 5050 Twin Edge OC White Edition",
       "name": "ZOTAC GAMING GeForce RTX 5050 Twin Edge OC White Edition 顯示卡",
-      "tagline": "純白雙風扇超頻版設計，打造高顏值電競主機的好選擇",
-      "buyingTip": "純白外觀非常適合搭配白色系主機板與機殼組裝。",
+      "tagline": "絕美純白雙風扇外觀，打造高顏值白色系電競主機。",
+      "buyingTip": "組裝白色主題桌機的最佳性價比視覺配件。",
       "msrp_twd": 14290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "gpu_vendor": "NVIDIA",
-        "vram_gb": 8,
-        "recommended_psu_w": 500,
+        "vram_gb": null,
+        "recommended_psu_w": null,
         "card_length_mm": null,
         "warranty_years": 3
       },
       "pros": [
-        "搶眼的純白外觀設計",
-        "雙風扇提供良好的散熱表現"
+        "討喜的純白外型設計",
+        "雙風扇散熱表現穩定"
       ],
       "cons": [
-        "白色零組件通常價格略高",
-        "長度需留意機殼空間"
+        "部分機殼搭配需注意色差",
+        "高負載下風扇噪音表現一般"
       ],
       "links": {
         "shopee": null,
@@ -1215,6 +1215,95 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-5060-ti-gaming-trio-oc",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5060 Ti GAMING TRIO OC",
+      "name": "MSI GeForce RTX 5060 Ti 8G GAMING TRIO OC 顯示卡",
+      "tagline": "三風扇魔龍散熱設計，提供卓越的解熱能力與超頻效能。",
+      "buyingTip": "選購前請務必確認機殼內部空間長度是否足夠容納。",
+      "msrp_twd": 21990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "三風扇魔龍散熱系統極佳",
+        "出廠超頻帶來更好效能"
+      ],
+      "cons": [
+        "卡身較長對小機殼不友善",
+        "價格定位相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "inno3d-rtx-5070-twin-x2-oc-white",
+      "categoryId": "graphics-cards",
+      "brand": "INNO3D 映眾",
+      "model": "RTX 5070 TWIN X2 OC WHITE",
+      "name": "INNO3D 映眾 GeForce RTX 5070 12GB GDDR7 TWIN X2 OC WHITE 顯示卡",
+      "tagline": "白色系雙風扇設計，搭載 GDDR7 記憶體的次世代主流強卡",
+      "buyingTip": "白色控組裝純白主機的好選擇，請注意機殼內部空間與電源瓦數是否充足。",
+      "msrp_twd": 31888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 12,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用新一代 GDDR7 顯示記憶體，效能表現更優異",
+        "外觀採用討喜的純白雙風扇設計，適合白化主機搭配"
+      ],
+      "cons": [
+        "價格定位偏高",
+        "詳細尺寸與供電需求未完整標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

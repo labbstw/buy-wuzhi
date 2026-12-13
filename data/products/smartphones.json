@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-13T03:38:50+08:00",
+  "lastUpdated": "2026-12-13T10:25:26+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -375,40 +375,40 @@
       "categoryId": "smartphones",
       "brand": "Sony 索尼",
       "model": "Xperia 1 VIII",
-      "name": "Sony Xperia 1 VIII (12G/256G) 5G 智慧型手機",
-      "tagline": "旗艦影像性能再進化，256GB 容量兼顧效能與性價比。",
-      "buyingTip": "若不需要 512GB 超大容量，選擇 256GB 版本可稍微降低入手預算。",
-      "msrp_twd": 42880,
+      "name": "SONY Xperia 1 VIII (12G/512G) 5G 6.5吋智慧型手機",
+      "tagline": "512GB大容量版本，滿足您對高畫質影片與大量相片儲存的需求。",
+      "buyingTip": "推薦給需要長時間錄影或存放大量多媒體檔案的專業創作者。",
+      "msrp_twd": 45812,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "os": "Android",
-        "chipset": null,
+        "chipset": "Snapdragon 8 Elite",
         "ram_gb": 12,
-        "storage_gb": 256,
+        "storage_gb": 512,
         "screen_size_inch": 6.5,
         "refresh_rate_hz": 120,
         "telephoto_lens": true,
-        "battery_mah": null,
-        "fast_charge_w": null,
+        "battery_mah": 5000,
+        "fast_charge_w": 30,
         "wireless_charging": true,
         "ip_rating": "IP68",
-        "weight_g": null
+        "weight_g": 185
       },
       "pros": [
-        "具備旗艦級防水防塵與無線充電",
-        "120Hz 更新率提供流暢視覺體驗"
+        "512GB 大容量儲存空間免除容量焦慮",
+        "頂級日系質感設計與卓越防塵防水"
       ],
       "cons": [
-        "價格依然處於旗艦高檔位",
-        "未附帶完整硬體快充規格細節"
+        "入手價格昂貴",
+        "隨附配件精簡"
       ],
       "links": {
         "shopee": null,

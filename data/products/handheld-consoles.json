@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-13T03:41:10+08:00",
+  "lastUpdated": "2026-12-13T10:41:39+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -799,6 +799,276 @@
       "cons": [
         "儲存空間僅 512GB 需自行擴充",
         "電池容量相對較小"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rog-ally-x-rc73xa-0031az2e",
+      "categoryId": "handheld-consoles",
+      "brand": "ASUS 華碩",
+      "model": "ROG Ally X (RC73XA-0031AZ2E)",
+      "name": "ASUS 華碩 ROG Ally X 電競掌機 (RC73XA-0031AZ2E)",
+      "tagline": "大容量電池與 24GB 記憶體升級款 3C 電競掌機",
+      "buyingTip": "適合重視續航力與多工作業流暢度的重度 Windows 掌機玩家",
+      "msrp_twd": 32999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 7.0,
+        "oled_screen": false,
+        "battery_wh": 80,
+        "weight_g": 678
+      },
+      "pros": [
+        "內建 80Wh 大容量電池，大幅改善 Windows 掌機續航力",
+        "配備 24GB LPDDR5X 記憶體與 1TB SSD，效能與儲存空間充裕"
+      ],
+      "cons": [
+        "機身重量較前代略有些微增加",
+        "定價相較於標準版 ROG Ally 偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rog-ally-x20-rc74xa",
+      "categoryId": "handheld-consoles",
+      "brand": "ASUS 華碩",
+      "model": "ROG Ally X20 (RC74XA)",
+      "name": "ASUS 華碩 ROG Ally X20 20周年紀念版電競掌機 (RC74XA)",
+      "tagline": "Ryzen AI Z2 Extreme 20周年限定款高階電競掌機",
+      "buyingTip": "適合追求限量收藏價值與極致 AI 處理效能的玩家",
+      "msrp_twd": 44999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": null,
+        "oled_screen": null,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載最新 AMD Ryzen AI Z2 Extreme 處理器與 24GB 記憶體",
+        "具備 20 周年專屬紀念配色與質感設計"
+      ],
+      "cons": [
+        "紀念版本定價昂貴",
+        "數量稀少且入手難度高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-claw-a8-bz2em-012tw",
+      "categoryId": "handheld-consoles",
+      "brand": "MSI 微星",
+      "model": "Claw A8 (BZ2EM-012TW)",
+      "name": "MSI 微星 Claw A8 白色電競遊戲掌機 (BZ2EM-012TW)",
+      "tagline": "8 吋大螢幕與 AMD Ryzen Z2 Extreme 高效能掌機",
+      "buyingTip": "偏好大螢幕視覺體驗與 AMD 平台遊戲相容性的玩家最佳選擇",
+      "msrp_twd": 29999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 8.0,
+        "oled_screen": false,
+        "battery_wh": 80,
+        "weight_g": null
+      },
+      "pros": [
+        "8 吋螢幕提供比傳統 7 吋掌機更寬廣的畫面視野",
+        "搭載 Ryzen Z2 Extreme 處理器與 24GB 記憶體，遊戲效能強悍"
+      ],
+      "cons": [
+        "8 吋機身尺寸較大，攜帶收納需占更多空間",
+        "高負載發熱控制需依賴手動控制風扇轉速"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-claw-8-ai-a2vm-002tw",
+      "categoryId": "handheld-consoles",
+      "brand": "MSI 微星",
+      "model": "Claw 8 AI+ (A2VM-002TW)",
+      "name": "MSI 微星 Claw 8 AI+ 電競遊戲掌機 (A2VM-002TW)",
+      "tagline": "Intel Core Ultra 7 搭配 32GB 記憶體強效 8 吋掌機",
+      "buyingTip": "適合追求大螢幕、大容量記憶體與 Intel AI 架構效能的玩家",
+      "msrp_twd": 35999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 8.0,
+        "oled_screen": false,
+        "battery_wh": 80,
+        "weight_g": null
+      },
+      "pros": [
+        "配置高達 32GB 記憶體，運行大型 AAA 遊戲不易卡頓",
+        "採用 Intel Core Ultra 7 258V 處理器，兼具 NPU AI 運算能力"
+      ],
+      "cons": [
+        "官方建議售價突破三萬五，屬於高價位掌機",
+        "機身重量與體積較不適合長時間單手持握"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-claw-8-ex-ai-cg3em-084twy",
+      "categoryId": "handheld-consoles",
+      "brand": "MSI 微星",
+      "model": "Claw 8 EX AI+ (CG3EM-084TWY)",
+      "name": "MSI 微星 Claw 8 EX AI+ 電競掌機 (CG3EM-084TWY)",
+      "tagline": "跨界可作 Mini AI PC 的旗艦級極致效能掌機",
+      "buyingTip": "適合預算極充裕、希望掌機與迷你桌上型電腦雙用的頂級發燒友",
+      "msrp_twd": 59900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 8.0,
+        "oled_screen": null,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 Arc G3 Extreme 頂級晶片與 32GB 記憶體，運算效能極強",
+        "多功能擴充導向設計，可無縫轉換為高規格 Mini AI PC"
+      ],
+      "cons": [
+        "近六萬台幣的售價極為昂貴，性價比偏低",
+        "主要定位於極客玩家，一般遊戲玩家機能過剩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-claw-7-ai-a2vm-002tw",
+      "categoryId": "handheld-consoles",
+      "brand": "MSI 微星",
+      "model": "Claw 7 AI+ (A2VM-002TW)",
+      "name": "MSI 微星 Claw 7 AI+ 掌上型遊戲機 (A2VM-002TW)",
+      "tagline": "精巧 7 吋身形與 32GB 大記憶體平衡之作",
+      "buyingTip": "偏好輕便便攜尺寸但仍需要 32GB 高記憶體規格的玩家",
+      "msrp_twd": 29900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 7.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "7 吋體積相對輕巧，出門外帶遊玩負擔較小",
+        "搭載 Core Ultra 7 258V 處理器與 32GB 記憶體，硬體基底強大"
+      ],
+      "cons": [
+        "原廠配置 512GB SSD 容量較小，隨即安裝多款 AAA 遊戲易面臨空間不足",
+        "視覺包覆感不如 8 吋機種震撼"
       ],
       "links": {
         "shopee": null,

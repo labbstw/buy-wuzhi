@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-13T03:39:19+08:00",
+  "lastUpdated": "2026-12-13T10:25:57+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,27 +59,26 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "SONY WF-1000XM5 真無線主動式降噪藍牙耳機",
-      "tagline": "業界領先降噪技術，結合極真音質與舒適配戴體驗",
-      "buyingTip": "支援高音質 LDAC 與多點連線，尋求頂級音質與降噪表現者的旗艦之選。",
+      "name": "Sony WF-1000XM5 旗艦真無線主動式降噪藍牙耳機",
+      "tagline": "業界領先降噪技術與高解析音質，極致輕巧舒適配戴",
+      "buyingTip": "追求頂級降噪與高音質表現的真無線耳機首選，支援 LDAC 與多點連線",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": "https://store.sony.com.tw/resource/product_files/WF-1000XM5-P/WF-1000XM5-P_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "form_factor": "真無線入耳式",
         "anc_support": true,
         "transparency_mode": true,
         "bluetooth_codecs": [
           "AAC",
-          "LDAC",
-          "LC3"
+          "LDAC"
         ],
         "single_battery_hrs": 8,
         "total_battery_hrs": 24,
@@ -88,12 +87,12 @@
         "water_resistance": "IPX4"
       },
       "pros": [
-        "頂級的降噪深度與環境音表現",
-        "支援高解析 LDAC 藍牙編碼與無線充電"
+        "業界頂尖的主動降噪與通話品質",
+        "支援 LDAC 高解析藍牙編碼與無線充電"
       ],
       "cons": [
-        "官方定價相對較高",
-        "耳塞泡棉材質需定期清理與維護"
+        "價格定位較高",
+        "耳塞泡棉材質需定期清潔與耗損更換"
       ],
       "links": {
         "shopee": null,
@@ -112,43 +111,40 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "Sony WH-1000XM5 無線藍牙降噪耳罩式耳機",
-      "tagline": "頂級主動降噪與極真音質，提供全天候舒適配戴體驗。",
-      "buyingTip": "業界頂尖的降噪表現與智慧聆聽功能，商務與通勤族的旗艦首選。",
-      "msrp_twd": 11900,
+      "name": "SONY WH-1000XM5 無線藍牙降噪耳罩式耳機",
+      "tagline": "業界頂級的主動降噪與極真音質，帶來無干擾沉浸聆聽",
+      "buyingTip": "適合長時間辦公、通勤與重視降噪表現的耳罩式耳機使用者。",
+      "msrp_twd": 9400,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": "https://store.sony.com.tw/resource/product_files/WH-1000XM5-L/WH-1000XM5-L_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "form_factor": "耳罩式",
         "anc_support": true,
         "transparency_mode": true,
         "bluetooth_codecs": [
-          "AAC",
-          "LDAC"
+          "AAC"
         ],
         "single_battery_hrs": 30,
-        "total_battery_hrs": 30,
+        "total_battery_hrs": null,
         "multipoint": true,
         "wireless_charging": false,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "業界頂尖的主動降噪技術，有效隔絕環境噪音",
-        "支援 LDAC 高音質藍牙傳輸，音質細膩豐富",
-        "30小時超長續航力，滿足日常與長途旅行",
-        "全新輕量化頭帶設計，配戴舒適無壓迫感"
+        "頂級的 HD 降噪處理器 QN1 與 V1 晶片，降噪效果極佳",
+        "30小時長效續航，支援快充功能",
+        "柔軟貼合皮革設計，長時間配戴舒適"
       ],
       "cons": [
-        "耳罩無法像前代一樣進行內折收納，體積較大",
-        "不支援無線充電功能",
-        "無正式的防水防塵認證"
+        "耳罩無法像前代 XM4 一樣摺疊收納，攜帶體積較大",
+        "不支援高階的 aptX 或 LDAC 以外多元發燒編碼（僅支援 SBC、AAC、LDAC）"
       ],
       "links": {
         "shopee": null,

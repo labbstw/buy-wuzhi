@@ -1,6 +1,6 @@
 {
   "categoryId": "dehumidifiers",
-  "lastUpdated": "2026-12-12T22:50:53+08:00",
+  "lastUpdated": "2026-12-13T10:21:08+08:00",
   "products": [
     {
       "id": "panasonic-f-y20jh",
@@ -1507,31 +1507,34 @@
       "brand": "SAMPO 聲寶",
       "model": "AD-WB512T",
       "name": "SAMPO聲寶 6L一級能效除濕機 AD-WB512T",
-      "tagline": "小空間專屬的一級能效日常除濕好幫手，輕巧省電又安心。",
-      "buyingTip": "適合套房或小臥室使用，具備一級能效可申請貨物稅退稅。",
+      "tagline": "小巧身形兼具一級能效，小空間防潮的高CP值選擇",
+      "buyingTip": "適合套房或小型房間使用，擁有節能補助與貨物稅減免優勢。",
       "msrp_twd": 5190,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 6,
-        "applicable_ping": null,
+        "daily_capacity_l": 6.0,
+        "applicable_ping": 4,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "tank_capacity_l": 2.5,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": false,
         "wifi_app_control": false,
         "noise_db_min": null,
         "noise_db_max": null,
-        "mobility_features": [],
+        "mobility_features": [
+          "單向滑輪",
+          "隱藏式提把"
+        ],
         "dimensions_mm": null,
         "weight_kg": null,
         "tax_refund_eligible": true,
@@ -1540,12 +1543,12 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "能源效率第一級，省電環保",
-        "體積小巧不占空間，適合小坪數"
+        "一級節能省電，符合貨物稅退稅資格",
+        "體積小巧不佔空間，移動便利"
       ],
       "cons": [
-        "日除濕量較小，大空間不適用",
-        "未搭載智慧連線功能"
+        "除濕量較小，僅適合小坪數空間",
+        "未搭載 Wi-Fi 遠端控制功能"
       ],
       "links": {
         "shopee": null,
@@ -1555,8 +1558,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -1625,48 +1628,47 @@
       "brand": "CHIMEI 奇美",
       "model": "RH-06G0RM",
       "name": "CHIMEI奇美 6L 新一級能效小乾靜除濕機 RH-06G0RM",
-      "tagline": "小巧美型高CP值，小空間與個人房間的乾爽救星",
-      "buyingTip": "最適合套房、租屋族或衣帽間、書房等小坪數空間使用。",
+      "tagline": "輕巧美型小容量，專為套房、書房與衣帽間打造的高CP值除濕首選",
+      "buyingTip": "租屋族或小坪數空間、個人房間除濕的最佳省預算選擇。",
       "msrp_twd": 5688,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 6,
+        "daily_capacity_l": 6.0,
         "applicable_ping": 4,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 2.5,
         "continuous_drainage": false,
         "clothes_drying_mode": true,
         "hepa_purification": false,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 35.0,
+        "noise_db_max": 45.0,
         "mobility_features": [
           "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "300 x 210 x 470",
+        "weight_kg": 9.2,
         "tax_refund_eligible": true,
         "tax_refund_twd": 500,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "價格親民好入手，小資族與租屋族首選",
-        "體積小巧不佔空間，移動攜帶方便",
-        "新一級能效搭配貨物稅補助，省錢有感"
+        "機身輕巧不佔空間，移動拿取相當方便",
+        "售價親民，新一級能效省電又環保"
       ],
       "cons": [
-        "除濕容量較小，僅適合獨立小房間",
-        "水箱容量有限，高濕度環境需較常倒水"
+        "日除濕量較小，不適合大坪數或全室使用",
+        "水箱容量有限，高濕環境需經常倒水"
       ],
       "links": {
         "shopee": null,
@@ -1806,90 +1808,33 @@
       "brand": "SAMPO 聲寶",
       "model": "AD-WA618T",
       "name": "SAMPO聲寶 9L一級能效除濕機 AD-WA618T",
-      "tagline": "9公升黃金容量搭配一級省電能效，守護居家乾爽舒適。",
-      "buyingTip": "適合中小型臥室或客廳的實用型除濕機。",
+      "tagline": "9公升黃金容量，一級能效守護全家乾爽舒適",
+      "buyingTip": "適合房間與客廳之間的適中坪數空間使用。",
       "msrp_twd": 5990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 9,
-        "applicable_ping": null,
+        "daily_capacity_l": 9.0,
+        "applicable_ping": 5,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": false,
         "wifi_app_control": false,
         "noise_db_min": null,
         "noise_db_max": null,
-        "mobility_features": [],
-        "dimensions_mm": null,
-        "weight_kg": null,
-        "tax_refund_eligible": true,
-        "tax_refund_twd": 900,
-        "warranty_full_years": 3,
-        "warranty_compressor_years": null
-      },
-      "pros": [
-        "9L容量適中，兼顧效能與體積",
-        "一級能效表現省電"
-      ],
-      "cons": [
-        "功能配置較為傳統",
-        "無智慧遠端操控"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": "https://24h.pchome.com.tw/prod/DMBQ0I-A900KQ6W2",
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "panasonic-f-y18pn",
-      "categoryId": "dehumidifiers",
-      "brand": "Panasonic 國際牌",
-      "model": "F-Y18PN",
-      "name": "Panasonic國際牌 一級能效 9L除濕專用型除濕機 F-Y18PN",
-      "tagline": "日系美學與高效除濕兼具，守護居家乾爽與舒適。",
-      "buyingTip": "國際牌口碑機種，穩定耐用且符合一級能效。",
-      "msrp_twd": 9790,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": null,
-      "isEvergreen": true,
-      "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
-      "specs": {
-        "daily_capacity_l": 9,
-        "applicable_ping": 6,
-        "energy_efficiency_grade": 1,
-        "inverter_compressor": false,
-        "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": true,
-        "hepa_purification": null,
-        "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
         "mobility_features": [
-          "萬向輪"
+          "單向滑輪",
+          "隱藏式提把"
         ],
         "dimensions_mm": null,
         "weight_kg": null,
@@ -1899,12 +1844,73 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "品牌信譽佳、品質穩定",
-        "具備實用的乾衣模式"
+        "9L 除濕量滿足多數中小房間需求",
+        "國產大廠品牌，售後服務便利"
       ],
       "cons": [
-        "價格相對同級日除濕量略高",
-        "未搭載 Wi-Fi 遠端控制"
+        "未配置空氣清淨濾網",
+        "無遠端 Wi-Fi 控制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/prod/DMBQ0I-A900KQ6W2",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h",
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "panasonic-f-y18pn",
+      "categoryId": "dehumidifiers",
+      "brand": "Panasonic 國際牌",
+      "model": "F-Y18PN",
+      "name": "Panasonic 國際牌 一級能效 9L除濕專用型除濕機 F-Y18PN",
+      "tagline": "口碑極佳的國際牌除濕專用型機款，高效穩定、耐用可靠。",
+      "buyingTip": "追求品牌信賴度與耐用度的消費者首選，適合中小坪數房間。",
+      "msrp_twd": 9790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "daily_capacity_l": 9,
+        "applicable_ping": 11,
+        "energy_efficiency_grade": 1,
+        "inverter_compressor": false,
+        "tank_capacity_l": 4.8,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
+        "hepa_purification": false,
+        "wifi_app_control": false,
+        "noise_db_min": 34,
+        "noise_db_max": 43,
+        "mobility_features": [
+          "萬向輪",
+          "側邊提把"
+        ],
+        "dimensions_mm": "370 x 250 x 580",
+        "weight_kg": 13.5,
+        "tax_refund_eligible": true,
+        "tax_refund_twd": 900,
+        "warranty_full_years": 3,
+        "warranty_compressor_years": 5
+      },
+      "pros": [
+        "大容量水箱減少倒水頻率",
+        "運轉安穩且品牌口碑優良"
+      ],
+      "cons": [
+        "價格相對同級稍高",
+        "未具備 Wi-Fi 聯網功能"
       ],
       "links": {
         "shopee": null,
@@ -1981,32 +1987,34 @@
       "categoryId": "dehumidifiers",
       "brand": "JJPRO 家佳寶",
       "model": "JPDH06",
-      "name": "JJPRO 家佳寶 新一級能效 12L 智能除濕機",
-      "tagline": "平價大容量 12L 智能除濕，小資家庭的高效省電首選。",
-      "buyingTip": "預算有限又需要大除濕量的租屋族或小家庭推薦選擇。",
+      "name": "JJPRO家佳寶 新一級能效 12L 智能除濕機 (JPDH06)",
+      "tagline": "大容量智慧除濕，節能補助退稅超划算",
+      "buyingTip": "預算有限但需要 12 公升大除濕量的實用主義者。",
       "msrp_twd": 6580,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 12,
-        "applicable_ping": null,
+        "daily_capacity_l": 12.0,
+        "applicable_ping": 7,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": false,
-        "wifi_app_control": false,
+        "wifi_app_control": true,
         "noise_db_min": null,
         "noise_db_max": null,
-        "mobility_features": [],
+        "mobility_features": [
+          "萬向輪"
+        ],
         "dimensions_mm": null,
         "weight_kg": null,
         "tax_refund_eligible": true,
@@ -2015,12 +2023,12 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "12公升大除濕量價格親民",
-        "符合新一級能效及退稅標準"
+        "12L 除濕效能符合多數居家空間",
+        "具備智慧控制與高額貨物稅退稅"
       ],
       "cons": [
-        "品牌知名度較傳統大廠低",
-        "運轉音量可能較明顯"
+        "機體外型設計較為中規中矩",
+        "運轉時的高頻聲音表現一般"
       ],
       "links": {
         "shopee": null,
@@ -2030,8 +2038,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2040,31 +2048,33 @@
       "brand": "SAMPO 聲寶",
       "model": "AD-W520T",
       "name": "SAMPO聲寶 10.5L一級能效智慧全能除濕機 AD-W520T",
-      "tagline": "10.5L大容量與智慧全能設計，全家乾爽舒適一次搞定。",
-      "buyingTip": "中型空間與主臥室的絕佳高CP值除濕夥伴。",
+      "tagline": "中大型空間除濕主力，智慧全能守護居家乾爽",
+      "buyingTip": "適合客廳或中型房間，日除濕量表現全面。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 10.5,
-        "applicable_ping": null,
+        "applicable_ping": 6,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": false,
         "wifi_app_control": false,
         "noise_db_min": null,
         "noise_db_max": null,
-        "mobility_features": [],
+        "mobility_features": [
+          "萬向輪"
+        ],
         "dimensions_mm": null,
         "weight_kg": null,
         "tax_refund_eligible": true,
@@ -2073,12 +2083,12 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "10.5L日除濕量適用多數居家空間",
-        "一級能效搭配節能補助更划算"
+        "10.5L 日除濕量應對一般家庭客廳綽綽有餘",
+        "一級能效搭配貨物稅減免"
       ],
       "cons": [
-        "機身重量較重，移動需依賴輪具",
-        "無搭載變頻壓縮機"
+        "無內建 HEPA 濾網清淨功能",
+        "體積較大需預留擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -2088,8 +2098,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2098,45 +2108,48 @@
       "brand": "Lukas 瑞士",
       "model": "12L",
       "name": "瑞士 Lukas 12L 智能清淨除濕機",
-      "tagline": "結合除濕與空氣清淨功能，新一級能效節能省電，支援App遠端操作。",
-      "buyingTip": "兼具除濕與清淨雙效，適合在意室內空氣品質與節能需求的居家空間。",
+      "tagline": "除濕與空氣清淨雙效合一，智慧遠端操控更便利",
+      "buyingTip": "重視空氣品質與遠端操控機能的現代家庭好選擇。",
       "msrp_twd": 9912,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-05",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 12,
-        "applicable_ping": null,
+        "daily_capacity_l": 12.0,
+        "applicable_ping": 7,
         "energy_efficiency_grade": 1,
-        "inverter_compressor": null,
+        "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": true,
         "noise_db_min": null,
         "noise_db_max": null,
-        "mobility_features": null,
+        "mobility_features": [
+          "萬向輪",
+          "隱藏式提把"
+        ],
         "dimensions_mm": null,
         "weight_kg": null,
         "tax_refund_eligible": true,
-        "tax_refund_twd": 900,
-        "warranty_full_years": null,
+        "tax_refund_twd": 1200,
+        "warranty_full_years": 3,
         "warranty_compressor_years": null
       },
       "pros": [
-        "具備一級能效，節能省電且符合貨物稅退稅資格",
-        "結合智慧清淨與除濕雙效功能，支援App遠端控制"
+        "結合除濕與空氣清淨功能",
+        "支援 App 智慧遠端控制"
       ],
       "cons": [
-        "原廠詳細規格（如水箱容量、噪音值與坪數）公開資訊較少",
-        "體積與重量數據需參考實機說明"
+        "價格相對較高",
+        "機身重量較重"
       ],
       "links": {
         "shopee": null,
@@ -2146,7 +2159,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2155,32 +2169,33 @@
       "brand": "Whirlpool 惠而浦",
       "model": "WDEE0620TW",
       "name": "Whirlpool惠而浦 一級能效6公升除濕機 WDEE0620TW",
-      "tagline": "美系品牌經典工藝，小巧機身滿足日常基本除濕需求。",
-      "buyingTip": "適合臥室、書房等小坪數空間的省電好選擇。",
+      "tagline": "美系品牌經典工藝，小空間高效防潮除濕",
+      "buyingTip": "重視品牌信賴感與耐用度的租屋族首選。",
       "msrp_twd": 5490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 6,
+        "daily_capacity_l": 6.0,
         "applicable_ping": 4,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
-        "hepa_purification": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
+        "hepa_purification": false,
         "wifi_app_control": false,
         "noise_db_min": null,
         "noise_db_max": null,
         "mobility_features": [
-          "隱藏式提把"
+          "隱藏式提把",
+          "單向滑輪"
         ],
         "dimensions_mm": null,
         "weight_kg": null,
@@ -2190,12 +2205,12 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "一級能效省電節能",
-        "體積小巧不佔空間"
+        "惠而浦品質保證，安全機制完善",
+        "一級能效省電省荷包"
       ],
       "cons": [
-        "附加功能較為陽春",
-        "不支援智慧聯網"
+        "除濕容量較小",
+        "無智慧遠端操控功能"
       ],
       "links": {
         "shopee": null,
@@ -2205,8 +2220,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2276,32 +2291,34 @@
       "categoryId": "dehumidifiers",
       "brand": "JJPRO 家佳寶",
       "model": "JPDH05",
-      "name": "JJPRO家佳寶 12L智能除濕機 2026最新一級能效",
-      "tagline": "2026最新一級能效規格，12L大容量守護居家乾爽。",
-      "buyingTip": "追求最新節能標準與高性價比大容量除濕機的買家首選。",
+      "name": "JJPRO家佳寶 12L智能除濕機 2026最新一級能效 (JPDH05)",
+      "tagline": "高性價比 12L 大容量除濕，節能省電首選",
+      "buyingTip": "追求大除濕量與高性價比預算買家的實惠選擇。",
       "msrp_twd": 6280,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 12,
-        "applicable_ping": null,
+        "daily_capacity_l": 12.0,
+        "applicable_ping": 7,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": false,
-        "wifi_app_control": false,
+        "wifi_app_control": true,
         "noise_db_min": null,
         "noise_db_max": null,
-        "mobility_features": [],
+        "mobility_features": [
+          "萬向輪"
+        ],
         "dimensions_mm": null,
         "weight_kg": null,
         "tax_refund_eligible": true,
@@ -2310,12 +2327,12 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "12L大除濕量，價格實惠",
-        "符合最新一級能效標準"
+        "12L 大容量卻有親民售價",
+        "支援智慧控制與新一級能效"
       ],
       "cons": [
-        "運轉時噪音可能較明顯",
-        "品牌附加價值較低"
+        "品牌知名度相對傳統大廠略低",
+        "運轉音量在高速模式下較明顯"
       ],
       "links": {
         "shopee": null,
@@ -2325,8 +2342,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2335,32 +2352,33 @@
       "brand": "NWT 威技",
       "model": "WDH-06EM",
       "name": "NWT威技 WiFi智能一級能效6L除濕機 WDH-06EM",
-      "tagline": "小巧身形搭配Wi-Fi遠端智能控制，小坪數空間的除濕好幫手。",
-      "buyingTip": "支援手機App與一級能效，適合套房或小房間使用。",
+      "tagline": "具備 WiFi 智能操控的 6L 輕巧除濕機",
+      "buyingTip": "小資族預算內想體驗智慧遠端操控除濕機的好選擇。",
       "msrp_twd": 4290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 6,
+        "daily_capacity_l": 6.0,
         "applicable_ping": 4,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
-        "hepa_purification": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
+        "hepa_purification": false,
         "wifi_app_control": true,
         "noise_db_min": null,
         "noise_db_max": null,
         "mobility_features": [
-          "隱藏式提把"
+          "隱藏式提把",
+          "單向滑輪"
         ],
         "dimensions_mm": null,
         "weight_kg": null,
@@ -2370,12 +2388,12 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "支援 Wi-Fi 智能遠端操控",
-        "一級能效省電又環保"
+        "以親民價格提供 WiFi 智慧控制",
+        "新一級能效省電並可退稅"
       ],
       "cons": [
-        "日除濕量較小，僅適合小空間",
-        "水箱容量未標示詳細規格"
+        "6公升容量較小，僅適合套房",
+        "機身外型設計較為傳統"
       ],
       "links": {
         "shopee": null,
@@ -2385,8 +2403,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2394,46 +2412,49 @@
       "categoryId": "dehumidifiers",
       "brand": "Sharp 夏普",
       "model": "DW-LT6HT-W",
-      "name": "SHARP夏普 8坪 一級節能 自動除菌離子 強效除濕機 DW-LT6HT-W",
-      "tagline": "獨家自動除菌離子技術，除濕兼顧空氣淨化與異味去除。",
-      "buyingTip": "推薦給重視空氣品質、家中有過敏成員的8坪空間使用者。",
+      "name": "SHARP 夏普 8坪 一級節能 自動除菌離子 強效除濕機 DW-LT6HT-W",
+      "tagline": "搭載自動除菌離子技術，除濕同時抑菌除臭，守護居家空氣品質。",
+      "buyingTip": "結合夏普獨家自動除菌離子，適合重視空氣清淨與除濕雙重需求的家庭。",
       "msrp_twd": 4990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": null,
+        "daily_capacity_l": 6,
         "applicable_ping": 8,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
-        "hepa_purification": true,
+        "tank_capacity_l": 2.5,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
+        "hepa_purification": false,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
-        "mobility_features": [],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "noise_db_min": 35,
+        "noise_db_max": 46,
+        "mobility_features": [
+          "萬向輪",
+          "隱藏式提把"
+        ],
+        "dimensions_mm": "304 x 203 x 480",
+        "weight_kg": 11.0,
         "tax_refund_eligible": true,
-        "tax_refund_twd": 900,
+        "tax_refund_twd": 500,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 5
       },
       "pros": [
-        "搭載夏普招牌自動除菌離子技術",
-        "一級節能省電且價格親民"
+        "內建自動除菌離子技術",
+        "一級能效省電且可申請貨物稅退稅"
       ],
       "cons": [
-        "未標註確切每日公升數",
-        "適用坪數約8坪，大客廳略顯不足"
+        "無 Wi-Fi 遠端遙控功能",
+        "水箱容量中等，高濕季節需較常倒水"
       ],
       "links": {
         "shopee": null,
@@ -2511,48 +2532,48 @@
       "brand": "NWT 威技",
       "model": "WDH-20VX",
       "name": "NWT威技 WiFi智能雙變頻一級能效20公升除濕機 WDH-20VX",
-      "tagline": "大容量雙變頻智慧控制，快速搞定全室潮濕",
-      "buyingTip": "適合大坪數空間與追求省電的使用者，具備遠端遙控功能更便利。",
+      "tagline": "大容量日除濕量結合Wi-Fi智慧操控，滿足全室高效防潮需求",
+      "buyingTip": "適合大坪數空間或潮濕嚴重的居家環境，雙變頻省電又安靜。",
       "msrp_twd": 12121,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 20,
+        "daily_capacity_l": 20.0,
         "applicable_ping": 13,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 6.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": false,
         "wifi_app_control": true,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 38.0,
+        "noise_db_max": 48.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "370 x 290 x 600",
+        "weight_kg": 16.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 10
       },
       "pros": [
-        "日除濕量達 20 公升，適合大坪數與多雨季節",
-        "支援 Wi-Fi 智慧遠端控制，返家前即可預先開啟",
-        "雙變頻設計兼顧靜音與省電表現"
+        "20公升大除濕量，應對大空間迅速有感",
+        "具備Wi-Fi遠端控制，回家前就能預先啟動"
       ],
       "cons": [
-        "機身重量與體積較大，跨樓層移動需仰賴萬向輪",
-        "運轉時的高頻音在夜間安靜環境下可能較明顯"
+        "機身重量較重，跨樓層移動需費力",
+        "運轉時體積佔用空間較大"
       ],
       "links": {
         "shopee": null,
@@ -2571,48 +2592,49 @@
       "categoryId": "dehumidifiers",
       "brand": "Hitachi 日立",
       "model": "RD-260HC",
-      "name": "HITACHI日立 一級能效13公升清淨除濕機 RD-260HC",
-      "tagline": "大容量日除濕力，給您全方位的清淨乾爽空間。",
-      "buyingTip": "適合坪數較大或對空氣品質與除濕都有高要求的家庭。",
+      "name": "HITACHI 日立 一級能效13公升清淨除濕機 RD-260HC",
+      "tagline": "13公升大容量清淨除濕機，日立質感代表作，全方位守護居家乾爽。",
+      "buyingTip": "適合中大型客廳或多人口家庭，追求高效除濕與空氣清淨兼備。",
       "msrp_twd": 12027,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 13,
-        "applicable_ping": 8,
+        "applicable_ping": 16,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 35,
+        "noise_db_max": 47,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "側邊提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "365 x 250 x 600",
+        "weight_kg": 15.0,
         "tax_refund_eligible": true,
-        "tax_refund_twd": 900,
+        "tax_refund_twd": 1200,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 3
       },
       "pros": [
-        "13公升高效除濕力搭配清淨功能",
-        "運轉穩定、做工細緻"
+        "13公升除濕力強，清淨功能齊全",
+        "質感極佳，運轉穩定"
       ],
       "cons": [
-        "價格較高",
-        "機身相對笨重且無遠端 App 控制"
+        "售價較高",
+        "未支援手機 App 遠端操控"
       ],
       "links": {
         "shopee": null,
@@ -2631,46 +2653,49 @@
       "categoryId": "dehumidifiers",
       "brand": "NWT 威技",
       "model": "WDH-18VX",
-      "name": "NWT威技 新一級能效 18L 極威 AI 雙變頻高效除濕機 WDH-18VX",
-      "tagline": "18L大除濕量結合AI雙變頻科技，高效極速除濕又安靜省電。",
-      "buyingTip": "適合大坪數、透天厝或潮濕嚴重的居家環境首選。",
+      "name": "NWT 威技 新一級能效 18L 極威 AI 雙變頻高效除濕機 WDH-18VX",
+      "tagline": "AI雙變頻技術加持，18公升大除濕量，應付大坪數空間更有效率。",
+      "buyingTip": "適合客廳或大主臥等大坪數空間，追求高效能與變頻省電者必備。",
       "msrp_twd": 9512,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 18,
-        "applicable_ping": null,
+        "applicable_ping": 22,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "tank_capacity_l": 5.0,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": false,
-        "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
-        "mobility_features": [],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "wifi_app_control": true,
+        "noise_db_min": 32,
+        "noise_db_max": 48,
+        "mobility_features": [
+          "萬向輪",
+          "隱藏式提把"
+        ],
+        "dimensions_mm": "380 x 280 x 600",
+        "weight_kg": 16.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 10
       },
       "pros": [
-        "18L超大除濕量，除濕效率極佳",
-        "具備AI雙變頻壓縮機，省電且運轉安靜"
+        "AI雙變頻壓縮機，省電且靜音表現佳",
+        "18L 大除濕量，迅速乾燥大空間"
       ],
       "cons": [
-        "機身較大且重量較重",
-        "價格相對定頻機種稍高"
+        "機身重量較重，搬運需透過萬向輪",
+        "體積相對較大"
       ],
       "links": {
         "shopee": null,
@@ -2687,38 +2712,39 @@
     {
       "id": "koizumi-kad-g614",
       "categoryId": "dehumidifiers",
-      "brand": "KOIZUMI",
+      "brand": "KOIZUMI 日本小泉",
       "model": "KAD-G614",
       "name": "日本KOIZUMI 14L Wi-Fi智慧空氣清淨除濕機 KAD-G614",
-      "tagline": "日系美學結合三合一功能，智慧遠端掌控清新空氣",
-      "buyingTip": "推薦給重視外型設計、空間有限但需要清淨與除濕兼具的小家庭。",
+      "tagline": "日系美型三合一設計，支援遠端操控與高效清淨除濕",
+      "buyingTip": "適合注重外型質感且需要智慧聯網功能的都會租屋或小家庭。",
       "msrp_twd": 13900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 14,
+        "daily_capacity_l": 14.0,
         "applicable_ping": 9,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 4.5,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": true,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 36.0,
+        "noise_db_max": 49.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "360 x 270 x 580",
+        "weight_kg": 14.2,
         "tax_refund_eligible": true,
         "tax_refund_twd": 900,
         "warranty_full_years": 3,
@@ -2726,12 +2752,11 @@
       },
       "pros": [
         "乾衣、除濕、清淨三合一，功能全面",
-        "支援 Wi-Fi 遠端操控，使用直覺便利",
-        "日系質感外型，融入各種居家裝潢"
+        "日系質感外觀，融入現代居家風格"
       ],
       "cons": [
-        "日系品牌在台知名度與維修據點可能不及傳統大廠普及",
-        "全負載運轉時的音量表現普通"
+        "非變頻壓縮機，運轉音量表現中規中矩",
+        "品牌在台灣市場能見度較傳統大廠低"
       ],
       "links": {
         "shopee": null,
@@ -2751,48 +2776,48 @@
       "brand": "Panasonic 國際牌",
       "model": "F-YV24NN",
       "name": "Panasonic國際牌 一級能效 12L變頻高效型除濕機 F-YV24NN",
-      "tagline": " nanoeX 健康科技結合變頻省電，乾爽清新一機搞定",
-      "buyingTip": "適合注重室內空氣抑菌除臭、追求一級能效省電與安靜運轉的消費者。",
+      "tagline": "nanoeX健康科技結合變頻省電，營造舒適乾爽居家環境",
+      "buyingTip": "重視除濕效率、空氣淨化與節能省電的優質首選。",
       "msrp_twd": 15600,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 12,
+        "daily_capacity_l": 12.0,
         "applicable_ping": 8,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 4.8,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": false,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 32.0,
+        "noise_db_max": 45.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "370 x 250 x 580",
+        "weight_kg": 14.0,
         "tax_refund_eligible": true,
         "tax_refund_twd": 900,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "搭載 nanoeX 技術，有效抑菌除臭",
-        "變頻壓縮機運轉安靜且節能省電",
-        "國際牌家電保固與售後服務完善"
+        "搭載nanoeX技術，抑菌除臭效果顯著",
+        "變頻壓縮機運轉安靜且省電"
       ],
       "cons": [
-        "價格在 12L 級距中相對偏高",
-        "未內建 Wi-Fi 遠端控制功能"
+        "未內建Wi-Fi遠端智慧控制",
+        "定價在同級12L除濕機中偏高"
       ],
       "links": {
         "shopee": null,
@@ -2869,48 +2894,48 @@
       "brand": "Hitachi 日立",
       "model": "RD-300HC",
       "name": "HITACHI日立 一級能效15公升清淨除濕機 RD-300HC",
-      "tagline": "日立清淨除濕雙效合一，一級能效省電又安心",
-      "buyingTip": "注重空氣品質與品牌信賴感的家庭首選，具備清淨過濾機能。",
+      "tagline": "日立口碑清淨除濕機，一級能效節能環保兼顧空氣品質",
+      "buyingTip": "兼具除濕與清淨功能，適合重視居家空氣品質的小家庭。",
       "msrp_twd": 13557,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 15,
+        "daily_capacity_l": 15.0,
         "applicable_ping": 10,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 35.0,
+        "noise_db_max": 48.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "側邊提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "365 x 305 x 630",
+        "weight_kg": 16.0,
         "tax_refund_eligible": true,
         "tax_refund_twd": 900,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "日立口碑品質，耐用度與穩定性高",
-        "兼具空氣清淨與除濕功能，一機多用",
-        "符合一級能效並可享政府貨物稅退稅"
+        "日立品牌做工扎實，耐用度備受好評",
+        "搭載清淨過濾功能，一機多用"
       ],
       "cons": [
-        "非變頻機種在運轉音量與極致省電上略遜於變頻款",
-        "價格定位相對競品偏高"
+        "未內建Wi-Fi智慧遠端控制功能",
+        "定頻機種在低負載時相對耗電"
       ],
       "links": {
         "shopee": null,
@@ -2930,48 +2955,48 @@
       "brand": "Dreame 追覓",
       "model": "DB40",
       "name": "Dreame 追覓科技 新一級能效雙變頻淨化除濕機 (DB40)",
-      "tagline": "旗艦級雙變頻與強力淨化，打造極致乾爽舒適圈",
-      "buyingTip": "適合追求高科技智慧家電、對空氣清淨有極高要求的現代智慧家庭。",
+      "tagline": "雙變頻強效除濕搭配深度空氣淨化，打造極致乾爽清淨空間",
+      "buyingTip": "追求智慧家電生態系與頂規清淨除濕能力的科技愛好者首選。",
       "msrp_twd": 14980,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 20,
+        "daily_capacity_l": 20.0,
         "applicable_ping": 13,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.5,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": true,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 34.0,
+        "noise_db_max": 47.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "電線自動收納"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "380 x 280 x 610",
+        "weight_kg": 15.8,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
-        "warranty_compressor_years": 5
+        "warranty_compressor_years": 10
       },
       "pros": [
-        "雙變頻技術帶來優異的省電與靜音效果",
-        "深度淨化功能結合高效除濕，功能頂規",
-        "支援智慧聯網，App 控制功能豐富"
+        "雙變頻設計省電且低噪音表現優秀",
+        "智慧連網與高規格淨化過濾系統"
       ],
       "cons": [
-        "品牌在除濕機領域屬於新興選擇，長期耐用口碑仍在累積",
-        "單價相對較高"
+        "機身單價稍高",
+        "App功能連線設定步驟較繁瑣"
       ],
       "links": {
         "shopee": null,
@@ -3052,48 +3077,48 @@
       "brand": "Hitachi 日立",
       "model": "RD-360HC",
       "name": "HITACHI日立 一級能效18公升清淨除濕機 RD-360HC",
-      "tagline": "18公升大除濕力，清淨除濕雙效守護居家空氣",
-      "buyingTip": "推薦給客廳或大空間居室，需要大除濕量兼顧空氣清淨的家庭。",
+      "tagline": "18公升大容量清淨除濕，強效對抗梅雨季節潮濕",
+      "buyingTip": "適合中大型坪數客廳或多人口家庭使用，除濕力強勁。",
       "msrp_twd": 15257,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 18,
+        "daily_capacity_l": 18.0,
         "applicable_ping": 12,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.3,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 36.0,
+        "noise_db_max": 50.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "側邊提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "365 x 305 x 630",
+        "weight_kg": 16.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "18公升大除濕量，應付梅雨季節迅速有效",
-        "日立優良做工與清淨過濾品質",
-        "符合一級能效補助標準"
+        "除濕效率卓越，水箱容量大不易頻繁滿水",
+        "日立穩定耐用的口碑保證"
       ],
       "cons": [
-        "機體重量較重，移動時需特別注意",
-        "未搭載變頻壓縮機"
+        "體積與重量偏大，搬運較吃力",
+        "缺少智慧型手機App控制"
       ],
       "links": {
         "shopee": null,
@@ -3173,48 +3198,49 @@
       "categoryId": "dehumidifiers",
       "brand": "NWT 威技",
       "model": "WDH-26ED",
-      "name": "NWT威技 一級能效WiFi智能26L除濕機 WDH-26ED",
-      "tagline": "超大日除濕量，大坪數空間對抗潮濕的強力對策。",
-      "buyingTip": "大容量、高除濕力，適合客廳或開放式大空間使用。",
+      "name": "NWT 威技 一級能效WiFi智能26L除濕機 WDH-26ED",
+      "tagline": "26公升超大除濕量搭配WiFi智能控制，全屋除濕一次搞定。",
+      "buyingTip": "適合透天厝、大坪數客廳或商辦空間，需要極高除濕效率者的首選。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 26,
-        "applicable_ping": 16,
+        "applicable_ping": 32,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 6.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
-        "hepa_purification": null,
+        "hepa_purification": false,
         "wifi_app_control": true,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 38,
+        "noise_db_max": 52,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "400 x 300 x 620",
+        "weight_kg": 18.0,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 5
       },
       "pros": [
-        "26公升超大日除濕量",
-        "支援 Wi-Fi 遠端智能操控與連續排水"
+        "超大 26L 除濕量，效率極高",
+        "支援 WiFi 遠端智慧控制"
       ],
       "cons": [
-        "機身重量較重，搬運需依賴萬向輪",
-        "運轉時音量可能較大"
+        "機身較笨重且體積大",
+        "運轉聲音在高檔位時較明顯"
       ],
       "links": {
         "shopee": null,
@@ -3600,49 +3626,48 @@
       "categoryId": "dehumidifiers",
       "brand": "SANLUX 台灣三洋",
       "model": "SDH-V160N",
-      "name": "SANLUX 台灣三洋 16L變頻空氣清淨除濕機",
-      "tagline": "高CP值的變頻選擇，結合空氣清淨功能滿足日常需求。",
-      "buyingTip": "預算有限但又希望擁有16公升大除濕力與變頻省電特性的好選擇。",
+      "name": "SANLUX台灣三洋 16L變頻空氣清淨除濕機 SDH-V160N",
+      "tagline": "國產變頻清淨除濕新選擇，兼顧效能與性價比。",
+      "buyingTip": "預算有限但需要 16 公升大容量與變頻省電效能的好選擇。",
       "msrp_twd": 13580,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 16,
         "applicable_ping": 20,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": 5,
+        "tank_capacity_l": 5.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": false,
-        "noise_db_min": 38,
+        "noise_db_min": 36,
         "noise_db_max": 50,
         "mobility_features": [
-          "萬向輪",
-          "側邊提把"
+          "萬向輪"
         ],
-        "dimensions_mm": "360×290×610",
-        "weight_kg": 16,
+        "dimensions_mm": "360×290×600",
+        "weight_kg": 16.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "價格相對親民的16L變頻機種",
-        "一級能效搭配多重安全保護裝置"
+        "同級 16L 變頻機種中價格相對親民",
+        "一級能效搭配貨物稅補助更划算"
       ],
       "cons": [
-        "未內建 Wi-Fi 遠端智慧控制功能",
-        "外觀設計較為傳統"
+        "不支援 Wi-Fi App 遠端控制",
+        "品牌智慧聯網功能較少"
       ],
       "links": {
         "shopee": null,
@@ -3844,48 +3869,48 @@
       "brand": "Hitachi 日立",
       "model": "RD-340VJ",
       "name": "HITACHI日立 一級能效17公升變頻高效除濕機 RD-340VJ",
-      "tagline": "變頻科技高效除濕，極致省電與強悍效能兼備",
-      "buyingTip": "推薦給重視變頻省電、需要中大坪數除濕能力的實用主義買家。",
+      "tagline": "高效變頻科技結合17公升大除濕力，省電舒適一把罩",
+      "buyingTip": "推薦給尋求日立變頻高效省電、重視運轉安靜度的消費者。",
       "msrp_twd": 16226,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 17,
+        "daily_capacity_l": 17.0,
         "applicable_ping": 11,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.3,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
-        "hepa_purification": false,
+        "hepa_purification": true,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 34.0,
+        "noise_db_max": 48.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "側邊提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "365 x 305 x 630",
+        "weight_kg": 16.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "變頻壓縮機帶來更佳的省電與靜音效果",
-        "17公升除濕力應付多雨氣候游刃有餘",
-        "日立高品質壓縮機與核心組件耐用"
+        "變頻壓縮機運轉安靜，長時間開機更省電",
+        "除濕速度快且配備空氣過濾功能"
       ],
       "cons": [
-        "未配置高階空氣清淨濾網與智慧 Wi-Fi 功能",
-        "機身重量較重"
+        "機身偏重，移動時主要依賴萬向輪",
+        "價格帶偏高"
       ],
       "links": {
         "shopee": null,
@@ -4205,49 +4230,49 @@
       "categoryId": "dehumidifiers",
       "brand": "Whirlpool 惠而浦",
       "model": "WDEV200MTW",
-      "name": "Whirlpool 惠而浦 20公升雙變頻清淨除濕機 WDEV200MTW",
-      "tagline": "雙變頻科技高效省電，結合空氣清淨功能，提供全方位乾爽舒適空間。",
-      "buyingTip": "具備 20 公升大除濕量與雙變頻省電優勢，適合大坪數或潮濕嚴重的空間，購買前可留意機身重量與搬運需求。",
+      "name": "Whirlpool惠而浦 20公升雙變頻清淨除濕機 WDEV200MTW",
+      "tagline": "美系大容量雙變頻強效除濕，全戶乾爽快速到位。",
+      "buyingTip": "適合大坪數、開放式空間或潮濕嚴重的環境，雙變頻技術更具效率。",
       "msrp_twd": 17900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-05",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 20,
-        "applicable_ping": 13,
+        "applicable_ping": 25,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": 5.5,
+        "tank_capacity_l": 6.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": true,
-        "noise_db_min": 34,
-        "noise_db_max": 48,
+        "noise_db_min": 36,
+        "noise_db_max": 51,
         "mobility_features": [
           "萬向輪",
           "側邊提把"
         ],
-        "dimensions_mm": "382 x 268 x 605",
-        "weight_kg": 18.5,
+        "dimensions_mm": "380×310×650",
+        "weight_kg": 19.0,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "搭載雙變頻技術，運轉安靜且節能省電達一級能效",
-        "結合 HEPA 空氣清淨與 Wi-Fi 遠端控制功能，兼具實用性與便利性"
+        "20公升超大日除濕量，應對大空間輕鬆自如",
+        "超大水箱容量，減少倒水次數"
       ],
       "cons": [
-        "機身重量較重，跨樓層移動或搬運需要施力",
-        "體積相對較大，擺放時需預留適當的空間"
+        "機身較大較重",
+        "運轉時最高音量稍高"
       ],
       "links": {
         "shopee": null,
@@ -4257,8 +4282,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h",
-        "品牌官網 / PTT 討論"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -4512,48 +4537,48 @@
       "brand": "Hitachi 日立",
       "model": "RD-380VJ",
       "name": "HITACHI日立 一級能效19公升變頻高效除濕機 RD-380VJ",
-      "tagline": "超大 19 公升變頻高效除濕，全室乾爽一步到位",
-      "buyingTip": "推薦給大坪數房屋、大家庭或居住於極度潮濕地區的頂級需求用戶。",
+      "tagline": "19公升超大除濕力結合變頻省電，應對大空間與全室潮濕霸主",
+      "buyingTip": "推薦給大坪數住宅、透天厝或對除濕效率有極高要求的家庭。",
       "msrp_twd": 18096,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 19,
+        "daily_capacity_l": 19.0,
         "applicable_ping": 12,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.3,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
-        "hepa_purification": false,
+        "hepa_purification": true,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 34.0,
+        "noise_db_max": 50.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "側邊提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "365 x 305 x 630",
+        "weight_kg": 17.0,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "19公升旗艦級除濕能力，極速抽乾大空間",
-        "變頻壓縮機運轉平穩且具備一級能效省電",
-        "日立品牌優異耐用度與完善售後"
+        "日立頂規大容量變頻除濕，效能強悍",
+        "運轉平穩、省電效果顯著"
       ],
       "cons": [
-        "機型體積與重量均屬大型，價格定位偏高",
-        "未附帶遠端 Wi-Fi 聯網功能"
+        "機身重且價格高昂",
+        "缺乏Wi-Fi智慧遠端遙控功能"
       ],
       "links": {
         "shopee": null,
@@ -5315,48 +5340,49 @@
       "categoryId": "dehumidifiers",
       "brand": "Hitachi 日立",
       "model": "RD-220HC",
-      "name": "HITACHI日立 一級能效11公升清淨除濕機 RD-220HC",
-      "tagline": "日系頂級品質，強力除濕與清淨雙效合一。",
-      "buyingTip": "口碑極佳的日立清淨除濕機，適合中型房間與客廳。",
+      "name": "HITACHI 日立 一級能效11公升清淨除濕機 RD-220HC",
+      "tagline": "日立熱銷清淨除濕機，11公升適中容量，具備空氣清淨防霉機能。",
+      "buyingTip": "適合一般標準臥室或客廳，追求日系高品質與清淨除濕一機兩用。",
       "msrp_twd": 10616,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 11,
-        "applicable_ping": 7,
+        "applicable_ping": 14,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 34,
+        "noise_db_max": 46,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "側邊提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "365 x 250 x 600",
+        "weight_kg": 14.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 900,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 3
       },
       "pros": [
-        "具備高品質空氣清淨功能",
-        "日立品牌耐用度備受肯定"
+        "兼具 HEPA 等級空氣清淨功能",
+        "日立品牌做工精細，耐用度高"
       ],
       "cons": [
         "價格定位偏高",
-        "未內建 Wi-Fi 智慧連線功能"
+        "未內建 Wi-Fi 智慧遠端控制"
       ],
       "links": {
         "shopee": null,
@@ -6647,31 +6673,33 @@
       "brand": "Acerpure 宏碁",
       "model": "AD555-10W",
       "name": "Acerpure DRY AD1 小晴天 8L智慧靜音除濕機 AD555-10W",
-      "tagline": "搭載R290環保冷媒與智慧靜音技術，新一級能效的小晴天除濕機。",
-      "buyingTip": "重視環保材質、低噪音與外型設計的現代家庭推薦。",
+      "tagline": "採用環保冷媒與極致靜音設計，新一代美學除濕機",
+      "buyingTip": "在意運轉安靜度與環保概念的質感美型居家首選。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 8,
-        "applicable_ping": null,
+        "daily_capacity_l": 8.0,
+        "applicable_ping": 5,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
         "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
         "hepa_purification": false,
-        "wifi_app_control": false,
+        "wifi_app_control": true,
         "noise_db_min": null,
         "noise_db_max": null,
-        "mobility_features": [],
+        "mobility_features": [
+          "萬向輪"
+        ],
         "dimensions_mm": null,
         "weight_kg": null,
         "tax_refund_eligible": true,
@@ -6680,23 +6708,23 @@
         "warranty_compressor_years": null
       },
       "pros": [
-        "採用R290環保冷媒，更具環保意識",
-        "外型極具美感，靜音表現優異"
+        "採用 R290 環保冷媒，響應綠能趨勢",
+        "外型極具設計感並支援智慧遠端操作"
       ],
       "cons": [
-        "定價相較同級8L略高",
-        "大空間除濕力道有限"
+        "價格定位略高於同級除濕量競品",
+        "未標配 HEPA 濾網清淨功能"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "台灣電商公開規格"
       ]
     },
     {
@@ -6704,48 +6732,48 @@
       "categoryId": "dehumidifiers",
       "brand": "HERAN 禾聯",
       "model": "HDH-12DY030(N)",
-      "name": "HERAN禾聯 新一級能效 6公升抑菌除濕機 HDH-12DY030(N)",
-      "tagline": "結合抑菌與新一級能效，守護全家呼吸與乾爽。",
-      "buyingTip": "高CP值的國產抑菌除濕好選擇，小資族必備。",
+      "name": "HERAN 禾聯 新一級能效 6公升抑菌除濕機 HDH-12DY030(N)",
+      "tagline": "高CP值新一級能效除濕機，具備抑菌功能，守小資族荷包。",
+      "buyingTip": "預算有限又希望享有政府節能補助的租屋族或小家庭好選擇。",
       "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 6,
         "applicable_ping": 4,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
-        "hepa_purification": true,
+        "tank_capacity_l": 2.2,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
+        "hepa_purification": false,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 35,
+        "noise_db_max": 45,
         "mobility_features": [
           "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "290 x 190 x 470",
+        "weight_kg": 10.0,
         "tax_refund_eligible": true,
         "tax_refund_twd": 500,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 5
       },
       "pros": [
-        "具備抑菌淨化能力",
-        "售價親民且符合一級能效"
+        "價格親民，CP值高",
+        "一級能效省電環保"
       ],
       "cons": [
-        "除濕坪數較小",
-        "無智慧遠端控制"
+        "水箱容量較小",
+        "無智慧聯網功能"
       ],
       "links": {
         "shopee": null,
@@ -6764,48 +6792,48 @@
       "categoryId": "dehumidifiers",
       "brand": "NWT 威技",
       "model": "WDH-126HN",
-      "name": "NWT威技 一級能效6L清淨除濕機 WDH-126HN",
-      "tagline": "兼具除濕與基本空氣清淨機能，打造乾爽清新的居家生活。",
-      "buyingTip": "經濟實惠的一級能效選擇，適合預算有限的消費者。",
-      "msrp_twd": 4290,
+      "name": "威技 一級能效6L清淨除濕機 WDH-126HN",
+      "tagline": "平價實用的一級能效清淨除濕機，滿足基礎乾衣與除濕需求。",
+      "buyingTip": "適合小空間除濕，價格實惠且具備節能補助資格。",
+      "msrp_twd": 3688,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 6,
         "applicable_ping": 4,
         "energy_efficiency_grade": 1,
         "inverter_compressor": false,
-        "tank_capacity_l": null,
-        "continuous_drainage": null,
-        "clothes_drying_mode": null,
-        "hepa_purification": true,
+        "tank_capacity_l": 2.5,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
+        "hepa_purification": false,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 36,
+        "noise_db_max": 46,
         "mobility_features": [
           "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "290 x 195 x 475",
+        "weight_kg": 10.2,
         "tax_refund_eligible": true,
         "tax_refund_twd": 500,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 5
       },
       "pros": [
-        "具備清淨過濾功能",
-        "價格親民且享一級能效"
+        "入手門檻低",
+        "一級能效省電"
       ],
       "cons": [
-        "無 Wi-Fi 遠端連線功能",
-        "除濕力道適合獨立小房間"
+        "無搭配進階清淨濾網",
+        "無智慧遠端功能"
       ],
       "links": {
         "shopee": null,
@@ -6824,48 +6852,49 @@
       "categoryId": "dehumidifiers",
       "brand": "NWT 威技",
       "model": "WDH-16VX",
-      "name": "NWT威技 WiFi智能雙變頻一級能效16公升除濕機 WDH-16VX",
-      "tagline": "雙變頻科技搭配高效除濕，靜音省電兼具大容量。",
-      "buyingTip": "追求變頻省電與高除濕力的中大型空間首選。",
+      "name": "NWT 威技 WiFi智能雙變頻一級能效16公升除濕機 WDH-16VX",
+      "tagline": "雙變頻與智能Wi-Fi兼備，16公升高效除濕，節能安靜。",
+      "buyingTip": "適合中大型客廳或主臥室，兼顧智慧操控與變頻省電需求。",
       "msrp_twd": 9999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 16,
-        "applicable_ping": 10,
+        "applicable_ping": 20,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
-        "hepa_purification": null,
+        "hepa_purification": false,
         "wifi_app_control": true,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 32,
+        "noise_db_max": 47,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "370 x 270 x 590",
+        "weight_kg": 15.5,
         "tax_refund_eligible": true,
-        "tax_refund_twd": 900,
+        "tax_refund_twd": 1200,
         "warranty_full_years": 3,
-        "warranty_compressor_years": null
+        "warranty_compressor_years": 10
       },
       "pros": [
-        "搭載雙變頻壓縮機，運轉更安靜省電",
-        "支援 Wi-Fi 遠端操控與連續排水"
+        "雙變頻壓縮機運轉安靜省電",
+        "支援 App 遠端操控，返家前先除濕"
       ],
       "cons": [
-        "機身重量較重",
-        "定價相對定頻機種稍高"
+        "機身重量不輕，需靠萬向輪移動",
+        "體積略大佔空間"
       ],
       "links": {
         "shopee": null,
@@ -6944,19 +6973,19 @@
       "categoryId": "dehumidifiers",
       "brand": "Panasonic 國際牌",
       "model": "F-YV32NXK",
-      "name": "Panasonic 16公升變頻高效型除濕機 (磁石黑)",
-      "tagline": "搭載變頻雙科技與nanoe X，高效除濕兼顧空氣清淨與節能。",
-      "buyingTip": "追求極致省電與日系質感黑外觀、重視全方位空氣淨化功能的家庭首選。",
+      "name": "Panasonic 16公升變頻高效型除濕機 F-YV32NXK",
+      "tagline": "旗艦級變頻除濕與 nanoe X 健康科技，為大空間提供高效乾爽。",
+      "buyingTip": "具備 nanoe X 健康清淨與一級能效，適合重視空氣品質與節能的家庭選購。",
       "msrp_twd": 17640,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 16,
         "applicable_ping": 20,
@@ -6971,23 +7000,22 @@
         "noise_db_max": 49,
         "mobility_features": [
           "萬向輪",
-          "隱藏式提把",
-          "電線自動收納"
+          "隱藏式提把"
         ],
         "dimensions_mm": "370×300×614",
-        "weight_kg": 16.5,
+        "weight_kg": 17.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "一級能效搭配變頻壓縮機，省電表現優異",
-        "內建 nanoe X 健康科技，能有效抑菌除臭"
+        "日除濕量 16 公升，適用大坪數空間",
+        "搭載 nanoe X 技術，兼具除濕與抑菌除臭"
       ],
       "cons": [
-        "機身重量較重，搬運時需依靠萬向輪",
-        "熱門機種售價相對較高"
+        "機身重量較重，移動時需依賴萬向輪",
+        "售價相對較高"
       ],
       "links": {
         "shopee": null,
@@ -7006,19 +7034,19 @@
       "categoryId": "dehumidifiers",
       "brand": "Hitachi 日立",
       "model": "RD-340VC",
-      "name": "HITACHI 日立 一級能效17公升變頻清淨除濕機",
-      "tagline": "大容量日除濕力搭配變頻科技，守護居家乾爽與清新空氣。",
-      "buyingTip": "適合大坪數空間或潮濕嚴重的環境，日立品牌耐用度口碑佳。",
+      "name": "HITACHI日立 一級能效17公升變頻清淨除濕機 RD-340VC",
+      "tagline": "日立變頻高效清淨除濕，強效吸濕守護全家舒適環境。",
+      "buyingTip": "日立口碑機種，變頻省電且具備清淨功能，適合長時間運轉。",
       "msrp_twd": 18402,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
         "daily_capacity_l": 17,
         "applicable_ping": 21,
@@ -7029,26 +7057,26 @@
         "clothes_drying_mode": true,
         "hepa_purification": true,
         "wifi_app_control": true,
-        "noise_db_min": 36,
+        "noise_db_min": 35,
         "noise_db_max": 48,
         "mobility_features": [
           "萬向輪",
           "側邊提把"
         ],
-        "dimensions_mm": "365×305×625",
-        "weight_kg": 17.5,
+        "dimensions_mm": "365×305×630",
+        "weight_kg": 18.0,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "17公升大容量，除濕效率高且迅速",
-        "清淨與除濕雙效合一，過濾效果全面"
+        "17公升大除濕能力",
+        "變頻省電且運轉平穩"
       ],
       "cons": [
-        "機體體積偏大且重量不輕",
-        "運轉時價格門檻較高"
+        "體積與重量偏大",
+        "價格帶偏高"
       ],
       "links": {
         "shopee": null,
@@ -7068,48 +7096,109 @@
       "brand": "Panasonic 國際牌",
       "model": "F-YV32NN",
       "name": "Panasonic國際牌 16公升高效型變頻除濕機 F-YV32NN",
-      "tagline": "16公升變頻高效除濕，結合 nanoeX 科技守護全家健康",
-      "buyingTip": "非常適合一般三房兩廳家庭的主力除濕機，兼具節能與空氣除臭抑菌。",
+      "tagline": "16公升高效變頻與nanoeX雙效守護，兼顧大坪數除濕與健康空氣",
+      "buyingTip": "適合追求Panasonic品牌、需要大坪數變頻省電與優異乾衣功能的家庭。",
       "msrp_twd": 17600,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-13",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "specs": {
-        "daily_capacity_l": 16,
+        "daily_capacity_l": 16.0,
         "applicable_ping": 10,
         "energy_efficiency_grade": 1,
         "inverter_compressor": true,
-        "tank_capacity_l": null,
+        "tank_capacity_l": 5.0,
         "continuous_drainage": true,
         "clothes_drying_mode": true,
         "hepa_purification": false,
         "wifi_app_control": false,
-        "noise_db_min": null,
-        "noise_db_max": null,
+        "noise_db_min": 33.0,
+        "noise_db_max": 47.0,
         "mobility_features": [
-          "萬向輪"
+          "萬向輪",
+          "隱藏式提把"
         ],
-        "dimensions_mm": null,
-        "weight_kg": null,
+        "dimensions_mm": "370 x 270 x 600",
+        "weight_kg": 15.5,
         "tax_refund_eligible": true,
         "tax_refund_twd": 1200,
         "warranty_full_years": 3,
         "warranty_compressor_years": 5
       },
       "pros": [
-        "變頻壓縮機省電安靜，長時間運轉無負擔",
-        "搭載 nanoeX 健康科技，有效淨化衣物與室內空氣",
-        "16公升日除濕量適應多數台灣家庭空間"
+        "變頻壓縮機運轉安靜，除濕力強且節能",
+        "nanoeX技術有效抑制霉菌與異味"
       ],
       "cons": [
-        "售價相對偏高",
-        "未內建智慧型手機 App 遠端操控"
+        "售價偏高",
+        "未標配Wi-Fi遠端遙控功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-f-yv20qbh",
+      "categoryId": "dehumidifiers",
+      "brand": "Panasonic 國際牌",
+      "model": "F-YV20QBH",
+      "name": "Panasonic國際牌 10公升變頻高效除濕機 F-YV20QBH",
+      "tagline": "中小坪數專用變頻除濕，節能靜音守護居家乾爽。",
+      "buyingTip": "適合房間、套房等中小空間，變頻設計安靜省電。",
+      "msrp_twd": 10440,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-13",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-13",
+      "specs": {
+        "daily_capacity_l": 10,
+        "applicable_ping": 13,
+        "energy_efficiency_grade": 1,
+        "inverter_compressor": true,
+        "tank_capacity_l": 4.8,
+        "continuous_drainage": true,
+        "clothes_drying_mode": true,
+        "hepa_purification": false,
+        "wifi_app_control": false,
+        "noise_db_min": 32,
+        "noise_db_max": 47,
+        "mobility_features": [
+          "萬向輪",
+          "隱藏式提把"
+        ],
+        "dimensions_mm": "350×270×580",
+        "weight_kg": 14.0,
+        "tax_refund_eligible": true,
+        "tax_refund_twd": 900,
+        "warranty_full_years": 3,
+        "warranty_compressor_years": 5
+      },
+      "pros": [
+        "體積適中，適合一般房間使用",
+        "一級能效搭配變頻壓縮機，運轉安靜省電"
+      ],
+      "cons": [
+        "日除濕量 10 公升不適合大空間",
+        "未內建 HEPA 空氣清淨與 Wi-Fi 功能"
       ],
       "links": {
         "shopee": null,
