@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-13T16:35:29+08:00",
+  "lastUpdated": "2026-12-14T11:46:49+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -184,31 +184,31 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 100",
       "name": "Logitech 羅技 BRIO 100 網路攝影機",
-      "tagline": "經濟實惠的視訊鏡頭，滿足日常網通與視訊需求",
-      "buyingTip": "適合預算有限且僅需基礎 1080p/720p 視訊通話的辦公族群。",
+      "tagline": "高CP值的入門視訊鏡頭，滿足日常視訊通話需求",
+      "buyingTip": "適合預算有限且僅需基礎 1080p 視訊會議的學生與上班族",
       "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-14",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio-100/gallery/brio-100-gallery-rose-1.png",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
-        "connection": null,
+        "connection": "USB-C",
         "ai_tracking_or_mute": false,
         "zero_latency_monitor": false
       },
       "pros": [
         "價格親民好入手",
-        "日常視訊通話清晰流暢"
+        "隨插即用安裝簡單"
       ],
       "cons": [
-        "無進階 AI 自動追蹤功能",
-        "低光源環境下表現普通"
+        "解析度與對焦功能較為基本",
+        "不支援進階 AI 追蹤"
       ],
       "links": {
         "shopee": null,
@@ -228,18 +228,18 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 500",
       "name": "Logitech 羅技 BRIO 500 網路攝影機",
-      "tagline": "Full HD 1080p 高畫質視訊鏡頭，具備自動光線調整與隱私蓋",
-      "buyingTip": "追求高 CP 值、色彩表現與隱私防護的居家辦公者首選。",
+      "tagline": "Full HD 畫質搭配自動光線補正，打造完美視訊形象",
+      "buyingTip": "有多種時尚顏色可選，適合重視質感與辦公室美學的專業人士",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-14",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio-500/gallery/brio-500-gallery-rose-1.png",
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
         "connection": "USB-C",
@@ -247,12 +247,12 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "Full HD 1080p 畫質細膩",
-        "內建隱私遮蓋保護安全"
+        "1080p 高畫質與優異的自動光線調整",
+        "內建隱私遮蓋保護個人隱私"
       ],
       "cons": [
         "不支援 4K 解析度",
-        "無 3.5mm 監聽孔"
+        "價格比入門款稍高"
       ],
       "links": {
         "shopee": null,
@@ -272,18 +272,18 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 300",
       "name": "Logitech 羅技 BRIO 300 網路攝影機",
-      "tagline": "USB-C 連接設計的時尚高畫質網路攝影機",
-      "buyingTip": "適合需要 USB-C 介面與基本美型外觀的視訊使用者。",
+      "tagline": "USB-C 隨插即用的時尚高畫質網路攝影機",
+      "buyingTip": "適合想要提升視訊畫質但不需要複雜設定的使用者",
       "msrp_twd": 1990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-14",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio-300/gallery/brio-300-gallery-offwhite-1.png",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
         "connection": "USB-C",
@@ -291,12 +291,12 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "採用便利的 USB-C 連接",
-        "外型時尚且具備多色選擇"
+        "USB-C 連接便利性高",
+        "具備實體隱私遮板"
       ],
       "cons": [
-        "規格定位入門，無自動對焦",
-        "低光表現普通"
+        "對焦範圍固定且無光學變焦",
+        "低光源環境表現普通"
       ],
       "links": {
         "shopee": null,
@@ -315,32 +315,32 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "MX Brio Ultra 4K",
-      "name": "羅技 MX Brio Ultra 4K 網路攝影機",
-      "tagline": "頂級 4K 超高畫質視訊鏡頭，滿足專業內容創作者。",
-      "buyingTip": "適合直播主、高階商務會議與對畫質有極致要求的專業人士。",
+      "name": "Logitech 羅技 MX Brio Ultra 4K 網路攝影機",
+      "tagline": "旗艦級 4K 畫質與精準感光元件，提供頂級視訊體驗",
+      "buyingTip": "專為內容創作者、高階主管與直播主打造的頂規視訊鏡頭",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-14",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-14",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
         "connection": "USB-C",
-        "ai_tracking_or_mute": true,
+        "ai_tracking_or_mute": false,
         "zero_latency_monitor": false
       },
       "pros": [
-        "支援 4K 超高畫質與細膩成像",
-        "高階感光元件與進階影像調整功能"
+        "超高 4K 畫質細節豐富",
+        "先進的感光與影像微調功能"
       ],
       "cons": [
-        "價格帶偏高",
-        "對電腦硬體與頻寬要求較高"
+        "價格較為昂貴",
+        "對電腦硬體效能與頻寬要求較高"
       ],
       "links": {
         "shopee": null,

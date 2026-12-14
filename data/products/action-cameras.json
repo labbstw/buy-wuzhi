@@ -1,25 +1,25 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-13T16:37:53+08:00",
+  "lastUpdated": "2026-12-14T11:49:40+08:00",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 3",
-      "name": "DJI Osmo Pocket 3 手持口袋攝影機",
-      "tagline": "配備一吋大感光元件，帶來旗艦級畫質與三軸穩定拍攝體驗。",
-      "buyingTip": "推薦購買全能套裝，配件更齊全且續航與收音都有顯著提升。",
+      "name": "DJI Osmo Pocket 3 手持口袋攝影機全能套裝",
+      "tagline": "搭載一吋感光元件的旗艦級三軸口袋雲台相機",
+      "buyingTip": "若有長時間Vlog拍攝與收音需求，強烈建議直接選擇包含無線麥克風的全能套裝。",
       "msrp_twd": 13990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-14",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "specs": {
         "camera_type": "三軸口袋雲台",
         "max_video_res": "4K/120fps",
@@ -28,13 +28,12 @@
         "weight_g": 179
       },
       "pros": [
-        "搭載 1 吋 CMOS 感光元件，夜拍畫質優異",
-        "具備實用的三軸機械雲台增穩",
-        "旋轉螢幕設計切換橫直拍極為方便"
+        "1吋大型CMOS感光元件，夜拍表現極佳",
+        "2吋旋轉大螢幕，橫直拍切換更直覺"
       ],
       "cons": [
-        "裸機本身不防水，需額外加購防水殼",
-        "機身相對前代較大一些"
+        "裸機不具備防水能力",
+        "熱門機種常面臨供貨緊張"
       ],
       "links": {
         "shopee": null,
@@ -54,18 +53,18 @@
       "brand": "DJI 大疆",
       "model": "Osmo Action 5 Pro",
       "name": "DJI Osmo Action 5 Pro 暢拍套裝",
-      "tagline": "搭載全新 1/1.3 吋感光元件，日夜皆出彩的專業運動相機",
-      "buyingTip": "建議挑選包含官方保固與實用配件的暢拍套裝，滿足長時間戶外拍攝需求。",
+      "tagline": "新一代旗艦運動相機，搭載1/1.3吋感光元件與強勁夜拍實力",
+      "buyingTip": "建議購買包含多顆電池的暢拍套裝，滿足長時間戶外拍攝需求。",
       "msrp_twd": 12790,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-14",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "specs": {
         "camera_type": "傳統運動相機",
         "max_video_res": "4K/120fps",
@@ -74,12 +73,12 @@
         "weight_g": 146
       },
       "pros": [
-        "全新 1/1.3 吋感光元件，夜拍表現顯著提升",
-        "裸機防水深度達 20 公尺，更適合水上活動"
+        "採用1/1.3吋感光元件，夜拍畫質表現優異",
+        "裸機防水深度達20公尺，適合水上活動"
       ],
       "cons": [
-        "不具備機械雲台，純靠電子增穩",
-        "高畫質長時間錄影仍有發熱疑慮"
+        "長時間高畫質錄影仍有發热可能",
+        "配件與舊款部分無法完全通用"
       ],
       "links": {
         "shopee": null,
@@ -143,33 +142,33 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 4",
-      "name": "DJI Osmo Pocket 4 三軸雲台相機",
-      "tagline": "新一代口袋雲台相機，帶來更強悍的拍攝效能與旗艦影像規格。",
-      "buyingTip": "上市初期價格較高，適合追求最新影像科技與高階拍攝需求的玩家。",
+      "name": "DJI Osmo Pocket 4 全能套裝",
+      "tagline": "新一代旗艦三軸雲台手持口袋攝影機",
+      "buyingTip": "追求最新一代影像畫質與效能升級的Vlogger首選。",
       "msrp_twd": 19990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-14",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "specs": {
         "camera_type": "三軸口袋雲台",
-        "max_video_res": "4K/120fps",
+        "max_video_res": "4K",
         "waterproof_m": null,
         "mechanical_gimbal": true,
         "weight_g": null
       },
       "pros": [
-        "升級的雲台與影像處理能力",
-        "便攜性極佳的Vlog拍攝利器"
+        "新一代機械雲台增穩技術",
+        "全面升級的拍攝畫質與續航"
       ],
       "cons": [
-        "官方定價較高",
-        "裸機無防水設計"
+        "價格定位較高",
+        "裸機同樣不具備防水設計"
       ],
       "links": {
         "shopee": null,
@@ -369,33 +368,32 @@
       "brand": "Insta360 影石",
       "model": "Ace Pro 2",
       "name": "Insta360 Ace Pro 2 翻轉螢幕運動相機",
-      "tagline": "旗艦級運動相機，搭載AI晶片與翻轉觸控螢幕，畫質再升級",
-      "buyingTip": "建議依據拍攝需求與配件組合（如大師套裝、創作者套裝）選擇最適合的版本。",
-      "msrp_twd": 19500,
+      "tagline": "搭載 8K 畫質與翻轉觸控螢幕的旗艦級運動相機",
+      "buyingTip": "有多種套裝可依配件需求選擇，追求極致畫質與便利操作的首選。",
+      "msrp_twd": 19000,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-14",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "specs": {
         "camera_type": "傳統運動相機",
         "max_video_res": "8K",
         "waterproof_m": 12,
         "mechanical_gimbal": false,
-        "weight_g": 177.2
+        "weight_g": 177.3
       },
       "pros": [
-        "支援高達 8K 超高畫質錄影",
-        "配備實用的 2.5 吋翻轉觸控螢幕",
-        "搭載雙晶片架構，提升夜拍與AI處理能力"
+        "支援最高 8K 高畫質錄影，細節表現極佳",
+        "配備便利的翻轉觸控螢幕，Vlog 自拍更輕鬆"
       ],
       "cons": [
-        "裸機防水深度一般，深潛需額外購買防水殼",
-        "高解析度模式下檔案較大，對儲存卡寫入速度要求高"
+        "機身重量較前代略微增加",
+        "高解析度錄影對記憶卡讀寫速度要求較高"
       ],
       "links": {
         "shopee": null,
@@ -775,18 +773,18 @@
       "brand": "Insta360 影石",
       "model": "X4 BMW 限定版",
       "name": "Insta360 X4 BMW 限定版 8K全景運動相機",
-      "tagline": "支援 8K 超高畫質全景拍攝，聯名限定外觀極具收藏與辨識度。",
-      "buyingTip": "全景相機後製剪輯需要一定運算效能，購買前請確認剪輯設備是否支援。",
+      "tagline": "聯名限定外觀，支援震撼8K全景畫質與強大續航",
+      "buyingTip": "喜歡獨特外觀設計與極致全景畫質的玩家可把握限定版本。",
       "msrp_twd": 13322,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-14",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-14",
       "specs": {
         "camera_type": "360度全景相機",
         "max_video_res": "8K",
@@ -795,12 +793,12 @@
         "weight_g": null
       },
       "pros": [
-        "支援 8K 驚人全景解析度，細節豐富",
-        "BMW 聯名限定外觀，獨特有型"
+        "支援 8K 超高畫質全景拍攝",
+        "BMW 聯名限定外觀，極具收藏價值"
       ],
       "cons": [
-        "檔案體積龐大，對手機或電腦剪輯效能要求高",
-        "全景鏡頭較易刮傷，需額外注意保護"
+        "全景檔案較大，後製剪輯需較高效能設備",
+        "限定版價格相對一般版略高"
       ],
       "links": {
         "shopee": null,
