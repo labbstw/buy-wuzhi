@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-14T11:50:02+08:00",
+  "lastUpdated": "2026-12-17T05:11:37+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -188,33 +188,32 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-7CM2",
-      "name": "SONY A7C II A7C2 小型全片幅相機 單機身 (公司貨)",
-      "tagline": "輕巧便攜的全片幅微單眼，結合強悍AI對焦與卓越畫質",
-      "buyingTip": "追求輕量化與高效能全片幅畫質的攝影愛好者首選",
-      "msrp_twd": 54980,
+      "name": "SONY 索尼 Alpha 7C II 小型全片幅單機身",
+      "tagline": "輕巧全片幅結合 AI 智慧對焦，兼顧極致便攜與專業畫質。",
+      "buyingTip": "單機身適合已有 E 接環鏡頭或想自由搭配鏡頭的玩家。",
+      "msrp_twd": 51680,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": "https://store.sony.com.tw/resource/product_files/ILCE-7CM2L-B/ILCE-7CM2L-B_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 33.0,
+        "megapixels": 33,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 514
       },
       "pros": [
-        "搭載 3300 萬畫素全片幅感光元件，畫質細膩",
-        "內建 AI 處理晶片，主體辨識與對焦速度極快",
-        "機身輕巧且具備機身五軸防手震"
+        "搭載全新 AI 處理元件，主體辨識與追焦極為精準",
+        "輕巧機身具備全片幅高畫質與五軸防手震"
       ],
       "cons": [
-        "單卡槽設計對專業工作者稍顯不足",
+        "單卡槽設計對於職業工作者稍嫌不足",
         "長時間 4K 60p 錄影可能會有過熱疑慮"
       ],
       "links": {
@@ -1033,6 +1032,141 @@
         "pchome": null,
         "coupang": null,
         "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ilce-6400",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ILCE-6400",
+      "name": "SONY 索尼 ILCE-6400 APS-C 微單眼數位相機 (公司貨)",
+      "tagline": "具備極速對焦與優異畫質的輕巧 APS-C 微單眼",
+      "buyingTip": "適合喜愛日常記錄、Vlog 與旅行街拍的攝影愛好者",
+      "msrp_twd": 26170,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": "https://store.sony.com.tw/resource/product_files/ILCE-6400-B/ILCE-6400-B_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2019,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 2420,
+        "ibis_stabilization": false,
+        "video_4k60": false,
+        "weight_g": 403
+      },
+      "pros": [
+        "0.02秒超高速自動對焦與即時眼部追蹤",
+        "180度可翻轉觸控螢幕，方便自拍與低角度取景"
+      ],
+      "cons": [
+        "機身本身無內建五軸防手震",
+        "不支援 4K 60fps 高幀率錄影"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ILCE-6400"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ilce-1m2",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ILCE-1M2",
+      "name": "SONY 索尼 ILCE-1M2 A1 II 全片幅旗艦微單眼相機 (公司貨)",
+      "tagline": "頂級全片幅旗艦，結合高畫素與極速連拍的無冕之王",
+      "buyingTip": "針對專業商業攝影、生態與體育攝影師打造的頂級旗艦機",
+      "msrp_twd": 189980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": "https://store.sony.com.tw/resource/product_files/ILCE-1M2/ILCE-1M2_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 5010,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 703
+      },
+      "pros": [
+        "5010萬高畫素堆疊背照式感光元件",
+        "支援最高 8K 30P 及 4K 120P 專業錄影規格"
+      ],
+      "cons": [
+        "官方定價極高，入手門檻非常高",
+        "機身重量相對沉重，長時間手持負擔較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ILCE-1M2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-zv-e10m2",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ZV-E10M2",
+      "name": "SONY 索尼 ZV-E10 II 二代 APS-C 影音創作者微單眼相機 (公司貨)",
+      "tagline": "專為影音創作者與 Vlog 拍攝打造的二代升級款",
+      "buyingTip": "推薦給新手、Vlogger 與需要高效動靜態拍攝的創作者",
+      "msrp_twd": 42721,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": "https://store.sony.com.tw/resource/product_files/ZV-E10M2K-BB/ZV-E10M2K-BB_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 2600,
+        "ibis_stabilization": false,
+        "video_4k60": true,
+        "weight_g": 377
+      },
+      "pros": [
+        "直式選單與觸控直覺操作，大幅優化 Vlogger 使用體驗",
+        "支援 4K 60fps 錄影，畫面細膩流暢"
+      ],
+      "cons": [
+        "未搭載機身實體機械快門與觀景窗",
+        "機身無內建五軸防手震"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ZV-E10M2K/BB"
       },
       "sources": [
         "台灣電商公開規格",

@@ -1,6 +1,6 @@
 {
   "categoryId": "mice",
-  "lastUpdated": "2026-12-14T11:53:57+08:00",
+  "lastUpdated": "2026-12-17T05:21:12+08:00",
   "products": [
     {
       "id": "logitech-mx-master-3s",
@@ -8,32 +8,32 @@
       "brand": "Logitech 羅技",
       "model": "MX Master 3S",
       "name": "Logitech 羅技 MX Master 3S 無線藍牙滑鼠",
-      "tagline": "商務辦公旗艦滑鼠，安靜點擊與極速電磁滾輪。",
-      "buyingTip": "辦公室與生產力工具首選，人體工學曲線極佳。",
+      "tagline": "旗艦商務人體工學滑鼠，具備 8000 DPI 靜音點擊與 MagSpeed 滾輪",
+      "buyingTip": "辦公與多工協作者的首選，提供極致靜音與強大生產力滾輪。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-3s/2025-update/mx-master-3s-bluetooth-edition-top-view-graphite-new-1.png",
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "mouse_category": "商務人體工學",
-        "weight_g": 141,
-        "polling_rate_hz": 1000,
+        "weight_g": null,
+        "polling_rate_hz": null,
         "wireless": true,
         "silent_clicks": true
       },
       "pros": [
-        "靜音按鍵設計，在辦公室使用不吵雜",
-        "MagSpeed 電磁滾輪滑動極度滑順"
+        "靜音點擊設計不擾人",
+        "MagSpeed 電磁滾輪滑動極速流暢"
       ],
       "cons": [
-        "重量較重，不適合快節奏遊戲",
-        "體積偏大，小手用戶需適應"
+        "重量較重不適合快速移動",
+        "價格偏向高價商務鼠"
       ],
       "links": {
         "shopee": null,
@@ -50,21 +50,21 @@
     {
       "id": "logitech-g-pro-x-superlight-2",
       "categoryId": "mice",
-      "brand": "Logitech G 羅技",
+      "brand": "Logitech 羅技",
       "model": "G PRO X SUPERLIGHT 2",
-      "name": "羅技 G Pro X SUPERLIGHT 2 無線輕量化電競滑鼠",
-      "tagline": "旗艦級輕量無線電競滑鼠，支援高達 2000Hz 以上輪詢率與光學微動。",
-      "buyingTip": "追求頂級電競性能與極致輕量化的專業玩家首選。",
-      "msrp_twd": 3390,
+      "name": "Logitech 羅技 G PRO X SUPERLIGHT 2 無線輕量化電競滑鼠",
+      "tagline": "經典神鼠升級，具備混合微動與超長續航",
+      "buyingTip": "頂級電競玩家的全面性升級首選。",
+      "msrp_twd": 5490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": 60,
@@ -73,12 +73,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "超輕量 60 克設計",
-        "混動光學機械微動反應極快"
+        "Type-C 充電與長達 95 小時續航",
+        "LIGHTFORCE 混合微動手感清脆耐用"
       ],
       "cons": [
-        "售價相對高昂",
-        "僅支援基本對稱側鍵配置"
+        "售價在同級競品中偏高",
+        "不支援藍牙連線"
       ],
       "links": {
         "shopee": null,
@@ -503,33 +503,33 @@
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
       "model": "G PRO X SUPERLIGHT 2 SE",
-      "name": "羅技 G PRO X SUPERLIGHT 2 SE 無線輕量化電競滑鼠",
-      "tagline": "職業選手信賴的輕量化無線電競滑鼠，極致手感與精準定位。",
-      "buyingTip": "追求超輕量手感與極佳無線穩定度的玩家首選。",
-      "msrp_twd": 2490,
+      "name": "Logitech 羅技 G PRO X SUPERLIGHT 2 SE 無線輕量化電競滑鼠",
+      "tagline": "長效續航的頂級輕量化無線電競滑鼠，滿足職業賽事需求",
+      "buyingTip": "擁有高達 88 小時電池續航與穩定效能，適合重度玩家。",
+      "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 60,
+        "weight_g": null,
         "polling_rate_hz": 1000,
         "wireless": true,
         "silent_clicks": false
       },
       "pros": [
-        "極致輕量化設計，減輕長時間游動負擔",
-        "高穩定無線連接，無延遲體驗"
+        "電池續航力高達 88 小時",
+        "HERO 2 感應器提供頂級追蹤精準度"
       ],
       "cons": [
-        "價格定位偏高",
-        "未具備靜音微動設計"
+        "官方定價較高",
+        "未標註確切本體克數"
       ],
       "links": {
         "shopee": null,
@@ -591,35 +591,35 @@
     {
       "id": "logitech-g403-hero",
       "categoryId": "mice",
-      "brand": "Logitech G 羅技",
+      "brand": "Logitech 羅技",
       "model": "G403 HERO",
-      "name": "羅技 G403 HERO 有線電競滑鼠",
-      "tagline": "經典人體工學有線滑鼠，搭載高效能 HERO 16K 感應器。",
-      "buyingTip": "適合預算有限且偏好右手人體工學與有線穩定度的玩家。",
+      "name": "Logitech 羅技 G403 HERO 有線電競滑鼠",
+      "tagline": "經典人體工學有線滑鼠，配備 HERO 16K 感應器與 RGB 背光",
+      "buyingTip": "偏好有線零延遲且喜歡右手人體工學握感的經濟之選。",
       "msrp_twd": 1490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/g403/g403-hero-mouse-top-angle-black-gallery-1.png",
       "imageAlt": null,
-      "releaseYear": 2019,
+      "releaseYear": 2020,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 87,
+        "weight_g": null,
         "polling_rate_hz": 1000,
         "wireless": false,
         "silent_clicks": false
       },
       "pros": [
-        "極佳的右手人體工學曲線",
-        "精準的 HERO 16K 感應器"
+        "HERO 16K 高精度感應器",
+        "支援 LIGHTSYNC RGB 背光"
       ],
       "cons": [
-        "有線設計受限線材牽絆",
-        "非最新款感應器規格"
+        "有線設計攜帶較不便",
+        "無重量調整模組"
       ],
       "links": {
         "shopee": null,
@@ -681,21 +681,21 @@
     {
       "id": "logitech-g309-lightspeed",
       "categoryId": "mice",
-      "brand": "Logitech G 羅技",
-      "model": "G309 LIGHTSPEED",
-      "name": "Logitech 羅技 G309 LIGHTSPEED 雙模無線電競滑鼠",
-      "tagline": "支援雙模連線與乾電池/Powerplay供電的彈性電競滑鼠。",
-      "buyingTip": "適合希望兼顧藍牙與 2.4GHz 無線且不想常充電的使用者。",
+      "brand": "Logitech 羅技",
+      "model": "G309 Lightspeed",
+      "name": "Logitech 羅技 G309 Lightspeed 無線電競滑鼠",
+      "tagline": "支援雙模連線與極致輕量設計的無線電競滑鼠",
+      "buyingTip": "支援乾電池或 Powerplay 充電，使用彈性高。",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/G309-Lightspeed-Gaming-Mouse/gallery/g309-lightspeed-wireless-mouse-white-gallery-1.png",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": 86,
@@ -704,12 +704,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "具備 LIGHTSPEED 與藍牙雙模連線",
-        "支援單顆三號電池或減重乾電池配置"
+        "支援 LIGHTSPEED 與藍牙雙模連線",
+        "HERO 25K 感應器精準度高"
       ],
       "cons": [
-        "使用電池供電無法做到極致輕量",
-        "外型較為平庸"
+        "需使用三號電池供電（依安裝電池重量會有所不同）",
+        "外型較為對稱平實"
       ],
       "links": {
         "shopee": null,
@@ -788,7 +788,7 @@
       "last_updated": "2026-12-14",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 101.0,
+        "weight_g": 101,
         "polling_rate_hz": 1000,
         "wireless": false,
         "silent_clicks": false
@@ -833,7 +833,7 @@
       "last_updated": "2026-12-14",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 112.0,
+        "weight_g": 112,
         "polling_rate_hz": 1000,
         "wireless": true,
         "silent_clicks": false
@@ -878,7 +878,7 @@
       "last_updated": "2026-12-14",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 82.0,
+        "weight_g": 82,
         "polling_rate_hz": 1000,
         "wireless": true,
         "silent_clicks": false
@@ -923,7 +923,7 @@
       "last_updated": "2026-12-14",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 101.0,
+        "weight_g": 101,
         "polling_rate_hz": 1000,
         "wireless": false,
         "silent_clicks": false
@@ -1041,21 +1041,21 @@
     {
       "id": "logitech-pro-x-superlight-2-dex",
       "categoryId": "mice",
-      "brand": "Logitech G 羅技",
-      "model": "PRO X SUPERLIGHT 2 DEX",
-      "name": "羅技 G PRO X SUPERLIGHT 2 DEX 無線輕量化電競滑鼠",
-      "tagline": "頂級非對稱右手專用輕量電競滑鼠，極致手感。",
-      "buyingTip": "適合追求極致右手服貼感與高回報率的競技玩家。",
-      "msrp_twd": 3690,
+      "brand": "Logitech 羅技",
+      "model": "Pro X SUPERLIGHT 2 DEX",
+      "name": "Logitech 羅技 Pro X SUPERLIGHT 2 DEX 無線輕量化遊戲滑鼠",
+      "tagline": "專為右手人體工學打造的頂級電競滑鼠",
+      "buyingTip": "針對右手慣用玩家優化非對稱曲線，長時間握持更舒適。",
+      "msrp_twd": 4990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight-2-dex-se-pdp/gallery/pro-x-superlight2-dex-gallery1.png",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": 60,
@@ -1064,12 +1064,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "人體工學非對稱右手設計，握感舒適",
-        "支援高達 8000Hz 輪詢率與 HERO 2 感應器"
+        "優秀的右手人體工學非對稱外型",
+        "支援高達 8000Hz 輪詢率，極致低延遲"
       ],
       "cons": [
-        "價格昂貴",
-        "右手上手的專用設計不適合左撇子"
+        "官方定價較高",
+        "左撇子玩家無法適用"
       ],
       "links": {
         "shopee": null,
@@ -1385,6 +1385,323 @@
       "cons": [
         "以現今標準來看重量 80g 稍重",
         "仍使用舊款 micro-USB 連接埠"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g502-x-lightspeed",
+      "categoryId": "mice",
+      "brand": "Logitech 羅技",
+      "model": "G502 X Lightspeed",
+      "name": "Logitech 羅技 G502 X Lightspeed 高效能無線電競滑鼠",
+      "tagline": "融合光學與機械混合微動的高效能無線電競滑鼠",
+      "buyingTip": "適合多按鍵需求的玩家，重量稍重但手感扎實。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 99.5,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "LIGHTFORCE 光學機械混合微動，反應速度極快",
+        "豐富的可自訂按鍵與雙模式滾輪"
+      ],
+      "cons": [
+        "重量相較目前主流極輕量滑鼠略重",
+        "體積較大，適合手型偏大的玩家"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-pro-2",
+      "categoryId": "mice",
+      "brand": "Logitech 羅技",
+      "model": "PRO 2",
+      "name": "Logitech 羅技 PRO 2 無線電競滑鼠",
+      "tagline": "經典對稱造型升級，搭載 HERO 2 感應器與混合微動的專業電競滑鼠",
+      "buyingTip": "支援 LIGHTSPEED 無線技術，適合追求雙手通用與高效能的玩家。",
+      "msrp_twd": 2490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": "https://resource.logitech.com/w_800,c_lpad,ar_1:1,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/video-conferencing/ptz-pro2-conferencecam/gallery/ptz-pro-2-gallery-1.png?v=1",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "搭載全新 HERO 2 感應器",
+        "採用 LIGHTFORCE 複合按鍵軸"
+      ],
+      "cons": [
+        "重量數據未明確標示",
+        "價格略高於一般入門滑鼠"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/ptz-pro2-conferencecam"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g-pro-x-superlight-2c-se",
+      "categoryId": "mice",
+      "brand": "Logitech G 羅技",
+      "model": "G PRO X SUPERLIGHT 2c SE",
+      "name": "Logitech 羅技 G PRO X SUPERLIGHT 2c SE 無線輕量化電競滑鼠",
+      "tagline": "57g 超輕量極致手感，靈活快速的競技首選",
+      "buyingTip": "追求極致輕量化與移動操控靈敏度的 FPS 玩家必備。",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 57,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "僅 57g 極輕量化設計",
+        "LIGHTSPEED 低延遲無線技術"
+      ],
+      "cons": [
+        "售價偏高",
+        "外型設計較為單一"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g-pro-x-2-superstrike",
+      "categoryId": "mice",
+      "brand": "Logitech G 羅技",
+      "model": "G PRO X 2 SUPERSTRIKE",
+      "name": "Logitech 羅技 G PRO X 2 SUPERSTRIKE 無線類比電競滑鼠",
+      "tagline": "搭載 Rapid Trigger 快速觸發與可調手感的頂級電競滑鼠",
+      "buyingTip": "適合追求極限反應速度與高度自定義按鍵觸發距離的硬核玩家。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援 Rapid Trigger 快速觸發",
+        "DPI 與按鍵距離高度可調"
+      ],
+      "cons": [
+        "價格高昂",
+        "設定較為複雜需要學習成本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g-pro-wireless",
+      "categoryId": "mice",
+      "brand": "Logitech 羅技",
+      "model": "G PRO Wireless",
+      "name": "Logitech 羅技 G PRO 無線電競滑鼠",
+      "tagline": "一代經典無線電競滑鼠，80 克極致輕巧與無延遲連線",
+      "buyingTip": "歷經市場考驗的經典對稱鼠，適合各種手型的電競玩家。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2018,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 80,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "80克極致輕巧與對稱手感",
+        "可卸除的左右側按鈕設計"
+      ],
+      "cons": [
+        "推出時間較早，微動技術非最新一代",
+        "原廠訂價稍硬"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-mx-master-4",
+      "categoryId": "mice",
+      "brand": "Logitech 羅技",
+      "model": "MX Master 4",
+      "name": "Logitech 羅技 MX Master 4 無線智能滑鼠",
+      "tagline": "旗艦級商務人體工學滑鼠，具備靜音按鍵與長效續航。",
+      "buyingTip": "追求頂級辦公手感與跨裝置流暢操控的最佳選擇，支援靜音微動與電磁滾輪。",
+      "msrp_twd": 3590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4-mac/gallery/mx-master-4-mac-space-black-top-angle-gallery-1.png",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": true
+      },
+      "pros": [
+        "支援靜音按鍵，降低辦公噪音",
+        "配備電磁滾輪與高精準 8000 DPI 感應器",
+        "USB-C 快充，續航力長達 70 天"
+      ],
+      "cons": [
+        "重量相對較重，不適合快节奏電競",
+        "價格偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/mx-master-4-mac"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-basilisk-v4-pro",
+      "categoryId": "mice",
+      "brand": "Razer 雷蛇",
+      "model": "Basilisk V4 Pro",
+      "name": "RAZER 雷蛇 Basilisk V4 Pro 人體工學無線電競滑鼠",
+      "tagline": "頂級旗艦電競滑鼠，搭載 Focus Pro 35K 光學感測器與傾斜滾輪。",
+      "buyingTip": "適合追求極致效能與豐富自訂功能的硬派玩家，具備超長無線續航。",
+      "msrp_twd": 5980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "搭載第 2 代 Razer Focus Pro 35K 光學感測器",
+        "具備可自訂的 HyperScroll 傾斜滾輪",
+        "HyperSpeed Wireless 無線續航最長達 140 小時"
+      ],
+      "cons": [
+        "售價高昂",
+        "體積較大，適合手掌較大的玩家"
       ],
       "links": {
         "shopee": null,

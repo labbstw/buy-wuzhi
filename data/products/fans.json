@@ -1,6 +1,6 @@
 {
   "categoryId": "fans",
-  "lastUpdated": "2026-12-14T11:55:01+08:00",
+  "lastUpdated": "2026-12-17T05:24:11+08:00",
   "products": [
     {
       "id": "balmuda-the-greenfan",
@@ -366,19 +366,19 @@
       "categoryId": "fans",
       "brand": "VORNADO 沃拿多",
       "model": "735B",
-      "name": "美國 VORNADO 735B 渦流空氣循環機",
-      "tagline": "大風量強力循環，適合大空間與辦公場所。",
-      "buyingTip": "風力強勁，適合需要快速全室換氣的開放式空間。",
+      "name": "VORNADO 沃拿多 美國 渦流空氣循環機 735B",
+      "tagline": "美國原裝進口，專為客廳與大型起居室打造的大風量循環扇。",
+      "buyingTip": "適合開放式大空間與營業場所，美國製造品質保證。",
       "msrp_twd": 6190,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
@@ -387,11 +387,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "超強送風距離與風量",
-        "適合大坪數與商業空間"
+        "美國原裝進口大型機種",
+        "30.5M強力送風，適合大空間"
       ],
       "cons": [
-        "體積較大且運轉音量較明顯"
+        "體積偏大且重量較重",
+        "無遙控與 DC 節能配置"
       ],
       "links": {
         "shopee": null,
@@ -410,19 +411,19 @@
       "categoryId": "fans",
       "brand": "VORNADO 沃拿多",
       "model": "6303DC",
-      "name": "美國 VORNADO 沃拿多 6303DC 渦流空氣循環機 (白色)",
-      "tagline": "搭載 DC 直流變頻馬達與 99 段風速控制，兼具省電與強效對流。",
-      "buyingTip": "追求極致風量調節與安靜省電的進階使用者首選。",
+      "name": "VORNADO 沃拿多 美國 渦流空氣循環機 6303DC/白",
+      "tagline": "獨家定向渦捲導流，99段風速與無線遙控一次擁有。",
+      "buyingTip": "中大型空間推薦，DC 變頻省電且風量強勁。",
       "msrp_twd": 6980,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": true,
@@ -431,12 +432,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "DC 變頻無刷馬達安靜耐用",
-        "支援 99 段風速控制與無線遙控"
+        "99段精密風速調整",
+        "配備無線遙控器，操作便利"
       ],
       "cons": [
-        "售價相對傳統款式較高",
-        "無自動 3D 擺頭功能"
+        "體積較大需預留擺放空間",
+        "不支援自動左右擺頭"
       ],
       "links": {
         "shopee": null,
@@ -455,33 +456,33 @@
       "categoryId": "fans",
       "brand": "VORNADO 沃拿多",
       "model": "5303DC",
-      "name": "VORNADO 沃拿多 5303DC 渦流空氣循環機 (白)",
-      "tagline": "搭載 DC 直流變頻與 99 段精準風速，兼顧靜音與高效循環。",
-      "buyingTip": "具備 99 段風速與無線遙控，適合臥室或書房追求極致風量調節的使用者。",
+      "name": "VORNADO 沃拿多 美國 渦流空氣循環機 5303DC/白",
+      "tagline": "99段精密風速控制，結合 DC 節能與無線遙控。",
+      "buyingTip": "適合中小坪數空間，99段變速調整非常細膩。",
       "msrp_twd": 5290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": true,
-        "oscillation_3d": null,
+        "oscillation_3d": false,
         "remote_or_app": true,
         "noise_db_min": null
       },
       "pros": [
-        "DC 直流變頻馬達安靜且省電",
-        "99段風速控制並附無線遙控"
+        "搭載 DC 直流節能馬達",
+        "支援 99 段風速控制與無線遙控"
       ],
       "cons": [
-        "價格定位相對較高",
-        "體積受限於小坪數空間"
+        "價格比一般交流馬達略高",
+        "不具備自動擺頭功能"
       ],
       "links": {
         "shopee": null,
@@ -500,33 +501,33 @@
       "categoryId": "fans",
       "brand": "VORNADO 沃拿多",
       "model": "6803DC-TW",
-      "name": "VORNADO 沃拿多 6803DC-TW 高腳渦流空氣循環機",
-      "tagline": "立柱高腳金屬支架設計，送風高度自由調整。",
-      "buyingTip": "適合需要大範圍立體送風、不想將循環扇放置在地板上的居家空間。",
+      "name": "VORNADO 沃拿多 美國 6803DC-TW 高腳渦流空氣循環機",
+      "tagline": "DC 直流節能高腳設計，觸控 99 段風速與定時功能。",
+      "buyingTip": "高腳立扇造型兼具循環扇效能，附遙控器操作便利。",
       "msrp_twd": 7540,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "DC 變頻立扇",
         "dc_motor": true,
-        "oscillation_3d": null,
-        "remote_or_app": false,
+        "oscillation_3d": false,
+        "remote_or_app": true,
         "noise_db_min": null
       },
       "pros": [
-        "高度可從 81cm 調整至 95cm",
-        "金屬腳架穩固且極具現代感"
+        "DC 直流節能省電",
+        "高腳設計搭配 1-12 小時定時與遙控"
       ],
       "cons": [
-        "佔地面積比一般桌上型循環扇稍大",
-        "價格帶偏高"
+        "價格定位偏高",
+        "無自動 3D 擺頭功能"
       ],
       "links": {
         "shopee": null,
@@ -545,33 +546,33 @@
       "categoryId": "fans",
       "brand": "VORNADO 沃拿多",
       "model": "610DC2-TW",
-      "name": "VORNADO 沃拿多 610DC2-TW DC直流渦流空氣循環機",
-      "tagline": "DC 變頻結合 99 段極致風速調節，省電安靜且導流精準。",
-      "buyingTip": "追求高能效、需要細膩風速控制與低噪音表現的中大型空間首選。",
+      "name": "VORNADO 610DC2-TW DC直流-渦流空氣循環機",
+      "tagline": "24公尺送風距離，DC 節能加碼提供 10 年保固。",
+      "buyingTip": "享有長達 10 年原廠保固，省電且耐用度高。",
       "msrp_twd": 7790,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": true,
-        "oscillation_3d": null,
+        "oscillation_3d": false,
         "remote_or_app": true,
         "noise_db_min": null
       },
       "pros": [
-        "DC 直流變頻無刷馬達極省電",
-        "99段風速控制並配備無線遙控"
+        "DC 直流有效節能 80% 以上",
+        "DC 系列加碼延長至 10 年保固"
       ],
       "cons": [
-        "官方定價相對昂貴",
-        "體積比一般小循環扇略大"
+        "價格帶偏高",
+        "不具備自動擺頭"
       ],
       "links": {
         "shopee": null,
@@ -590,19 +591,19 @@
       "categoryId": "fans",
       "brand": "VORNADO 沃拿多",
       "model": "795W-TW",
-      "name": "美國 VORNADO 渦流空氣循環機 795W-TW",
-      "tagline": "強力渦流技術，快速帶動室內大空間空氣循環",
-      "buyingTip": "適合大坪數客廳使用，風力強勁但運轉聲相對較明顯。",
+      "name": "VORNADO 沃拿多 795W-TW 渦流空氣循環機",
+      "tagline": "適用 8-18 坪超大空間，具備兩段式高度調整。",
+      "buyingTip": "高度可調且送風範圍極廣，適合大坪數客廳使用。",
       "msrp_twd": 8260,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
@@ -611,12 +612,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "強效渦流推進，送風距離極遠",
-        "有效均衡室內冷暖氣溫度"
+        "適用高達 18 坪的大坪數空間",
+        "支援兩段式高度調整與 30.5M 送風"
       ],
       "cons": [
-        "體積較大需較多擺放空間",
-        "高速運轉時噪音較明顯"
+        "定價較高",
+        "無遙控器配置"
       ],
       "links": {
         "shopee": null,
@@ -626,7 +627,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -722,19 +724,19 @@
       "categoryId": "fans",
       "brand": "VORNADO 沃拿多",
       "model": "660",
-      "name": "美國 VORNADO 渦流空氣循環機 660 白",
-      "tagline": "經典中型循環扇，多段風速調節滿足日常需求",
-      "buyingTip": "VORNADO 的熱銷經典款，適合中小型房間或客廳。",
+      "name": "VORNADO 沃拿多 美國 渦流空氣循環機 660",
+      "tagline": "強勁大風量與超長送風距離，適合中大型客廳空間的高效循環扇。",
+      "buyingTip": "風量強勁但最低速時仍有一定音量，在意極致靜音者建議試聽或選擇 DC 機型。",
       "msrp_twd": 4480,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
@@ -743,12 +745,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "經典直軸渦流技術，風向集中",
-        "多段風速切換直覺便利"
+        "送風距離可達 30.5 公尺，循環效率極高",
+        "全機質感鋼琴烤漆，耐用且外型經典"
       ],
       "cons": [
-        "無附遙控器",
-        "不支援自動擺頭"
+        "非 DC 變頻馬達，耗電量較 DC 機型高",
+        "僅四段式按鍵風量調整，無法進行微調"
       ],
       "links": {
         "shopee": null,
@@ -758,7 +760,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -811,32 +814,32 @@
       "brand": "VORNADO 沃拿多",
       "model": "EXO61HD-TW",
       "name": "VORNADO 沃拿多 EXO61HD-TW 渦流空氣循環機",
-      "tagline": "強效渦流空氣循環，全方位提升室內空氣對流效率。",
-      "buyingTip": "適合注重強力風量與耐用性的使用者，能快速帶動大空間氣流。",
+      "tagline": "美國 IP54 防塵防水認證，全天候強效渦流循環。",
+      "buyingTip": "具備防塵防水特性，適合特殊工作環境或戶外陽台使用。",
       "msrp_twd": 4482,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
-        "dc_motor": null,
-        "oscillation_3d": null,
-        "remote_or_app": null,
+        "dc_motor": false,
+        "oscillation_3d": false,
+        "remote_or_app": false,
         "noise_db_min": null
       },
       "pros": [
-        "強勁渦流導流技術",
-        "結構堅固耐用"
+        "具備美國 IP54 馬達防塵防水認證",
+        "360度仰角調整，創造全方位氣流"
       ],
       "cons": [
-        "無提供詳細分段風速規格",
-        "無遙控器配置"
+        "非 DC 變頻馬達",
+        "無附贈無線遙控器"
       ],
       "links": {
         "shopee": null,
@@ -990,33 +993,33 @@
       "categoryId": "fans",
       "brand": "IRIS OHYAMA 愛麗思歐雅瑪",
       "model": "PCF-HE18",
-      "name": "IRIS OHYAMA PCF-HE18 空氣循環扇 黑色",
-      "tagline": "小巧高CP值，適合小坪數房間的實用之選",
-      "buyingTip": "價格親民好入手，適合租屋族或個人臥室。",
+      "name": "IRIS OHYAMA 愛麗思歐雅瑪 PCF-HE18 空氣循環扇",
+      "tagline": "適用 7 坪空間，具備 360 度調節旋轉的高效節能循環扇。",
+      "buyingTip": "適合中小型臥室或書房使用，能有效帶動室內空氣對流。",
       "msrp_twd": 799,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
-        "oscillation_3d": false,
+        "oscillation_3d": true,
         "remote_or_app": false,
         "noise_db_min": null
       },
       "pros": [
-        "價格極具競爭力，CP 值高",
-        "體積輕巧不佔空間"
+        "可 360 度調節旋轉，全方位促進空氣循環",
+        "價格實惠且節能省電"
       ],
       "cons": [
-        "僅適用約 7 坪小空間",
-        "無自動擺頭及遙控器"
+        "未配置無線遙控器",
+        "高速運轉時音量較明顯"
       ],
       "links": {
         "shopee": null,
@@ -1035,33 +1038,33 @@
       "categoryId": "fans",
       "brand": "IRIS OHYAMA 愛麗思歐雅瑪",
       "model": "PCF-SC15",
-      "name": "IRIS PCF-SC15 空氣循環扇",
-      "tagline": "強效氣流立體擺頭，適用 9 坪中大型空間",
-      "buyingTip": "兼具立體擺頭與強勁風力，人氣熱銷款。",
+      "name": "IRIS OHYAMA 愛麗思歐雅瑪 PCF-SC15 空氣循環扇",
+      "tagline": "搭載搖控器與多段定時設定，適用 9 坪空間的便利型循環扇。",
+      "buyingTip": "附有遙控器與定時功能，適合重視操作便利性與居家性價比的使用者。",
       "msrp_twd": 1790,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
         "oscillation_3d": true,
-        "remote_or_app": false,
+        "remote_or_app": true,
         "noise_db_min": null
       },
       "pros": [
-        "支援立體自動擺頭擴大送風範圍",
-        "適用坪數達 9 坪，風力強勁"
+        "配有無線遙控器，遠端操控更便利",
+        "具備三段定時設定與自動擺頭功能"
       ],
       "cons": [
-        "無附遙控器需手動切換",
-        "高速運轉音量較明顯"
+        "非 DC 變頻馬達架構",
+        "長時間高速運轉耗電量略高於變頻款式"
       ],
       "links": {
         "shopee": null,
@@ -1080,19 +1083,19 @@
       "categoryId": "fans",
       "brand": "IRIS OHYAMA 愛麗思歐雅瑪",
       "model": "PCF-HD15",
-      "name": "台隆手創館 IRIS PCF-HD15 空氣循環扇",
-      "tagline": "適用4坪空間，三段風量與靜音模式兼具",
-      "buyingTip": "適合個人房間或局部循環使用的熱銷經典款",
+      "name": "IRIS OHYAMA 愛麗思歐雅瑪 PCF-HD15 強力氣流循環扇",
+      "tagline": "小巧身形具備強大氣流，小資族與套房空間的平價好選擇。",
+      "buyingTip": "CP 值極高，但無遙控器且擺頭角度為手動或循環固定，購買前請留意。",
       "msrp_twd": 990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-16",
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
@@ -1101,12 +1104,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "體積小巧好移動",
-        "具備靜音模式與多角度手動調整"
+        "體積小巧不佔空間，隨處可擺放",
+        "售價親民，CP 值表現優異"
       ],
       "cons": [
-        "擺頭角度需手動調整",
-        "無附遙控器"
+        "無附遙控器，操作需手動調整",
+        "非 DC 變頻馬達"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "soundbars",
-  "lastUpdated": "2026-12-13T16:48:09+08:00",
+  "lastUpdated": "2026-12-17T05:37:18+08:00",
   "products": [
     {
       "id": "samsung-hw-q990d",
@@ -52,19 +52,19 @@
       "categoryId": "soundbars",
       "brand": "SONOS",
       "model": "Beam Gen 2",
-      "name": "SONOS Beam Gen 2 Soundbar 第二代無線智慧家庭聲霸音箱",
-      "tagline": "小巧身形卻擁有身歷其境的 3D 立體環繞音效，支援 Dolby Atmos。",
-      "buyingTip": "適合空間有限但追求高品質電影與音樂體驗的智慧家庭。",
+      "name": "SONOS Beam Gen 2 第二代智慧家庭 Soundbar 聲霸",
+      "tagline": "小巧精緻體積結合 Dolby Atmos 沉浸式音效與強大多房串流系統",
+      "buyingTip": "適合中小坪數客廳或臥室，若需要強勁低音需再加購 Sonos Sub",
       "msrp_twd": 21300,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-16",
       "specs": {
         "channels": "5.0",
         "dolby_atmos": true,
@@ -73,13 +73,12 @@
         "hdmi_earc": true
       },
       "pros": [
-        "支援 Dolby Atmos 杜比全景聲，音場包覆感佳",
-        "機身小巧緊湊，不佔用過多電視櫃空間",
-        "支援豐富的串流音樂服務與智慧語音助理"
+        "精巧體積兼具高品質 Dolby Atmos 模擬沉浸音效",
+        "支援 Trueplay 空間校正與完整的 Sonos 生態系串流"
       ],
       "cons": [
-        "未附帶獨立重低音，低音震撼力有限（可另購）",
-        "價格定位偏高"
+        "無獨立重低音箱，極低頻下潛受限",
+        "僅提供單一 HDMI eARC 介面"
       ],
       "links": {
         "shopee": null,
@@ -503,33 +502,33 @@
       "categoryId": "soundbars",
       "brand": "Samsung 三星",
       "model": "HW-QS700F",
-      "name": "Samsung 三星 3.1.2聲道 Q系列 Soundbar 家庭劇院 HW-QS700F/ZW",
-      "tagline": "精巧 3.1.2 聲道設計，支援 Dolby Atmos，輕鬆融入各式客廳空間。",
-      "buyingTip": "適合中小坪數客廳或重視簡約美學的使用者。",
+      "name": "Samsung 三星 3.1.2聲道 SoundBar重低音喇叭 HW-QS700F",
+      "tagline": "支援無線杜比全景聲與 AI 魔幻音場，帶來極致包覆劇院體驗",
+      "buyingTip": "搭配三星 QLED/Neo QLED 電視可啟動 Q-Symphony 魔幻音場連動",
       "msrp_twd": 19900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-16",
       "specs": {
         "channels": "3.1.2",
         "dolby_atmos": true,
-        "has_subwoofer": false,
+        "has_subwoofer": true,
         "has_rear_speakers": false,
         "hdmi_earc": true
       },
       "pros": [
-        "支援 Dolby Atmos 杜比全景聲",
-        "體積適中，安裝擺放彈性高"
+        "支援無線 Dolby Atmos 杜比全景聲傳輸",
+        "具備天空聲道與 AI 迴聲定位技術校正"
       ],
       "cons": [
-        "無內附獨立重低音與後環繞",
-        "低音震撼力有限"
+        "預設組未包含後環繞喇叭（需額外加購）",
+        "價格相對入門款較高"
       ],
       "links": {
         "shopee": null,
@@ -868,19 +867,19 @@
       "categoryId": "soundbars",
       "brand": "Sony 索尼",
       "model": "HT-S100F",
-      "name": "SONY HT-S100F 藍牙家庭劇院聲霸 2.0 雙聲道",
-      "tagline": "高 CP 值的入門雙聲道單件式聲霸，大幅提升電視音質。",
-      "buyingTip": "適合小資族或臥室電視升級內建喇叭音質使用。",
-      "msrp_twd": 6990,
+      "name": "SONY 索尼 2.0聲道 單件式家庭劇院 Soundbar HT-S100F",
+      "tagline": "輕巧單件式設計搭配 S-Force 環繞音效，小空間電視音質升級首選",
+      "buyingTip": "適合預算有限、小坪數房間或電視壁掛空間簡潔者",
+      "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2019,
+      "releaseYear": 2018,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-16",
       "specs": {
         "channels": "2.0",
         "dolby_atmos": false,
@@ -889,13 +888,12 @@
         "hdmi_earc": false
       },
       "pros": [
-        "價格親民好入手，高 CP 值",
-        "內建高音質揚聲器與 Bass Reflex 低音反射孔",
-        "體積輕巧且支援藍牙無線音樂播放"
+        "價格親民、安裝極其簡易",
+        "內建高音單體與重低音反射孔，大幅提升電視對白清晰度"
       ],
       "cons": [
-        "不支援 Dolby Atmos 與 HDMI eARC",
-        "僅 2.0 雙聲道，環繞效果較陽春"
+        "無獨立重低音，震撼力有限",
+        "不支援 Dolby Atmos 與 HDMI eARC"
       ],
       "links": {
         "shopee": null,
@@ -1184,19 +1182,19 @@
       "categoryId": "soundbars",
       "brand": "JBL",
       "model": "Cinema SB510",
-      "name": "JBL Cinema SB510 3.1聲道條型音箱 聲霸",
-      "tagline": "3.1 聲道入門首選，大幅提升電視音質",
-      "buyingTip": "適合預算有限且希望改善電視內建喇叭薄弱音質的家庭。",
+      "name": "JBL Cinema SB510 3.1聲道內建重低音條型音箱",
+      "tagline": "內建低音單體與獨立中置聲道，小巧體積輕鬆升級電視音效",
+      "buyingTip": "適合空間有限、注重人聲對白清晰度且不打算外接重低音箱的小坪數用戶。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-16",
       "specs": {
         "channels": "3.1",
         "dolby_atmos": false,
@@ -1205,12 +1203,12 @@
         "hdmi_earc": true
       },
       "pros": [
-        "親民好入手的價格",
-        "內建中置聲道提升人聲清晰度"
+        "內建獨立中置聲道，強化電影對白清晰度",
+        "整合低音單體，無需額外佔用地面擺放重低音"
       ],
       "cons": [
-        "不支援 Dolby Atmos",
-        "無獨立重低音箱"
+        "僅支援 Dolby Audio，未提供 Dolby Atmos 全景聲",
+        "內建低音下潛度與震撼感無法與獨立重低音箱相比"
       ],
       "links": {
         "shopee": null,
@@ -1228,20 +1226,20 @@
       "id": "sony-ht-a7100-sa-sw7",
       "categoryId": "soundbars",
       "brand": "Sony 索尼",
-      "model": "HT-A7100 + SA-SW7",
-      "name": "SONY 索尼 HT-A7100+SA-SW7 Bar 7 家庭劇院組 Soundbar 聲霸 重低音",
-      "tagline": "旗艦級聲霸搭配強力無線重低音，震撼音效全面升級",
-      "buyingTip": "適合重視劇院級低音震撼與品牌搭配的家庭劇院玩家",
+      "model": "HT-A7100+SA-SW7",
+      "name": "SONY 索尼 Bar 7 家庭劇院組 Soundbar 聲霸組合 (HT-A7100+SA-SW7)",
+      "tagline": "9 發音單體精準定位與 AI 語音強化，搭配專屬重低音享受沉浸音場",
+      "buyingTip": "適合欲入手 Sony 次旗艦空間音場、追求音質與高音質對白的中高預算買家",
       "msrp_twd": 29390,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-16",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-16",
       "specs": {
         "channels": "3.1.2",
         "dolby_atmos": true,
@@ -1250,12 +1248,12 @@
         "hdmi_earc": true
       },
       "pros": [
-        "內附無線重低音提供深沉扎實的低頻表現",
-        "支援 HDMI eARC 確保高畫質與音訊無損傳輸"
+        "9 個單體搭配 AI 聲音強化對白更清晰",
+        "超薄型重低音便於客廳空間擺設"
       ],
       "cons": [
-        "體積較大需要足夠的電視櫃擺放空間",
-        "未包含實體後環繞音響"
+        "無內附實體後環繞喇叭",
+        "高頻伸展度略遜於旗艦 Bar 9"
       ],
       "links": {
         "shopee": null,
@@ -1573,6 +1571,276 @@
       "cons": [
         "總價位偏高",
         "需要擺放後環繞喇叭的空間與電源"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-hw-b650f",
+      "categoryId": "soundbars",
+      "brand": "Samsung 三星",
+      "model": "HW-B650F",
+      "name": "Samsung 三星 3.1聲道 Soundbar 聲霸音響 HW-B650F",
+      "tagline": "搭載 3.1 聲道與獨立無線重低音，提供清晰人聲與強勁低音",
+      "buyingTip": "適合預算有限且注重中置人聲與低音震撼感的客廳使用者",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "channels": "3.1",
+        "dolby_atmos": false,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": false
+      },
+      "pros": [
+        "獨立中置單體帶來清晰的人聲對白",
+        "隨附無線重低音喇叭，低音下潛沉穩"
+      ],
+      "cons": [
+        "不支援杜比全景聲 (Dolby Atmos)",
+        "未包含實體後環繞喇叭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ht-a9000-sa-sw3",
+      "categoryId": "soundbars",
+      "brand": "Sony 索尼",
+      "model": "HT-A9000+SA-SW3",
+      "name": "SONY 索尼 BRAVIA Theatre Bar 9 旗艦家庭劇院組 (HT-A9000+SA-SW3)",
+      "tagline": "13 單體旗艦聲霸搭配 360 空間音場與重低音，打造頂級影音殿堂",
+      "buyingTip": "Sony 最頂級的單件式 Soundbar 組合，建議與 BRAVIA 電視搭配獲得極致體驗",
+      "msrp_twd": 47890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "channels": "7.0.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "內建 13 個揚聲器單體與側向/天空反射單體",
+        "支援 360 Spatial Sound Mapping 與 IMAX Enhanced"
+      ],
+      "cons": [
+        "整體價格昂貴",
+        "實體後環繞喇叭需另行加購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ht-a8000-sa-sw8",
+      "categoryId": "soundbars",
+      "brand": "Sony 索尼",
+      "model": "HT-A8000+SA-SW8",
+      "name": "SONY 索尼 BRAVIA Theatre Bar 8 家庭劇院組 (HT-A8000+SA-SW8)",
+      "tagline": "11 個單體配置與 360 空間音場，營造劇院級全方位包覆聽感",
+      "buyingTip": "性能與價格平衡的最佳選擇，音場覆蓋範圍廣大且體積適中",
+      "msrp_twd": 40390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "channels": "5.0.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "11 個揚聲器單體包含天空與側向聲道",
+        "自動環境聲學校正，設定方便快速"
+      ],
+      "cons": [
+        "組合價格較高",
+        "極致包覆環繞聽感仍需搭配無線後環繞"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "aiwa-jbx-s90",
+      "categoryId": "soundbars",
+      "brand": "AIWA 愛華",
+      "model": "JBX-S90",
+      "name": "AIWA 愛華 2.1聲道分離式無線重低音 SoundBar (JBX-S90)",
+      "tagline": "獨特可分拆主體設計，搭配無線重低音打造靈活劇院",
+      "buyingTip": "適合預算有限且希望喇叭配置能隨空間自由選擇一體或拆分擺放者。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "channels": "2.1",
+        "dolby_atmos": false,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": false
+      },
+      "pros": [
+        "聲霸主體可合體或拆分成左右雙喇叭，擺放彈性大",
+        "附獨立無線重低音箱，提供基礎低音震撼感"
+      ],
+      "cons": [
+        "不支援 HDMI eARC 與杜比全景聲解碼",
+        "整體瓦數與音質較適合入門微型空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sennheiser-ambeo-soundbar-plus",
+      "categoryId": "soundbars",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "AMBEO Soundbar Plus",
+      "name": "SENNHEISER 森海塞爾 AMBEO Soundbar Plus 7.1.4聲道沉浸式聲霸",
+      "tagline": "獨家 AMBEO 3D 虛擬技術，單體即刻享受 7.1.4 聲道劇院包覆感",
+      "buyingTip": "適合追求極致音質與 3D 包覆感，但不想放置實體後環繞喇叭的高端玩家。",
+      "msrp_twd": 56900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "channels": "7.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "頂級 AMBEO 虛擬化技術，單一音箱創造極佳 7.1.4 空間音場",
+        "具備自動空間校準功能，適應不同房間格局"
+      ],
+      "cons": [
+        "售價較高，產品體積與重量較有存在感",
+        "出廠未附獨立重低音箱（需另外加購）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sennheiser-ambeo-soundbar-mini",
+      "categoryId": "soundbars",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "AMBEO Soundbar Mini",
+      "name": "SENNHEISER 森海塞爾 AMBEO Soundbar Mini 7.1.4家庭影音聲霸劇院系統",
+      "tagline": "微型聲霸的極致表現，給予房間與小客廳強大的 7.1.4 聲場包覆",
+      "buyingTip": "適合擺放空間有限，但對音樂與電影音場效果要求高的小坪數頂級買家。",
+      "msrp_twd": 32990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-16",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-16",
+      "specs": {
+        "channels": "7.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "小巧機身即具備 AMBEO 自動空間校準與 7.1.4 虛擬環繞",
+        "支援全方位主流格式（Dolby Atmos、DTS:X、360 Reality Audio）"
+      ],
+      "cons": [
+        "受限機身尺寸，震撼極低頻仍需搭配外接 Sub 音箱",
+        "介面輸入相對精簡"
       ],
       "links": {
         "shopee": null,
