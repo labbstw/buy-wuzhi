@@ -136,9 +136,9 @@ class SpecScraper:
     def search_pchome(
         self, keyword: str, limit: int = 5, page: int = 1
     ) -> list[PChomeItem]:
-        """Fetch product listings from PChome 24h public search JSON API."""
+        """Fetch product listings from PChome 24h public search JSON API (v4.3)."""
         url = (
-            "https://ecshweb.pchome.com.tw/search/v3.3/all/results"
+            "https://ecshweb.pchome.com.tw/search/v4.3/all/results"
             f"?q={quote_plus(keyword)}&page={page}&sort=sale/dc"
         )
         resp = self._get_with_retry(url)
@@ -150,20 +150,25 @@ class SpecScraper:
         except ValueError:
             return []
 
-        prods = payload.get("prods") or []
+        prods = payload.get("Prods") or payload.get("prods") or []
         results: list[PChomeItem] = []
         for raw in prods[:limit]:
-            prod_id = str(raw.get("Id") or "").strip()
-            name = str(raw.get("name") or "").strip()
+            prod_id = str(raw.get("Id") or raw.get("id") or "").strip()
+            name = str(raw.get("Name") or raw.get("name") or "").strip()
             if not prod_id or not name:
                 continue
-            price = raw.get("price")
-            origin_price = raw.get("originPrice")
+            price = raw.get("Price") if raw.get("Price") is not None else raw.get("price")
+            origin_price = (
+                raw.get("OriginPrice")
+                if raw.get("OriginPrice") is not None
+                else raw.get("originPrice")
+            )
+            describe = str(raw.get("Describe") or raw.get("describe") or "").strip()
             results.append(
                 PChomeItem(
                     prod_id=prod_id,
                     name=name,
-                    describe=str(raw.get("describe") or "").strip(),
+                    describe=describe,
                     price=int(price) if isinstance(price, (int, float)) else None,
                     origin_price=(
                         int(origin_price)
