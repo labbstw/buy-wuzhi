@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-17T13:24:40+08:00",
+  "lastUpdated": "2026-12-17T14:21:06+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -140,21 +140,21 @@
     {
       "id": "asus-ally-rc73xa-0031az2e",
       "categoryId": "handheld-consoles",
-      "brand": "ASUS 華碩",
+      "brand": "ASUS ROG",
       "model": "ALLY-RC73XA-0031AZ2E",
-      "name": "Xbox Ally X 電競掌機黑色",
-      "tagline": "搭載強效處理器與大容量記憶體的 Windows 11 旗艦電競掌機",
-      "buyingTip": "支援 Windows 11，可暢玩各大 PC 遊戲平台與 Xbox Game Pass。",
-      "msrp_twd": 32999,
+      "name": "ASUS ROG 華碩 Xbox Ally X 電競掌機黑色",
+      "tagline": "新一代AI掌機，強悍效能與大儲存空間兼具的頂級體驗",
+      "buyingTip": "搭載 Windows 11 與強大處理器，適合追求高效能與豐富遊戲庫的玩家。",
+      "msrp_twd": 34199,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "platform_os": "Windows 11",
         "screen_size_inch": null,
@@ -163,12 +163,12 @@
         "weight_g": null
       },
       "pros": [
-        "搭載強悍的 Ryzen AI 處理器",
-        "內建 24GB 記憶體與 1TB SSD 儲存空間"
+        "NPU 50 TOPS 頂級AI效能",
+        "大儲存空間與優異握感設計"
       ],
       "cons": [
-        "重量與續航表現有待日常實測考驗",
-        "價格定位偏高"
+        "機身價格較高",
+        "Windows 系統對手持裝置的優化需要時間適應"
       ],
       "links": {
         "shopee": null,
@@ -187,9 +187,9 @@
       "categoryId": "handheld-consoles",
       "brand": "ASUS ROG",
       "model": "ALLY-RC74XA",
-      "name": "ASUS ROG 華碩 XBOX ALLY X20 20周年紀念版電競掌機",
-      "tagline": "20周年紀念版升級 7.4 吋 OLED 螢幕與極致效能",
-      "buyingTip": "紀念版質感出眾並升級 OLED 螢幕，適合 ROG 鐵粉收藏與遊玩。",
+      "name": "ASUS ROG 華碩 XBOX ALLY X20 20周年紀念版電競掌機黑色",
+      "tagline": "20周年紀念極致款，搭載 7.4 吋 OLED 螢幕的高階電競掌機",
+      "buyingTip": "紀念版具備 OLED 螢幕與頂規配置，適合 ROG 粉絲與追求畫質的玩家收藏。",
       "msrp_twd": 44999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -208,12 +208,12 @@
         "weight_g": null
       },
       "pros": [
-        "升級 7.4 吋 OLED 螢幕，色彩表現極佳",
-        "20周年紀念限定外觀設計"
+        "7.4 吋高畫質 OLED 螢幕",
+        "頂級 Ryzen AI Z2 Extreme 處理器效能"
       ],
       "cons": [
-        "售價偏高",
-        "數量有限可能較難入手"
+        "限量紀念版定價偏高",
+        "重量與續航力表現需視實際遊玩負載而定"
       ],
       "links": {
         "shopee": null,
@@ -727,33 +727,33 @@
       "categoryId": "handheld-consoles",
       "brand": "MSI 微星",
       "model": "A2VM-002TW",
-      "name": "MSI 微星 Claw 7 AI+ 掌上型遊戲機",
-      "tagline": "搭載 Intel Core Ultra 7 與霍爾效應板機搖桿",
-      "buyingTip": "採用 Intel 處理器與耐用的霍爾效應搖桿，手感精準。",
-      "msrp_twd": 29900,
+      "name": "MSI 微星 Claw 8 AI+ 電競遊戲掌機",
+      "tagline": "領先市場 80Whr 電池容量與 Intel Ultra 7 核心的 8 吋掌機",
+      "buyingTip": "想要 8 吋大螢幕與長效電池的 Intel 陣營玩家首選。",
+      "msrp_twd": 35999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
       "specs": {
         "platform_os": "Windows 11",
-        "screen_size_inch": 7.0,
+        "screen_size_inch": 8.0,
         "oled_screen": false,
-        "battery_wh": null,
+        "battery_wh": 80.0,
         "weight_g": null
       },
       "pros": [
-        "搭載霍爾效應搖桿，防飄移且壽命長",
-        "Intel Core Ultra 7 效能穩定"
+        "8 吋 16:10 FHD+ 大螢幕",
+        "80Whr 長效電池續航力"
       ],
       "cons": [
-        "儲存空間僅 512GB 稍嫌不足",
-        "續航力表現中規中矩"
+        "價格定位偏高",
+        "體積重量攜帶性略低於 7 吋機種"
       ],
       "links": {
         "shopee": null,
@@ -1088,15 +1088,15 @@
       "brand": "MSI 微星",
       "model": "BZ2EM-012TW",
       "name": "MSI 微星 Claw A8 白色電競遊戲掌機",
-      "tagline": "市場同級最佳 80Whr 電池容量與 8 吋 120Hz 螢幕",
-      "buyingTip": "擁有超大電池容量與 8 吋大螢幕，適合重視續航力的行動玩家。",
+      "tagline": "市場同級最佳 80Whr 電池容量，提供長效續航的電競掌機",
+      "buyingTip": "擁有 8 吋 120Hz 大螢幕與超大電池，適合經常外出遊玩的玩家。",
       "msrp_twd": 29999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
@@ -1108,12 +1108,12 @@
         "weight_g": null
       },
       "pros": [
-        "配備 80Whr 超大電池續航力出色",
-        "8 吋 120Hz 高更新率觸控螢幕"
+        "80Whr 超大電池容量",
+        "8 吋 120Hz 支援 VRR 觸控螢幕"
       ],
       "cons": [
-        "機身尺寸與重量可能較大",
-        "Windows 系統對掌機優化仍有進步空間"
+        "Windows 掌機體積與重量相對較大",
+        "散熱風扇在高負載下可能有些許噪音"
       ],
       "links": {
         "shopee": null,
@@ -1222,33 +1222,33 @@
       "categoryId": "handheld-consoles",
       "brand": "MSI 微星",
       "model": "A2VM Glacier Blue Edition-242TW",
-      "name": "MSI Claw 8 AI+ 藍色電競掌機",
-      "tagline": "冰川藍限定配色，兼具美型與強悍效能的 AI 電競掌機",
-      "buyingTip": "特殊冰川藍配色，具備極高辨識度與頂級規格。",
+      "name": "MSI 微星 Claw 8 AI+ 藍色電競掌機",
+      "tagline": "搭載 Intel Core Ultra 7 處理器與 80Whr 電池的冰川藍掌機",
+      "buyingTip": "喜愛 Intel 平台與長續航力的玩家可以選擇此款。",
       "msrp_twd": 35999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "platform_os": "Windows 11",
         "screen_size_inch": 8.0,
         "oled_screen": false,
-        "battery_wh": null,
+        "battery_wh": 80.0,
         "weight_g": null
       },
       "pros": [
-        "獨特冰川藍外觀設計",
-        "配備 Intel Ultra 7 與 32GB 記憶體"
+        "Intel Core Ultra 7 258V 效能流暢",
+        "80Whr 大容量電池支援持久戰"
       ],
       "cons": [
-        "價格與標準版相同但選擇受限於特殊色",
-        "長時間遊玩手部負擔需評估"
+        "定價略高於部分同級競品",
+        "掌機重量偏重"
       ],
       "links": {
         "shopee": null,

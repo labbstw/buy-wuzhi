@@ -1,6 +1,6 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-17T13:52:48+08:00",
+  "lastUpdated": "2026-12-17T14:11:59+08:00",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
@@ -8,8 +8,8 @@
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 3",
       "name": "DJI Osmo Pocket 3 全能套裝",
-      "tagline": "搭載 1 英吋感光元件與 2 吋旋轉觸控螢幕，單手拍出質感大片",
-      "buyingTip": "若重視暗光畫質與人像膚色，1 吋大底 Pocket 3 依然是口袋雲台首選。",
+      "tagline": "搭載 1 英吋感光元件與旋轉觸控螢幕，單手拍出電影級運鏡大片",
+      "buyingTip": "適合 Vlogger 與日常記錄，具備強大智慧跟隨功能與絕佳暗光表現。",
       "msrp_twd": 13990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -28,13 +28,13 @@
         "weight_g": 179
       },
       "pros": [
-        "1 英吋 CMOS 帶來優異夜拍與畫質",
-        "2 吋 OLED 螢幕支援旋轉橫豎拍切換",
-        "內建三軸機械雲台，運鏡極度滑順"
+        "1 英吋大感光元件，夜拍與畫質表現極佳",
+        "2 吋旋轉螢幕支援橫豎拍自由切換",
+        "三軸機械雲台增穩效果流暢"
       ],
       "cons": [
-        "裸機不防水，水下使用需加裝防水殼",
-        "熱門搶手，常需搭配套裝購買"
+        "裸機本身不具備防水能力",
+        "熱門搶手貨常需注意供貨狀況"
       ],
       "links": {
         "shopee": null,
@@ -54,8 +54,8 @@
       "brand": "DJI 大疆",
       "model": "Osmo Action 5 Pro",
       "name": "DJI Osmo Action 5 Pro 暢拍套裝",
-      "tagline": "雙 OLED 高亮度觸控螢幕，4 小時超長續航日夜出彩",
-      "buyingTip": "戶外極限運動與長時間Vlog記錄的最佳夥伴。",
+      "tagline": "雙高亮度 OLED 觸控螢幕與 4 小時超長續航，日夜皆出彩",
+      "buyingTip": "戶外極限運動與長時間拍攝的強悍運動相機夥伴。",
       "msrp_twd": 12790,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -69,18 +69,18 @@
       "specs": {
         "camera_type": "傳統運動相機",
         "max_video_res": "4K",
-        "waterproof_m": 20,
+        "waterproof_m": null,
         "mechanical_gimbal": false,
         "weight_g": null
       },
       "pros": [
-        "雙 OLED 高亮度觸控螢幕，戶外清晰可見",
-        "支援 4 小時超長續航力",
-        "裸機防水深度達 20 公尺"
+        "雙 OLED 高亮度觸控螢幕，戶外辨識度高",
+        "具備 4 小時超長續航力表現",
+        "支援雙 DJI 麥克風直接連線收音"
       ],
       "cons": [
-        "無機械雲台，主要依賴電子增穩",
-        "夜間極限低光表現略遜於 1 吋感光元件相機"
+        "無機械雲台，主要依賴電子防手震",
+        "套裝價格區間略有浮動"
       ],
       "links": {
         "shopee": null,
@@ -147,14 +147,14 @@
       "model": "Osmo Pocket 4",
       "name": "DJI Osmo Pocket 4 全能套裝",
       "tagline": "升級 14 級動態範圍與 2 倍無損變焦，風景人像更出色",
-      "buyingTip": "追求最新一代影像寬容度與無損變焦效果的創作者可考慮。",
+      "buyingTip": "追求頂級口袋雲台畫質與變焦彈性的進階創作者首選。",
       "msrp_twd": 23390,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
@@ -166,13 +166,13 @@
         "weight_g": null
       },
       "pros": [
-        "支援 14 級動態範圍與 10-bit D-Log",
-        "具備 2 倍無損變焦能力",
-        "三軸機械雲台穩定度再次升級"
+        "14 級動態範圍使明暗細節更豐富",
+        "支援 2 倍無損變焦，構圖更有彈性",
+        "10-bit D-Log 專業色彩模式方便後期調色"
       ],
       "cons": [
         "價格相對高昂",
-        "裸機同樣不具備防水能力"
+        "同樣不具備裸機防水功能"
       ],
       "links": {
         "shopee": null,
@@ -597,9 +597,9 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Action 4",
-      "name": "DJI 大疆 Osmo Action 4 全能套裝 運動相機",
-      "tagline": "1/1.3 吋大感光元件，極致低光表現與 18 米裸機防水",
-      "buyingTip": "預算有限但重視暗部畫質與水下拍攝的實用之選。",
+      "name": "DJI Osmo Action 4 全能套裝運動相機",
+      "tagline": "旗艦大感光元件與優異低光表現，18米裸機防水",
+      "buyingTip": "預算有限但對夜拍與畫質有要求的玩家的絕佳高 CP 值選擇。",
       "msrp_twd": 10190,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -618,13 +618,13 @@
         "weight_g": null
       },
       "pros": [
-        "1/1.3 吋 CMOS 在夜間或暗光環境表現優異",
-        "18米裸機防水，滿足多數水上活動需求",
+        "1/1.3 吋 CMOS 低光表現出色",
+        "18米裸機防水",
         "前後雙觸控螢幕操作直覺"
       ],
       "cons": [
-        "最高解析度僅支援 4K",
-        "無可變光圈調節功能"
+        "為前代機型，規格不及 Action 6",
+        "無可變光圈功能"
       ],
       "links": {
         "shopee": null,
@@ -823,16 +823,16 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Action 6",
-      "name": "DJI 大疆 Osmo Action 6 暢拍套裝 運動相機",
-      "tagline": "首款可變光圈運動相機，搭載 1/1.1 英吋方形感光元件",
-      "buyingTip": "追求旗艦夜拍與可變光圈玩法的專業創作者首選。",
-      "msrp_twd": 15880,
+      "name": "DJI Osmo Action 6 暢拍套裝運動相機",
+      "tagline": "首款可變光圈運動相機，搭載全新 1/1.1 英吋方形感光元件",
+      "buyingTip": "具備可變光圈與 20 公尺裸機防水，適合追求極致畫質與全天候拍攝的使用者。",
+      "msrp_twd": 16390,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
@@ -844,13 +844,13 @@
         "weight_g": null
       },
       "pros": [
-        "全新 1/1.1 吋方形感光元件帶來強大低光與夜拍表現",
-        "支援可變光圈（f/2.0-f/4.0），創作彈性更高",
-        "20 公尺裸機防水與耐低溫設計"
+        "首創運動相機可變光圈設計",
+        "1/1.1 英吋大型感光元件畫質優異",
+        "20公尺裸機防水能力"
       ],
       "cons": [
-        "無內建三軸機械雲台，需依賴電子防手震",
-        "高規格套裝價格相對昂貴"
+        "價格相對高昂",
+        "套裝體積較大攜帶需注意"
       ],
       "links": {
         "shopee": null,

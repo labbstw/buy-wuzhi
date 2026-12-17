@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-17T13:52:06+08:00",
+  "lastUpdated": "2026-12-17T14:11:16+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -360,8 +360,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NB-H2001",
       "name": "Panasonic 國際牌 20公升電烤箱 NB-H2001",
-      "tagline": "20公升實用容量與獨立溫控，滿足多樣化烘焙需求。",
-      "buyingTip": "入門級高CP值電烤箱，適合新手烘焙使用。",
+      "tagline": "大容量20公升實用空間，滿足日常多樣化烘烤需求",
+      "buyingTip": "預算有限且需要中大型容量烤箱的小家庭首選。",
       "msrp_twd": 2190,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -374,17 +374,17 @@
       "last_updated": "2026-12-17",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 20,
+        "capacity_l": 20.0,
         "steam_function": false,
-        "max_temp_c": 230
+        "max_temp_c": 230.0
       },
       "pros": [
-        "20L大容量可放置較多食材",
-        "價格親民，性價比高"
+        "20公升大容量，空間配置靈活",
+        "價格親民，CP值高"
       ],
       "cons": [
-        "採用傳統加熱管，加熱速度一般",
-        "無蒸氣補水機能"
+        "不鏽鋼加熱管加熱速度一般",
+        "無進階蒸氣或特殊瞬熱功能"
       ],
       "links": {
         "shopee": null,
@@ -394,8 +394,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h"
       ]
     },
     {
@@ -447,19 +446,19 @@
       "categoryId": "toaster-ovens",
       "brand": "Panasonic 國際牌",
       "model": "NT-H900",
-      "name": "Panasonic 國際牌 9L電烤箱 NT-H900",
-      "tagline": "1000W火力搭配70~230°C溫度調節，滿足基本烘烤需求",
-      "buyingTip": "小巧美型且具備可拆卸式零件方便清洗，適合單身族或小資族",
+      "name": "Panasonic 國際牌 9L電烤箱NT-H900",
+      "tagline": "1000W火力搭配可拆卸式結構，輕巧好洗的基礎電烤箱",
+      "buyingTip": "適合單身貴族或租屋族，日常簡單烤吐司或加熱食物使用。",
       "msrp_twd": 1390,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
         "capacity_l": 9.0,
@@ -467,12 +466,12 @@
         "max_temp_c": 230.0
       },
       "pros": [
-        "價格親民入手門檻低",
-        "可拆卸式設計清洗方便"
+        "具備可拆卸式設計，清洗方便",
+        "體積精巧不佔空間且價格經濟"
       ],
       "cons": [
-        "容量較小僅9L",
-        "無進階蒸氣或智慧溫控功能"
+        "9L容量較小，僅適合單人或少量食材",
+        "功能較為基礎，無進階溫控"
       ],
       "links": {
         "shopee": null,
@@ -482,8 +481,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h"
       ]
     },
     {
@@ -492,8 +490,8 @@
       "brand": "Panasonic 國際牌",
       "model": "NT-D700",
       "name": "Panasonic 國際牌 9公升電烤箱 NT-D700",
-      "tagline": "搭載遠近紅外線加熱與多段控溫，烘烤吐司更快速美味。",
-      "buyingTip": "適合小家庭或單身族日常快速烘烤吐司與小點心。",
+      "tagline": "結合遠近紅外線與自動食譜，提供極致烘烤表現的高階烤箱",
+      "buyingTip": "適合追求吐司口感與多樣化烘焙設定的精緻料理族群。",
       "msrp_twd": 5272,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -506,17 +504,17 @@
       "last_updated": "2026-12-17",
       "specs": {
         "heating_tech": "遠紅外線石墨瞬熱",
-        "capacity_l": 9,
+        "capacity_l": 9.0,
         "steam_function": false,
-        "max_temp_c": 240
+        "max_temp_c": 240.0
       },
       "pros": [
-        "遠近紅外線加熱技術提升烘烤效率",
+        "具備遠近紅外線加熱技術",
         "內建15項自動食譜與5段烤色選擇"
       ],
       "cons": [
-        "9公升容量較小，不適合大份量料理",
-        "最高溫度僅240°C"
+        "9公升容量較小，大份量食材需分次烘烤",
+        "價格定位相對較高"
       ],
       "links": {
         "shopee": null,
@@ -526,8 +524,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h"
       ]
     },
     {
@@ -712,15 +709,15 @@
       "brand": "BALMUDA 百慕達",
       "model": "KTT01",
       "name": "BALMUDA 百慕達 ReBaker 烤麵包機 KTT01",
-      "tagline": "獨家溫控技術與專用模式，輕鬆完美覆熱各類麵包。",
-      "buyingTip": "適合重視麵包口感與精緻美型設計的家庭使用。",
+      "tagline": "內建5種模式與獨家溫控技術，讓每一片吐司與點心完美重現剛出爐口感。",
+      "buyingTip": "適合追求日常吐司與加熱酥脆口感、重視清潔便利性的質感家庭。",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
@@ -728,14 +725,14 @@
         "heating_tech": "蒸氣＋精準溫控",
         "capacity_l": null,
         "steam_function": true,
-        "max_temp_c": 230
+        "max_temp_c": null
       },
       "pros": [
-        "內建5種模式，針對不同麵包提供最佳加熱方式",
-        "烤網可輕鬆拆卸，清潔便利"
+        "內建5種烘烤模式，應對多種食材加熱",
+        "烤網可輕鬆拆卸清洗，維護便利"
       ],
       "cons": [
-        "容量相對有限，大型食材不易烘烤",
+        "容量相對有限，較不適合大型烘焙",
         "價格定位偏高"
       ],
       "links": {
@@ -792,6 +789,49 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-nu-sc280w",
+      "categoryId": "toaster-ovens",
+      "brand": "Panasonic 國際牌",
+      "model": "NU-SC280W",
+      "name": "Panasonic 國際牌 31L蒸氣烘烤爐 NU-SC280W",
+      "tagline": "31L大容量蒸氣烘烤雙效合一，77道自動菜單輕鬆上菜",
+      "buyingTip": "適合喜愛蒸煮料理、烘焙以及追求一機多用的大空間家庭。",
+      "msrp_twd": 16900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "heating_tech": "蒸氣＋精準溫控",
+        "capacity_l": 31.0,
+        "steam_function": true,
+        "max_temp_c": null
+      },
+      "pros": [
+        "具備蒸氣補水與烘烤雙重機能",
+        "77道自動菜單與上下雙層同時烹調"
+      ],
+      "cons": [
+        "機體體積較大，需預留廚房擺放空間",
+        "售價較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h"
       ]
     }
   ]

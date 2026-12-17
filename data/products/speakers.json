@@ -1,15 +1,15 @@
 {
   "categoryId": "speakers",
-  "lastUpdated": "2026-12-17T13:49:33+08:00",
+  "lastUpdated": "2026-12-17T14:09:38+08:00",
   "products": [
     {
       "id": "marshall-emberton-iii",
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
-      "model": "Emberton III",
-      "name": "Marshall Emberton III 攜帶式藍牙喇叭",
-      "tagline": "32小時強效續航搭配 IP67 防水防塵，戶外聆聽的最佳選擇",
-      "buyingTip": "喜愛戶外活動且重視防水防塵與免持通話功能的玩家推薦。",
+      "model": "EMBERTON III",
+      "name": "Marshall EMBERTON III 攜帶式藍牙喇叭",
+      "tagline": "具備IP67高防護力與32小時續航的戶外隨身喇叭",
+      "buyingTip": "具備極佳的防水防塵性能與內建麥克風，適合戶外活動與免持通話需求。",
       "msrp_twd": 6490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -28,13 +28,12 @@
         "weight_kg": null
       },
       "pros": [
-        "具備 IP67 高防塵防水等級",
-        "超過 30 小時的持久續航",
-        "內建麥克風支援免持通話"
+        "支援 IP67 防水防塵",
+        "32小時長效續航並內建麥克風"
       ],
       "cons": [
-        "體積小巧下低頻能量有限",
-        "無有線音源輸入孔"
+        "輸出功率官方未標示",
+        "價格在同級攜帶喇叭中偏高"
       ],
       "links": {
         "shopee": null,
@@ -189,8 +188,8 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Willen II",
       "name": "Marshall Willen II 攜帶式藍牙喇叭",
-      "tagline": "輕巧隨身搭配橡膠掛扣帶，隨時隨地扣上就走",
-      "buyingTip": "適合機車族、背包客或日常外出，機身極致便攜。",
+      "tagline": "小巧身形搭載橡膠掛扣帶的隨身攜帶藍牙喇叭",
+      "buyingTip": "體積輕巧且附帶掛扣設計，非常適合喜歡戶外運動、登山或吊掛使用的族群。",
       "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -209,13 +208,12 @@
         "weight_kg": null
       },
       "pros": [
-        "體積輕巧並附有便利橡膠掛扣帶",
-        "具備 IP67 防水防塵",
-        "入門價格相對親民"
+        "極致便攜並附有橡膠掛扣帶",
+        "具備防水防塵能力"
       ],
       "cons": [
-        "續航力（約17小時）小於同廠高階款",
-        "受限於體積音場較集中"
+        "續航力17小時相較同牌大機型較短",
+        "低音震撼感因體積受限"
       ],
       "links": {
         "shopee": null,
@@ -235,8 +233,8 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Woburn III",
       "name": "Marshall Woburn III 家用式藍牙喇叭",
-      "tagline": "三分頻系統帶來磅礡低音與清晰中音，支援 HDMI 連接電視",
-      "buyingTip": "適合大坪數客廳或視聽室，可連接電視並具備夜間模式降低噪聲。",
+      "tagline": "強勁三分頻系統與 HDMI 連接，打造劇院級的沉浸式居家音效。",
+      "buyingTip": "適合客廳電視音效升級或追求澎湃低音的大空間使用者。",
       "msrp_twd": 19900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -249,19 +247,18 @@
       "last_updated": "2026-12-17",
       "specs": {
         "speaker_type": "居家插電式藍牙喇叭",
-        "output_power_w": 150,
+        "output_power_w": null,
         "battery_hrs": null,
         "water_dust_rating": "無防水（室內專用）",
-        "weight_kg": 7.45
+        "weight_kg": null
       },
       "pros": [
-        "強悍的三分頻系統，音質細膩低音深沉",
-        "支援 HDMI 介面可直接連接電視",
-        "具備夜間模式可降低過大噪聲"
+        "三分頻系統帶來強勁低頻與清晰中音",
+        "配備 HDMI 輸入，可直接連接電視使用"
       ],
       "cons": [
-        "體積龐大且重量達 7.45 公斤",
-        "售價較高"
+        "體積較大且重量沉重，擺放需佔用一定空間",
+        "售價較高，入手門檻相對高"
       ],
       "links": {
         "shopee": null,
@@ -280,9 +277,9 @@
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
       "model": "Acton III",
-      "name": "Marshall Acton III 藍牙喇叭",
-      "tagline": "精巧身形卻擁有寬廣音場，適合中小型空間的家用藍牙喇叭",
-      "buyingTip": "空間有限但又想要 Marshall 經典復古音質與外型的最佳選擇。",
+      "name": "Marshall Acton III 藍牙喇叭 經典黑",
+      "tagline": "充滿空間感的經典搖滾音效與復古外型，居家擺設首選",
+      "buyingTip": "此款為插電式居家使用設計，無內建電池且無防水功能，適合放在客廳或房間。",
       "msrp_twd": 9900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -301,13 +298,13 @@
         "weight_kg": 2.85
       },
       "pros": [
-        "體積比 Stanmore 更省空間",
-        "支援藍牙 5.2 與 3.5mm 音源輸入",
-        "重新設計的 angled tweeters 擴大音場"
+        "標誌性搖滾外觀，極具裝飾美感",
+        "聲音穿透力強，高低音分離度佳",
+        "支援藍牙 5.2 與 3.5mm 有線輸入"
       ],
       "cons": [
-        "無內建電池需插電",
-        "低音震撼力略遜於 Stanmore 與 Woburn"
+        "無內建電池，需時時插電使用",
+        "無防水防塵防護能力"
       ],
       "links": {
         "shopee": null,
@@ -417,8 +414,8 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Stanmore III",
       "name": "Marshall Stanmore III 家用式藍牙喇叭",
-      "tagline": "空間感十足的標誌性音效，經典搖滾復古外型融入居家生活",
-      "buyingTip": "適合客廳或臥室使用，需插電無法攜帶外出，具備藍牙 5.2 與有線連接選項。",
+      "tagline": "經典搖滾外型結合新一代藍牙技術與沉浸式居家音效",
+      "buyingTip": "屬於家用插電式喇叭，無內建電池需插電使用，購買前請確認擺放位置。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -437,13 +434,12 @@
         "weight_kg": 4.25
       },
       "pros": [
-        "標誌性搖滾外觀，質感極佳",
-        "聲音穿透力強，低音深沉扎實",
-        "支援藍牙 5.2、RCA 及 3.5mm 有線輸入"
+        "經典復古外觀，質感極佳",
+        "動態音量調節，各種音量下都有好表現"
       ],
       "cons": [
-        "無內建電池，需插電使用",
-        "體積較大且重量不輕"
+        "體積較大且無內建電池，攜帶不便",
+        "價格偏高"
       ],
       "links": {
         "shopee": null,
@@ -463,8 +459,8 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Acton IV",
       "name": "Marshall Acton IV 藍牙喇叭",
-      "tagline": "全新升級藍牙 5.3 與 Auracast，音場更寬廣、操作直觀。",
-      "buyingTip": "適合擺放於桌面或中小坪數臥室，追求經典搖滾外觀與立體音質的樂迷。",
+      "tagline": "經典復古外型升級，支援藍牙 5.3 與 Auracast 技術。",
+      "buyingTip": "適合擺放於桌面或臥室，追求高質感外型與清晰中高音的居家使用者。",
       "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -483,12 +479,12 @@
         "weight_kg": null
       },
       "pros": [
-        "新增可自定義的實體 M 鍵，操作更便利",
-        "採用藍牙 5.3 與 Auracast 技術，連線更穩"
+        "新增可自定義實體 M 鍵，操作更直覺",
+        "支援藍牙 5.3 與 Auracast 技術"
       ],
       "cons": [
-        "居家插電式設計，不具備內建電池攜帶外出",
-        "無防水能力需注意擺放環境"
+        "需要插電使用，無法攜帶外出",
+        "未內建電池，缺乏行動便利性"
       ],
       "links": {
         "shopee": null,
@@ -508,8 +504,8 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Stockwell III",
       "name": "Marshall Stockwell III 攜帶式藍牙喇叭",
-      "tagline": "強大續航力與 360 度真立體環繞音效，隨身攜帶的音樂伴侶",
-      "buyingTip": "追求高續航與全方位環繞音效的使用者首選，攜帶便利。",
+      "tagline": "超長續航搭配360度真立體環繞技術的隨身搖滾之作",
+      "buyingTip": "擁有長達40小時的續航力，適合重視戶外使用與大容量電池的消費者。",
       "msrp_twd": 7900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -528,13 +524,12 @@
         "weight_kg": null
       },
       "pros": [
-        "約 40 小時超長無線續航",
-        "360 度真立體環繞技術",
-        "經典外型便於攜帶"
+        "高達40小時的強悍續航力",
+        "360度立體環繞音效"
       ],
       "cons": [
-        "詳細防水等級原廠未明確標示",
-        "價格相對同級稍高"
+        "詳細防水防塵等級官方未明確標示",
+        "重量表現中規中矩"
       ],
       "links": {
         "shopee": null,

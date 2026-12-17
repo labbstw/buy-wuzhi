@@ -1,6 +1,6 @@
 {
   "categoryId": "fans",
-  "lastUpdated": "2026-12-17T13:30:18+08:00",
+  "lastUpdated": "2026-12-17T14:22:36+08:00",
   "products": [
     {
       "id": "balmuda-the-greenfan",
@@ -593,8 +593,8 @@
       "brand": "VORNADO 沃拿多",
       "model": "795W-TW",
       "name": "VORNADO 沃拿多 795W-TW 渦流空氣循環機",
-      "tagline": "超長30.5M送風距離，美國原裝進口大坪數強效循環扇。",
-      "buyingTip": "適合8-18坪超大空間或營業場所使用。",
+      "tagline": "美國原裝進口大坪數適用，極致強勁的渦流送風表現。",
+      "buyingTip": "適合 8 到 18 坪的大空間使用，具備兩段式高度調整與五段風量。",
       "msrp_twd": 8260,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -606,19 +606,19 @@
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-17",
       "specs": {
-        "fan_type": "DC 變頻立扇",
+        "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
         "oscillation_3d": false,
         "remote_or_app": false,
         "noise_db_min": null
       },
       "pros": [
-        "30.5公尺超遠送風距離",
-        "高度可調適應多種場景"
+        "送風距離可達 30.5 公尺",
+        "適合 8-18 坪大空間，風力強勁"
       ],
       "cons": [
-        "無附遙控器",
-        "非DC變頻馬達"
+        "無自動 3D 擺頭與遙控功能",
+        "體積較大需較多擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -727,8 +727,8 @@
       "brand": "VORNADO 沃拿多",
       "model": "660",
       "name": "VORNADO 沃拿多 美國 渦流空氣循環機 660 白",
-      "tagline": "美國經典渦流技術，超強30.5M送風距離，適合大坪數空間。",
-      "buyingTip": "風量強勁且送風距離極遠，但無自動擺頭功能與遙控器，需手動調整角度。",
+      "tagline": "經典鋼琴烤漆質感，適用中大型坪數的高效渦流循環。",
+      "buyingTip": "適合 8 至 10 坪空間，具備四段式按鍵風量調整。",
       "msrp_twd": 4480,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -747,12 +747,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "送風距離高達30.5公尺，室內對流效果極佳",
-        "全機鋼琴烤漆質感，外型耐看且做工扎實"
+        "全機鋼琴烤漆質感絕佳",
+        "強大 30.5M 送風距離"
       ],
       "cons": [
-        "無自動擺頭功能，需手動調整角度",
-        "無附遙控器，操作較為陽春"
+        "無附遙控器",
+        "運轉音量在高風速時較明顯"
       ],
       "links": {
         "shopee": null,
@@ -997,8 +997,8 @@
       "brand": "IRIS OHYAMA 愛麗思歐雅瑪",
       "model": "PCF-HE18",
       "name": "IRIS OHYAMA 愛麗思歐雅瑪 PCF-HE18 空氣循環扇",
-      "tagline": "適用7坪空間，具備360度調節旋轉機能。",
-      "buyingTip": "適合中型房間，可手動多角度調整以加速空氣循環。",
+      "tagline": "適用 7 坪空間，具備 360 度調節旋轉的節能循環扇。",
+      "buyingTip": "適合中小坪數房間，可多角度旋轉提升室內空氣對流。",
       "msrp_twd": 799,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1012,17 +1012,17 @@
       "specs": {
         "fan_type": "3D 空氣循環扇",
         "dc_motor": false,
-        "oscillation_3d": false,
+        "oscillation_3d": true,
         "remote_or_app": false,
         "noise_db_min": null
       },
       "pros": [
-        "支援大範圍角度調節旋轉",
-        "節能省電且價格便宜"
+        "支援全方位角度調節",
+        "節能省電且價格實惠"
       ],
       "cons": [
-        "非DC馬達，長時間運轉較無優勢",
-        "無遙控器與自動擺頭"
+        "缺少遠端遙控功能",
+        "材質質感較為一般"
       ],
       "links": {
         "shopee": null,
@@ -1042,8 +1042,8 @@
       "brand": "IRIS OHYAMA 愛麗思歐雅瑪",
       "model": "PCF-SC15",
       "name": "IRIS OHYAMA 愛麗思歐雅瑪 PCF-SC15 空氣循環扇",
-      "tagline": "適用9坪空間，配有遙控器與三段定時設定。",
-      "buyingTip": "具備遙控功能與自動擺頭，操作更便利，適合中大坪數。",
+      "tagline": "適用 9 坪空間並附帶遙控器，兼顧便利與多段定時。",
+      "buyingTip": "適合需要遙控操作與定時功能的使用者，適用於中型客廳或房間。",
       "msrp_twd": 1790,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1062,12 +1062,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "附帶專用遙控器，遠端操作更輕鬆",
-        "具備定時設定與自動擺頭功能"
+        "附帶無線遙控器，操作直覺便利",
+        "具備三段定時設定，使用更安心"
       ],
       "cons": [
-        "非DC變頻，高速运转時音量較明顯",
-        "體積比入門款稍大"
+        "非 DC 變頻馬達省電表現普通",
+        "高風速下運轉聲音稍大"
       ],
       "links": {
         "shopee": null,
@@ -1087,8 +1087,8 @@
       "brand": "IRIS OHYAMA 愛麗思歐雅瑪",
       "model": "PCF-HD15",
       "name": "IRIS OHYAMA 愛麗思歐雅瑪 PCF-HD15 強力氣流循環扇",
-      "tagline": "體積小巧價格實惠，冷房與衣物乾燥的好幫手。",
-      "buyingTip": "高CP值的入門款循環扇，適合4坪左右的小空間使用。",
+      "tagline": "體積小巧不佔空間，滿足日常基本循環需求的平價選擇。",
+      "buyingTip": "價格親民且體積輕巧，適合小資族或局部小空間使用。",
       "msrp_twd": 990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1107,12 +1107,12 @@
         "noise_db_min": null
       },
       "pros": [
-        "價格親民，CP值極高",
-        "體積小巧不佔空間，移動便利"
+        "體積小巧好收納",
+        "性價比高，入手門檻低"
       ],
       "cons": [
-        "僅手動調整上下角度，無全自動3D擺頭",
-        "無遙控器配置"
+        "無遙控器配置",
+        "僅具備手動或簡單角度調整"
       ],
       "links": {
         "shopee": null,

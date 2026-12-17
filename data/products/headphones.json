@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-17T13:51:31+08:00",
+  "lastUpdated": "2026-12-17T14:10:36+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,9 +59,9 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "SONY WF-1000XM5 旗艦真無線降噪耳機",
-      "tagline": "頂級降噪與高解析音質兼具的旗艦真無線耳機",
-      "buyingTip": "追求頂級降噪效果與高解析音質（LDAC）的商務與音樂愛好者首選。",
+      "name": "SONY 索尼 WF-1000XM5 旗艦真無線降噪耳機",
+      "tagline": "業界頂級降噪與高解析音質的真無線旗艦之作",
+      "buyingTip": "追求極致降噪與無線高解析音質的通勤族首選。",
       "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -81,19 +81,19 @@
           "LDAC",
           "LC3"
         ],
-        "single_battery_hrs": 8,
-        "total_battery_hrs": 24,
+        "single_battery_hrs": 8.0,
+        "total_battery_hrs": 24.0,
         "multipoint": true,
         "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "業界頂尖的主動降噪水準",
-        "支援 LDAC 高解析藍牙編碼音質優異"
+        "頂級的主動降噪水準，有效隔絕環境噪音",
+        "支援 LDAC 高解析音質傳輸，音質細膩"
       ],
       "cons": [
-        "官方定價相對較高",
-        "耳塞材質特殊需定期清潔維護"
+        "官方定價較高，入手門檻偏高",
+        "耳塞材質特殊，建議親自試戴確認服貼度"
       ],
       "links": {
         "shopee": null,
@@ -112,10 +112,10 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "SONY 索尼 WH-1000XM5 無線降噪耳罩式耳機",
-      "tagline": "業界頂級主動降噪與無噪通話，兼具輕盈與極致高音質",
-      "buyingTip": "耳機機身不可折疊收納，攜帶體積較前代稍大，建議購買前評估攜帶需求。",
-      "msrp_twd": 11900,
+      "name": "SONY 索尼 WH-1000XM5 無線藍牙降噪耳罩式耳機",
+      "tagline": "業界領先的旗艦級主動降噪耳罩式耳機，結合極真音質與舒適配戴感",
+      "buyingTip": "追求極致降噪與長時間配戴舒適度的商務與通勤族首選，支援高解析藍牙編碼。",
+      "msrp_twd": 8900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -136,16 +136,18 @@
         "single_battery_hrs": 30,
         "total_battery_hrs": null,
         "multipoint": true,
-        "wireless_charging": null,
+        "wireless_charging": false,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "旗艦級雙處理器主動降噪與極佳人聲通話品質",
-        "支援 LDAC 高解析音訊傳輸與 Speak-to-Chat 彈性交談"
+        "業界頂尖的主動降噪效果，有效隔絕環境噪音",
+        "30小時長效續航力，支援快充功能",
+        "柔軟貼合皮革設計，長時間配戴舒適度佳",
+        "支援多點連線與高品質 LDAC 藍牙傳輸"
       ],
       "cons": [
-        "耳機無法折疊收納，隨行盒體積較大",
-        "機身無防水等級認證"
+        "耳罩無法像前代一樣摺疊收納，體積較大",
+        "不支援主動防水防塵認證"
       ],
       "links": {
         "shopee": null,
