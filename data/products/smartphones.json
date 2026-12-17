@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-17T14:13:15+08:00",
+  "lastUpdated": "2026-12-17T23:29:17+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -8,9 +8,9 @@
       "brand": "Apple 蘋果",
       "model": "iPhone 16 Pro",
       "name": "Apple 蘋果 iPhone 16 Pro 256GB",
-      "tagline": "6.3 吋動態島旗艦，兼具強大 A18 Pro 晶片與 256GB 充裕儲存空間。",
-      "buyingTip": "256GB 為多數人的主力推薦容量，兼顧價格與拍攝需求。",
-      "msrp_twd": 22900,
+      "tagline": "精緻 6.3 吋動態島螢幕，搭載 A18 Pro 晶片與專業級相機",
+      "buyingTip": "適合注重單手握持手感，同時要求頂級效能與長焦攝影功能的玩家",
+      "msrp_twd": 40400,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -29,18 +29,18 @@
         "refresh_rate_hz": 120,
         "telephoto_lens": true,
         "battery_mah": 3582,
-        "fast_charge_w": null,
+        "fast_charge_w": 25,
         "wireless_charging": true,
         "ip_rating": "IP68",
         "weight_g": 199
       },
       "pros": [
-        "256GB 儲存空間更適合日常拍照與錄影",
-        "支援 120Hz 螢幕更新率與極致效能"
+        "搭載強悍 A18 Pro 晶片與 120Hz ProMotion 螢幕",
+        "支援獨立長焦鏡頭與全新相機控制鍵"
       ],
       "cons": [
-        "價格略高於 128GB 版本",
-        "充電速度未有大幅躍進"
+        "螢幕尺寸相較 Max 款較小，看影片衝擊感稍遜",
+        "電池容量比 Pro Max 略低"
       ],
       "links": {
         "shopee": null,
@@ -323,24 +323,24 @@
       "categoryId": "smartphones",
       "brand": "Apple 蘋果",
       "model": "iPhone 16 Plus",
-      "name": "Apple iPhone 16 Plus 256GB",
-      "tagline": "大螢幕與超長續航力兼具的日常主力智慧型手機",
-      "buyingTip": "喜愛大螢幕視聽娛樂但不需要 Pro 等級極限效能者的理想選擇。",
-      "msrp_twd": 36400,
+      "name": "Apple 蘋果 iPhone 16 Plus 512GB",
+      "tagline": "6.7 吋大螢幕與動態島設計，兼具優異續航與相機控制體驗",
+      "buyingTip": "適合喜愛大螢幕與高容量儲存空間，但不需要 Pro 系列長焦鏡頭的使用者",
+      "msrp_twd": 40400,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-10",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-17",
       "specs": {
         "os": "iOS",
         "chipset": "A18",
         "ram_gb": 8,
-        "storage_gb": 256,
+        "storage_gb": 512,
         "screen_size_inch": 6.7,
         "refresh_rate_hz": 60,
         "telephoto_lens": false,
@@ -351,12 +351,12 @@
         "weight_g": 199
       },
       "pros": [
-        "電池續航力極為出色",
-        "大螢幕視野更開闊"
+        "具備 6.7 吋大螢幕與高達 512GB 的大儲存容量",
+        "續航表現優異且支援 IP68 防塵防水"
       ],
       "cons": [
-        "螢幕更新率仍維持 60Hz",
-        "無獨立長焦鏡頭"
+        "螢幕更新率僅為 60Hz",
+        "缺乏獨立長焦鏡頭"
       ],
       "links": {
         "shopee": null,
@@ -375,10 +375,10 @@
       "categoryId": "smartphones",
       "brand": "Sony 索尼",
       "model": "Xperia 1 VIII",
-      "name": "SONY 索尼 Xperia 1 VIII (12G/512G) 5G",
-      "tagline": "512GB 大容量專業影像旗艦，結合 8 Elite 處理器與 5000mAh 電池。",
-      "buyingTip": "適合需要大量儲存 4K 影片與高畫質照片的專業創作者。",
-      "msrp_twd": 45812,
+      "name": "SONY 索尼 Xperia 1 VIII 5G (12G/256G)",
+      "tagline": "旗艦高通 Snapdragon 8 Elite 處理器搭配 5000mAh 大電池",
+      "buyingTip": "適合偏好日系工藝、頂級處理器效能與大電池容量的影音旗艦玩家",
+      "msrp_twd": 39712,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -390,9 +390,9 @@
       "last_updated": "2026-12-17",
       "specs": {
         "os": "Android",
-        "chipset": "Snapdragon 8 Elite",
+        "chipset": "Snapdragon 8 Elite Gen 5",
         "ram_gb": 12,
-        "storage_gb": 512,
+        "storage_gb": 256,
         "screen_size_inch": 6.5,
         "refresh_rate_hz": 120,
         "telephoto_lens": true,
@@ -403,12 +403,12 @@
         "weight_g": null
       },
       "pros": [
-        "512GB 大容量滿足高強度拍攝需求",
-        "頂級處理效能與高畫質相機配置"
+        "搭載最新一代旗艦高效能處理器與 12GB 記憶體",
+        "配備 5000mAh 大電池且支援 IP68 防塵防水"
       ],
       "cons": [
-        "售價高昂",
-        "重量與體積無明顯輕量化"
+        "官方定價較偏向高價位帶",
+        "機身重量資訊尚未完整公布"
       ],
       "links": {
         "shopee": null,
@@ -427,40 +427,40 @@
       "categoryId": "smartphones",
       "brand": "Apple 蘋果",
       "model": "iPhone 16 Pro Max",
-      "name": "Apple iPhone 16 Pro Max (256GB)",
-      "tagline": "6.9 吋超窄邊大螢幕與 iPhone 史上最強續航，4K120 杜比視界錄影旗艦",
-      "buyingTip": "追求極致大螢幕、重度錄影與一整天不用帶行動電源的果粉頂規首選。",
+      "name": "Apple 蘋果 iPhone 16 Pro Max 256GB",
+      "tagline": "旗艦級 6.9 吋 OLED 大螢幕搭配 A18 Pro 晶片與全新相機控制鍵",
+      "buyingTip": "適合追求大螢幕視野、頂級影音創作與長效續航的重度使用者",
       "msrp_twd": 44900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-17",
       "specs": {
         "os": "iOS",
-        "chipset": "Apple A18 Pro",
+        "chipset": "A18 Pro",
         "ram_gb": 8,
         "storage_gb": 256,
         "screen_size_inch": 6.9,
         "refresh_rate_hz": 120,
         "telephoto_lens": true,
         "battery_mah": 4685,
-        "fast_charge_w": 30,
+        "fast_charge_w": 25,
         "wireless_charging": true,
         "ip_rating": "IP68",
         "weight_g": 227
       },
       "pros": [
-        "6.9 吋極窄邊 ProMotion 螢幕＋頂級續航表現",
-        "5 倍潛望式長焦與 4K120fps 杜比視界專業錄影"
+        "配備 6.9 吋超大螢幕與 120Hz ProMotion 螢幕技術",
+        "搭載強大 A18 Pro 仿生晶片與獨立 5 倍長焦鏡頭"
       ],
       "cons": [
-        "227 克機身偏大偏重，單手操作與口袋攜帶較吃力",
-        "有線充電功率仍明顯慢於 Android 旗艦陣營"
+        "機身重量較重，單手操作較不便利",
+        "官方售價定位較高"
       ],
       "links": {
         "shopee": null,
@@ -470,8 +470,8 @@
         "official": null
       },
       "sources": [
-        "品牌官方規格",
-        "台灣市售規格與社群評價彙整"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -844,9 +844,9 @@
       "brand": "Samsung 三星",
       "model": "Galaxy A55 5G",
       "name": "Samsung 三星 Galaxy A55 5G 256GB",
-      "tagline": "親民價格享受 6.6 吋 120Hz 螢幕與三鏡頭，兼具 5G 雙卡雙待。",
-      "buyingTip": "預算有限又想要均衡日常體驗與防水防塵的絕佳選擇。",
-      "msrp_twd": 8490,
+      "tagline": "6.6 吋 120Hz 高刷螢幕與 5000 萬畫素三鏡頭超值中階手機",
+      "buyingTip": "預算有限但重視防塵防水與大電池續航的大眾消費首選",
+      "msrp_twd": 15990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -871,12 +871,12 @@
         "weight_g": 213
       },
       "pros": [
-        "具備 IP67 防水防塵等級，同級少見",
-        "擁有 5000mAh 大電池與 256GB 大容量"
+        "提供 IP67 防水防塵與 5000mAh 大容量電池",
+        "支援 120Hz 螢幕更新率，操作順暢"
       ],
       "cons": [
-        "充電速度相對較慢（僅 25W）",
-        "邊框質感與旗艦機有些許落差"
+        "不支援無線充電功能",
+        "未配備獨立光學長焦鏡頭"
       ],
       "links": {
         "shopee": null,
@@ -947,16 +947,16 @@
       "categoryId": "smartphones",
       "brand": "Sony 索尼",
       "model": "Xperia 1 VII",
-      "name": "SONY 索尼 Xperia 1 VII (12G/256G) 6.5吋智慧型手機",
-      "tagline": "超廣角大尺寸感光元件搭配高通 8 Elite 處理器，極致行動攝影體驗。",
-      "buyingTip": "若預算略低於最新一代旗艦，此代旗艦同樣具備頂級效能與長效電力。",
+      "name": "SONY 索尼 Xperia 1 VII 5G (12G/256G)",
+      "tagline": "全新超廣角大尺寸感光元件與高通 8 Elite 效能處理器",
+      "buyingTip": "適合對相機超廣角品質與日系美型質感有嚴格要求的專業用戶",
       "msrp_twd": 35811,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
@@ -975,12 +975,12 @@
         "weight_g": null
       },
       "pros": [
-        "全新超廣角大感光元件提升夜拍表現",
-        "5000mAh 大電池提供穩定續航"
+        "搭載大尺寸超廣角感光元件與獨立長焦鏡頭",
+        "具備 IP68 防水防塵與 5000mAh 大電池容量"
       ],
       "cons": [
-        "價格依然處於高檔",
-        "充電速度沒有大幅升級"
+        "價格定位偏高",
+        "有線快充具體瓦數未詳細標示"
       ],
       "links": {
         "shopee": null,

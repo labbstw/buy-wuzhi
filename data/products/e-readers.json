@@ -1,15 +1,15 @@
 {
   "categoryId": "e-readers",
-  "lastUpdated": "2026-12-17T13:35:39+08:00",
+  "lastUpdated": "2026-12-18T00:00:23+08:00",
   "products": [
     {
       "id": "kobo-libra-colour",
       "categoryId": "e-readers",
-      "brand": "Kobo 樂天",
+      "brand": "Rakuten Kobo",
       "model": "Libra Colour",
-      "name": "Kobo Libra Colour 7吋彩色電子書閱讀器 32GB",
-      "tagline": "7吋 Kaleido 3 彩色螢幕，兼具手寫筆支援與實體翻頁鍵的旗艦手感。",
-      "buyingTip": "追求豐富功能、手寫筆記與舒適握持感的進階彩色閱讀愛好者必備。",
+      "name": "Kobo Libra Colour 7吋彩色電子書閱讀器",
+      "tagline": "7吋 Kaleido 3 彩色螢幕搭配實體翻頁鍵，滿足全方位閱讀需求。",
+      "buyingTip": "兼具手寫擴充與實體翻頁鍵的熱門彩色中階機型。",
       "msrp_twd": 8799,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -29,12 +29,12 @@
         "weight_g": 199.5
       },
       "pros": [
-        "搭載 7 吋 Kaleido 3 彩色顯示器與 FastGLR",
-        "具備實體翻頁鍵與手寫筆支援能力"
+        "具備實體翻頁鍵與IPX8防水",
+        "支援手寫筆記功能與32GB大容量"
       ],
       "cons": [
-        "封閉式系統擴充性受限",
-        "彩色解析度相對黑白略低"
+        "手寫筆通常需另外選購或搭配組合包",
+        "封閉式系統無法安裝其他閱讀 App"
       ],
       "links": {
         "shopee": null,
@@ -53,9 +53,9 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Nana",
-      "name": "Readmoo 讀墨 7 吋 mooInk Nana 彩色電子書閱讀器",
-      "tagline": "7 吋彩色輕巧機身，多段燈光微調與四向翻轉直橫讀都流暢",
-      "buyingTip": "適合想要單手輕鬆掌握、隨身攜帶彩色漫畫與小說的讀者",
+      "name": "Readmoo 讀墨 7 吋 mooInk Nana 彩色電子書閲讀器",
+      "tagline": "輕巧繽紛 7 吋彩色電子紙，單手直橫讀都流暢自如",
+      "buyingTip": "適合追求輕便攜帶、喜愛閱讀輕小說與彩色漫畫的讀者",
       "msrp_twd": 8999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -75,12 +75,12 @@
         "weight_g": null
       },
       "pros": [
-        "7吋黃金比例尺寸，單手操作與攜帶極為便利",
-        "支援四向自動翻轉，直讀橫讀切換流暢"
+        "7 吋黃金便攜尺寸，單手握持輕鬆無負擔",
+        "具備多段色彩與燈光微調，支援四向翻轉自動旋轉"
       ],
       "cons": [
-        "無實體翻頁鍵，全靠觸控操作",
-        "封閉式系統無法跨平台安裝其他書城 App"
+        "未配置實體翻頁鍵，需透過觸控螢幕操作",
+        "封閉式系統無法跨平台安裝其他閱讀 App"
       ],
       "links": {
         "shopee": null,
@@ -143,11 +143,11 @@
     {
       "id": "kobo-clara-colour",
       "categoryId": "e-readers",
-      "brand": "Kobo 樂天",
+      "brand": "Rakuten Kobo",
       "model": "Clara Colour",
-      "name": "Kobo Clara Colour 6吋彩色電子書閱讀器 16GB",
-      "tagline": "輕巧彩色閱讀體驗，內建藍牙並支援有聲書與 IPX8 防水。",
-      "buyingTip": "想嘗試彩色漫畫或兒童繪本，同時又希望機身輕巧好攜帶的讀者首選。",
+      "name": "Kobo Clara Colour 6吋彩色電子書閱讀器",
+      "tagline": "輕巧彩色電子紙閱讀器，支援有聲書與IPX8全方位防水。",
+      "buyingTip": "喜歡繪本或彩色漫畫且追求輕便攜帶的讀者首選。",
       "msrp_twd": 6299,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -167,12 +167,12 @@
         "weight_g": 174
       },
       "pros": [
-        "支援彩色顯示與有聲書播放",
-        "174g 輕量機身搭配 IPX8 防水"
+        "174g 極輕量機身方便隨身攜帶",
+        "搭載 Kaleido 3 彩色電子紙與藍牙有聲書功能"
       ],
       "cons": [
-        "封閉式系統無法安裝其他應用程式",
-        "無實體翻頁鍵"
+        "無實體翻頁鍵",
+        "彩色解析度會比黑白略低"
       ],
       "links": {
         "shopee": null,
@@ -189,11 +189,11 @@
     {
       "id": "kobo-elipsa-2e",
       "categoryId": "e-readers",
-      "brand": "Kobo 樂天",
+      "brand": "Rakuten Kobo",
       "model": "Elipsa 2E",
-      "name": "Kobo Elipsa 2E 10.3吋電子書閱讀器 32GB 觸控筆套組",
-      "tagline": "超大 10.3 吋大螢幕與環保概念設計，滿足大量 PDF 與手寫需求。",
-      "buyingTip": "適合需要閱讀原文書、PDF 文件或大量手寫筆記的商務與學生族群。",
+      "name": "Kobo Elipsa 2E 10.3吋電子書閱讀器",
+      "tagline": "10.3吋大螢幕環保概念機，內含觸控筆提供流暢手寫體驗。",
+      "buyingTip": "適合需要大量閱讀 PDF、原文書或進行手寫筆記的專業商務人士。",
       "msrp_twd": 12990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -213,12 +213,12 @@
         "weight_g": null
       },
       "pros": [
-        "10.3 吋超大螢幕適合閱讀 PDF 與文件",
-        "內含 Stylus 2 觸控筆，支援藍牙有聲書"
+        "10.3吋超大螢幕適合 PDF 與手寫筆記",
+        "採用海廢塑料製造環保概念設計"
       ],
       "cons": [
-        "機身尺寸較大，攜帶較不便",
-        "為黑白螢幕，不支援彩色顯示"
+        "機身較重不適合長時間單手持握",
+        "僅為黑白螢幕無彩色顯示"
       ],
       "links": {
         "shopee": null,
@@ -235,11 +235,11 @@
     {
       "id": "kobo-clara-bw",
       "categoryId": "e-readers",
-      "brand": "Kobo 樂天",
+      "brand": "Rakuten Kobo",
       "model": "Clara BW",
-      "name": "Kobo Clara BW 6吋電子書閱讀器 黑16GB",
+      "name": "Kobo Clara BW 6吋電子書閱讀器",
       "tagline": "黑白經典全新升級入門款，具備IPX8高階防水與防眩光螢幕。",
-      "buyingTip": "適合純粹閱讀黑白小說與文字書、重視防水與預算考量的入門讀者。",
+      "buyingTip": "適合純粹閱讀文字小說、重視防水與高CP值的入門讀者。",
       "msrp_twd": 5599,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -259,12 +259,12 @@
         "weight_g": null
       },
       "pros": [
-        "6吋防眩光螢幕，烈日下閱讀不反光",
-        "具備 IPX8 高階防水功能"
+        "具備IPX8高階防水能力",
+        "6吋防眩光螢幕戶外閱讀清晰"
       ],
       "cons": [
-        "僅支援黑白顯示，無法看彩色漫畫",
-        "無實體翻頁鍵"
+        "不支援彩色顯示與手寫",
+        "封閉式系統僅能使用原廠生態系"
       ],
       "links": {
         "shopee": null,
@@ -284,8 +284,8 @@
       "brand": "Readmoo 讀墨",
       "model": "mooInk Pro 2",
       "name": "Readmoo 讀墨 mooInk Pro 2 10.3 吋電子書閱讀器",
-      "tagline": "大螢幕手寫體驗，搭配軟性面板耐用且不易破，支援 Wacom EMR 無電池手寫筆。",
-      "buyingTip": "適合有大量 PDF 閱讀與手寫筆記需求的讀墨生態系使用者。",
+      "tagline": "10.3吋大容量大空間，採用 Wacom EMR 技術無充電手寫筆。",
+      "buyingTip": "適合需要大容量儲存文件與極致手寫流暢度的讀墨重度用戶。",
       "msrp_twd": 14888,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -305,12 +305,12 @@
         "weight_g": null
       },
       "pros": [
-        "10.3 吋大螢幕適合閱讀 PDF 與文件",
-        "採用 Wacom EMR 手寫筆，無需充電"
+        "128GB 超大儲存空間可存放大量檔案",
+        "Wacom EMR 技術手寫筆免充電且耐用"
       ],
       "cons": [
-        "封閉式系統僅限讀墨生態系",
-        "無實體翻頁鍵"
+        "價格帶偏高",
+        "黑白面板不支援彩色顯示"
       ],
       "links": {
         "shopee": null,
@@ -329,10 +329,10 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Chill",
-      "name": "Readmoo 6吋 mooInk Chill 彩色電子書閱讀器 金馬63聯名紀念款",
-      "tagline": "聯發科極速晶片搭配 6 吋彩色面板，金馬聯名極輕盈登場。",
-      "buyingTip": "喜歡收藏特色聯名款、偏好輕巧 6 吋彩色閱讀體驗的讀墨書迷。",
-      "msrp_twd": 9999,
+      "name": "Readmoo 讀墨 6 吋 mooInk Chill 彩色電子書閱讀器",
+      "tagline": "讀墨繁中生態系輕巧彩色閱讀器，內建多種辭典與自訂排版。",
+      "buyingTip": "適合深度使用讀墨電子書服務且偏好彩色畫線註記的使用者。",
+      "msrp_twd": 7999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -348,15 +348,15 @@
         "open_android": false,
         "stylus_support": false,
         "physical_buttons": false,
-        "weight_g": 170
+        "weight_g": null
       },
       "pros": [
-        "金馬 63 聯名紀念款，外觀極具收藏價值",
-        "170克輕盈機身搭配雙色閱讀燈與彩色面板"
+        "完美對應 Readmoo 讀墨豐富繁中書庫",
+        "支援彩色劃線註記與線上辭典搜尋"
       ],
       "cons": [
-        "螢幕尺寸僅 6 吋，不適合看大量複雜 PDF",
-        "無實體翻頁鍵"
+        "無實體翻頁鍵與手寫支援",
+        "封閉系統彈性較低"
       ],
       "links": {
         "shopee": null,
@@ -789,34 +789,34 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Pro 2C (13.3吋)",
-      "name": "Readmoo mooInk Pro 2C 13.3 吋彩色電子書平板",
-      "tagline": "超大 13.3 吋彩色旗艦，專業專業文書與圖表審閱首選",
-      "buyingTip": "適合 A4 文件閱讀、專業製圖及高階手寫使用者",
+      "name": "Readmoo 讀墨 13.3吋 mooInk Pro 2C 彩色電子書平板",
+      "tagline": "超大 13.3 吋 Kaleido 3 彩色軟性螢幕，辦公與閱讀的旗艦之選",
+      "buyingTip": "適合 A4 文件閱讀、合約簽署與專業商務需求的頂級大尺寸用戶",
       "msrp_twd": 23988,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "screen_size_inch": 13.3,
         "color_eink": true,
-        "open_android": true,
+        "open_android": false,
         "stylus_support": true,
         "physical_buttons": false,
-        "weight_g": 560
+        "weight_g": null
       },
       "pros": [
-        "13.3 吋 A4 等比大螢幕，檢視文件極佳",
-        "結合彩色顯示與精準手寫"
+        "13.3 吋超大彩色螢幕，完美對應 A4 PDF 與專業文件",
+        "EMR 專利手寫技術，帶來近似真實紙筆的書寫體驗"
       ],
       "cons": [
-        "機身較重且體積大，不便隨身攜帶",
-        "售價較高"
+        "機身尺寸與重量較大，攜帶便利性略低",
+        "售價較高且為封閉式系統"
       ],
       "links": {
         "shopee": null,
@@ -835,34 +835,34 @@
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
       "model": "mooInk Pro 2 (13.3吋)",
-      "name": "Readmoo mooInk Pro 2 13.3 吋電子書平板",
-      "tagline": "13.3 吋黑白大螢幕，專為大量 PDF 與文件批改而生",
-      "buyingTip": "若不需要彩色顯示，黑白版本對比度更高且價格較親民",
+      "name": "Readmoo 讀墨 mooInk Pro 2 13.3 吋 電子書平板",
+      "tagline": "黑白大視界，專為文件閱讀與商務手寫打造的旗艦機種",
+      "buyingTip": "若不需要彩色顯示，追求黑白高對比與極致手寫感可選此款",
       "msrp_twd": 19688,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "screen_size_inch": 13.3,
         "color_eink": false,
-        "open_android": true,
+        "open_android": false,
         "stylus_support": true,
         "physical_buttons": false,
-        "weight_g": 550
+        "weight_g": null
       },
       "pros": [
-        "13.3 吋超大黑白螢幕，文字清晰銳利",
-        "大面積手寫與文件註記極為方便"
+        "13.3 吋黑白螢幕對比度佳，閱讀文字更加清晰銳利",
+        "滑順的紙筆觸感，看文件、簽合約環保又高效"
       ],
       "cons": [
-        "無彩色顯示能力",
-        "體積與重量不適合隨身通勤閱讀"
+        "僅支援黑白顯示，無法呈現彩色漫畫或雜誌色彩",
+        "封閉系統限制了第三方應用程式安裝"
       ],
       "links": {
         "shopee": null,
@@ -1478,20 +1478,20 @@
       "id": "readmoo-mooink-pro-2c-10-3",
       "categoryId": "e-readers",
       "brand": "Readmoo 讀墨",
-      "model": "mooInk Pro 2C (10.3)",
-      "name": "10.3 吋 mooInk Pro 2C 彩色電子書閱讀器",
-      "tagline": "大螢幕彩色筆記平板，滿足專業閱讀與手寫需求",
-      "buyingTip": "適合需要大螢幕閱讀 PDF、雜誌並搭配手寫註記的商務或學習族群。",
+      "model": "mooInk Pro 2C (10.3吋)",
+      "name": "Readmoo 讀墨 10.3吋 mooInk Pro 2C 電子書閱讀器",
+      "tagline": "極致輕薄大螢幕彩色閱讀，結合流暢手寫與護眼體驗",
+      "buyingTip": "適合需要 10.3 吋中大型彩色螢幕與手寫功能的讀墨重度使用者",
       "msrp_twd": 16899,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-17",
       "specs": {
         "screen_size_inch": 10.3,
         "color_eink": true,
@@ -1501,12 +1501,12 @@
         "weight_g": null
       },
       "pros": [
-        "10.3 吋大螢幕支援彩色顯示",
-        "內建手寫筆記功能，辦公學習更便利"
+        "10.3 吋大螢幕結合 Kaleido 3 彩色電子紙，圖文閱讀更生動",
+        "支援手寫筆記，劃線、簽署文件更加便利"
       ],
       "cons": [
-        "價格帶較高",
-        "封閉式系統限制應用擴充"
+        "封閉式系統，僅能使用 Readmoo 讀墨生態系",
+        "價格相對較高，適合專業商務或重度閱讀需求"
       ],
       "links": {
         "shopee": null,

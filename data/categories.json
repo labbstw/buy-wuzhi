@@ -58,7 +58,7 @@
       "shortName": "耳機",
       "icon": "Headphones",
       "description": "比較真無線與耳罩式主動降噪（ANC）耳機的藍牙高音質編碼（LDAC/aptX）、續航時間、防水等級、多點連線與配戴重量。",
-      "productCount": 18,
+      "productCount": 19,
       "lastUpdated": "2026-12-17",
       "group": "影音攝影"
     },
@@ -99,7 +99,7 @@
       "icon": "BatteryCharging",
       "group": "行動穿戴",
       "description": "比較台灣市售行動電源的額定容量、最高輸出瓦數（PD 快充）、Qi2 無線磁吸、自帶線與機身重量，選購搭機合規快充神器。",
-      "productCount": 35,
+      "productCount": 36,
       "lastUpdated": "2026-12-17"
     },
     {
@@ -110,7 +110,7 @@
       "group": "行動穿戴",
       "description": "比較台達 Innergie、Anker、Allite 與小米 GaN 氮化鎵多孔快充頭的總輸出瓦數、孔位數、折疊插腳與重量。",
       "productCount": 39,
-      "lastUpdated": "2026-12-17"
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "e-readers",
@@ -120,7 +120,7 @@
       "group": "行動穿戴",
       "description": "比較 Kobo、讀墨 mooInk、BOOX 與 Kindle 電子紙閱讀器的螢幕尺寸、彩色 Kaleido 3 面板、實體翻頁鍵、開放系統與手寫筆記支援。",
       "productCount": 37,
-      "lastUpdated": "2026-12-17"
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "keyboards",
@@ -159,8 +159,8 @@
       "icon": "HardDrive",
       "group": "電腦周邊",
       "description": "比較 Samsung、WD、Crucial、Kingston 與 SanDisk 內接 NVMe M.2 與外接 SSD 的介面、讀取速度、DRAM 快取與保固年限。",
-      "productCount": 44,
-      "lastUpdated": "2026-12-13"
+      "productCount": 52,
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "nas",
@@ -169,8 +169,8 @@
       "icon": "Server",
       "group": "電腦周邊",
       "description": "比較 Synology 群暉、QNAP 威聯通與 Asustor 華芸 NAS 的硬碟槽數、2.5G/10G 網路、M.2 快取槽與照片備份生態。",
-      "productCount": 39,
-      "lastUpdated": "2026-12-17"
+      "productCount": 40,
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "graphics-cards",
@@ -199,8 +199,8 @@
       "icon": "Tv",
       "group": "影音攝影",
       "description": "比較 LG OLED、Sony BRAVIA、Samsung、TCL 與 BenQ 智慧電視的尺寸、面板技術（OLED/Mini-LED）、120Hz 更新率、HDMI 2.1 與系統。",
-      "productCount": 41,
-      "lastUpdated": "2026-12-17"
+      "productCount": 43,
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "soundbars",
@@ -209,8 +209,8 @@
       "icon": "Speaker",
       "group": "影音攝影",
       "description": "比較 Samsung Q 系列、Sonos、Sony 與 Bose 家庭劇院聲霸的聲道數、Dolby Atmos 支援、獨立重低音與 HDMI eARC。",
-      "productCount": 41,
-      "lastUpdated": "2026-12-17"
+      "productCount": 42,
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "projectors",
@@ -219,8 +219,8 @@
       "icon": "Projector",
       "group": "影音攝影",
       "description": "比較 BenQ、EPSON、XGIMI 與 ViewSonic 家用與露營投影機的解析度、流明亮度、自動對焦梯形校正與內建系統。",
-      "productCount": 40,
-      "lastUpdated": "2026-12-17"
+      "productCount": 44,
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "cameras",
@@ -249,7 +249,7 @@
       "icon": "Gamepad2",
       "group": "影音攝影",
       "description": "比較 ASUS ROG Ally X、Steam Deck OLED、Nintendo Switch OLED 與 Lenovo Legion Go 的作業系統、螢幕、電池容量與重量。",
-      "productCount": 33,
+      "productCount": 38,
       "lastUpdated": "2026-12-17"
     },
     {
@@ -279,7 +279,7 @@
       "icon": "Shirt",
       "group": "生活家電",
       "description": "比較 LG、Panasonic、Hitachi 與 Bosch 滾筒洗衣機的洗衣／烘衣公斤數、熱泵式烘乾、洗劑自動投入與窄機身尺寸。",
-      "productCount": 30,
+      "productCount": 31,
       "lastUpdated": "2026-12-17"
     },
     {
@@ -289,7 +289,7 @@
       "icon": "Refrigerator",
       "group": "廚房家電",
       "description": "比較日立、國際牌、三菱電機與 LG 變頻冰箱的總容量（L）、門數、一級能效、自動製冰與微凍結保鮮機能。",
-      "productCount": 37,
+      "productCount": 43,
       "lastUpdated": "2026-12-17"
     },
     {
@@ -329,7 +329,7 @@
       "icon": "Mic",
       "group": "電腦周邊",
       "description": "比較 Logitech、Insta360 Link、Shure 與 HyperX 視訊攝影機與 USB/XLR 麥克風的解析度、AI 追蹤、收音指向性與即時監聽功能。",
-      "productCount": 25,
+      "productCount": 27,
       "lastUpdated": "2026-12-17"
     },
     {
@@ -339,7 +339,7 @@
       "icon": "Flame",
       "group": "廚房家電",
       "description": "比較飛利浦 Philips、小米、Arlink 與 Ninja 氣炸鍋與氣炸烤箱的公升容量、最高溫度、可視透明窗、內鍋塗層與可進洗碗機清洗。",
-      "productCount": 33,
+      "productCount": 34,
       "lastUpdated": "2026-12-17"
     },
     {

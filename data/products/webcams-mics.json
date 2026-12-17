@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-17T14:18:10+08:00",
+  "lastUpdated": "2026-12-17T23:35:42+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -93,7 +93,7 @@
     {
       "id": "hyperx-quadcast-s",
       "categoryId": "webcams-mics",
-      "brand": "HyperX",
+      "brand": "HyperX 海培克斯",
       "model": "QuadCast S RGB USB 電容麥克風",
       "name": "HyperX QuadCast S RGB USB 電容麥克風 視訊鏡頭／USB 麥克風",
       "tagline": "自帶避震架、防噴罩與頂部觸控靜音，四種指向性切換直播高人氣款",
@@ -184,8 +184,8 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 100",
       "name": "Logitech 羅技 BRIO 100 網路攝影機",
-      "tagline": "高CP值的 Full HD 1080p 視訊鏡頭，滿足基本日常網聚與通話需求。",
-      "buyingTip": "預算極為有限、僅需基本 1080p 視訊通話者的入門選擇。",
+      "tagline": "高畫質視訊與自動光線校正，入門視訊最佳選擇",
+      "buyingTip": "預算有限又需要基本 1080P 視訊畫質的絕佳方案。",
       "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -204,11 +204,11 @@
       },
       "pros": [
         "價格親民好入手",
-        "內建自動光線校正技術"
+        "具備自動光線校正技術"
       ],
       "cons": [
-        "功能較為陽春",
-        "無進階降噪與追蹤技術"
+        "功能較為基礎",
+        "無高階廣角或 AI 追蹤"
       ],
       "links": {
         "shopee": null,
@@ -227,16 +227,16 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "BRIO 500",
-      "name": "Logitech 羅技 BRIO 500 網路攝影機 - 珍珠白",
-      "tagline": "超廣角不失真 90 度視野，兼具高畫質與隔噪麥克風的平衡之作。",
-      "buyingTip": "適合需要開會展示較大場景或注重廣角拍攝效果的使用者。",
+      "name": "Logitech 羅技 BRIO 500 網路攝影機 - 玫瑰粉",
+      "tagline": "1080p 高畫質與超廣角設計，滿足商務與日常直播需求",
+      "buyingTip": "擁有 90 度超廣角與隔噪麥克風，適合多元直播場景。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/brio-500/gallery/brio-500-gallery-rose-1.png",
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-17",
@@ -247,12 +247,12 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "90度超廣角不失真鏡頭",
-        "支援 Full HD 1080p 及 720p 60fps 高流暢度"
+        "90度 FOV 超廣角不失真",
+        "隔噪麥克風有效過濾背景音"
       ],
       "cons": [
-        "無內建 3.5mm 監聽孔",
-        "定價略高於一般入門款"
+        "無實體遠端遙控器",
+        "無 3.5mm 監聽孔"
       ],
       "links": {
         "shopee": null,
@@ -272,8 +272,8 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 300",
       "name": "Logitech 羅技 BRIO 300 網路攝影機 - 珍珠白",
-      "tagline": "Full HD 1080p 搭配自動光線校正，居家辦公與視訊會議的清晰首選。",
-      "buyingTip": "適合預算有限且重視外觀質感的日常視訊使用者。",
+      "tagline": "Full HD 1080p 搭配自動光線校正，視訊通話清晰自然",
+      "buyingTip": "適合日常線上會議與遠距教學，具備內建降噪麥克風。",
       "msrp_twd": 1990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -291,12 +291,12 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "Full HD 1080p 解析度畫質清晰",
-        "具備自動光線校正，昏暗環境表現自然"
+        "Full HD 1080p 解析度支援",
+        "自動光線校正技術"
       ],
       "cons": [
-        "無 AI 自動追蹤功能",
-        "不支援 4K 高畫質錄影"
+        "無 AI 追蹤功能",
+        "不支援 4K 高畫質"
       ],
       "links": {
         "shopee": null,
@@ -491,9 +491,9 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "MX Brio",
-      "name": "Logitech 羅技 MX Brio Ultra 4K 網路攝影機",
-      "tagline": "頂級 4K Ultra HD 解析度，結合 AI 降噪與卓越弱光表現。",
-      "buyingTip": "適合對影像畫質有極高要求的專業直播主、內容創作者與高階商務人士。",
+      "name": "Logitech 羅技 MX Brio Ultra 4K 網路攝影機 - 石墨灰",
+      "tagline": "旗艦級 4K 畫質與精準對焦，造就專業影像表現",
+      "buyingTip": "適合專業創作者與高階商務會議，追求極致細節與色彩表現者。",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -506,17 +506,17 @@
       "last_updated": "2026-12-17",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
-        "connection": null,
-        "ai_tracking_or_mute": true,
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
         "zero_latency_monitor": false
       },
       "pros": [
-        "4K Ultra HD 頂級畫質，弱光細節顯著提升",
-        "AI 波束成形雙麥克風有效抑制環境雜音"
+        "支援 UHD 4K @ 30fps 與 1080p @ 60fps",
+        "高階感光元件與優異降噪技術"
       ],
       "cons": [
         "價格相對高昂",
-        "需搭配效能較好的電腦設備以發揮 4K 實力"
+        "電腦硬體規格需求較高"
       ],
       "links": {
         "shopee": null,
@@ -526,7 +526,7 @@
         "official": "https://www.logitech.com/zh-tw/shop/p/mx-brio-4k-webcam"
       },
       "sources": [
-        "PChome 24h",
+        "台灣電商公開規格",
         "品牌官網與社群評價"
       ]
     },
@@ -535,19 +535,19 @@
       "categoryId": "webcams-mics",
       "brand": "Elgato",
       "model": "Wave:3",
-      "name": "Elgato Wave:3 USB-C 專業電容麥克風",
-      "tagline": "獨家 Clipguard 防爆音技術＋強大 Wave Link 數位混音軟體，實況主標配",
-      "buyingTip": "遊戲實況主、YouTuber 需要把遊戲音、Discord 與人聲分軌混音的懶人神麥。",
-      "msrp_twd": 4990,
+      "name": "ELGATO Wave:3 電容式麥克風",
+      "tagline": "獨家 Clipguard 抗失真技術，結合軟體分軌混音的創作者神器。",
+      "buyingTip": "非常推薦配合 Wave Link 數位混音軟體使用，適合遊戲實況與多音源管理需求。",
+      "msrp_twd": 5190,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2020,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-17",
       "specs": {
         "device_type": "USB 電容式麥克風",
         "connection": "USB-C",
@@ -555,12 +555,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "內建 Clipguard 技術大喊不易爆音，附贈專業 Wave Link 混音器",
-        "機身電容式輕觸靜音鍵完全無按壓雜音"
+        "獨家 Clipguard 技術能防止突發大聲導致的爆音失真",
+        "搭配軟體 Wave Link 支援多聲道獨立混音與 VST 外掛"
       ],
       "cons": [
-        "電容式收音較靈敏，未開降噪容易收到機械鍵盤聲",
-        "原廠桌上底座無避震架，需另購專屬防震架"
+        "僅支援單一心型指向收音，不適合多人圍繞對談使用",
+        "機身塑料感較重，防震座需額外選購"
       ],
       "links": {
         "shopee": null,
@@ -570,8 +570,8 @@
         "official": null
       },
       "sources": [
-        "品牌官方規格",
-        "台灣市售規格與社群評價彙整"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -711,9 +711,9 @@
       "categoryId": "webcams-mics",
       "brand": "Shure 舒爾",
       "model": "MV7+",
-      "name": "SHURE MV7+ USB/XLR 雙輸出動圈麥克風",
-      "tagline": "頂級語音隔離技術與 LED 觸控面板，創作者與 Podcast 的錄音室級神兵。",
-      "buyingTip": "推薦給追求零雜音、需 USB 與 XLR 雙棲應用的專業聲音創作者。",
+      "name": "SHURE MV7+ USB/XLR 雙輸出動圈麥克風 - 白色",
+      "tagline": "時尚白色外觀，具備語音隔離與即時監聽的專業動圈麥克風",
+      "buyingTip": "純白外型適合現代簡約風格桌面，效能與黑色款完全相同。",
       "msrp_twd": 9990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -731,12 +731,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "具備 USB-C 與 XLR 雙介面，擴充彈性極高",
-        "內建語音隔離技術與 LED 觸控面板，直覺好操作"
+        "高顏值白色時尚設計",
+        "LED 觸控面板可快速靜音與調整"
       ],
       "cons": [
-        "單價較高",
-        "動圈麥克風需要較近的收音距離"
+        "白色表面較易沾染灰塵需定時清潔",
+        "配件需另外選購桌上立架"
       ],
       "links": {
         "shopee": null,
@@ -756,15 +756,15 @@
       "brand": "Shure 舒爾",
       "model": "MV7i",
       "name": "SHURE MV7i 智慧麥克風+錄音介面",
-      "tagline": "內建錄音介面免用實體設備，輕鬆實現雙軌錄音與廣播級音質",
-      "buyingTip": "適合Podcaster、實況主及音樂創作者，無需繁複外接設備即能高效作業。",
+      "tagline": "內建錄音介面支援雙軌錄音，免用實體設備輕鬆創作",
+      "buyingTip": "適合需要免實體介面又想同時連接多軌收音的高階創作者",
       "msrp_twd": 11990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
@@ -775,12 +775,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "內建錄音介面，可直接實現雙軌錄音",
-        "支援 MOTIV Apps，具備靈活擴充性"
+        "內建錄音介面可外接 XLR，實現雙軌錄音",
+        "搭配 MOTIV Apps 支援多支麥克風擴充"
       ],
       "cons": [
-        "價格相對一般入門麥克風高昂",
-        "需要一定學習曲線來熟悉專屬App設定"
+        "價格帶偏高，適合專業或進階創作者",
+        "體積較大需注意桌面空間"
       ],
       "links": {
         "shopee": null,
@@ -841,12 +841,12 @@
     {
       "id": "hyperx-quadcast-2",
       "categoryId": "webcams-mics",
-      "brand": "HyperX",
+      "brand": "HyperX 海培克斯",
       "model": "QuadCast 2",
-      "name": "HyperX QuadCast 2 USB 電競麥克風",
-      "tagline": "高解析錄音室等級錄音品質，直覺觸控靜音控制",
-      "buyingTip": "電競玩家與實況主升級語音品質的熱門首選。",
-      "msrp_twd": 2990,
+      "name": "HyperX QuadCast 2 - USB 電競麥克風",
+      "tagline": "高解析錄音室等級錄音品質，直覺式內建控制與觸控靜音",
+      "buyingTip": "注重實用收音與直覺控制，不需過多炫彩燈光的玩家推薦",
+      "msrp_twd": 3499,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -863,12 +863,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "錄音室等級高解析音質",
-        "便利的觸控式靜音控制與直覺內建控制鍵"
+        "具備高解析錄音室等級音質表現",
+        "觸控式靜音控制與直覺內建旋鈕"
       ],
       "cons": [
-        "體積較大佔用桌面空間",
-        "電容式麥克風對環境噪音較敏感"
+        "燈光自訂選項較 2 S 版本少",
+        "防震架為一體式設計不易更換"
       ],
       "links": {
         "shopee": null,
@@ -885,11 +885,11 @@
     {
       "id": "hyperx-quadcast-2-s",
       "categoryId": "webcams-mics",
-      "brand": "HyperX",
-      "model": "Quadcast 2S",
-      "name": "HyperX Quadcast 2S USB 電容式麥克風",
-      "tagline": "具備炫彩 RGB 燈效與多指向收音，打造頂級實況與錄音體驗",
-      "buyingTip": "適合遊戲實況主與內容創作者，具備直覺觸控靜音與自訂燈效機能。",
+      "brand": "HyperX 海培克斯",
+      "model": "QuadCast 2S",
+      "name": "HyperX Quadcast 2S USB 麥克風",
+      "tagline": "絢麗 RGB 動態燈效搭配直覺觸控靜音，遊戲實況必備利器。",
+      "buyingTip": "若追求桌面上豐富的 RGB 燈光效果與直覺的一鍵靜音功能，此款極具 CP 值。",
       "msrp_twd": 3999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -907,12 +907,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "具備高品質電容式多指向收音模式，因應各種錄音場景",
-        "頂部觸控一鍵靜音搭配清晰 RGB 燈效提示，防止誤播聲音"
+        "頂部觸控一鍵靜音功能配合 LED 狀態指示，防誤觸且直覺操作",
+        "內建避震架與 RGB 自訂燈效，兼具實用性與視覺效果"
       ],
       "cons": [
-        "自訂燈效與進階音效控制高度依賴 HyperX NGENUITY 軟體",
-        "附贈避震架與本體體積較大，佔據較多桌面空間"
+        "電容式靈敏度高，若環境吵雜較容易收進機械鍵盤聲",
+        "機身搭配避震架體積較大"
       ],
       "links": {
         "shopee": null,
@@ -929,7 +929,7 @@
     {
       "id": "hyperx-flipcast-mic",
       "categoryId": "webcams-mics",
-      "brand": "HyperX",
+      "brand": "HyperX 海培克斯",
       "model": "FlipCast Mic",
       "name": "HyperX FlipCast Mic 雙輸出動圈式麥克風",
       "tagline": "支援 USB 與 XLR 雙介面輸出，靈活滿足錄音與實況升級需求",
@@ -1089,6 +1089,94 @@
       "cons": [
         "配件與標準黑色版相同",
         "定價略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "shure-motiv-mv7x",
+      "categoryId": "webcams-mics",
+      "brand": "Shure 舒爾",
+      "model": "MOTIV MV7X",
+      "name": "SHURE MOTIV MV7X 專業XLR動圈麥克風",
+      "tagline": "語音隔離技術防止背景噪音，打造專業錄音室音質",
+      "buyingTip": "採純XLR輸出，需另外搭配錄音介面或混音器使用",
+      "msrp_twd": 6290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": null,
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "語音隔離技術可有效降低背景噪音",
+        "體積小巧便於攜帶與擺放"
+      ],
+      "cons": [
+        "僅支援 XLR 輸出，無 USB 連接功能",
+        "不含內建監聽耳機孔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hyperx-flipcast",
+      "categoryId": "webcams-mics",
+      "brand": "HyperX 海培克斯",
+      "model": "FlipCast",
+      "name": "HyperX FlipCast Mic 雙輸出動圈式麥克風",
+      "tagline": "專業級廣播音質與 USB/XLR 雙介面彈性連接，滿足實況與錄音升級需求。",
+      "buyingTip": "適合對音質有極高要求、未來打算升級專業錄音介面或混音器的創作者。",
+      "msrp_twd": 6392,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": "USB-C + XLR 雙介面",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "支援 USB-C 與 XLR 雙介面輸出，兼具即插即用與未來升級彈性",
+        "動圈式收音結構有效降低背景雜音，呈現廣播級清晰人聲"
+      ],
+      "cons": [
+        "單價相對偏高",
+        "動圈麥克風靈敏度較低，使用 XLR 連接時建議搭配前級放大器"
       ],
       "links": {
         "shopee": null,

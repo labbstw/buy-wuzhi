@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-17T14:19:49+08:00",
+  "lastUpdated": "2026-12-17T23:37:40+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -188,10 +188,10 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-7CM2",
-      "name": "SONY 索尼 Alpha 7C II 小型全片幅單眼相機機身 (ILCE-7CM2)",
-      "tagline": "輕量化全片幅機身結合 3300 萬高畫素與先進 AI 對焦系統",
-      "buyingTip": "適合注重可攜性與隨身紀錄，同時需要全片幅高畫質與強悍 AI 自動對焦的創作者",
-      "msrp_twd": 54980,
+      "name": "SONY 索尼 Alpha 7C II 全片幅可換鏡頭微單眼相機",
+      "tagline": "輕巧隨行的全片幅高畫質與 AI 智慧對焦機款",
+      "buyingTip": "適合重視攜帶方便度且兼顧靜態與動態拍攝能力的創作者",
+      "msrp_twd": 59980,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -209,12 +209,12 @@
         "weight_g": 514
       },
       "pros": [
-        "搭載獨立 AI 處理單元，主體辨識與對焦追蹤能力大幅提升",
-        "機身極度輕量緊湊，同時內建 3,300 萬畫素全片幅元件與機身防手震"
+        "機身重量僅約 514g，機身輕巧無攜帶負擔",
+        "搭載 AI 處理單元，大幅提升主體辨識與追蹤能力"
       ],
       "cons": [
-        "採單記憶卡槽設計，雙備份需求之商業拍攝較受限",
-        "電子觀景窗 (EVF) 放大倍率較小，視野快適度略遜於標準尺寸機款"
+        "採單卡槽設計，無雙備份儲存功能",
+        "錄製 4K 60p 影片時會有裁切"
       ],
       "links": {
         "shopee": null,
@@ -1043,10 +1043,10 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-6400",
-      "name": "SONY 索尼 數位單眼相機 ILCE-6400 (公司貨)",
-      "tagline": "經典 APS-C 微單眼，對焦迅速可靠、輕巧便攜",
-      "buyingTip": "預算有限又想入門優異對焦效能相機的絕佳選擇。",
-      "msrp_twd": 26170,
+      "name": "SONY 索尼 Alpha 6400 APS-C 可換鏡頭微單眼相機",
+      "tagline": "經典強悍對焦與翻轉螢幕的 Vlog 入門首選",
+      "buyingTip": "適合預算有限、需要 180 度上翻螢幕拍攝 Vlog 的創作者",
+      "msrp_twd": 26980,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -1058,18 +1058,18 @@
       "last_updated": "2026-12-17",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 24.2,
+        "megapixels": 2420,
         "ibis_stabilization": false,
         "video_4k60": false,
         "weight_g": 403
       },
       "pros": [
-        "價格親民、CP值高",
-        "對焦速度快且具備 4K 錄影"
+        "具備 0.02 秒高速自動對焦與眼部即時追蹤",
+        "配備 180 度可翻轉觸控螢幕，便利個人 Vlog 拍攝"
       ],
       "cons": [
-        "機身未內建五軸防手震",
-        "上市時間較久，螢幕觸控功能有限"
+        "缺乏機身五軸防手震 (IBIS)，手持錄影需仰賴鏡頭防手震",
+        "錄影規格最高僅支援 4K 30fps"
       ],
       "links": {
         "shopee": null,
@@ -1088,9 +1088,9 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-1M2",
-      "name": "SONY 索尼 ILCE-1M2 單機身 全片幅單眼數位相機 (公司貨)",
-      "tagline": "旗艦級全片幅堆疊背照式感光元件，支援 8K 高規格影片",
-      "buyingTip": "專為頂級專業攝影師及影音創作者打造的無妥協旗艦機。",
+      "name": "SONY 索尼 Alpha 1 II 全片幅旗艦微單眼相機",
+      "tagline": "5010 萬畫素與 30fps 無黑屏連拍的頂級旗艦",
+      "buyingTip": "適合追求極致高畫質、高速連拍與頂級錄影規格的專業攝影師",
       "msrp_twd": 189980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1103,18 +1103,18 @@
       "last_updated": "2026-12-17",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 50.1,
+        "megapixels": 5010,
         "ibis_stabilization": true,
         "video_4k60": true,
-        "weight_g": null
+        "weight_g": 743
       },
       "pros": [
-        "30 fps 高速連拍與預拍功能",
-        "支援 8K30P 與 4K120P 頂級錄影規格"
+        "5010 萬高畫質堆疊背照式感光元件，支援 30fps 無黑屏連拍",
+        "支援 8K 30p 與 4K 120p 高畫質錄影及 LUT 導入監看"
       ],
       "cons": [
-        "價格極高，僅適合專業人士",
-        "體積與重量負擔較大"
+        "官方定價較高，僅適合專業商用與極致玩家",
+        "機身尺寸與重量相較一般微單眼較大重"
       ],
       "links": {
         "shopee": null,

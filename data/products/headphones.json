@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-17T14:10:36+08:00",
+  "lastUpdated": "2026-12-17T23:10:31+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,9 +59,9 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "SONY 索尼 WF-1000XM5 旗艦真無線降噪耳機",
-      "tagline": "業界頂級降噪與高解析音質的真無線旗艦之作",
-      "buyingTip": "追求極致降噪與無線高解析音質的通勤族首選。",
+      "name": "SONY 索尼 WF-1000XM5 旗艦真無線降噪藍牙耳機",
+      "tagline": "旗艦級主動降噪與高解析音質，輕量配戴極致體驗",
+      "buyingTip": "適合重視極致降噪與音質細節商務及通勤使用者，耳塞建議依耳型尺寸選用最佳密封度。",
       "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -81,19 +81,19 @@
           "LDAC",
           "LC3"
         ],
-        "single_battery_hrs": 8.0,
-        "total_battery_hrs": 24.0,
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 24,
         "multipoint": true,
         "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "頂級的主動降噪水準，有效隔絕環境噪音",
-        "支援 LDAC 高解析音質傳輸，音質細膩"
+        "搭載 V2/QN2e 雙處理器，業界頂尖主動降噪表現",
+        "支援 LDAC 高解析音訊傳輸與骨傳導通話降噪"
       ],
       "cons": [
-        "官方定價較高，入手門檻偏高",
-        "耳塞材質特殊，建議親自試戴確認服貼度"
+        "海綿材質耳塞耐久度較一般矽膠耳塞低，需定期清潔保養",
+        "耳機體積雖比前代縮小，耳道較小者仍建議試配戴"
       ],
       "links": {
         "shopee": null,
@@ -112,9 +112,9 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "SONY 索尼 WH-1000XM5 無線藍牙降噪耳罩式耳機",
-      "tagline": "業界領先的旗艦級主動降噪耳罩式耳機，結合極真音質與舒適配戴感",
-      "buyingTip": "追求極致降噪與長時間配戴舒適度的商務與通勤族首選，支援高解析藍牙編碼。",
+      "name": "SONY WH-1000XM5 無線降噪耳機",
+      "tagline": "旗艦級主動降噪與超凡音質，打造極致無干擾的舒適聆聽體驗",
+      "buyingTip": "尋求頂級降噪效果與長時間配戴舒適度者的旗艦首選",
       "msrp_twd": 8900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -140,14 +140,12 @@
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "業界頂尖的主動降噪效果，有效隔絕環境噪音",
-        "30小時長效續航力，支援快充功能",
-        "柔軟貼合皮革設計，長時間配戴舒適度佳",
-        "支援多點連線與高品質 LDAC 藍牙傳輸"
+        "業界頂尖的主動降噪水準",
+        "30小時超長單次續航力"
       ],
       "cons": [
-        "耳罩無法像前代一樣摺疊收納，體積較大",
-        "不支援主動防水防塵認證"
+        "耳罩無法摺疊收納，體積較大",
+        "官方定價較高"
       ],
       "links": {
         "shopee": null,
@@ -896,16 +894,16 @@
       "categoryId": "headphones",
       "brand": "Bose",
       "model": "QuietComfort Earbuds",
-      "name": "Bose QuietComfort 消噪耳塞 (2024)",
-      "tagline": "精巧身形蘊含強大消噪，高達 8.5 小時單次長效續航",
-      "buyingTip": "主打優異消噪性能與多款時尚配色，單次電力表現突出。",
+      "name": "Bose QuietComfort 消噪耳塞",
+      "tagline": "小巧身形蘊含強大消噪效能，支援專屬應用程式深度客製化",
+      "buyingTip": "偏好入耳式設計並極度要求降噪深度的通勤族適用",
       "msrp_twd": 6000,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
@@ -917,23 +915,74 @@
           "AAC"
         ],
         "single_battery_hrs": 8.5,
-        "total_battery_hrs": 31.5,
-        "multipoint": true,
-        "wireless_charging": false,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "單次續航力長達 8.5 小時，補充電力迅速",
-        "提供頂級消噪體驗與 IPX4 日常防潑水"
+        "單次續航高達8.5小時表現優異",
+        "消噪表現名列真無線前茅"
       ],
       "cons": [
-        "充電盒未提供無線充電功能",
-        "無高傳真音訊編碼支援"
+        "耳塞本體體積略大",
+        "藍牙編碼選擇較少"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bose-quietcomfort-gen-2",
+      "categoryId": "headphones",
+      "brand": "Bose",
+      "model": "QuietComfort Gen 2",
+      "name": "Bose QuietComfort 耳罩式藍牙無線消噪耳機 第二代",
+      "tagline": "煥然一新的時尚設計，搭配傳承經典的強悍消噪實力",
+      "buyingTip": "重視配戴舒適度與個人化音效調整的耳罩式耳機買家",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 24,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "卓越的消噪效果與高傳真音質",
+        "全新時尚配色與舒適配戴感"
+      ],
+      "cons": [
+        "續航力24小時略遜於同級對手",
+        "不支援高階 LDAC 編碼"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw",
         "coupang": null,
         "official": null
       },

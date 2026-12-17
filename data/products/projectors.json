@@ -1,15 +1,15 @@
 {
   "categoryId": "projectors",
-  "lastUpdated": "2026-12-17T14:25:52+08:00",
+  "lastUpdated": "2026-12-18T00:12:33+08:00",
   "products": [
     {
       "id": "benq-gv50",
       "categoryId": "projectors",
       "brand": "BenQ 明基",
       "model": "GV50",
-      "name": "BenQ 明基 GV50 雷射智慧微型投影機",
-      "tagline": "結合雷射光源與360度旋轉底座的頂級智慧微型投影機",
-      "buyingTip": "適合追求流暢串流、優質音效與靈活投射角度的露營與居家玩家。",
+      "name": "BenQ GV50 雷射智慧微型投影機",
+      "tagline": "360度轉向投影與雷射光源，內建Google TV與優異音效",
+      "buyingTip": "適合想要隨處投天花板、重視影音娛樂體驗與正版Netflix支援的消費者。",
       "msrp_twd": 24900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -28,13 +28,13 @@
         "portable_battery": false
       },
       "pros": [
-        "預載正版 Netflix 與 Google TV，串流影音一把罩",
-        "搭載 2.1 聲道 18W 喇叭，音效表現震撼",
-        "支援自動對焦與側投校正，擺放位置更彈性"
+        "支援 360 度無死角旋轉，可輕鬆投向天花板",
+        "內建 Google TV 並預載正版 Netflix",
+        "配備 2.1 聲道 18W 喇叭，音效表現佳"
       ],
       "cons": [
-        "價格定位相對較高",
-        "未內建電池，戶外使用需搭配行動電源"
+        "價格相對一般微型投影機稍高",
+        "無內建電池，外出露營需搭配行動電源或市電"
       ],
       "links": {
         "shopee": null,
@@ -458,9 +458,9 @@
       "categoryId": "projectors",
       "brand": "BenQ 明基",
       "model": "GV32",
-      "name": "BenQ 明基 1080p Google TV 智慧微型投影機 GV32",
-      "tagline": "360度無死角旋轉，輕鬆投射天花板的智慧微型投影機",
-      "buyingTip": "喜歡躺在床上看電影或追求天花板投影的使用者首選。",
+      "name": "BenQ GV32 Google TV 智慧微型投影機",
+      "tagline": "360度無死角旋轉與全自動智能感測，享受流暢串流影音",
+      "buyingTip": "適合尋找高性價比、具備完整自動校正與正版串流功能的居家微型投影機用戶。",
       "msrp_twd": 19900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -479,13 +479,13 @@
         "portable_battery": false
       },
       "pros": [
-        "360度無死角轉向，輕鬆投射天花板",
+        "具備 360 度旋轉設計與靈活投影角度",
         "內建 Google TV 與正版 Netflix",
-        "具備自動對焦與障礙物迴避功能"
+        "具備四大智能感測，設定簡單快速"
       ],
       "cons": [
-        "機身設計較具體積感",
-        "亮度表現需視環境光線而定"
+        "亮度表現中規中矩，需適度遮光",
+        "同樣未內建大容量電池"
       ],
       "links": {
         "shopee": null,
@@ -1403,33 +1403,33 @@
       "categoryId": "projectors",
       "brand": "Epson 愛普生",
       "model": "EB-2065",
-      "name": "EPSON EB-2065 高亮彩5500流明專業商務投影機",
-      "tagline": "5500流明旗艦級商務投影機，應付大型講堂與亮麗空間。",
-      "buyingTip": "適合大型會議室、禮堂或學校教室等超大場域。",
+      "name": "EPSON 愛普生 EB-2065投影機(高亮彩5500流明亮度)",
+      "tagline": "高達5500流明亮彩，開燈明亮環境也能提供清晰投影的商務投影機。",
+      "buyingTip": "適合經常在明亮會議室或教室使用的商務專業人士。",
       "msrp_twd": 29900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-17",
       "specs": {
-        "resolution": "1080p FHD",
+        "resolution": null,
         "brightness_lumens": 5500,
         "auto_focus_keystone": false,
         "built_in_google_tv": false,
         "portable_battery": false
       },
       "pros": [
-        "高達5500流明極致亮度",
-        "專業商務連接介面齊全"
+        "彩色亮度高達5500流明",
+        "開燈環境仍能保持清晰影像"
       ],
       "cons": [
-        "機身較笨重且運作噪音可能較大",
-        "完全不適合家用娛樂場景"
+        "原生解析度未標示",
+        "未內建智慧系統"
       ],
       "links": {
         "shopee": null,
@@ -1439,7 +1439,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1800,6 +1801,186 @@
       "sources": [
         "PChome 24h",
         "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "epson-eb-l690su",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EB-L690SU",
+      "name": "EPSON 愛普生 EB-L690SU 高亮彩短焦雷射投影機",
+      "tagline": "具備 6200 流明高亮度與短焦雷射技術的專業安裝投影機。",
+      "buyingTip": "適合空間有限但需要大畫面與極高亮度的商用或展演環境。",
+      "msrp_twd": 139000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 6200,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "6200流明極高亮度",
+        "短焦雷射光源壽命長且支援無線投影"
+      ],
+      "cons": [
+        "價格昂貴，定位偏向專業安裝",
+        "未內建智慧影音系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-eh-ls670",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EH-LS670",
+      "name": "EPSON 愛普生 EH-LS670 4K AI雷射大電視投影機",
+      "tagline": "內建 Bose 音響與 Google TV，打造沉浸式 4K 雷射大電視體驗。",
+      "buyingTip": "適合想要大尺寸家庭劇院但客廳空間有限的消費者。",
+      "msrp_twd": 74900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3600,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援 4K UHD 高畫質與雷射光源",
+        "內建 Bose 2.1 聲道環繞系統與 Google TV"
+      ],
+      "cons": [
+        "機身價格較高",
+        "需搭配抗光幕以達到最佳表現"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-eb-w55",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EB-W55",
+      "name": "EPSON 愛普生 4000流明高亮彩商用投影機 EB-W55",
+      "tagline": "4000流明高亮彩搭配 3LCD 技術，投影明亮清晰的辦公影像。",
+      "buyingTip": "適合中小型會議室日常簡報使用。",
+      "msrp_twd": 25900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000流明色彩亮度充沛",
+        "支援自動垂直梯形校正"
+      ],
+      "cons": [
+        "原生解析度未標示",
+        "無智慧聯網功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-eb-x52",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EB-X52",
+      "name": "EPSON 愛普生 3800流明 XGA高亮彩商用3LCD投影機 EB-X52",
+      "tagline": "3800流明高亮彩與 3LCD 投影技術，滿足日常基本簡報需求。",
+      "buyingTip": "預算有限且主要用於文書簡報的入門商用首選。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 3800,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "3800流明亮度足夠應付多數辦公環境",
+        "價格實惠好入手"
+      ],
+      "cons": [
+        "解析度僅 XGA 規格",
+        "無內建智慧系統與電池"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

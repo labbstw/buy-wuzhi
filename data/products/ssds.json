@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-13T10:32:06+08:00",
+  "lastUpdated": "2026-12-18T00:10:43+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -1945,6 +1945,349 @@
       "cons": [
         "容量為 1TB 對於大型檔案創作可能較快用盡",
         "詳細技術規格如主控與快取未公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-nv3-2tb-snv3s-2000g",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "NV3 2TB (SNV3S/2000G)",
+      "name": "Kingston 金士頓 NV3 2TB Gen4 PCIe SSD 固態硬碟",
+      "tagline": "入門級 Gen4x4 擴充好選擇，輕度儲存與副碟首選",
+      "buyingTip": "無 DRAM 快取設計，適合做為遊戲儲存碟或一般資料備份碟使用",
+      "msrp_twd": 8999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 2,
+        "read_speed_mbps": 6000,
+        "writeSpeedMBs": 5000,
+        "tbw": 640,
+        "nandType": "QLC",
+        "controller": "Silicon Motion SM2268XT",
+        "has_dram": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具競爭力的入手價格與 6000MB/s 連續讀取",
+        "單面 M.2 設計，相容性高且功耗較低"
+      ],
+      "cons": [
+        "採用 QLC 顆粒與 DRAMless 設計，大量寫入易掉速",
+        "保固僅提供 3 年"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-spsd-1tb",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "SPSD 1TB",
+      "name": "Kingston 金士頓 SPSD 1TB USB3.2 雙頭外接式固態硬碟",
+      "tagline": "雙頭設計方便跨裝置傳送資料的行動儲存方案",
+      "buyingTip": "適合需要在手機、平板與電腦之間快速傳輸檔案的使用者",
+      "msrp_twd": 5000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "兼具 Type-A 與 Type-C 雙接頭，轉接免線材相當方便",
+        "直連 iPhone 與行動裝置可方便擴充儲存空間"
+      ],
+      "cons": [
+        "未標示連續讀寫極速細節",
+        "外接型態無法作為主機板內建系統碟"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-nv3-1tb",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "NV3 1TB",
+      "name": "Kingston 金士頓 NV3 1TB PCIe 4.0 NVMe SSD 固態硬碟",
+      "tagline": "高CP值 PCIe 4.0 儲存擴充方案",
+      "buyingTip": "極具價位優勢的 Gen4 入門硬碟，適合日常文書與輕度電競裝機",
+      "msrp_twd": 5450,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": 6000,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "讀取速度達 6000 MB/s，大幅減少檔案載入時間",
+        "提供原廠 5 年有限保固"
+      ],
+      "cons": [
+        "未標示連續寫入速度與 TBW 壽命數值",
+        "無獨立 DRAM 快取記憶體"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-a400-960gb",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "A400 960GB",
+      "name": "Kingston 金士頓 A400 960GB 2.5吋 SATA SSD 固態硬碟",
+      "tagline": "老舊電腦升級首選的平價 SATA 固態硬碟",
+      "buyingTip": "適合舊款電腦替換傳統機械硬碟使用，留意介面為 2.5 吋 SATA",
+      "msrp_twd": 5150,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": null,
+        "capacity_tb": null,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "比傳統硬碟堅固耐用，能加速舊機開機與檔案載入速度",
+        "價格平實，極具老機器升級效益"
+      ],
+      "cons": [
+        "2.5 吋 SATA 速度上限遠低於 M.2 NVMe SSD",
+        "容量為 960GB 且無獨立 DRAM 快取"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-sfyr2s-4t0",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "SFYR2S/4T0",
+      "name": "Kingston 金士頓 4TB FURY Renegade G5 PCIe 5.0 SSD 固態硬碟",
+      "tagline": "極致速度專為 4K/8K 影音剪輯與頂級電競打造",
+      "buyingTip": "適合追求頂級讀寫速度與大容量儲存的發燒友，需確保主機板支援 PCIe 5.0 與足夠散熱",
+      "msrp_twd": 37800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 5.0",
+        "capacity_tb": 4,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "採用最新 PCIe 5.0 傳輸協定，效能表現極佳",
+        "4TB 海量大容量，極度適合高畫質影音剪輯工作站"
+      ],
+      "cons": [
+        "定價昂貴，僅適合預算極為充足的玩家",
+        "PCIe 5.0 發熱量較高，需配置高品質散熱裝備"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-sfyr2s-1t0",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "SFYR2S/1T0",
+      "name": "Kingston 金士頓 1TB FURY Renegade G5 PCIe 5.0 SSD 固態硬碟",
+      "tagline": "新一代 PCIe 5.0 高速飆速效能硬碟",
+      "buyingTip": "需確認主機板 M.2 插槽支援 Gen5 規格才能完全發揮效能",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 5.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "支援 PCIe 5.0 介面，帶來次世代的檔案寫入與讀取能力",
+        "原廠提供 5 年有限保固"
+      ],
+      "cons": [
+        "1TB 容量單價與同容量 PCIe 4.0 產品相比高出許多",
+        "舊款電腦平台無法發揮 PCIe 5.0 的全速實力"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-sedc600m-960g",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "SEDC600M/960G",
+      "name": "Kingston 金士頓 960GB DC600M 2.5吋 SATA 3.0 企業級固態硬碟",
+      "tagline": "搭載斷電保護與低延遲 QoS 的企業級 SSD",
+      "buyingTip": "專為伺服器與 RAID 應用最佳化，適合企業與機房高穩定度需求",
+      "msrp_twd": 29999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": null,
+        "capacity_tb": null,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "內建斷電保護電容器 (PLP)，防範意外斷電導致資料損毀",
+        "專為高要求 IO 一致性與低延遲 QoS 最佳化設計"
+      ],
+      "cons": [
+        "企業級定位價格高昂，家用 CP 值較低",
+        "傳輸速度受限於 SATA 3.0 介面上限"
       ],
       "links": {
         "shopee": null,

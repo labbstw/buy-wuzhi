@@ -1,6 +1,6 @@
 {
   "categoryId": "gan-chargers",
-  "lastUpdated": "2026-12-17T14:25:20+08:00",
+  "lastUpdated": "2026-12-18T00:05:48+08:00",
   "products": [
     {
       "id": "innergie-c6-duo-63w",
@@ -281,12 +281,12 @@
     {
       "id": "allite-65w",
       "categoryId": "gan-chargers",
-      "brand": "Allite",
+      "brand": "kyhome",
       "model": "65W",
-      "name": "Allite 65W 氮化鎵雙孔快充",
-      "tagline": "雙孔大功率輸出，一顆搞定筆電與手機",
-      "buyingTip": "體積小且支援雙孔同時充電，是跨裝置使用者的熱門選擇。",
-      "msrp_twd": 990,
+      "name": "Kyhome 65W氮化鎵雙口數顯PD快充頭",
+      "tagline": "具備實時數顯功率功能，雙孔同充讓充電狀態一目了然。",
+      "buyingTip": "內建即時數顯螢幕，能隨時掌握充電功率變化。",
+      "msrp_twd": 712,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -298,20 +298,19 @@
       "last_updated": "2026-12-17",
       "specs": {
         "max_output_w": 65,
-        "usb_c_ports": 2,
-        "usb_a_ports": 0,
+        "usb_c_ports": 1,
+        "usb_a_ports": 1,
         "foldable_plug": null,
         "weight_g": null,
         "warranty_years": null
       },
       "pros": [
-        "最高65W輸出支援筆電快充",
-        "配備雙USB-C孔設計",
-        "體積輕巧便於隨身攜帶"
+        "配備即時功率數顯設計",
+        "雙口設計支援多設備同時充電"
       ],
       "cons": [
-        "插腳是否折疊未明確標示",
-        "原廠保固年數未公開"
+        "未標註詳細重量與折疊插腳規格",
+        "保固期限資訊不明確"
       ],
       "links": {
         "shopee": null,
@@ -321,8 +320,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -468,16 +466,16 @@
       "categoryId": "gan-chargers",
       "brand": "Allite",
       "model": "Mini Go 45W",
-      "name": "Allite Mini Go 45W 2C 氮化鎵雙孔快充頭",
-      "tagline": "AirPods 般超輕巧體積，45W 支援 MacBook 快充",
-      "buyingTip": "適合輕度筆電族與日常隨身攜帶手機充電的使用者",
+      "name": "Allite Mini Go 45W 雙孔氮化鎵快充頭",
+      "tagline": "極致輕量超小體積，45W 雙 C 孔便攜快充",
+      "buyingTip": "重量僅約如 AirPods 耳機盒，適合追求極輕便、主要為手機與 iPad/輕薄筆電充電的使用者。",
       "msrp_twd": 590,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-17",
@@ -485,17 +483,17 @@
         "max_output_w": 45,
         "usb_c_ports": 2,
         "usb_a_ports": 0,
-        "foldable_plug": null,
+        "foldable_plug": true,
         "weight_g": null,
-        "warranty_years": null
+        "warranty_years": 1
       },
       "pros": [
-        "體積極致小巧，攜帶無負擔",
-        "45W 單孔輸出可為 MacBook 進行快充"
+        "體積非常小巧輕盈，隨身口袋輕鬆收納",
+        "45W 輸出可滿足 iPhone 與 MacBook Air 充電需求"
       ],
       "cons": [
-        "輸出瓦數較低，不適合高效能筆電",
-        "保固與重量資訊不明"
+        "瓦數上限為 45W，不適合高效能電競或工作站筆電",
+        "雙孔同時充電時瓦數會分流"
       ],
       "links": {
         "shopee": null,
@@ -505,42 +503,43 @@
         "official": null
       },
       "sources": [
-        "PChome 24h"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
       "id": "allite-a1-pro-70w",
       "categoryId": "gan-chargers",
       "brand": "Allite",
-      "model": "A1 PRO 70W",
-      "name": "Allite A1 PRO 70W 1A2C 氮化鎵三孔快充頭",
-      "tagline": "三孔大功率輸出，滿足筆電與行動裝置同時快充的高效選擇。",
-      "buyingTip": "擁有 1A2C 三孔配置與 70W 功率，出差旅行帶一顆即可應付多台設備。",
-      "msrp_twd": 891,
+      "model": "A1 Pro 70W",
+      "name": "Allite A1 Pro 70W 三孔氮化鎵快充充電器",
+      "tagline": "70W 大功率三孔配置，多裝置出行首選",
+      "buyingTip": "適合旅遊或出差時一次為筆電、手機及配件等多台設備同時補充電量。",
+      "msrp_twd": 988,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "max_output_w": 70,
         "usb_c_ports": 2,
         "usb_a_ports": 1,
-        "foldable_plug": null,
+        "foldable_plug": true,
         "weight_g": null,
-        "warranty_years": null
+        "warranty_years": 1
       },
       "pros": [
-        "70W 高瓦數支援筆電快充",
-        "三孔輸出靈活度高"
+        "單孔最高 70W 大功率輸出，補電速度快",
+        "三孔多介面配置，相容新舊裝置線材"
       ],
       "cons": [
-        "體積與重量因高功率而稍微增加",
-        "折疊插腳與重量數據未詳列"
+        "三孔全插時每孔分配瓦數有限",
+        "相較於雙孔款式體積與重量稍微增加"
       ],
       "links": {
         "shopee": null,
@@ -1474,9 +1473,9 @@
       "categoryId": "gan-chargers",
       "brand": "WELLY 威力",
       "model": "36W",
-      "name": "WELLY 威力 36W氮化鎵GaN PPS快充黑科技 雙孔多協議迷你充電器",
-      "tagline": "36W氮化鎵雙孔快充，支援多協議與BSMI認證。",
-      "buyingTip": "體積小巧並通過台灣BSMI認證，適合日常隨身攜帶。",
+      "name": "WELLY 威力 36W氮化鎵GaN PPS快充雙孔迷你充電器",
+      "tagline": "體積小巧發熱低，支援多協議與BSMI安規認證的隨身旅充頭。",
+      "buyingTip": "適合手機與輕量行動裝置的日常快充，具備雙孔配置。",
       "msrp_twd": 449,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1496,12 +1495,12 @@
         "warranty_years": null
       },
       "pros": [
-        "支援多種快充協議與 PPS",
-        "通過台灣 BSMI 安規認證"
+        "體積小巧便於攜帶",
+        "通過BSMI安規認證且具備智能斷電保護"
       ],
       "cons": [
-        "瓦數較低，不適合高效能筆電",
-        "詳細孔數配置與重量未公開"
+        "輸出功率較低，不適合高效能筆電",
+        "詳細孔位配置數據缺乏"
       ],
       "links": {
         "shopee": null,
@@ -1520,8 +1519,8 @@
       "brand": "Lenovo 聯想",
       "model": "125W",
       "name": "LENOVO 聯想 125W 氮化鎵 GaN 快充充電器",
-      "tagline": "125W大功率氮化鎵快充，平板與高階筆電通用。",
-      "buyingTip": "適合需要大功率為高效能筆電或多裝置同時快充的專業用戶。",
+      "tagline": "強悍125W極速快充，平板與筆電皆能輕鬆應對的高效能充電器。",
+      "buyingTip": "提供一年完美保固並投保高額產險，適合有多裝置充電需求的使用者。",
       "msrp_twd": 1580,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1541,12 +1540,12 @@
         "warranty_years": 1
       },
       "pros": [
-        "具備 125W 極高功率輸出",
-        "原廠提供一年保固與產品責任險"
+        "高達125W的大功率輸出",
+        "原廠提供一年保固與產物保險保障"
       ],
       "cons": [
-        "體積與重量相對一般豆腐頭稍大",
-        "確切孔位分配細節較少"
+        "體積與重量相對較大",
+        "具體細節孔位配置說明較少"
       ],
       "links": {
         "shopee": null,
@@ -1564,9 +1563,9 @@
       "categoryId": "gan-chargers",
       "brand": "BORUI",
       "model": "35W",
-      "name": "BORUI 35W氮化鎵GaN充電器 iPhone快充頭",
-      "tagline": "35W氮化鎵輕巧快充，手機與平板皆可通用。",
-      "buyingTip": "適合作為日常輕便攜帶的手機及輕量平板充電頭。",
+      "name": "BORUI 35W氮化鎵GaN Type-C充電器",
+      "tagline": "35W大功率支援多設備，具備智能溫控保護的輕巧豆腐頭。",
+      "buyingTip": "適合手機與輕薄筆電的日常隨身攜帶使用。",
       "msrp_twd": 479,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1586,12 +1585,12 @@
         "warranty_years": null
       },
       "pros": [
-        "35W 功率支援多款主流手機與平板",
-        "具備多重智能溫控保護"
+        "35W功率可滿足多數日常設備",
+        "內建多重智能溫控保護"
       ],
       "cons": [
-        "功率對大型筆電而言稍显不足",
-        "詳細規格資訊較少"
+        "瓦數對於高效能筆電偏低",
+        "詳細孔數與保固資訊不足"
       ],
       "links": {
         "shopee": null,

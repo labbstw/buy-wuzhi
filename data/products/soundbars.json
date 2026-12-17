@@ -1,6 +1,6 @@
 {
   "categoryId": "soundbars",
-  "lastUpdated": "2026-12-17T05:37:18+08:00",
+  "lastUpdated": "2026-12-18T00:15:02+08:00",
   "products": [
     {
       "id": "samsung-hw-q990d",
@@ -1769,19 +1769,19 @@
       "categoryId": "soundbars",
       "brand": "Sennheiser 森海塞爾",
       "model": "AMBEO Soundbar Plus",
-      "name": "SENNHEISER 森海塞爾 AMBEO Soundbar Plus 7.1.4聲道沉浸式聲霸",
-      "tagline": "獨家 AMBEO 3D 虛擬技術，單體即刻享受 7.1.4 聲道劇院包覆感",
-      "buyingTip": "適合追求極致音質與 3D 包覆感，但不想放置實體後環繞喇叭的高端玩家。",
+      "name": "SENNHEISER 森海塞爾 AMBEO Soundbar Plus 家庭影音劇院系統",
+      "tagline": "頂級 AMBEO 虛擬化技術，帶來 7.1.4 沉浸式音效",
+      "buyingTip": "單體音響表現優異，若追求極致低頻可再加購同系列重低音。",
       "msrp_twd": 56900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "channels": "7.1.4",
         "dolby_atmos": true,
@@ -1790,12 +1790,13 @@
         "hdmi_earc": true
       },
       "pros": [
-        "頂級 AMBEO 虛擬化技術，單一音箱創造極佳 7.1.4 空間音場",
-        "具備自動空間校準功能，適應不同房間格局"
+        "先進的 AMBEO 虛擬化 3D 音效技術",
+        "具備自動空間校準功能，適應各種居家環境",
+        "內建多個高品質驅動單體，音質細膩"
       ],
       "cons": [
-        "售價較高，產品體積與重量較有存在感",
-        "出廠未附獨立重低音箱（需另外加購）"
+        "價格帶偏高",
+        "未隨附獨立重低音與後環繞喇叭"
       ],
       "links": {
         "shopee": null,
@@ -1841,6 +1842,52 @@
       "cons": [
         "受限機身尺寸，震撼極低頻仍需搭配外接 Sub 音箱",
         "介面輸入相對精簡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-sb510",
+      "categoryId": "soundbars",
+      "brand": "JBL",
+      "model": "SB510",
+      "name": "JBL Cinema SB510 3.1聲道條型音箱 聲霸",
+      "tagline": "小巧尺寸內建重低音，輕鬆升級電視音效",
+      "buyingTip": "內建低音喇叭不佔空間，適合小坪數客廳或臥室使用。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "channels": "3.1",
+        "dolby_atmos": false,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "3.1聲道配置提供清晰的人聲對白",
+        "內建重低音設計，節省擺放空間",
+        "價格親民，CP值高"
+      ],
+      "cons": [
+        "不支援 Dolby Atmos 全景聲",
+        "低音震撼力無法與獨立大尺寸重低音相比"
       ],
       "links": {
         "shopee": null,
