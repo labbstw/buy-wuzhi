@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-17T05:07:50+08:00",
+  "lastUpdated": "2026-12-17T13:16:30+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,19 +59,19 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "SONY 索尼 WF-1000XM5 旗艦真無線藍牙降噪耳機",
-      "tagline": "雙處理器頂級降噪與 LDAC 高音質標竿",
-      "buyingTip": "海綿耳塞需調整正確配戴角度以達到最佳降噪效果與舒適度。",
-      "msrp_twd": 8990,
+      "name": "SONY 索尼 WF-1000XM5 旗艦真無線藍牙耳機",
+      "tagline": "業界頂尖降噪與高解析音質的旗艦真無線耳機",
+      "buyingTip": "追求極致降噪與高音質、體積更小配戴舒適的入耳式首選。",
+      "msrp_twd": 6490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": "https://store.sony.com.tw/resource/product_files/WF-1000XM5-P/WF-1000XM5-P_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "form_factor": "真無線入耳式",
         "anc_support": true,
@@ -88,12 +88,12 @@
         "water_resistance": "IPX4"
       },
       "pros": [
-        "搭載 V2 與 QN2e 雙晶片，具備業界頂尖主動降噪效能",
-        "支援 LDAC 與 LC3 音訊編碼並具備 Qi 無線充電便利性"
+        "領先同級的降噪表現",
+        "支援 LDAC 高解析音質與多點連線"
       ],
       "cons": [
-        "聚氨酯泡棉耳塞配戴感與耐用度因人而異",
-        "充電盒與耳機外殼較為滑手"
+        "原廠耳塞材質較特殊，需挑選適合尺寸",
+        "官方定價相對較高"
       ],
       "links": {
         "shopee": null,
@@ -112,19 +112,19 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "SONY 索尼 WH-1000XM5 主動式降噪旗艦藍牙耳機",
-      "tagline": "業界領先降噪技術與頂級音質，打造極致靜謐聆聽體驗",
-      "buyingTip": "追求頂級降噪與舒適配戴感的耳罩式耳機首選，支援 LDAC 高音質傳輸。",
-      "msrp_twd": 11900,
+      "name": "SONY WH-1000XM5 無線藍牙降噪耳罩式耳機",
+      "tagline": "業界頂級主動式降噪與極真音質，舒適輕量配戴首選",
+      "buyingTip": "支援高音質 LDAC 與多點連線，適合商務差旅與長時間聆聽使用者",
+      "msrp_twd": 8900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": "https://store.sony.com.tw/resource/product_files/WH-1000XM5-L/WH-1000XM5-L_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "form_factor": "耳罩式",
         "anc_support": true,
@@ -133,20 +133,19 @@
           "AAC",
           "LDAC"
         ],
-        "single_battery_hrs": 30,
-        "total_battery_hrs": null,
+        "single_battery_hrs": 30.0,
+        "total_battery_hrs": 30.0,
         "multipoint": true,
         "wireless_charging": false,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "業界頂尖的主動降噪水準，有效隔絕環境噪音",
-        "支援 LDAC，可播放高解析音質無線音樂",
-        "單次續航高達 30 小時，滿足全天候使用需求"
+        "頂級的降噪表現，有效隔絕環境噪音",
+        "30小時長效續航，支援快充功能"
       ],
       "cons": [
-        "耳罩無法像前代一樣進行內折收納，體積較大",
-        "不支援防水防塵等級，戶外使用需防雨水"
+        "耳罩無法像前代一樣進行摺疊收納",
+        "價格定位較高"
       ],
       "links": {
         "shopee": null,
@@ -837,6 +836,108 @@
       "sources": [
         "品牌官方規格",
         "台灣市售規格與社群評價彙整"
+      ]
+    },
+    {
+      "id": "bose-quietcomfort-headphones",
+      "categoryId": "headphones",
+      "brand": "Bose",
+      "model": "QuietComfort Headphones",
+      "name": "Bose QuietComfort 消噪耳罩式藍牙無線耳機",
+      "tagline": "傳奇消噪技術結合高傳真音質，全天候舒適配戴",
+      "buyingTip": "具備強大消噪與舒適度，適合需要極致靜謐空間的音樂愛好者",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 24.0,
+        "total_battery_hrs": 24.0,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "Bose 經典消噪技術，效果卓越",
+        "配戴舒適無壓迫感"
+      ],
+      "cons": [
+        "續航力24小時略遜於同級對手",
+        "藍牙編碼支援相對陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bose-quietcomfort-earbuds",
+      "categoryId": "headphones",
+      "brand": "Bose",
+      "model": "QuietComfort Earbuds",
+      "name": "Bose QuietComfort 消噪耳塞",
+      "tagline": "客製化消噪與高水準音質，單次最高8.5小時續航",
+      "buyingTip": "透過專屬 App 可自訂多段消噪模式與音效，適合日常通勤運動使用",
+      "msrp_twd": 6000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 8.5,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "單次續航高達8.5小時表現亮眼",
+        "支援全新應用程式進行個人化設定"
+      ],
+      "cons": [
+        "充電盒總續航未明確標示",
+        "藍牙編碼支援較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

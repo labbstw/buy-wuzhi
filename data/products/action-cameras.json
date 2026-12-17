@@ -1,25 +1,25 @@
 {
   "categoryId": "action-cameras",
-  "lastUpdated": "2026-12-17T05:10:37+08:00",
+  "lastUpdated": "2026-12-17T13:19:02+08:00",
   "products": [
     {
       "id": "dji-osmo-pocket-3",
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 3",
-      "name": "DJI 大疆 Osmo Pocket 3 全能套裝",
-      "tagline": "搭載 1 英吋大型感光元件與旋轉觸控螢幕，單手拍出電影級運鏡大片。",
-      "buyingTip": "追求高畫質與便利Vlog拍攝的最佳選擇，全能套裝配件齊全最推薦。",
+      "name": "DJI Osmo Pocket 3 全能套裝",
+      "tagline": "搭載 1 英吋感光元件與旋轉觸控螢幕的旗艦口袋雲台相機",
+      "buyingTip": "若追求極致畫質與單手運鏡，1吋大感光元件的 Pocket 3 是最佳選擇。",
       "msrp_twd": 13990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "camera_type": "三軸口袋雲台",
         "max_video_res": "4K/120fps",
@@ -28,12 +28,13 @@
         "weight_g": 179
       },
       "pros": [
-        "1 英吋 CMOS 感光元件，夜拍與畫質表現極佳",
-        "2 英吋旋轉螢幕，橫直拍切換迅速"
+        "1 英吋大型感光元件，夜拍畫質優異",
+        "2 英吋旋轉觸控螢幕，橫直拍切換迅速",
+        "智慧跟隨 6.0 鎖定主角表現出色"
       ],
       "cons": [
         "裸機不具備防水能力",
-        "熱門搶手，價格波動較大"
+        "熱門搶手，常需搭配套裝購買"
       ],
       "links": {
         "shopee": null,
@@ -52,32 +53,33 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Action 5 Pro",
-      "name": "DJI 大疆 Osmo Action 5 Pro 暢拍套裝",
-      "tagline": "雙 OLED 高亮度觸控螢幕與 4 小時超長續航，日夜拍攝皆出彩。",
-      "buyingTip": "適合戶外運動、極限運動與長時間記錄的硬派運動相機玩家。",
+      "name": "DJI Osmo Action 5 Pro 暢拍套裝",
+      "tagline": "雙 OLED 高亮度觸控螢幕與 4 小時超長續航的專業運動相機",
+      "buyingTip": "戶外極限運動與長時間拍攝的首選，具備強悍續航與雙螢幕便利性。",
       "msrp_twd": 12790,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "camera_type": "傳統運動相機",
         "max_video_res": "4K",
-        "waterproof_m": 20,
+        "waterproof_m": null,
         "mechanical_gimbal": false,
         "weight_g": null
       },
       "pros": [
-        "雙 OLED 高亮度觸控螢幕，戶外強光下清晰可見",
-        "具備長達 4 小時的超長續航力"
+        "雙 OLED 高亮度觸控螢幕，戶外取景清晰",
+        "支援 4 小時超長續航表現",
+        "可直接連接雙 DJI 麥克風收音"
       ],
       "cons": [
-        "無三軸機械雲台，主要依賴電子防手震",
+        "無機械雲台，主要依賴電子防手震",
         "暢拍套裝體積較大需占用收納空間"
       ],
       "links": {
@@ -98,18 +100,18 @@
       "brand": "Insta360 影石",
       "model": "X4",
       "name": "Insta360 X4 8K全景運動相機",
-      "tagline": "支援 8K 畫質與全新 2.29 吋觸控螢幕的旗艦全景相機",
-      "buyingTip": "追求頂級全景畫質與豐富創意玩法的拍片創作者首選。",
+      "tagline": "突破性 8K 全景畫質，先拍後剪無限可能",
+      "buyingTip": "適合機車族、極限運動與旅遊記錄，想要捕捉全景不漏掉任何角度的最佳夥伴。",
       "msrp_twd": 13322,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-17",
       "specs": {
         "camera_type": "360度全景相機",
         "max_video_res": "8K",
@@ -118,12 +120,13 @@
         "weight_g": 203
       },
       "pros": [
-        "支援 8K 高畫質全景拍攝與 360 度運動 HDR",
-        "升級 2.29 吋大螢幕，操作更加直覺方便"
+        "支援震撼的 8K 全景錄影與 7200 萬畫素照片",
+        "隱形自拍桿特效帶來獨特第三人稱視角",
+        "操作生態圈與後製 App 功能強大"
       ],
       "cons": [
-        "機身重量較重，長時間手持負擔較大",
-        "全景檔案後期剪輯較花費效能與時間"
+        "全景檔案較大，對手機或電腦後製效能要求高",
+        "雙鏡頭凸出，日常收納需特別注意防刮保護"
       ],
       "links": {
         "shopee": null,
@@ -142,19 +145,19 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Pocket 4",
-      "name": "DJI 大疆 Osmo Pocket 4 全能套裝",
-      "tagline": "14 級動態範圍與 2 倍無損變焦，三軸雲台穩穩跟上大片質感。",
-      "buyingTip": "預算充裕且追求最新旗艦規格與無損變焦表現的創作者可考慮。",
+      "name": "DJI Osmo Pocket 4 全能套裝",
+      "tagline": "擁有 14 級動態範圍與 2 倍無損變焦的新一代口袋雲台",
+      "buyingTip": "追求更新一代動態範圍與色彩表現的進階Vlogger可以考慮。",
       "msrp_twd": 23390,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "camera_type": "三軸口袋雲台",
         "max_video_res": "4K",
@@ -163,12 +166,13 @@
         "weight_g": null
       },
       "pros": [
-        "具備 14 級動態範圍與 10-bit D-Log",
-        "支援 2 倍無損變焦與強大智慧跟隨"
+        "14 級動態範圍讓風景細節更豐富",
+        "支援 10-bit D-Log 專業色彩模式",
+        "具備 2 倍無損變焦與穩定三軸增穩"
       ],
       "cons": [
-        "機身價格相對高昂",
-        "具體重量與詳細規格需以官方最終公告為準"
+        "官方定價較高",
+        "裸機依舊無防水設計"
       ],
       "links": {
         "shopee": null,
@@ -232,19 +236,19 @@
       "categoryId": "action-cameras",
       "brand": "GoPro",
       "model": "HERO13 Black",
-      "name": "GoPro HERO13 Black 旗艦運動相機",
-      "tagline": "支援 HB 系列自動偵測鏡頭模組與磁吸快拆，5.3K60 旗艦運動首選",
-      "buyingTip": "常換微距、超廣角或 ND 濾鏡的戶外玩家首選，搭配 Enduro 電池續航明顯提升。",
-      "msrp_twd": 15300,
+      "name": "GoPro HERO13 Black 全能鏡頭套組",
+      "tagline": "同級最佳 5.3K 影片畫質，自動辨識 HB 系列鏡頭配件",
+      "buyingTip": "專業戶外創作者與極限運動愛好者的標準配備，豐富的鏡頭模組擴充性極佳。",
+      "msrp_twd": 24599,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-17",
       "specs": {
         "camera_type": "傳統運動相機",
         "max_video_res": "5.3K 60fps",
@@ -253,12 +257,13 @@
         "weight_g": 154
       },
       "pros": [
-        "支援磁吸快拆與自動識別 HB 系列外接鏡頭模組",
-        "HyperSmooth 6.0 防手震與 5.3K60 高畫質錄影"
+        "頂級 5.3K 影片與極佳的 HyperSmooth 防手震",
+        "自動偵測 HB 系列鏡頭（微距、廣角等）",
+        "連續快拍慢動作功能滿足創意運鏡"
       ],
       "cons": [
-        "低光源夜拍表現仍不如 1/1.3 吋感光元件競品",
-        "新世代 Enduro 電池與前代 HERO12 不相容"
+        "官方全能鏡頭套組價格偏高",
+        "長時間高畫質錄影仍有發熱現象"
       ],
       "links": {
         "shopee": null,
@@ -268,8 +273,8 @@
         "official": "https://gopro.com/en/us/shop/cameras/learn/hero13black/CHDHX-131-master.html"
       },
       "sources": [
-        "品牌官方規格",
-        "台灣市售規格與社群評價彙整"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -592,34 +597,34 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Action 4",
-      "name": "DJI Osmo Action 4 全能套裝運動相機",
-      "tagline": "旗艦畫質與大感光元件，兼具 18 米裸機防水與前後觸控螢幕。",
-      "buyingTip": "預算有限但追求旗艦級暗光畫質與實用防水性能的性價比之選。",
+      "name": "DJI 大疆 Osmo Action 4 全能套裝 運動相機",
+      "tagline": "旗艦大感光元件，低光畫質與 18 米裸機防水兼備",
+      "buyingTip": "預算有限但重視夜間與水下畫質的玩家，Action 4 是目前 CP 值極高的成熟選擇。",
       "msrp_twd": 10190,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "camera_type": "傳統運動相機",
         "max_video_res": "4K 120fps",
         "waterproof_m": 18,
         "mechanical_gimbal": false,
-        "weight_g": null
+        "weight_g": 145
       },
       "pros": [
-        "1/1.3 吋 CMOS 在低光環境下表現出色",
-        "18米裸機防水，滿足多數水上活動需求",
+        "1/1.3 吋大感光元件帶來優秀低光表現",
+        "18米裸機防水，應付日常與水上活動綽綽有餘",
         "前後雙觸控螢幕操作直覺"
       ],
       "cons": [
-        "無可變光圈設計",
-        "為前代旗艦，部分規格已由新品超越"
+        "最高錄影規格為 4K，無 8K 选项",
+        "無可變光圈物理調節功能"
       ],
       "links": {
         "shopee": null,
@@ -818,19 +823,19 @@
       "categoryId": "action-cameras",
       "brand": "DJI 大疆",
       "model": "Osmo Action 6",
-      "name": "DJI Osmo Action 6 暢拍套裝運動相機",
-      "tagline": "首款可變光圈運動相機，搭載全新 1/1.1 英吋方形感光元件與 20 公尺裸機防水。",
-      "buyingTip": "追求頂級夜拍、可變光圈與長續航力的玩家首選，暢拍套裝內含豐富配件最划算。",
+      "name": "DJI 大疆 Osmo Action 6 暢拍套裝 運動相機",
+      "tagline": "首款可變光圈運動相機，搭載全新 1/1.1 英吋方形感光元件",
+      "buyingTip": "追求極致夜拍與可變光圈玩法的首選，建議直接選購暢拍套裝以獲得完整電池續航配件。",
       "msrp_twd": 16390,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "camera_type": "傳統運動相機",
         "max_video_res": "4K 120fps",
@@ -839,13 +844,13 @@
         "weight_g": null
       },
       "pros": [
-        "首款搭載可變光圈（f/2.0-f/4.0）的運動相機",
-        "全新 1/1.1 英吋方形感光元件，暗光表現更優異",
-        "具備 20 公尺強悍裸機防水能力"
+        "首創運動相機可變光圈設計（F2.0-F4.0）",
+        "升級 1/1.1 吋方形感光元件，暗光表現更出色",
+        "裸機防水達 20 公尺，耐低溫效能強悍"
       ],
       "cons": [
-        "機身重量與體積可能較前代略增",
-        "高規格套裝價格相對昂貴"
+        "體積與重量可能隨感光元件增大而微幅增加",
+        "高規格套裝價格帶較高"
       ],
       "links": {
         "shopee": null,

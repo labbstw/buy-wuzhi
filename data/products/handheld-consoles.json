@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-17T05:15:37+08:00",
+  "lastUpdated": "2026-12-17T13:24:40+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -185,35 +185,35 @@
     {
       "id": "asus-ally-rc74xa",
       "categoryId": "handheld-consoles",
-      "brand": "ASUS 華碩",
+      "brand": "ASUS ROG",
       "model": "ALLY-RC74XA",
-      "name": "XBOX ALLY X20 20周年紀念版電競掌機黑色",
-      "tagline": "經典 20 週年紀念款頂級 Windows 11 電競掌機",
-      "buyingTip": "具備特殊紀念外觀與極致效能，適合收藏與高效能手持遊戲玩家。",
+      "name": "ASUS ROG 華碩 XBOX ALLY X20 20周年紀念版電競掌機",
+      "tagline": "20周年紀念版升級 7.4 吋 OLED 螢幕與極致效能",
+      "buyingTip": "紀念版質感出眾並升級 OLED 螢幕，適合 ROG 鐵粉收藏與遊玩。",
       "msrp_twd": 44999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "platform_os": "Windows 11",
-        "screen_size_inch": null,
-        "oled_screen": false,
+        "screen_size_inch": 7.4,
+        "oled_screen": true,
         "battery_wh": null,
         "weight_g": null
       },
       "pros": [
-        "20週年紀念外觀設計獨特",
-        "效能強悍，配置頂級"
+        "升級 7.4 吋 OLED 螢幕，色彩表現極佳",
+        "20周年紀念限定外觀設計"
       ],
       "cons": [
-        "售價高昂",
-        "限量版本入手難度較高"
+        "售價偏高",
+        "數量有限可能較難入手"
       ],
       "links": {
         "shopee": null,
@@ -727,19 +727,19 @@
       "categoryId": "handheld-consoles",
       "brand": "MSI 微星",
       "model": "A2VM-002TW",
-      "name": "MSI Claw 7 AI+ 掌上型遊戲機",
-      "tagline": "輕巧便攜的 7 吋 Intel AI 掌上型遊戲機",
-      "buyingTip": "相較 8 吋版本更具可攜性，適合經常攜帶外出的玩家。",
+      "name": "MSI 微星 Claw 7 AI+ 掌上型遊戲機",
+      "tagline": "搭載 Intel Core Ultra 7 與霍爾效應板機搖桿",
+      "buyingTip": "採用 Intel 處理器與耐用的霍爾效應搖桿，手感精準。",
       "msrp_twd": 29900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "platform_os": "Windows 11",
         "screen_size_inch": 7.0,
@@ -748,12 +748,12 @@
         "weight_g": null
       },
       "pros": [
-        "搭載 Intel Core Ultra 7 258V 處理器",
-        "32GB 記憶體配置誠意十足"
+        "搭載霍爾效應搖桿，防飄移且壽命長",
+        "Intel Core Ultra 7 效能穩定"
       ],
       "cons": [
-        "512GB SSD 空間對於現代 3A 大作稍顯不足",
-        "電池續航力有待強化"
+        "儲存空間僅 512GB 稍嫌不足",
+        "續航力表現中規中矩"
       ],
       "links": {
         "shopee": null,
@@ -1087,33 +1087,33 @@
       "categoryId": "handheld-consoles",
       "brand": "MSI 微星",
       "model": "BZ2EM-012TW",
-      "name": "MSI Claw A8 白色電競遊戲掌機",
-      "tagline": "微星新世代極速電競掌機，提供流暢的行動娛樂體驗",
-      "buyingTip": "搭載 AMD Ryzen 處理器，白色簡約機身外觀吸睛。",
+      "name": "MSI 微星 Claw A8 白色電競遊戲掌機",
+      "tagline": "市場同級最佳 80Whr 電池容量與 8 吋 120Hz 螢幕",
+      "buyingTip": "擁有超大電池容量與 8 吋大螢幕，適合重視續航力的行動玩家。",
       "msrp_twd": 29999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "platform_os": "Windows 11",
-        "screen_size_inch": null,
+        "screen_size_inch": 8.0,
         "oled_screen": false,
-        "battery_wh": null,
+        "battery_wh": 80.0,
         "weight_g": null
       },
       "pros": [
-        "白色質感外型",
-        "高效能處理器與充足記憶體配置"
+        "配備 80Whr 超大電池續航力出色",
+        "8 吋 120Hz 高更新率觸控螢幕"
       ],
       "cons": [
-        "官方詳細螢幕與電池規格未明",
-        "續航力需視遊戲負載而定"
+        "機身尺寸與重量可能較大",
+        "Windows 系統對掌機優化仍有進步空間"
       ],
       "links": {
         "shopee": null,
@@ -1357,19 +1357,19 @@
       "categoryId": "handheld-consoles",
       "brand": "ASUS ROG",
       "model": "ALLY-RC73YA-0021WZZ1",
-      "name": "ASUS ROG Xbox Ally 電競掌機白色",
-      "tagline": "全新登場的 Windows 電競掌機，提供流暢視覺與絕佳握感體驗。",
-      "buyingTip": "搭載 Windows 11 系統，支援各大遊戲平台，適合隨身暢玩 3A 大作。",
+      "name": "ASUS ROG 華碩 Xbox Ally 電競掌機白色",
+      "tagline": "全新登場的 ROG Xbox 聯名掌上型電競主機",
+      "buyingTip": "適合喜歡 Windows 生態與 Xbox 整合體驗的玩家。",
       "msrp_twd": 19999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "platform_os": "Windows 11",
         "screen_size_inch": null,
@@ -1378,12 +1378,102 @@
         "weight_g": null
       },
       "pros": [
-        "貼合手型設計，長時間遊玩更加舒適",
-        "執行 Windows 11，相容多平台遊戲"
+        "貼合手型設計，長時間遊戲更加舒適",
+        "流暢的視覺效果與高水準遊戲體驗"
       ],
       "cons": [
-        "Windows 系統在掌機操作介面需習慣",
-        "續航力可能受 3A 大作影響"
+        "部分詳細硬體數據需視官方後續公布為準",
+        "重量與續航力表現有待實際測試"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-ally-rc73xa",
+      "categoryId": "handheld-consoles",
+      "brand": "ASUS ROG",
+      "model": "ALLY-RC73XA",
+      "name": "ASUS ROG 華碩 Xbox Ally X 電競掌機",
+      "tagline": "新一代AI掌機 NPU 50 TOPS 頂級效能與更大儲存空間",
+      "buyingTip": "搭載 Windows 11 系統與大容量記憶體，適合追求高效能的 PC 遊戲玩家。",
+      "msrp_twd": 32999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 7.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載新一代 Ryzen AI 處理器，效能強悍",
+        "人體工學設計，長時間握持更舒適"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "Windows 介面在掌機上的操作學習曲線較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-a2vm-002tw-8",
+      "categoryId": "handheld-consoles",
+      "brand": "MSI 微星",
+      "model": "A2VM-002TW-8",
+      "name": "MSI 微星 Claw 8 AI+ 電競遊戲掌機",
+      "tagline": "8 吋大螢幕結合 80Whr 電池與 Intel 處理器",
+      "buyingTip": "大螢幕與大容量電池的強效組合，適合長時間掌上遊玩。",
+      "msrp_twd": 35999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "platform_os": "Windows 11",
+        "screen_size_inch": 8.0,
+        "oled_screen": false,
+        "battery_wh": 80.0,
+        "weight_g": null
+      },
+      "pros": [
+        "領市場的 80Whr 超大電池容量",
+        "8 吋 120Hz 沉浸式大螢幕"
+      ],
+      "cons": [
+        "機身重量較重",
+        "售價偏高"
       ],
       "links": {
         "shopee": null,

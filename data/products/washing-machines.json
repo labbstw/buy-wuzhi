@@ -1,6 +1,6 @@
 {
   "categoryId": "washing-machines",
-  "lastUpdated": "2026-12-17T05:13:54+08:00",
+  "lastUpdated": "2026-12-17T13:24:09+08:00",
   "products": [
     {
       "id": "lg-wd-s15tbd",
@@ -52,33 +52,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V150MDH",
-      "name": "Panasonic 國際牌 15公斤 IOT智慧聯網洗脫烘滾筒洗衣機 NA-V150MDH",
-      "tagline": "15kg 熱銷款，搭載洗劑自動投入與 nanoe X 抑菌技術",
-      "buyingTip": "喜好 15kg 容量且需要 App 操控與洗劑自動投入，但預算高於 MSH 低於 RPH 的折衷美饌。",
-      "msrp_twd": 41400,
+      "name": "Panasonic 國際牌 15kg滾筒式溫水洗脫烘ECONAVI變頻洗衣機 NA-V150MDH-W",
+      "tagline": "ECONAVI智慧節能科技，溫風循環烘衣與30°C溫水槽洗淨。",
+      "buyingTip": "適合中大型家庭，兼顧洗淨力與節能表現。",
+      "msrp_twd": 37260,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 15,
-        "dry_kg": 10,
+        "dry_kg": null,
         "heat_pump_drying": false,
-        "auto_dosing": true,
-        "wifi_app_control": true
+        "auto_dosing": null,
+        "wifi_app_control": null
       },
       "pros": [
-        "支援洗劑量自動精準投入與 IoT 智慧遠端連網操控",
-        "搭載 nanoe X 技術，有效抑制筒槽黑黴與異味"
+        "價格帶親民的15kg滾筒洗脫烘",
+        "具備ECONAVI智慧節能"
       ],
       "cons": [
-        "烘乾為溫風循環式，烘衣時間相較熱泵機型較長",
-        "運轉時高溫烘乾階段周邊溫度會略微上升"
+        "未搭載洗劑自動投入",
+        "非熱泵烘乾系統"
       ],
       "links": {
         "shopee": null,
@@ -143,20 +143,20 @@
       "brand": "LG 樂金",
       "model": "WD-S90VDW",
       "name": "LG 樂金 9公斤WiFi蒸氣洗脫烘變頻滾筒洗衣機",
-      "tagline": "小巧美型9公斤容量，獨居或頂客族的蒸氣洗脫烘極佳選擇。",
-      "buyingTip": "非常適合空間狹小或單身貴族，具備基本的蒸氣殺菌與聯網功能。",
+      "tagline": "小資與小家庭必備，蒸氣殺菌除蟎護衣",
+      "buyingTip": "適合小空間、單身或小家庭，具備 60°C 蒸氣殺菌功能。",
       "msrp_twd": 19900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
-        "wash_kg": 9,
+        "wash_kg": 9.0,
         "dry_kg": null,
         "heat_pump_drying": false,
         "auto_dosing": false,
@@ -164,11 +164,12 @@
       },
       "pros": [
         "體積小巧不佔空間",
-        "具備英國過敏協會BAF認證的蒸氣殺菌行程"
+        "具備 60°C 蒸氣殺菌與防過敏行程",
+        "AI DD 直驅變頻馬達提供穩定洗淨力"
       ],
       "cons": [
-        "容量較小無法清洗大型被單",
-        "無自動投料與熱泵烘乾"
+        "洗衣容量較小，不適合大型被單清洗",
+        "未搭載洗劑自動投入功能"
       ],
       "links": {
         "shopee": null,
@@ -188,32 +189,33 @@
       "brand": "LG 樂金",
       "model": "WD-S13VDW",
       "name": "LG 樂金 13公斤WiFi蒸洗脫烘變頻滾筒洗衣機(冰磁白)",
-      "tagline": "兼具蒸氣殺菌與智慧洗劑精準投入，中小型家庭的高CP值選擇。",
-      "buyingTip": "適合3至4人小家庭，具備洗劑自動精準投入與密封保存功能。",
-      "msrp_twd": 29900,
+      "tagline": "智慧洗劑精準投入，中小型家庭全方位護衣",
+      "buyingTip": "兼具洗劑自動投入與蒸氣殺菌，適合 3-4 人小家庭。",
+      "msrp_twd": 29812,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
-        "wash_kg": 13,
-        "dry_kg": 8,
+        "wash_kg": 13.0,
+        "dry_kg": 8.0,
         "heat_pump_drying": false,
         "auto_dosing": true,
         "wifi_app_control": true
       },
       "pros": [
-        "具備智慧洗劑精準投入",
-        "支援 60°C 蒸氣殺菌除蟎"
+        "具備洗劑自動精準投入功能",
+        "60°C 天然蒸氣殺菌除蟎 99.9%",
+        "39分鐘快速洗淨行程方便實用"
       ],
       "cons": [
-        "烘衣容量較洗衣容量小",
-        "非熱泵低溫烘乾技術"
+        "烘衣容量相對洗衣容量較小 (8kg)",
+        "傳統式加熱烘乾耗電量略高於熱泵機種"
       ],
       "links": {
         "shopee": null,
@@ -278,32 +280,33 @@
       "brand": "LG 樂金",
       "model": "WD-S18NDB",
       "name": "LG 樂金 18公斤WiFi蒸洗脫烘變頻滾筒洗衣機(夜墨灰)",
-      "tagline": "18kg超大容量窄版設計，多道立體噴射水流快速洗淨大件衣物。",
-      "buyingTip": "適合大家庭或經常需要清洗被單、厚重衣物的使用者。",
+      "tagline": "窄版大容量小空間首選，AI 蒸氣洗高效護衣",
+      "buyingTip": "具備 18kg 大容量與 AI DD 智慧感測，適合大家庭且裝機空間有限的消費者。",
       "msrp_twd": 49900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
-        "wash_kg": 18,
+        "wash_kg": 18.0,
         "dry_kg": null,
         "heat_pump_drying": false,
         "auto_dosing": false,
         "wifi_app_control": true
       },
       "pros": [
-        "18公斤大容量滿足大量洗衣需求",
-        "39分鐘快速洗淨技術省時便利"
+        "18kg 大容量但保持淺版好安裝",
+        "Steam 蒸氣洗可去除 99.9% 過敏原",
+        "支援 ThinQ App 遠端操控與行程通知"
       ],
       "cons": [
-        "機身重量與體系較龐大需注意搬運空間",
-        "無自動洗劑投入與熱泵烘乾"
+        "非熱泵式烘乾機種",
+        "體積雖為窄版但重量與尺寸仍需事先確認擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -323,32 +326,33 @@
       "brand": "LG 樂金",
       "model": "WD-S15NDG",
       "name": "LG 樂金 15公斤AI DD蒸洗脫烘變頻滾筒洗衣機(雲朵白)",
-      "tagline": "淺版好安裝小空間首選，具備AI DD智慧直驅與蒸氣洗功能。",
-      "buyingTip": "適合空間有限但需要大容量洗衣的家庭，淺版設計更容易裝潢配置。",
+      "tagline": "淺版設計好安裝，15公斤中大型容量剛好",
+      "buyingTip": "適合陽台深度有限但需要中大型洗衣容量的家庭。",
       "msrp_twd": 33900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
-        "wash_kg": 15,
+        "wash_kg": 15.0,
         "dry_kg": null,
         "heat_pump_drying": false,
         "auto_dosing": false,
         "wifi_app_control": true
       },
       "pros": [
-        "淺版設計適合台灣常見的小空間陽台",
-        "AI DD 智慧感測提供最適洗程更護衣"
+        "淺版好安裝，解決小空間擺放問題",
+        "全不鏽鋼筒槽與攪拌翼更衛生耐用",
+        "支援 IoT 智慧聯網遠端操控"
       ],
       "cons": [
-        "不支援熱泵式低溫烘衣",
-        "無洗劑自動投入功能"
+        "無洗劑自動投入功能",
+        "標準烘乾為一般凝結式烘乾非熱泵"
       ],
       "links": {
         "shopee": null,
@@ -367,33 +371,34 @@
       "categoryId": "washing-machines",
       "brand": "LG 樂金",
       "model": "WD-S22FHDB",
-      "name": "LG 樂金 WashCombo 22公斤AI熱泵除濕洗劑自投滾筒洗衣機(尊爵黑)",
-      "tagline": "旗艦級雙變頻熱泵烘乾與洗劑自投，頂級護衣與大容量完美結合。",
-      "buyingTip": "預算充足且追求頂級省電、低溫護衣與自動化便利性的旗艦買家首選。",
+      "name": "LG 樂金 WashCombo 22公斤AI熱泵除濕洗劑自投滾筒洗衣機",
+      "tagline": "旗艦級熱泵除濕烘乾與智慧洗劑投入，呵護高級衣物",
+      "buyingTip": "預算充足追求頂級烘乾護衣效果與自動洗劑投入的最佳選擇。",
       "msrp_twd": 96112,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
-        "wash_kg": 22,
+        "wash_kg": 22.0,
         "dry_kg": null,
         "heat_pump_drying": true,
         "auto_dosing": true,
         "wifi_app_control": true
       },
       "pros": [
-        "HeatPump 雙變頻熱泵除濕式乾衣更省電護衣",
-        "搭載智慧洗劑投入與極細密濾網易清理"
+        "HeatPump 雙變頻熱泵除濕式乾衣，溫和烘乾不傷衣料",
+        "智慧洗劑自動精準投入，省去每次量測麻煩",
+        "22kg 超大容量支援全家衣物一次搞定"
       ],
       "cons": [
-        "售價非常高昂",
-        "機身尺寸大對安裝空間要求高"
+        "價格帶偏高",
+        "機身尺寸龐大，需確認陽台或擺放空間與門寬"
       ],
       "links": {
         "shopee": null,
@@ -502,33 +507,34 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V120HDH-G",
-      "name": "Panasonic 國際牌 12公斤變頻洗脫烘滾筒洗衣機 NA-V120HDH-G",
-      "tagline": "精巧身形搭配5段溫水洗淨，小家庭洗脫烘入門首選",
-      "buyingTip": "適合擺放空間有限、有溫水除菌需求但預算有限的小家庭選購。",
+      "name": "Panasonic 國際牌 12公斤變頻洗脫烘滾筒洗衣機",
+      "tagline": "溫水洗淨與槽洗淨功能，日系品質安心洗護",
+      "buyingTip": "重視日系品牌工藝與溫水洗衣除菌效果的家庭首選。",
       "msrp_twd": 22410,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
-        "wash_kg": 12,
-        "dry_kg": 8,
+        "wash_kg": 12.0,
+        "dry_kg": 8.0,
         "heat_pump_drying": false,
         "auto_dosing": false,
         "wifi_app_control": false
       },
       "pros": [
-        "支援 5 段溫水洗淨與 30°C 溫水槽洗淨功能",
-        "12kg 洗衣加 8kg 烘衣容量，機身較為精巧"
+        "5段溫水洗衣有效溶解洗劑並去除黃漬",
+        "30°C溫水槽洗淨保持內槽清潔衛生",
+        "洗脫烘一體功能滿足日常所需"
       ],
       "cons": [
-        "未配備洗劑自動精準投入與 HeatPump 熱泵烘衣",
-        "不支援 IoT 智慧遠端 App 控制"
+        "無內建 Wi-Fi 遠端智慧聯網功能",
+        "烘衣容量為 8kg，大件衣物需分批烘乾"
       ],
       "links": {
         "shopee": null,
@@ -682,33 +688,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V105NDH",
-      "name": "Panasonic 國際牌 10.5公斤溫水洗脫烘滾筒洗衣機 NA-V105NDH(釉光白)",
-      "tagline": "小巧美型 10.5 公斤溫水洗脫烘，適合單身或小空間住宅。",
-      "buyingTip": "租屋族或空間狹小、陽台有限的絕佳洗脫烘機種。",
-      "msrp_twd": 21900,
+      "name": "Panasonic 國際牌 10.5公斤滾筒洗脫烘洗衣機 NA-V105NDH-W",
+      "tagline": "小巧尺寸兼具洗脫烘功能，適合小家庭與租屋族。",
+      "buyingTip": "陽台空間有限但堅持需要洗脫烘一體機能的好選擇。",
+      "msrp_twd": 20739,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 10.5,
         "dry_kg": null,
         "heat_pump_drying": false,
-        "auto_dosing": false,
-        "wifi_app_control": false
+        "auto_dosing": null,
+        "wifi_app_control": null
       },
       "pros": [
-        "體積小巧不佔空間",
-        "具備溫水洗淨功能，價格實惠"
+        "價格實惠好入手",
+        "機身小巧不佔空間"
       ],
       "cons": [
-        "容量較小，無法處理大量厚重衣物",
-        "缺少智慧聯網與熱泵烘衣"
+        "容量較小，不適合清洗大型床單",
+        "功能配置相對陽春"
       ],
       "links": {
         "shopee": null,
@@ -951,33 +957,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V190RDH",
-      "name": "Panasonic 國際牌 19公斤變頻溫水滾筒洗脫烘洗衣機 NA-V190RDH",
-      "tagline": "19kg 超大容量旗艦，結合洗劑自動投入與 nanoe X 抑菌",
-      "buyingTip": "大坪數家庭或多天洗一次衣服首選，具備自動投洗與強效抑菌功能。",
-      "msrp_twd": 58400,
+      "name": "Panasonic 國際牌 19公斤變頻滾筒洗脫烘冰鑽白洗衣機 NA-V190RDH-W",
+      "tagline": "超大19公斤洗衣容量，滿足超大家庭與厚重寢具清洗需求。",
+      "buyingTip": "適合經常清洗大型被單、毛毯的大家庭。",
+      "msrp_twd": 54625,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 19,
-        "dry_kg": 10,
+        "dry_kg": null,
         "heat_pump_drying": false,
-        "auto_dosing": true,
-        "wifi_app_control": true
+        "auto_dosing": null,
+        "wifi_app_control": null
       },
       "pros": [
-        "19 公斤超大洗滌容量，可輕鬆洗滌大件被單床包",
-        "具備洗劑自動精準投入與 nanoe X 雙效自動槽洗淨"
+        "19公斤超大洗滌容量",
+        "性價比高的大容量滾筒選擇"
       ],
       "cons": [
-        "採用溫風循環烘衣非熱泵式，烘乾過程較耗電與耗時",
-        "機身體積較大，需留意預留安裝門寬與深度"
+        "非熱泵式烘乾機種",
+        "體積龐大需預留足夠走道與安裝空間"
       ],
       "links": {
         "shopee": null,
@@ -996,33 +1002,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V150RPH",
-      "name": "Panasonic 國際牌 15公斤熱泵除濕式洗脫烘滾筒洗衣機 NA-V150RPH",
-      "tagline": "美型 15kg 熱泵除濕洗脫烘，兼具自動投洗與護衣節能",
-      "buyingTip": "希望擁有大容量與 Heat Pump 熱泵護衣乾衣體驗的高階用戶首選。",
+      "name": "Panasonic 國際牌 15公斤熱泵除濕式洗脫烘滾筒洗衣機 NA-V150RPH-W",
+      "tagline": "熱泵除濕烘乾結合洗劑自動精準投入與nanoeX雙效自動槽洗淨。",
+      "buyingTip": "追求節能熱泵烘乾與中大型容量的全面型機種。",
       "msrp_twd": 61400,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 15,
-        "dry_kg": 10,
+        "dry_kg": null,
         "heat_pump_drying": true,
         "auto_dosing": true,
-        "wifi_app_control": true
+        "wifi_app_control": null
       },
       "pros": [
-        "大容量 15kg 搭配 Heat Pump 低溫熱泵除濕烘衣，省電不傷衣",
-        "完整具備洗劑自動精準投入、nanoe X 與 App 遠端控制"
+        "搭載熱泵除濕式烘乾，省電護衣",
+        "洗劑自動精準投入與nanoeX槽洗淨"
       ],
       "cons": [
-        "定價偏高，預算需相對充裕",
-        "體積與機身深度需事先精確量測擺放空間"
+        "價格定位偏高",
+        "體積與重量較大"
       ],
       "links": {
         "shopee": null,
@@ -1041,33 +1047,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V170MDH",
-      "name": "Panasonic 國際牌 17公斤 變頻溫水滾筒洗脫烘洗衣機 NA-V170MDH",
-      "tagline": "17公斤超大容量搭配 ECONAVI 智慧節能科技，滿足全家人洗烘需求。",
-      "buyingTip": "大容量機型需確認擺放空間深度與門口寬度是否足夠。",
-      "msrp_twd": 50400,
+      "name": "Panasonic 國際牌 17kg滾筒式溫水洗脫烘ECONAVI變頻洗衣機 NA-V170MDH-W",
+      "tagline": "ECONAVI智慧節能搭配溫水洗淨與溫風循環烘衣。",
+      "buyingTip": "預算有限但需要17公斤大容量與溫水洗淨功能的實用選擇。",
+      "msrp_twd": 45360,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 17,
         "dry_kg": null,
         "heat_pump_drying": false,
-        "auto_dosing": null,
+        "auto_dosing": true,
         "wifi_app_control": null
       },
       "pros": [
-        "17kg 超大洗衣容量，清洗被單輕鬆搞定",
-        "ECONAVI 智慧節能科技更省電"
+        "具備洗劑自動投入功能",
+        "17公斤大容量與溫水槽洗淨"
       ],
       "cons": [
-        "未標註是否具備自動投洗與熱泵烘乾",
-        "機身尺寸較大"
+        "非最新熱泵除濕烘乾技術",
+        "運轉時耗電量可能較熱泵機種高"
       ],
       "links": {
         "shopee": null,
@@ -1086,33 +1092,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V170RPH",
-      "name": "Panasonic 國際牌 17公斤熱泵除濕式洗脫烘滾筒洗衣機 NA-V170RPH",
-      "tagline": "旗艦級 17 公斤大容量熱泵低溫除濕烘乾與洗劑自動投入滾筒洗衣機",
-      "buyingTip": "適合家庭成員多且乾衣需求頻繁者，安裝前請注意陽台寬度與搬運通道動線。",
-      "msrp_twd": 66400,
+      "name": "Panasonic 國際牌 17/10kg 熱泵式滾筒洗脫烘變頻洗衣機 NA-V170RPH",
+      "tagline": "大容量熱泵除濕烘乾搭配洗劑自動投入，守護全家衣物。",
+      "buyingTip": "17公斤大容量適合大家庭，具備節能熱泵烘乾與自動槽洗淨。",
+      "msrp_twd": 59760,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 17,
         "dry_kg": 10,
         "heat_pump_drying": true,
         "auto_dosing": true,
-        "wifi_app_control": true
+        "wifi_app_control": null
       },
       "pros": [
-        "搭載 Heat Pump 熱泵除濕烘乾技術，省電且極致護衣",
-        "具備洗劑自動精準投入與 IoT 智慧聯網遠端控制功能"
+        "17公斤洗衣與10公斤烘衣大容量",
+        "採用HEAT PUMP熱泵除濕式烘乾，省電且護衣"
       ],
       "cons": [
-        "單價偏高，預算門檻較高",
-        "機身尺寸較大，小空間陽台可能受限"
+        "機身尺寸較大，購買前需確認擺放空間與門寬",
+        "售價相對較高"
       ],
       "links": {
         "shopee": null,
@@ -1176,19 +1182,19 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-LX128ER",
-      "name": "Panasonic 國際牌 洗12kg+乾6kg 熱泵滾筒洗脫烘洗衣機 NA-LX128ER(右開)",
-      "tagline": "搭載 Heat Pump 熱泵除濕烘乾與 IoT 智慧遠端科技，呵護衣物更省電。",
-      "buyingTip": "注意此款為右開門設計，購買前請先確認家中擺放空間與動線。",
+      "name": "Panasonic 國際牌 洗12kg+乾6kg 變頻滾筒洗脫烘洗衣機",
+      "tagline": "右開設計結合 Heat Pump 熱泵除濕式烘乾與 nanoeX 健康科技。",
+      "buyingTip": "追求頂級護衣與省電烘乾效果、且需要右開門的空間首選。",
       "msrp_twd": 67860,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 12,
         "dry_kg": 6,
@@ -1197,12 +1203,12 @@
         "wifi_app_control": true
       },
       "pros": [
-        "採用 Heat Pump 熱泵低溫烘乾，省電且衣物不易縮水",
-        "具備 IoT 智慧健康家電與 nanoe X 健康科技"
+        "Heat Pump 熱泵除濕烘乾省電護衣",
+        "nanoeX 健康科技抑菌除臭"
       ],
       "cons": [
-        "烘衣容量相對較小僅 6kg",
-        "售價較高屬於高階旗艦機種"
+        "售價帶較高",
+        "6kg 烘乾容量相對洗滌容量小"
       ],
       "links": {
         "shopee": null,
@@ -1221,19 +1227,19 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-LX128EL",
-      "name": "Panasonic 國際牌 12公斤 Heat Pump 熱泵洗脫烘滾筒洗衣機 NA-LX128EL",
-      "tagline": "日系頂規 Heat Pump 熱泵除濕烘乾，自動投洗與護衣兼備",
-      "buyingTip": "對衣物呵護要求高、追求日系極致極簡質感與低溫烘乾的首選。",
+      "name": "Panasonic 國際牌 日製12kg變頻溫水滾筒洗脫烘洗衣機 NA-LX128EL(左開)",
+      "tagline": "日製美學與先進Heat Pump熱泵除濕烘乾，智能健康家電首選。",
+      "buyingTip": "空間有限但追求頂級日製工藝與高效烘乾者的優質選擇。",
       "msrp_twd": 67860,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 12,
         "dry_kg": 6,
@@ -1242,12 +1248,12 @@
         "wifi_app_control": true
       },
       "pros": [
-        "採用 Heat Pump 熱泵低溫除濕烘乾，省電且極度護衣不縮水",
-        "集自動投洗、nanoe X 與 IoT 智慧操控於一身的最高規配備"
+        "日本原裝進口，質感細緻",
+        "搭載 IoT 智慧健康家電與 nanoe™ X 技術"
       ],
       "cons": [
-        "價格相對較高，單次烘衣容量僅 6 kg",
-        "洗滌容量 12 kg 不適合頻繁洗滌大件被單"
+        "烘衣容量為6公斤，較大物件需分批處理",
+        "價格偏高"
       ],
       "links": {
         "shopee": null,
@@ -1266,33 +1272,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-V150MSH",
-      "name": "Panasonic 國際牌 15公斤洗脫烘滾筒洗衣機 NA-V150MSH",
-      "tagline": "實用 15kg 容量，ECONAVI 節能與強化玻璃門質感搭配",
-      "buyingTip": "追求性價比與基礎大容量，不強調自動投洗與熱泵的務實選擇。",
+      "name": "Panasonic 國際牌 15公斤洗脫烘滾筒洗衣機",
+      "tagline": "ECONAVI 智慧節能搭配溫風循環烘衣，滿足日常高效洗脫烘需求。",
+      "buyingTip": "中階預算兼顧洗脫烘與節能機能的實用選擇。",
       "msrp_twd": 35400,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 15,
-        "dry_kg": 10,
+        "dry_kg": null,
         "heat_pump_drying": false,
         "auto_dosing": false,
-        "wifi_app_control": false
+        "wifi_app_control": null
       },
       "pros": [
-        "配備 ECONAVI 智慧節能科技與強化玻璃門板，設計美觀耐用",
-        "15 公斤適中容量，價位相對實惠"
+        "15公斤大容量價格相對親民",
+        "配備 ECONAVI 智慧節能科技"
       ],
       "cons": [
-        "無洗劑自動精準投入與 App 遠端操控功能",
-        "非 Heat Pump 低溫熱泵烘乾"
+        "無洗劑自動投入功能",
+        "非熱泵烘乾"
       ],
       "links": {
         "shopee": null,
@@ -1311,33 +1317,33 @@
       "categoryId": "washing-machines",
       "brand": "Panasonic 國際牌",
       "model": "NA-LX126EL",
-      "name": "Panasonic 國際牌 12公斤 Heat Pump 熱泵洗脫烘滾筒洗衣機 NA-LX126EL",
-      "tagline": "日系熱泵烘衣質感高階款，兼具低溫護衣與智慧控制",
-      "buyingTip": "想要日規 Heat Pump 熱泵護衣，但不需要洗劑自動投入功能以省下些許預算者的好選擇。",
+      "name": "Panasonic 國際牌 12公斤滾筒洗脫烘左開洗衣機",
+      "tagline": "精巧美型左開設計，高效洗脫烘滿足小家庭空間。",
+      "buyingTip": "注意開門方向是否符合家中陽台或浴室動線。",
       "msrp_twd": 56443,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "wash_kg": 12,
-        "dry_kg": 6,
-        "heat_pump_drying": true,
-        "auto_dosing": false,
-        "wifi_app_control": true
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": null,
+        "wifi_app_control": null
       },
       "pros": [
-        "採用日系熱泵低溫除濕烘乾，保護高級衣物防縮水",
-        "支援 App 智慧聯網操控與多元洗程設定"
+        "洗滌容量適中，適合一般小家庭",
+        "左開設計適應特定擺放空間"
       ],
       "cons": [
-        "相較於同系列 LX128EL 缺少洗劑自動精準投入功能",
-        "6kg 烘衣容量洗滌大型被單時需分批處理"
+        "烘衣容量規格資訊未明確標示",
+        "定價偏高"
       ],
       "links": {
         "shopee": null,

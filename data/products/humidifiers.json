@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-14T11:50:22+08:00",
+  "lastUpdated": "2026-12-17T13:21:34+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -154,9 +154,9 @@
       "last_updated": "2026-12-14",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 4.0,
+        "tank_capacity_l": 4,
         "uv_or_antibacterial": true,
-        "noise_db_min": 38.0
+        "noise_db_min": 38
       },
       "pros": [
         "水箱分離式設計，上加水更簡單",
@@ -199,7 +199,7 @@
       "last_updated": "2026-12-14",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 2.0,
+        "tank_capacity_l": 2,
         "uv_or_antibacterial": null,
         "noise_db_min": null
       },
@@ -242,7 +242,7 @@
       "last_updated": "2026-12-14",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 3.0,
+        "tank_capacity_l": 3,
         "uv_or_antibacterial": true,
         "noise_db_min": null
       },
@@ -287,7 +287,7 @@
       "last_updated": "2026-12-12",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": 4.0,
+        "tank_capacity_l": 4,
         "uv_or_antibacterial": true,
         "noise_db_min": null
       },
@@ -798,7 +798,7 @@
     {
       "id": "protap-ambient-light",
       "categoryId": "humidifiers",
-      "brand": "ProTap",
+      "brand": "ProTap 浦拓",
       "model": "Ambient-Light",
       "name": "ProTap 氛圍燈加濕器 呼吸燈無線加濕機",
       "tagline": "柔和呼吸燈氛圍無線加濕機，兼具水氧擴香與增濕",
@@ -859,7 +859,7 @@
       "last_updated": "2026-12-14",
       "specs": {
         "humidify_type": "氣化無霧蒸發式（不留白粉）",
-        "tank_capacity_l": 4.0,
+        "tank_capacity_l": 4,
         "uv_or_antibacterial": true,
         "noise_db_min": null
       },
@@ -885,35 +885,34 @@
     {
       "id": "protap",
       "categoryId": "humidifiers",
-      "brand": "ProTap",
+      "brand": "ProTap 浦拓",
       "model": "氛圍燈加濕器",
-      "name": "氛圍燈加濕器(氣氛燈 呼吸燈 無線 加濕機 噴霧機 水霧機 增濕器)",
-      "tagline": "搭載呼吸燈與氣氛燈設計的無線加濕噴霧機，營造放鬆空間。",
-      "buyingTip": "主打燈光氣氛營造，適合夜間臥室或放鬆角落使用。",
-      "msrp_twd": 571,
+      "name": "ProTap 浦拓 氛圍燈加濕器 450ml",
+      "tagline": "450ml大水箱與七色幻彩呼吸燈，打造舒適濕潤的居家氛圍。",
+      "buyingTip": "具備防燒乾智能斷電與低噪音運行，適合放在臥室或辦公桌使用。",
+      "msrp_twd": 695,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-17",
       "specs": {
         "humidify_type": "超音波水霧式",
-        "tank_capacity_l": null,
+        "tank_capacity_l": 0.45,
         "uv_or_antibacterial": false,
-        "noise_db_min": null
+        "noise_db_min": 28
       },
       "pros": [
-        "內建呼吸燈與氣氛燈效果",
-        "無線設計擺放不受線材限制",
-        "操作簡單直覺"
+        "450ml大容量水箱，免去頻繁加水的困擾",
+        "28dB低分貝安靜運行，不影響睡眠與工作"
       ],
       "cons": [
-        "無詳細水容量與規格數據",
-        "超音波噴霧需注意桌面潮濕"
+        "採用超音波水霧式，使用自來水長期下來可能產生白色粉末",
+        "無搭載UV紫外線或銀離子抑菌功能"
       ],
       "links": {
         "shopee": null,
