@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-17T13:18:12+08:00",
+  "lastUpdated": "2026-12-17T13:52:06+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -360,15 +360,15 @@
       "brand": "Panasonic 國際牌",
       "model": "NB-H2001",
       "name": "Panasonic 國際牌 20公升電烤箱 NB-H2001",
-      "tagline": "20公升實用容量，不鏽鋼加熱管與多段溫控。",
-      "buyingTip": "適合一般家庭進行日常烘烤與簡易料理。",
+      "tagline": "20公升實用容量與獨立溫控，滿足多樣化烘焙需求。",
+      "buyingTip": "入門級高CP值電烤箱，適合新手烘焙使用。",
       "msrp_twd": 2190,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2021,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-17",
@@ -379,12 +379,12 @@
         "max_temp_c": 230
       },
       "pros": [
-        "20L容量適中不佔太多空間",
-        "搭載不鏽鋼加熱管"
+        "20L大容量可放置較多食材",
+        "價格親民，性價比高"
       ],
       "cons": [
-        "無智慧自動食譜功能",
-        "控溫技術較為傳統"
+        "採用傳統加熱管，加熱速度一般",
+        "無蒸氣補水機能"
       ],
       "links": {
         "shopee": null,
@@ -403,16 +403,16 @@
       "categoryId": "toaster-ovens",
       "brand": "Panasonic 國際牌",
       "model": "NB-F3200",
-      "name": "Panasonic 國際牌 32L 雙溫控烤箱 NB-F3200",
-      "tagline": "32L大容量與360度自動旋轉燒烤，滿足多樣烘焙需求。",
-      "buyingTip": "適合烘焙愛好者及經常烹調全雞大餐的家庭。",
-      "msrp_twd": 3250,
+      "name": "Panasonic 國際牌 全平面機械式電烤箱 NB-F3200 (32L)",
+      "tagline": "32L超大容量與隱藏式加熱管，清潔無死角。",
+      "buyingTip": "適合喜歡烘焙糕點或需要大容量烹調的家庭。",
+      "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2021,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-17",
@@ -423,12 +423,12 @@
         "max_temp_c": null
       },
       "pros": [
-        "32L超大容量",
-        "支援360°自動旋轉燒烤"
+        "32公升大容量滿足多道菜餚同時製作",
+        "爐內平面式設計搭配隱藏式石英管，清理更輕鬆"
       ],
       "cons": [
-        "體積較大需預留擺放空間",
-        "加熱技術為傳統上下獨立溫控"
+        "體積較大需預留廚房擺放空間",
+        "無蒸氣與先進瞬熱技術"
       ],
       "links": {
         "shopee": null,
@@ -491,16 +491,16 @@
       "categoryId": "toaster-ovens",
       "brand": "Panasonic 國際牌",
       "model": "NT-D700",
-      "name": "Panasonic 國際牌 9L智能小烤箱 NT-D700",
-      "tagline": "遠近紅外雙重加熱，鎖住酥脆與柔嫩，15項自動食譜。",
-      "buyingTip": "適合追求外酥內軟口感且喜愛日系美型風格的單身或小家庭。",
-      "msrp_twd": 5990,
+      "name": "Panasonic 國際牌 9公升電烤箱 NT-D700",
+      "tagline": "搭載遠近紅外線加熱與多段控溫，烘烤吐司更快速美味。",
+      "buyingTip": "適合小家庭或單身族日常快速烘烤吐司與小點心。",
+      "msrp_twd": 5272,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-17",
@@ -508,15 +508,15 @@
         "heating_tech": "遠紅外線石墨瞬熱",
         "capacity_l": 9,
         "steam_function": false,
-        "max_temp_c": null
+        "max_temp_c": 240
       },
       "pros": [
-        "遠近紅外雙重加熱技術",
-        "內建15項自動食譜"
+        "遠近紅外線加熱技術提升烘烤效率",
+        "內建15項自動食譜與5段烤色選擇"
       ],
       "cons": [
-        "容量僅9L，大型食材較難放入",
-        "價格相對一般小烤箱高"
+        "9公升容量較小，不適合大份量料理",
+        "最高溫度僅240°C"
       ],
       "links": {
         "shopee": null,
@@ -712,31 +712,31 @@
       "brand": "BALMUDA 百慕達",
       "model": "KTT01",
       "name": "BALMUDA 百慕達 ReBaker 烤麵包機 KTT01",
-      "tagline": "內建多種烘烤模式與獨家溫控技術，讓日常麵包完美還原現烤口感。",
-      "buyingTip": "適合追求外酥內軟口感、重視清潔便利性的家庭使用。",
+      "tagline": "獨家溫控技術與專用模式，輕鬆完美覆熱各類麵包。",
+      "buyingTip": "適合重視麵包口感與精緻美型設計的家庭使用。",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-17",
       "specs": {
-        "heating_tech": null,
+        "heating_tech": "蒸氣＋精準溫控",
         "capacity_l": null,
-        "steam_function": false,
-        "max_temp_c": null
+        "steam_function": true,
+        "max_temp_c": 230
       },
       "pros": [
-        "內建多種專用烘烤模式，操作直覺",
-        "烤網可輕鬆拆卸，清潔十分便利"
+        "內建5種模式，針對不同麵包提供最佳加熱方式",
+        "烤網可輕鬆拆卸，清潔便利"
       ],
       "cons": [
-        "容量相對有限，大型食材較難放入",
-        "官方定價較一般烤箱高出不少"
+        "容量相對有限，大型食材不易烘烤",
+        "價格定位偏高"
       ],
       "links": {
         "shopee": null,
@@ -755,16 +755,16 @@
       "categoryId": "toaster-ovens",
       "brand": "Panasonic 國際牌",
       "model": "NB-H900",
-      "name": "Panasonic 國際牌 9L電烤箱 NB-H900",
-      "tagline": "1000W火力搭配均勻恆溫加熱，小巧實用清洗方便。",
-      "buyingTip": "適合租屋族或簡單烤吐司、加熱食物使用。",
+      "name": "Panasonic 國際牌 9L電烤箱 NT-H900",
+      "tagline": "輕巧好收納的9公升電烤箱，日常簡單加熱好幫手。",
+      "buyingTip": "租屋族或空間有限者的基礎烤箱首選。",
       "msrp_twd": 1390,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2020,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-17",
@@ -775,12 +775,12 @@
         "max_temp_c": 230
       },
       "pros": [
-        "價格親民，CP值高",
-        "可拆卸式設計清洗方便"
+        "體積輕巧且具備可拆卸式配件便於清洗",
+        "價格實惠好入手"
       ],
       "cons": [
-        "溫度與功能較為基礎",
-        "無蒸氣或進階控溫功能"
+        "容量偏小，僅適合少量烹調",
+        "功能較為陽春"
       ],
       "links": {
         "shopee": null,

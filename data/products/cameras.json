@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-17T13:23:22+08:00",
+  "lastUpdated": "2026-12-17T13:56:55+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -188,10 +188,10 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-7CM2",
-      "name": "SONY 索尼 Alpha 7C II 小型全片幅相機單機身",
-      "tagline": "輕巧全片幅機身結合 AI 智慧對焦，滿足高畫質動靜態創作需求",
-      "buyingTip": "尋找輕量化全片幅相機且重視 AI 自動對焦與豐富風格濾鏡者的首選。",
-      "msrp_twd": 51680,
+      "name": "SONY A7C II 全片幅單眼相機 (單機身)",
+      "tagline": "輕巧全片幅機身結合 AI 智能對焦，滿足日常街拍與專業創作需求。",
+      "buyingTip": "追求輕便與高效能全片幅畫質的攝影愛好者首選，建議購買公司貨享有較完善保固。",
+      "msrp_twd": 54980,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -209,13 +209,12 @@
         "weight_g": 514
       },
       "pros": [
-        "搭載 3300 萬像素全片幅感光元件，畫質細膩",
-        "配備全新 AI 處理元件，主體辨識與對焦精準迅速",
-        "機身輕巧便攜，兼具五軸防手震與 4K 60p 錄影"
+        "搭載全新 AI 處理晶片，主體辨識與追蹤對焦極為精準",
+        "輕巧機身具備強悍的 3300 萬畫素全片幅感光元件與機身防手震"
       ],
       "cons": [
-        "僅單記憶卡插槽",
-        "長時間 4K 60p 錄影可能有熱當風險"
+        "單記憶體插槽設計，專業商業拍攝需更留意備份",
+        "長時間 4K 60p 錄影仍有機會面臨過熱限制"
       ],
       "links": {
         "shopee": null,
@@ -1213,6 +1212,51 @@
         "pchome": null,
         "coupang": null,
         "official": "https://store.sony.com.tw/product/ILCE-7RM6"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-alpha-7c-ii-ilce-7cm2",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "Alpha 7C II (ILCE-7CM2)",
+      "name": "SONY 索尼 Alpha 7C II (ILCE-7CM2) 小型全片幅單機身",
+      "tagline": "輕巧便攜的全片幅微單眼，結合 3300 萬高畫素與 AI 智慧自動對焦。",
+      "buyingTip": "適合注重輕量化攜帶、旅遊攝影及 Vlog 影像創作者，若需雙卡槽備援則需考慮 A7IV。",
+      "msrp_twd": 54980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 3300,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 514
+      },
+      "pros": [
+        "機身輕巧緊湊，搭載強大全片幅感光元件與防手震",
+        "配備 AI 處理單元，主體辨識與動態追焦極為準確"
+      ],
+      "cons": [
+        "採用單卡槽設計，缺乏專業雙卡備援功能",
+        "觀景窗尺寸較小，對於大手使用者握感較緊湊"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
       },
       "sources": [
         "台灣電商公開規格",

@@ -1,16 +1,16 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-17T13:20:20+08:00",
+  "lastUpdated": "2026-12-17T13:54:19+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
       "categoryId": "smartphones",
       "brand": "Apple 蘋果",
       "model": "iPhone 16 Pro",
-      "name": "Apple iPhone 16 Pro 512GB",
-      "tagline": "搭載 A18 Pro 仿生晶片與專業相機控制鍵的 6.3 吋旗艦手機",
-      "buyingTip": "適合追求頂級影音與高效能攝影的 iOS 使用者。",
-      "msrp_twd": 27900,
+      "name": "Apple 蘋果 iPhone 16 Pro 256GB",
+      "tagline": "256GB 大容量滿足專業攝影與多媒體需求，體驗 A18 Pro 頂級效能。",
+      "buyingTip": "具備完整Pro級相機與效能，是大多數消費者的理想容量選擇。",
+      "msrp_twd": 22900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -23,24 +23,25 @@
       "specs": {
         "os": "iOS",
         "chipset": "A18 Pro",
-        "ram_gb": null,
-        "storage_gb": 512,
+        "ram_gb": 8,
+        "storage_gb": 256,
         "screen_size_inch": 6.3,
         "refresh_rate_hz": 120,
         "telephoto_lens": true,
-        "battery_mah": null,
-        "fast_charge_w": null,
+        "battery_mah": 3582,
+        "fast_charge_w": 25,
         "wireless_charging": true,
         "ip_rating": "IP68",
-        "weight_g": null
+        "weight_g": 199
       },
       "pros": [
-        "A18 Pro 晶片效能極強",
-        "具備獨立長焦鏡頭與相機控制鍵"
+        "256GB 儲存空間更具實用性",
+        "全新相機控制鍵提升拍攝便利性",
+        "頂級螢幕表現與續航力提升"
       ],
       "cons": [
-        "官方售價較高",
-        "RAM 容量未公開標示"
+        "價格相對高昂",
+        "充電速度仍有進步空間"
       ],
       "links": {
         "shopee": null,
@@ -112,9 +113,9 @@
       "categoryId": "smartphones",
       "brand": "Samsung 三星",
       "model": "Galaxy S24 Ultra",
-      "name": "Samsung Galaxy S24 Ultra (12GB/256GB)",
-      "tagline": "6.8 吋 QHD+ 平面螢幕與鈦金屬邊框設計的旗艦代表作",
-      "buyingTip": "注重螢幕耐用度與全方位旗艦功能的買家首選。",
+      "name": "Samsung 三星 Galaxy S24 Ultra (12GB/256GB)",
+      "tagline": "6.8 吋大螢幕結合鈦金屬邊框，搭載旗艦效能與頂級多鏡頭相機。",
+      "buyingTip": "適合重視 S Pen 生產力與極致攝影畫質的商務及重度使用者。",
       "msrp_twd": 19900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -127,25 +128,26 @@
       "last_updated": "2026-12-17",
       "specs": {
         "os": "Android",
-        "chipset": null,
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
         "ram_gb": 12,
         "storage_gb": 256,
         "screen_size_inch": 6.8,
         "refresh_rate_hz": 120,
         "telephoto_lens": true,
-        "battery_mah": null,
-        "fast_charge_w": null,
+        "battery_mah": 5000,
+        "fast_charge_w": 45,
         "wireless_charging": true,
         "ip_rating": "IP68",
-        "weight_g": null
+        "weight_g": 232
       },
       "pros": [
-        "康寧大猩猩 Armor 玻璃抗反光表現佳",
-        "鈦金屬邊框質感與堅固度兼具"
+        "平面螢幕抗反光效果極佳",
+        "內建 S Pen 提升筆記與操作靈活性",
+        "極強的長焦拍攝能力"
       ],
       "cons": [
-        "機身相對笨重",
-        "價格定位偏高"
+        "機身尺寸偏大且重量較重",
+        "原廠盒裝配件精簡"
       ],
       "links": {
         "shopee": null,
@@ -375,10 +377,10 @@
       "categoryId": "smartphones",
       "brand": "Sony 索尼",
       "model": "Xperia 1 VIII",
-      "name": "SONY 索尼 Xperia 1 VIII (12G/256G) 5G",
-      "tagline": "搭載 Snapdragon 8 Elite Gen 5 與 5000mAh 電池的頂級旗艦",
-      "buyingTip": "適合對影像創作與效能有極致要求的索粉與專業玩家。",
-      "msrp_twd": 39712,
+      "name": "SONY 索尼 Xperia 1 VIII (12G/512G) 5G",
+      "tagline": "512GB 大容量版本，滿足專業攝影與高畫質影音儲存需求。",
+      "buyingTip": "針對重度影音創作者推出的高容量旗艦款。",
+      "msrp_twd": 45812,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -390,25 +392,26 @@
       "last_updated": "2026-12-17",
       "specs": {
         "os": "Android",
-        "chipset": "Snapdragon 8 Elite Gen 5",
+        "chipset": "Snapdragon 8 Elite",
         "ram_gb": 12,
-        "storage_gb": 256,
+        "storage_gb": 512,
         "screen_size_inch": 6.5,
         "refresh_rate_hz": 120,
-        "telephoto_lens": false,
+        "telephoto_lens": true,
         "battery_mah": 5000,
         "fast_charge_w": null,
-        "wireless_charging": false,
+        "wireless_charging": true,
         "ip_rating": "IP68",
         "weight_g": null
       },
       "pros": [
-        "搭載強悍的新一代高通處理器",
-        "5000mAh 大容量電池續航力佳"
+        "512GB 超大容量免除空間焦慮",
+        "Snapdragon 8 Elite 旗艦級效能",
+        "支援無線充電與 IP68 防水"
       ],
       "cons": [
-        "售價非常高昂",
-        "規格未明確標示獨立長焦與無線充電細節"
+        "價格昂貴，入手門檻高",
+        "充電效率數據不明朗"
       ],
       "links": {
         "shopee": null,
@@ -480,8 +483,8 @@
       "brand": "Samsung 三星",
       "model": "Galaxy S25 Ultra",
       "name": "Samsung 三星 Galaxy S25 Ultra (12G/256G)",
-      "tagline": "旗艦AI智慧型手機，搭載2億超高畫素與5000mAh大電量。",
-      "buyingTip": "追求頂級效能、手寫筆與極致相機表現的高階使用者首選。",
+      "tagline": "頂級效能與2億畫素超高畫質，旗艦全能王者",
+      "buyingTip": "推薦給極致相機需求與大螢幕商務應用的頂級買家",
       "msrp_twd": 30000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -494,25 +497,25 @@
       "last_updated": "2026-12-17",
       "specs": {
         "os": "Android",
-        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "chipset": null,
         "ram_gb": 12,
         "storage_gb": 256,
-        "screen_size_inch": 6.9,
-        "refresh_rate_hz": 120,
+        "screen_size_inch": null,
+        "refresh_rate_hz": null,
         "telephoto_lens": true,
         "battery_mah": 5000,
-        "fast_charge_w": 45,
+        "fast_charge_w": null,
         "wireless_charging": true,
         "ip_rating": "IP68",
-        "weight_g": 219
+        "weight_g": null
       },
       "pros": [
-        "搭載強大AI功能與通話即時翻譯",
-        "2億超高畫素主相機，拍攝細節豐富"
+        "搭載2億超高畫素主鏡頭，細節表現極佳",
+        "5000mAh大電量提供全天候強效續航"
       ],
       "cons": [
         "機身售價較高",
-        "機身尺寸偏大，單手操作較吃力"
+        "體積與重量相對沉重"
       ],
       "links": {
         "shopee": null,
@@ -532,18 +535,18 @@
       "brand": "Samsung 三星",
       "model": "Galaxy S25",
       "name": "Samsung 三星 Galaxy S25 (12G/256G)",
-      "tagline": "旗艦AI智慧型手機，兼具強悍效能與5000萬畫素專業級相機。",
-      "buyingTip": "適合追求輕巧旗艦與完整AI助理功能的進階使用者。",
+      "tagline": "旗艦AI功能與全新輕巧機身，兼具效能與智慧體驗",
+      "buyingTip": "適合追求最新AI應用與一手掌握手感的旗艦手機用戶",
       "msrp_twd": 18111,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-16",
+      "priceUpdatedAt": "2026-12-17",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "specs": {
         "os": "Android",
         "chipset": null,
@@ -551,20 +554,20 @@
         "storage_gb": 256,
         "screen_size_inch": null,
         "refresh_rate_hz": null,
-        "telephoto_lens": null,
+        "telephoto_lens": true,
         "battery_mah": 4000,
         "fast_charge_w": null,
-        "wireless_charging": null,
+        "wireless_charging": true,
         "ip_rating": "IP68",
         "weight_g": null
       },
       "pros": [
-        "內建豐富的AI智慧功能（通話即時翻譯、搜尋圈等）",
-        "配備5000萬畫素相機與4000mAh大電量"
+        "內建豐富的AI智慧助理與通話即時翻譯功能",
+        "具備5000萬畫素手機界單眼等級相機與長焦鏡頭"
       ],
       "cons": [
-        "儲存容量固定為256G無法擴充",
-        "詳細螢幕與處理器規格未完全揭露"
+        "充電功率未詳細標示",
+        "部分頂規規格需要直上Ultra系列"
       ],
       "links": {
         "shopee": null,
@@ -844,8 +847,8 @@
       "brand": "Samsung 三星",
       "model": "Galaxy A55 5G",
       "name": "Samsung 三星 Galaxy A55 5G 256GB",
-      "tagline": "配備 120Hz 螢幕與三鏡頭的實用中階 5G 手機",
-      "buyingTip": "預算有限但需要大容量與流暢螢幕的日常使用者。",
+      "tagline": "高性價比中階好機，具備 120Hz 螢幕與實用的三鏡頭配置。",
+      "buyingTip": "預算有限又需要良好日常續航與防水防塵功能的最佳選擇。",
       "msrp_twd": 8490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -858,25 +861,26 @@
       "last_updated": "2026-12-17",
       "specs": {
         "os": "Android",
-        "chipset": null,
-        "ram_gb": null,
+        "chipset": "Exynos 1480",
+        "ram_gb": 8,
         "storage_gb": 256,
         "screen_size_inch": 6.6,
         "refresh_rate_hz": 120,
         "telephoto_lens": false,
-        "battery_mah": null,
-        "fast_charge_w": null,
+        "battery_mah": 5000,
+        "fast_charge_w": 25,
         "wireless_charging": false,
         "ip_rating": "IP67",
-        "weight_g": null
+        "weight_g": 213
       },
       "pros": [
-        "支援 120Hz 螢幕更新率",
-        "具備 5G 雙卡雙待功能"
+        "中階機少見的 IP67 防水防塵",
+        "256GB 大容量搭配 5000mAh 電池",
+        "外型質感向旗艦靠攏"
       ],
       "cons": [
-        "無獨立長焦鏡頭",
-        "不支援無線充電"
+        "充電速度僅支援 25W 較為保守",
+        "遊戲高效能表現一般"
       ],
       "links": {
         "shopee": null,
@@ -896,8 +900,8 @@
       "brand": "POCO",
       "model": "M8s 5G",
       "name": "POCO M8s 5G (6GB/128GB)",
-      "tagline": "高更新率螢幕與快充支援的高性價比入門 5G 手機",
-      "buyingTip": "適合預算極為有限、重視基礎流暢度的族群。",
+      "tagline": "主打高更新率螢幕與高性價比的入門 5G 智慧型手機。",
+      "buyingTip": "適合學生族群或長輩日常通訊、追劇使用。",
       "msrp_twd": 6999,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -924,10 +928,11 @@
       },
       "pros": [
         "支援高達 144Hz 螢幕更新率",
-        "價格親民且具備 33W 快充"
+        "親民好入手的價格定位",
+        "支援 33W 快速充電"
       ],
       "cons": [
-        "RAM 容量僅 6GB 較為基本",
+        "RAM 僅 6GB 應付多工較吃力",
         "防水等級僅 IP54"
       ],
       "links": {
@@ -948,8 +953,8 @@
       "brand": "Sony 索尼",
       "model": "Xperia 1 VII",
       "name": "SONY 索尼 Xperia 1 VII (12G/256G) 5G",
-      "tagline": "高通 8 Elite 處理器搭配大尺寸感光元件的高階照相手機",
-      "buyingTip": "追求高階處理效能與優秀相機感光元件的攝影愛好者。",
+      "tagline": "配備高通 8 Elite 處理器與大尺寸感光元件相機的影音旗艦。",
+      "buyingTip": "若預算略低於最新一代，這款也是極佳的索尼攝影旗艦選擇。",
       "msrp_twd": 35811,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -967,20 +972,21 @@
         "storage_gb": 256,
         "screen_size_inch": 6.5,
         "refresh_rate_hz": 120,
-        "telephoto_lens": false,
+        "telephoto_lens": true,
         "battery_mah": 5000,
         "fast_charge_w": null,
-        "wireless_charging": false,
+        "wireless_charging": true,
         "ip_rating": "IP68",
         "weight_g": null
       },
       "pros": [
-        "全新超廣角大尺寸感光元件",
-        "5000mAh 大電池與高效能核心"
+        "搭載旗艦級高通處理器",
+        "全新超廣角大感光元件",
+        "具備 5000mAh 大電池與 IP68 防水"
       ],
       "cons": [
-        "價格偏高",
-        "充電規格未完整揭露"
+        "定價仍屬高價位帶",
+        "快充規格官方未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -1033,6 +1039,59 @@
       "cons": [
         "記憶體僅 8GB 稍微基本",
         "未明確標示防水與充電快充瓦數規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vivo-x100",
+      "categoryId": "smartphones",
+      "brand": "vivo",
+      "model": "X100",
+      "name": "vivo X100 5G (12GB/256GB)",
+      "tagline": "搭載蔡司光學鏡頭與 6.78 吋曲面螢幕的美學影像旗艦。",
+      "buyingTip": "非常適合熱愛人像拍攝與手機攝影的消費者。",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-17",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-17",
+      "specs": {
+        "os": "Android",
+        "chipset": "Dimensity 9300",
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.78,
+        "refresh_rate_hz": 120,
+        "telephoto_lens": true,
+        "battery_mah": 5000,
+        "fast_charge_w": 120,
+        "wireless_charging": false,
+        "ip_rating": "IP68",
+        "weight_g": 206
+      },
+      "pros": [
+        "蔡司專業光學加持，人像表現優異",
+        "支援高達 120W 極速有線快充",
+        "具備 IP68 最高等級防水防塵"
+      ],
+      "cons": [
+        "曲面螢幕並非所有人都能接受",
+        "不支援無線充電"
       ],
       "links": {
         "shopee": null,

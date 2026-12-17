@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-17T13:16:30+08:00",
+  "lastUpdated": "2026-12-17T13:51:31+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,10 +59,10 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "SONY 索尼 WF-1000XM5 旗艦真無線藍牙耳機",
-      "tagline": "業界頂尖降噪與高解析音質的旗艦真無線耳機",
-      "buyingTip": "追求極致降噪與高音質、體積更小配戴舒適的入耳式首選。",
-      "msrp_twd": 6490,
+      "name": "SONY WF-1000XM5 旗艦真無線降噪耳機",
+      "tagline": "頂級降噪與高解析音質兼具的旗艦真無線耳機",
+      "buyingTip": "追求頂級降噪效果與高解析音質（LDAC）的商務與音樂愛好者首選。",
+      "msrp_twd": 8990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -88,12 +88,12 @@
         "water_resistance": "IPX4"
       },
       "pros": [
-        "領先同級的降噪表現",
-        "支援 LDAC 高解析音質與多點連線"
+        "業界頂尖的主動降噪水準",
+        "支援 LDAC 高解析藍牙編碼音質優異"
       ],
       "cons": [
-        "原廠耳塞材質較特殊，需挑選適合尺寸",
-        "官方定價相對較高"
+        "官方定價相對較高",
+        "耳塞材質特殊需定期清潔維護"
       ],
       "links": {
         "shopee": null,
@@ -112,10 +112,10 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "SONY WH-1000XM5 無線藍牙降噪耳罩式耳機",
-      "tagline": "業界頂級主動式降噪與極真音質，舒適輕量配戴首選",
-      "buyingTip": "支援高音質 LDAC 與多點連線，適合商務差旅與長時間聆聽使用者",
-      "msrp_twd": 8900,
+      "name": "SONY 索尼 WH-1000XM5 無線降噪耳罩式耳機",
+      "tagline": "業界頂級主動降噪與無噪通話，兼具輕盈與極致高音質",
+      "buyingTip": "耳機機身不可折疊收納，攜帶體積較前代稍大，建議購買前評估攜帶需求。",
+      "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -133,19 +133,19 @@
           "AAC",
           "LDAC"
         ],
-        "single_battery_hrs": 30.0,
-        "total_battery_hrs": 30.0,
+        "single_battery_hrs": 30,
+        "total_battery_hrs": null,
         "multipoint": true,
-        "wireless_charging": false,
+        "wireless_charging": null,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "頂級的降噪表現，有效隔絕環境噪音",
-        "30小時長效續航，支援快充功能"
+        "旗艦級雙處理器主動降噪與極佳人聲通話品質",
+        "支援 LDAC 高解析音訊傳輸與 Speak-to-Chat 彈性交談"
       ],
       "cons": [
-        "耳罩無法像前代一樣進行摺疊收納",
-        "價格定位較高"
+        "耳機無法折疊收納，隨行盒體積較大",
+        "機身無防水等級認證"
       ],
       "links": {
         "shopee": null,
@@ -843,10 +843,10 @@
       "categoryId": "headphones",
       "brand": "Bose",
       "model": "QuietComfort Headphones",
-      "name": "Bose QuietComfort 消噪耳罩式藍牙無線耳機",
-      "tagline": "傳奇消噪技術結合高傳真音質，全天候舒適配戴",
-      "buyingTip": "具備強大消噪與舒適度，適合需要極致靜謐空間的音樂愛好者",
-      "msrp_twd": 9900,
+      "name": "Bose QuietComfort 耳罩式藍牙無線消噪耳機",
+      "tagline": "極致舒適的經典耳罩降噪體驗，陪伴長時間舒適聆聽",
+      "buyingTip": "承襲 QC 系列經典可折疊收納設計，適合頻繁出差與長時間配戴者。",
+      "msrp_twd": 11500,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-17",
@@ -863,19 +863,19 @@
         "bluetooth_codecs": [
           "AAC"
         ],
-        "single_battery_hrs": 24.0,
-        "total_battery_hrs": 24.0,
+        "single_battery_hrs": 24,
+        "total_battery_hrs": null,
         "multipoint": true,
-        "wireless_charging": false,
+        "wireless_charging": null,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "Bose 經典消噪技術，效果卓越",
-        "配戴舒適無壓迫感"
+        "承襲品牌極致包覆感與零壓迫配戴體驗",
+        "具備經典可折疊收納機構，攜帶極方便"
       ],
       "cons": [
-        "續航力24小時略遜於同級對手",
-        "藍牙編碼支援相對陽春"
+        "未支援高解析藍牙音訊編碼",
+        "缺乏機身防水等級認證"
       ],
       "links": {
         "shopee": null,
@@ -894,9 +894,9 @@
       "categoryId": "headphones",
       "brand": "Bose",
       "model": "QuietComfort Earbuds",
-      "name": "Bose QuietComfort 消噪耳塞",
-      "tagline": "客製化消噪與高水準音質，單次最高8.5小時續航",
-      "buyingTip": "透過專屬 App 可自訂多段消噪模式與音效，適合日常通勤運動使用",
+      "name": "Bose QuietComfort 消噪耳塞 (2024)",
+      "tagline": "精巧身形蘊含強大消噪，高達 8.5 小時單次長效續航",
+      "buyingTip": "主打優異消噪性能與多款時尚配色，單次電力表現突出。",
       "msrp_twd": 6000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -915,18 +915,18 @@
           "AAC"
         ],
         "single_battery_hrs": 8.5,
-        "total_battery_hrs": null,
-        "multipoint": false,
+        "total_battery_hrs": 31.5,
+        "multipoint": true,
         "wireless_charging": false,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "單次續航高達8.5小時表現亮眼",
-        "支援全新應用程式進行個人化設定"
+        "單次續航力長達 8.5 小時，補充電力迅速",
+        "提供頂級消噪體驗與 IPX4 日常防潑水"
       ],
       "cons": [
-        "充電盒總續航未明確標示",
-        "藍牙編碼支援較少"
+        "充電盒未提供無線充電功能",
+        "無高傳真音訊編碼支援"
       ],
       "links": {
         "shopee": null,

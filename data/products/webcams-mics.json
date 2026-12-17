@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-17T13:21:07+08:00",
+  "lastUpdated": "2026-12-17T13:55:39+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -184,8 +184,8 @@
       "brand": "Logitech 羅技",
       "model": "BRIO 100",
       "name": "Logitech 羅技 BRIO 100 網路攝影機",
-      "tagline": "高實用性 Full HD 1080P 視訊鏡頭，輕鬆升級遠距辦公與日常通話畫質。",
-      "buyingTip": "預算有限又希望擁有 1080p 清晰畫質與自動光線校正的好選擇。",
+      "tagline": "高實惠 Full HD 1080p 視訊鏡頭，輕鬆升級會議畫質。",
+      "buyingTip": "預算極為有限的學生族群或基本文書辦公的經濟選配。",
       "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -198,17 +198,17 @@
       "last_updated": "2026-12-17",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
-        "connection": "USB-C",
+        "connection": null,
         "ai_tracking_or_mute": false,
         "zero_latency_monitor": false
       },
       "pros": [
-        "親民好入手的價格帶",
-        "內建自動光線校正，昏暗環境下表現自然"
+        "價格親民，入手無負擔",
+        "具備自動光線校正技術"
       ],
       "cons": [
-        "無進階光學變焦與高更新率選項",
-        "塑料感較重"
+        "功能較為基本",
+        "無進階高畫格率或特殊光學變焦"
       ],
       "links": {
         "shopee": null,
@@ -218,7 +218,7 @@
         "official": "https://www.logitech.com/zh-tw/shop/p/brio-100-webcam"
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -227,9 +227,9 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "BRIO 500",
-      "name": "Logitech 羅技 BRIO 500 網路攝影機 (珍珠白)",
-      "tagline": "Full HD 1080p 高畫質與廣角視野，滿足日常商務視訊與內容創作需求。",
-      "buyingTip": "具備 90 度廣角與自動光線校正，適合重視畫面明亮與環境適應力的使用者。",
+      "name": "Logitech 羅技 BRIO 500 網路攝影機 - 珍珠白",
+      "tagline": "超廣角 90 度 FOV 與高畫質串流，完美對應多元創作與商務會議。",
+      "buyingTip": "追求廣角視野與優秀性價比的辦公與直播使用者首選。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -242,17 +242,17 @@
       "last_updated": "2026-12-17",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
-        "connection": "USB-C",
+        "connection": null,
         "ai_tracking_or_mute": false,
         "zero_latency_monitor": false
       },
       "pros": [
-        "Full HD 1080p 解析度與 90 度寬廣視野",
-        "內建自動光線校正，昏暗環境表現穩定"
+        "支援 90 度超廣角不失真鏡頭",
+        "針對環境自動調整光線，隔噪麥克風表現優異"
       ],
       "cons": [
-        "不支援 4K 解析度",
-        "缺乏硬體自動 AI 追蹤功能"
+        "解析度上限為 1080p",
+        "無光學變焦"
       ],
       "links": {
         "shopee": null,
@@ -262,7 +262,7 @@
         "official": "https://www.logitech.com/zh-tw/shop/p/brio-500-webcam"
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -271,9 +271,9 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "BRIO 300",
-      "name": "Logitech 羅技 BRIO 300 網路攝影機 (玫瑰粉)",
-      "tagline": "時尚環保材質設計，為日常視訊會議提供清晰的影像與自動光線調整。",
-      "buyingTip": "主打環保回收塑料與柔和配色，適合注重桌面美學與基本視訊開會需求的族群。",
+      "name": "Logitech 羅技 BRIO 300 網路攝影機 - 珍珠白",
+      "tagline": "Full HD 1080p 解析度與自動光線校正，滿足日常清晰視訊需求。",
+      "buyingTip": "適合預算有限且主要進行日常遠距視訊、線上會議的使用者。",
       "msrp_twd": 1990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -286,17 +286,17 @@
       "last_updated": "2026-12-17",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
-        "connection": "USB-C",
+        "connection": null,
         "ai_tracking_or_mute": false,
         "zero_latency_monitor": false
       },
       "pros": [
-        "採用環保回收塑料製作，外型時尚清新",
-        "具備自動光線校正技術"
+        "具備自動光線校正，昏暗環境表現自然",
+        "內建降噪麥克風，通話收音清晰"
       ],
       "cons": [
-        "解析度僅支援至 1080p",
-        "缺少進階廣角與實體隱私遮蓋以外的智慧功能"
+        "最高僅支援 1080p 解析度",
+        "缺少進階的 AI 追蹤功能"
       ],
       "links": {
         "shopee": null,
@@ -306,7 +306,7 @@
         "official": "https://www.logitech.com/zh-tw/shop/p/brio-300-webcam"
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -491,9 +491,9 @@
       "categoryId": "webcams-mics",
       "brand": "Logitech 羅技",
       "model": "MX Brio",
-      "name": "Logitech 羅技 MX Brio Ultra 4K 網路攝影機 (石墨灰)",
-      "tagline": "旗艦級 UHD 4K 超高畫質，提供專業創作者與高階商務人士最細膩的視訊表現。",
-      "buyingTip": "追求頂級 4K 畫質與極致細節呈現的專業人士首選。",
+      "name": "Logitech 羅技 MX Brio Ultra 4K 網路攝影機",
+      "tagline": "頂級 4K Ultra HD 解析度，結合 AI 降噪與卓越弱光表現。",
+      "buyingTip": "適合對影像畫質有極高要求的專業直播主、內容創作者與高階商務人士。",
       "msrp_twd": 6990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -506,17 +506,17 @@
       "last_updated": "2026-12-17",
       "specs": {
         "device_type": "4K/1080p 視訊鏡頭",
-        "connection": "USB-C",
-        "ai_tracking_or_mute": false,
+        "connection": null,
+        "ai_tracking_or_mute": true,
         "zero_latency_monitor": false
       },
       "pros": [
-        "支援 4K/30fps 或 1080p/60fps 超高畫質",
-        "具備強化的降噪與低光源改善技術"
+        "4K Ultra HD 頂級畫質，弱光細節顯著提升",
+        "AI 波束成形雙麥克風有效抑制環境雜音"
       ],
       "cons": [
         "價格相對高昂",
-        "對電腦硬體與連接埠頻寬有一定要求"
+        "需搭配效能較好的電腦設備以發揮 4K 實力"
       ],
       "links": {
         "shopee": null,
@@ -526,7 +526,7 @@
         "official": "https://www.logitech.com/zh-tw/shop/p/mx-brio-4k-webcam"
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
@@ -711,9 +711,9 @@
       "categoryId": "webcams-mics",
       "brand": "Shure 舒爾",
       "model": "MV7+",
-      "name": "SHURE MV7+ 專業動圈式雙輸出麥克風",
-      "tagline": "經典動圈麥克風升級版，支援 USB-C 與 XLR 雙介面及 LED 觸控面板。",
-      "buyingTip": "Podcaster 與直播主必備，兼具直錄便利性與專業錄音室擴充潛力。",
+      "name": "SHURE MV7+ USB/XLR 雙輸出動圈麥克風 - 白",
+      "tagline": "時尚白色外觀搭配先進 DSP 降噪技術，滿足專業語音創作需求。",
+      "buyingTip": "適合搭配白色系簡約桌面風格、重視質感與音質表現的創作者。",
       "msrp_twd": 9990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -731,12 +731,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "提供 USB-C 與 XLR 雙輸出，應用彈性極高",
-        "內建語音隔離技術、DSP 效果與即時監聽耳機孔"
+        "新增三段式 Reverb 殘響與 Denoiser 降噪 DSP",
+        "支援 3.5mm 零延遲監聽與直覺 LED 觸控靜音"
       ],
       "cons": [
-        "價格偏高，對純新手而言門檻較大",
-        "體積與重量較具份量"
+        "價格偏高",
+        "白色表面日常需注意清潔維護"
       ],
       "links": {
         "shopee": null,
@@ -746,7 +746,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
+        "PChome 24h",
         "品牌官網與社群評價"
       ]
     },
