@@ -1,25 +1,25 @@
 {
   "categoryId": "speakers",
-  "lastUpdated": "2026-12-17T23:08:36+08:00",
+  "lastUpdated": "2026-12-18T22:57:37+08:00",
   "products": [
     {
       "id": "marshall-emberton-iii",
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
       "model": "Emberton III",
-      "name": "Marshall Emberton III 三代 攜帶式藍牙喇叭",
-      "tagline": "經典搖滾外型，升級 32 小時超長續航與空間感立體聲。",
-      "buyingTip": "具備 IP67 防塵防水與極佳便攜性，適合戶外與日常通勤使用。",
+      "name": "Marshall Emberton III 攜帶式藍牙喇叭",
+      "tagline": "32小時超長續航搭配 IP67 最高防塵防水，隨身攜帶無懼戶外",
+      "buyingTip": "戶外露營、室內隨處聆聽的絕佳便攜選擇，支援快充功能。",
       "msrp_twd": 6490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "攜帶式藍牙喇叭",
         "output_power_w": null,
@@ -28,12 +28,13 @@
         "weight_kg": null
       },
       "pros": [
-        "續航力大幅提升至 32 小時以上",
-        "支援藍牙低功耗音頻與多聲場立體聲技術"
+        "360度環繞立體音場沈浸感強",
+        "IP67 最高防塵防水等級",
+        "高達 32 小時續航力支援快充"
       ],
       "cons": [
-        "重量與低音震撼力不及大型居家喇叭",
-        "價格定位偏高"
+        "體系較小，低音震撼力不及大型家用款",
+        "重量規格未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -143,18 +144,18 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Kilburn III",
       "name": "Marshall Kilburn III 攜帶式藍牙喇叭",
-      "tagline": "50 小時超長續航與 360 度環繞音效，隨身攜帶的復古音箱。",
-      "buyingTip": "兼具攜帶性與強大續航力，並具備防塵防潑水機能。",
+      "tagline": "便攜復古音箱震撼音效，超長續航與 360 度環繞音場",
+      "buyingTip": "具備手提把與極長電池壽命，適合注重音質的露營與戶外派對",
       "msrp_twd": 13900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "攜帶式藍牙喇叭",
         "output_power_w": null,
@@ -163,12 +164,12 @@
         "weight_kg": null
       },
       "pros": [
-        "突破性的 50+ 小時電池續航",
-        "支援 360 度環繞音效，聽感更均勻"
+        "長達 50 小時以上的極致無線播放能力",
+        "360 度環繞音效設計，聲音傳播覆蓋無死角"
       ],
       "cons": [
-        "體積與重量在便攜喇叭中偏大",
-        "售價較前代有所提升"
+        "防塵防水規範僅為 IP54（未達最高 IP67 等級）",
+        "機身帶有提把但整體重量與體積仍算偏重"
       ],
       "links": {
         "shopee": null,
@@ -188,33 +189,32 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Willen II",
       "name": "Marshall Willen II 攜帶式藍牙喇叭",
-      "tagline": "輕巧便攜、隨身掛扣設計的微型藍牙喇叭",
-      "buyingTip": "適合戶外隨身攜帶或固定在背包上，具備便利的橡膠掛扣帶。",
-      "msrp_twd": 3990,
+      "tagline": "掌心大小的標誌性音質，多功能掛扣帶隨處懸掛攜帶",
+      "buyingTip": "機身極致輕巧且附帶多功能扣帶，是隨身背包懸掛或單車騎行的絕佳配備",
+      "msrp_twd": 3690,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "攜帶式藍牙喇叭",
-        "output_power_w": null,
+        "output_power_w": 38,
         "battery_hrs": 17,
         "water_dust_rating": "IP67",
         "weight_kg": 0.36
       },
       "pros": [
-        "輕巧身形搭配實用橡膠掛扣帶",
-        "約 17 小時持久續航",
-        "具備優秀的防水防塵等級"
+        "內建多功能橡膠掛扣帶，靈活綁掛於各種物件上",
+        "符合 IP67 防塵防水防禦，17 小時續航表現優異"
       ],
       "cons": [
-        "受限於體積，低音震撼力較有限",
-        "大音量下可能有些微失真"
+        "單體尺寸較小，極限音量與低音延伸能力有限",
+        "僅支援藍牙連線，無 3.5mm 實體 AUX 輸入"
       ],
       "links": {
         "shopee": null,
@@ -234,18 +234,18 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Woburn III",
       "name": "Marshall Woburn III 家用式藍牙喇叭",
-      "tagline": "磅礡大器音質，支援 HDMI 輸入滿足居家影音娛樂。",
-      "buyingTip": "屬於插電式大型居家喇叭，適合客廳電視音效升級與派對使用。",
+      "tagline": "頂級震撼的三分頻系統，沉浸感十足的Marshall標誌性音質",
+      "buyingTip": "大坪數客廳首選，支援 HDMI 連接電視並具備夜間模式。",
       "msrp_twd": 19900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "居家插電式藍牙喇叭",
         "output_power_w": null,
@@ -254,12 +254,13 @@
         "weight_kg": null
       },
       "pros": [
-        "新增 HDMI 輸入，完美連接電視",
-        "低音深沉、音場涵蓋範圍極大"
+        "三分頻系統帶來更強勁低音與清晰中音",
+        "支援 HDMI 輕鬆連接電視影音娛樂",
+        "藍牙 5.2 技術連線穩定"
       ],
       "cons": [
-        "體積龐大且須插電，無法攜帶外出",
-        "價格昂貴"
+        "體積較大且重量較重需要固定擺放",
+        "價格帶較高"
       ],
       "links": {
         "shopee": null,
@@ -278,33 +279,34 @@
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
       "model": "Acton III",
-      "name": "Marshall Acton III 藍牙喇叭",
-      "tagline": "打造寬廣聲場與立體空間感的經典家用藍牙喇叭",
-      "buyingTip": "本款為插電式居家喇叭無內建電池，適合定點擺放於客廳或書房使用。",
+      "name": "Marshall Acton III 家用式藍牙喇叭",
+      "tagline": "經典復古外型與藍牙 5.2 技術，讓房間充滿音樂",
+      "buyingTip": "適合臥室或書房空間，性價比高且外型質感出眾。",
       "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "居家插電式藍牙喇叭",
-        "output_power_w": 60,
+        "output_power_w": null,
         "battery_hrs": null,
         "water_dust_rating": "無防水（室內專用）",
-        "weight_kg": 2.85
+        "weight_kg": null
       },
       "pros": [
-        "雙向驅動單元與導波管帶來更寬廣聲場",
-        "支援藍牙 5.2 與 3.5mm AUX 輸入"
+        "藍牙 5.2 技術連線穩定",
+        "具備 3.5mm 音源輸入與實體旋鈕",
+        "聲音表現較前代更廣闊"
       ],
       "cons": [
-        "無內建電池需全程插電使用",
-        "無防塵防水規格不適合戶外攜帶"
+        "無內建電池需插電使用",
+        "不支援電視 HDMI 連接"
       ],
       "links": {
         "shopee": null,
@@ -413,34 +415,34 @@
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
       "model": "Stanmore III",
-      "name": "Marshall Stanmore III 藍牙喇叭",
-      "tagline": "音質與外型兼具的中型居家藍牙喇叭首選",
-      "buyingTip": "平衡了體積與音量，是大多數家庭客廳或臥室最熱銷的尺寸。",
+      "name": "Marshall Stanmore III 家用式藍牙喇叭",
+      "tagline": "更廣闊聲場與雙向驅動單元，音質均衡的熱銷家用喇叭",
+      "buyingTip": "客廳與大空間的熱門平衡之選，兼具外型與全方位音質表現。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "居家插電式藍牙喇叭",
-        "output_power_w": 80,
+        "output_power_w": null,
         "battery_hrs": null,
         "water_dust_rating": "無防水（室內專用）",
-        "weight_kg": 4.25
+        "weight_kg": null
       },
       "pros": [
-        "空間感十足的標誌性音效",
-        "支援藍牙 5.2、RCA 及 3.5mm 音源輸入",
-        "操作直覺，外觀極具工藝美學"
+        "雙向驅動單元讓聲音更加均衡",
+        "具備動態音量功能自動調整平衡",
+        "經典復古外觀百搭居家風格"
       ],
       "cons": [
-        "不支援行動攜帶",
-        "無智慧語音助理內建"
+        "無內建電池",
+        "體積比 Acton 稍大需要較多擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -460,18 +462,18 @@
       "brand": "Marshall 英國馬歇爾",
       "model": "Acton IV",
       "name": "Marshall Acton IV 藍牙喇叭",
-      "tagline": "小巧身軀釋放寬廣聲場與純淨低音的居家喇叭",
-      "buyingTip": "適合擺放在房間或中小型空間，兼具經典外型與全新優化音場。",
+      "tagline": "全新第四代家用藍牙喇叭，具備多音響串聯與自定義 M 按鍵",
+      "buyingTip": "適合擺放於中小坪數空間，具備多種類比輸入與最新串聯功能。",
       "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "居家插電式藍牙喇叭",
         "output_power_w": null,
@@ -480,13 +482,13 @@
         "weight_kg": null
       },
       "pros": [
-        "優化高音擴散，聲音充滿每個角落",
-        "動態響度在任何音量下皆能維持均衡音質",
-        "支援 Auracast 多台音響同步串聯"
+        "支援多音響串聯同步播放",
+        "新增自定義 M 按鍵一鍵快速切換",
+        "支援多種類比輸入外接設備"
       ],
       "cons": [
-        "需要插電使用，攜帶不便",
-        "未內建電池"
+        "需插電使用不具備攜帶電池",
+        "官方尚未公布詳細輸出功率規格"
       ],
       "links": {
         "shopee": null,
@@ -505,34 +507,33 @@
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
       "model": "Stockwell III",
-      "name": "Marshall Stockwell III 攜帶式藍牙喇叭",
-      "tagline": "具備強大續航與反向充電功能的攜帶式喇叭",
-      "buyingTip": "擁有 40 小時超長續航並支援行動電源反向充電，非常適合戶外活動。",
+      "name": "Marshall Stockwell III 藍牙喇叭",
+      "tagline": "40 小時強勁無線續航，360 度真立體環繞聲學設計",
+      "buyingTip": "主打手提便攜性與 40 小時長效播放，兼顧戶外美觀與音樂輸出能力",
       "msrp_twd": 7900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "攜帶式藍牙喇叭",
         "output_power_w": null,
         "battery_hrs": 40,
-        "water_dust_rating": "IP67",
+        "water_dust_rating": null,
         "weight_kg": null
       },
       "pros": [
-        "高達 40 小時的持久續航力",
-        "具備反向幫手機充電功能",
-        "具備防塵防水認證"
+        "擁有高達 40 小時的持久無線續航能力",
+        "採用 360 度真立體環繞技術，打造全方位包覆聽感"
       ],
       "cons": [
-        "體積在攜帶式中偏大",
-        "輸出功率未明確標示"
+        "防塵防水認證資料未完全公開",
+        "扁平機身厚度稍顯顯眼，收納空間需額外考量"
       ],
       "links": {
         "shopee": null,
@@ -551,19 +552,19 @@
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
       "model": "Stanmore IV",
-      "name": "Marshall Stanmore IV 家用式藍牙喇叭",
-      "tagline": "高音揚聲器全面優化，空間覆蓋更廣、低音更純淨深沉",
-      "buyingTip": "新一代升級機種，重視更具衝擊力的低音與精細音效調節者可考慮。",
+      "name": "Marshall Stanmore IV 藍牙喇叭",
+      "tagline": "新一代優化高音與深沉低音，經典吉他音箱控制介面",
+      "buyingTip": "注重空間涵蓋率與純淨低音體驗的最新世代客廳音響選擇",
       "msrp_twd": 15900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "speaker_type": "居家插電式藍牙喇叭",
         "output_power_w": null,
@@ -572,13 +573,12 @@
         "weight_kg": null
       },
       "pros": [
-        "高音與低音單體經過全新優化",
-        "經典吉他音箱控制鍵精細調音",
-        "聲音覆蓋空間更廣"
+        "優化高音揚聲器配置，聲音覆蓋更均勻寬廣",
+        "複刻吉他音箱實體控制旋鈕，提供直覺且精細的音效調節"
       ],
       "cons": [
-        "定價較前代 Stanmore III 提高",
-        "詳細瓦數與重量原廠未全面列出"
+        "售價相對前代有所提升，購入門檻較高",
+        "無內建電池且不具備戶外防護功能"
       ],
       "links": {
         "shopee": null,

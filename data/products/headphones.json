@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-17T23:10:31+08:00",
+  "lastUpdated": "2026-12-18T22:58:39+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -59,19 +59,19 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WF-1000XM5",
-      "name": "SONY 索尼 WF-1000XM5 旗艦真無線降噪藍牙耳機",
-      "tagline": "旗艦級主動降噪與高解析音質，輕量配戴極致體驗",
-      "buyingTip": "適合重視極致降噪與音質細節商務及通勤使用者，耳塞建議依耳型尺寸選用最佳密封度。",
-      "msrp_twd": 8990,
+      "name": "SONY 索尼 WF-1000XM5 旗艦真無線主動式降噪藍牙耳機",
+      "tagline": "業界領先降噪技術，極真音質與輕巧舒適的完美結合",
+      "buyingTip": "支援高音質 LDAC 與多點連線，適合追求極致降噪與音質的商務及音樂愛好者。",
+      "msrp_twd": 6490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": "https://store.sony.com.tw/resource/product_files/WF-1000XM5-P/WF-1000XM5-P_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "form_factor": "真無線入耳式",
         "anc_support": true,
@@ -81,19 +81,21 @@
           "LDAC",
           "LC3"
         ],
-        "single_battery_hrs": 8,
-        "total_battery_hrs": 24,
+        "single_battery_hrs": 8.0,
+        "total_battery_hrs": 24.0,
         "multipoint": true,
         "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "搭載 V2/QN2e 雙處理器，業界頂尖主動降噪表現",
-        "支援 LDAC 高解析音訊傳輸與骨傳導通話降噪"
+        "業界頂尖的主動降噪水準",
+        "體積縮小配戴更舒適服貼",
+        "支援 Hi-Res Wireless 與 LDAC 高音質傳輸",
+        "通話品質清晰，具備骨傳導感應器"
       ],
       "cons": [
-        "海綿材質耳塞耐久度較一般矽膠耳塞低，需定期清潔保養",
-        "耳機體積雖比前代縮小，耳道較小者仍建議試配戴"
+        "原廠定價相對較高",
+        "耳塞材質特殊，需定期清潔保養"
       ],
       "links": {
         "shopee": null,
@@ -112,19 +114,19 @@
       "categoryId": "headphones",
       "brand": "Sony 索尼",
       "model": "WH-1000XM5",
-      "name": "SONY WH-1000XM5 無線降噪耳機",
-      "tagline": "旗艦級主動降噪與超凡音質，打造極致無干擾的舒適聆聽體驗",
-      "buyingTip": "尋求頂級降噪效果與長時間配戴舒適度者的旗艦首選",
+      "name": "SONY WH-1000XM5 主動式降噪旗艦藍牙耳機",
+      "tagline": "業界領先的主動降噪旗艦耳罩，結合碳纖維單體與頂級音質。",
+      "buyingTip": "追求極致降噪與長時間配戴舒適度的耳罩式耳機首選。",
       "msrp_twd": 8900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-18",
       "image": "https://store.sony.com.tw/resource/product_files/WH-1000XM5-L/WH-1000XM5-L_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-18",
       "specs": {
         "form_factor": "耳罩式",
         "anc_support": true,
@@ -134,18 +136,18 @@
           "LDAC"
         ],
         "single_battery_hrs": 30,
-        "total_battery_hrs": null,
+        "total_battery_hrs": 30,
         "multipoint": true,
         "wireless_charging": false,
         "water_resistance": "無防水認證"
       },
       "pros": [
-        "業界頂尖的主動降噪水準",
-        "30小時超長單次續航力"
+        "業界頂尖的主動降噪效果",
+        "支援 LDAC 高音質藍牙編碼"
       ],
       "cons": [
-        "耳罩無法摺疊收納，體積較大",
-        "官方定價較高"
+        "無法完全摺疊收納",
+        "價格相對較高"
       ],
       "links": {
         "shopee": null,
@@ -529,40 +531,39 @@
       "categoryId": "headphones",
       "brand": "Bose",
       "model": "QuietComfort Ultra Earbuds",
-      "name": "Bose QuietComfort Ultra 消噪耳塞",
-      "tagline": "真無線入耳式公認最強主動降噪王者，配戴穩固並加入沉浸空間音訊",
-      "buyingTip": "對通勤捷運、高鐵與機艙降噪有最高要求者，Bose 降噪強度難以取代。",
+      "name": "Bose QuietComfort Ultra消噪耳塞",
+      "tagline": "最頂尖的入耳式消噪科技，結合沈浸式音效體驗。",
+      "buyingTip": "尋找最強真無線降噪效果且重視配戴穩固度的使用者必備。",
       "msrp_twd": 9500,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-18",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-18",
       "specs": {
         "form_factor": "真無線入耳式",
         "anc_support": true,
         "transparency_mode": true,
         "bluetooth_codecs": [
-          "AAC",
-          "aptX Adaptive"
+          "AAC"
         ],
         "single_battery_hrs": 6,
         "total_battery_hrs": 24,
-        "multipoint": true,
-        "wireless_charging": false,
+        "multipoint": false,
+        "wireless_charging": true,
         "water_resistance": "IPX4"
       },
       "pros": [
-        "入耳式真無線第一梯隊頂級降噪與飽滿低頻",
-        "穩固環設計配戴服貼，運動步行不易滑落"
+        "頂級的消噪與沈浸式音效",
+        "支援充電盒無線充電功能"
       ],
       "cons": [
-        "標配充電盒無內建無線充電，需另購充電保護套",
-        "機身體積與充電盒尺寸較競品略大"
+        "充電盒體積偏大",
+        "不支援高階藍牙編碼如 LDAC 或 aptX"
       ],
       "links": {
         "shopee": null,
@@ -572,8 +573,8 @@
         "official": null
       },
       "sources": [
-        "品牌官方規格",
-        "台灣市售規格與社群評價彙整"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
