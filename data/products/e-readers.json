@@ -1,6 +1,6 @@
 {
   "categoryId": "e-readers",
-  "lastUpdated": "2026-12-18T23:43:43+08:00",
+  "lastUpdated": "2026-12-19T10:46:18+08:00",
   "products": [
     {
       "id": "kobo-libra-colour",
@@ -884,19 +884,19 @@
       "categoryId": "e-readers",
       "brand": "BOOX 文石",
       "model": "Go 7",
-      "name": "文石 BOOX Go 7 7吋電子書閱讀器 (象牙白)",
-      "tagline": "7 吋 Carta 1300 高對比螢幕搭配實體按鍵，極致便攜閱讀體驗",
-      "buyingTip": "適合喜歡單手持握、注重純文字清晰度並偏好實體翻頁鍵的讀者。",
+      "name": "文石 BOOX Go 7 7吋電子書閱讀器",
+      "tagline": "7吋高對比Carta 1300顯示幕，輕巧便攜與流暢閱讀的完美結合。",
+      "buyingTip": "適合重視黑白文字對比度與攜帶便利性的純閱讀愛好者。",
       "msrp_twd": 7980,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_8522778c-cfe2-4e85-9813-8839864fbc4c.jpg?v=1744859676",
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "screen_size_inch": 7.0,
         "color_eink": false,
@@ -906,12 +906,12 @@
         "weight_g": null
       },
       "pros": [
-        "搭載最新 Carta 1300 面板，黑白文字對比度高且細緻",
-        "開放式 Android 系統，可彈性安裝多個電子書 App"
+        "採用最新 Carta 1300 電子紙，文字對比度極佳",
+        "具備實體翻頁鍵，單手操作更加順手"
       ],
       "cons": [
-        "為黑白螢幕，無法呈現彩色彩頁或圖表",
-        "開啟多工 App 時續航力稍受影響"
+        "僅支援黑白閱讀，無彩色顯示需求者適用",
+        "重量規格未詳細列出"
       ],
       "links": {
         "shopee": null,
@@ -1701,6 +1701,144 @@
         "pchome": null,
         "coupang": null,
         "official": "https://shop.boox.com/products/notemax"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-go-color-gen-ii-7",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Go Color (Gen II) 7",
+      "name": "文石 BOOX Go Color (Gen II) 7吋彩色電子閱讀器",
+      "tagline": "搭載 Kaleido 3 彩色面板，兼具豐富色彩與護眼閱讀體驗。",
+      "buyingTip": "適合喜歡閱讀彩色漫畫、雜誌以及瀏覽網頁的使用者。",
+      "msrp_twd": 8580,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_2038fe48-3c66-4904-9183-4ddf1ea94442.jpg?v=1745998619",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "screen_size_inch": 7.0,
+        "color_eink": true,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": true,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 Kaleido 3 彩色電子紙，滿足彩色漫畫閱讀",
+        "具備實體按鍵與電容觸控，操作直覺"
+      ],
+      "cons": [
+        "彩色解析度在視覺細緻度上略遜於純黑白面板",
+        "重量規格未詳細列出"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/gocolor7-gen2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-note-air6-c",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Note Air6 C",
+      "name": "文石 BOOX Note Air6 C 10.3吋彩色電子閱讀器",
+      "tagline": "10.3吋大螢幕結合 Kaleido 3 彩色顯示與 BSR 快刷技術。",
+      "buyingTip": "適合有大量手寫筆記、PDF 文件批改及彩色文件閱讀需求的專業人士。",
+      "msrp_twd": 17980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/20260924-115459.jpg?v=1790222258",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "screen_size_inch": 10.3,
+        "color_eink": true,
+        "open_android": true,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "10.3 吋大螢幕搭配 4096 色 Kaleido 3 面板",
+        "內含手寫筆與筆芯，支援流暢手寫與 BSR 快刷技術"
+      ],
+      "cons": [
+        "價格較高，體積與重量不適合隨身口袋攜帶",
+        "無實體翻頁鍵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/noteair6c"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-note-air5-c",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Note Air5 C",
+      "name": "文石 BOOX Note Air5 C 10.3吋彩色電子閱讀器",
+      "tagline": "大容量 6GB RAM + 64GB ROM，提供高效能的彩色大屏閱讀。",
+      "buyingTip": "追求大螢幕彩色閱讀與多工處理效能的高階讀者首選。",
+      "msrp_twd": 15980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/01_36f01cab-06ea-40e1-b564-9a2d837064f1.jpg?v=1760437629",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "screen_size_inch": 10.3,
+        "color_eink": true,
+        "open_android": true,
+        "stylus_support": true,
+        "physical_buttons": false,
+        "weight_g": null
+      },
+      "pros": [
+        "配備 6GB RAM 與 64GB ROM，多開 App 更流暢",
+        "10.3 吋 Kaleido 3 彩色純平玻璃面板"
+      ],
+      "cons": [
+        "無實體翻頁按鍵",
+        "重量規格未詳細列出"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/noteair5c"
       },
       "sources": [
         "台灣電商公開規格",

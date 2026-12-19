@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-18T23:10:41+08:00",
+  "lastUpdated": "2026-12-19T10:27:13+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -714,19 +714,19 @@
       "categoryId": "webcams-mics",
       "brand": "Shure 舒爾",
       "model": "MV7+",
-      "name": "SHURE MV7+ USB/XLR 雙輸出動圈式麥克風",
-      "tagline": "搭載 LED 靜音觸控板與強大 DSP 效果的專業 Podcast 麥克風",
-      "buyingTip": "支援 USB-C 直連與 XLR 擴充，適合直播、播客與音樂創作等多用途選擇",
+      "name": "SHURE MV7+ White 雙輸出動圈麥克風",
+      "tagline": "專業級語音隔離技術，結合觸控面板的頂級直播麥克風",
+      "buyingTip": "支援 USB-C 與 XLR 雙介面，滿足未來升級混音器的需求。",
       "msrp_twd": 9990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "device_type": "USB/XLR 動圈式麥克風",
         "connection": "USB-C + XLR 雙介面",
@@ -734,12 +734,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "具備 USB-C 與 XLR 雙輸出介面，方便隨插即用或連結專業錄音介面",
-        "內建 3.5mm 監聽孔與 LED 觸控靜音面板，實用性高"
+        "具備 USB-C 與 XLR 雙輸出極具彈性",
+        "語音隔離技術有效降低環境背景噪音"
       ],
       "cons": [
-        "價格相較入門級電容麥克風略高",
-        "體積與重量較有份量，建議搭配耐重麥克風支架使用"
+        "價格定位偏高",
+        "體積與重量較大需穩固支架"
       ],
       "links": {
         "shopee": null,
@@ -759,31 +759,31 @@
       "brand": "Shure 舒爾",
       "model": "MV7i",
       "name": "SHURE MV7i 智慧麥克風+錄音介面",
-      "tagline": "內建錄音介面支援 XLR 雙軌錄音，創作更靈活",
-      "buyingTip": "免用實體錄音介面即可雙軌錄音，適合進階語音創作者",
+      "tagline": "內建錄音介面支援雙軌錄音，專業創作者的智慧首選",
+      "buyingTip": "適合有高階直播與雙軌錄音需求的專業內容創作者",
       "msrp_twd": 11990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
-        "device_type": "USB/XLR 動圈式麥克風",
+        "device_type": null,
         "connection": "USB-C + XLR 雙介面",
-        "ai_tracking_or_mute": false,
+        "ai_tracking_or_mute": true,
         "zero_latency_monitor": true
       },
       "pros": [
-        "內建錄音介面，支援雙軌錄音",
-        "具備 USB-C 與 XLR 雙介面"
+        "內建錄音介面可外接XLR",
+        "支援雙軌錄音與MOTIV Apps操控"
       ],
       "cons": [
         "價格相對高昂",
-        "體積與重量需考量桌面配置"
+        "對新手來說設定較為複雜"
       ],
       "links": {
         "shopee": null,
@@ -1180,6 +1180,886 @@
       "cons": [
         "單價相對偏高",
         "動圈麥克風靈敏度較低，使用 XLR 連接時建議搭配前級放大器"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-yeti-2",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "YETI 2",
+      "name": "羅技 BLUE YETI 2 USB 麥克風",
+      "tagline": "內建空間追蹤感測器與彩色LED螢幕的進階USB麥克風",
+      "buyingTip": "適合直播主與內容創作者，具備直覺操作與專業音效技術。",
+      "msrp_twd": 4890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "內建 3D 空間聲音追蹤感測器",
+        "配備彩色 LED 螢幕與直覺操作"
+      ],
+      "cons": [
+        "體積較大需預留桌面空間",
+        "售價相對一般入門麥克風高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "avermedia-pw310p",
+      "categoryId": "webcams-mics",
+      "brand": "AVerMedia 圓剛",
+      "model": "PW310P",
+      "name": "圓剛 PW310P 1080p 高畫質自動變焦網路攝影機",
+      "tagline": "支援自動手動對焦與雙麥克風收音的高畫質視訊鏡頭",
+      "buyingTip": "適合線上教學與視訊會議的實惠選擇。",
+      "msrp_twd": 1290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "1080p 高畫質影像",
+        "內建雙麥克風收音設計"
+      ],
+      "cons": [
+        "解析度僅支援至 1080p",
+        "不支援 AI 智慧追蹤"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "fifine-k658",
+      "categoryId": "webcams-mics",
+      "brand": "FIFINE",
+      "model": "K658",
+      "name": "FIFINE K658 USB 心型指向動圈式 RGB 麥克風",
+      "tagline": "專注人聲收音並具備 RGB 燈效的心型指向動圈麥克風",
+      "buyingTip": "適合預算有限但想要動圈式人聲質感與電競風格的玩家。",
+      "msrp_twd": 3140,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "動圈式單元專注人聲收音",
+        "外觀具備吸睛的 RGB 燈光效果"
+      ],
+      "cons": [
+        "USB 介面無法切換為 XLR 類比輸出",
+        "體積笨重需妥善安裝支架"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "rode-podmic-usb",
+      "categoryId": "webcams-mics",
+      "brand": "Rode",
+      "model": "Podmic USB",
+      "name": "RODE Podmic USB 廣播級動圈麥克風",
+      "tagline": "內建 DSP 訊號處理與擺動式支架的廣播級動圈麥克風",
+      "buyingTip": "適合專業 Podcast 節目與深度語音內容創作者，音質扎實飽滿。",
+      "msrp_twd": 7290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": "USB-C + XLR 雙介面",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "內建 APHEX 專業 DSP 訊號處理",
+        "提供 USB 與 XLR 雙連接模式"
+      ],
+      "cons": [
+        "麥克風本體重量較重",
+        "售價定位偏向專業玩家"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-kiyo-v2",
+      "categoryId": "webcams-mics",
+      "brand": "Razer 雷蛇",
+      "model": "Kiyo V2",
+      "name": "雷蛇 Kiyo V2 網路攝影機",
+      "tagline": "支援 4K 30FPS 與 AI 自動取景的高畫質直播攝像頭",
+      "buyingTip": "適合實況主與商務人士，追求極致清晰影像與自動取景功能。",
+      "msrp_twd": 4490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "支援 4K 30FPS 高畫質輸出",
+        "具備 AI 自動取景與一鍵影像強化"
+      ],
+      "cons": [
+        "高解析度對電腦硬體效能有一定要求",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "blue-yeti-nano",
+      "categoryId": "webcams-mics",
+      "brand": "Blue",
+      "model": "Yeti Nano",
+      "name": "Blue 美國 Yeti Nano USB 麥克風",
+      "tagline": "精巧身形與傳奇音質，網紅實況與 Podcast 入門首選",
+      "buyingTip": "具備心形與全指向兩種收音模式，支援 24bit/48kHz 高音質。",
+      "msrp_twd": 3890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2018,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "支援 24bit/48kHz 錄音水準",
+        "內建零延遲耳機監聽孔"
+      ],
+      "cons": [
+        "僅提供心形與全指向兩種收音模式",
+        "體積雖小但重量稍重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "avermedia-pw315",
+      "categoryId": "webcams-mics",
+      "brand": "AVerMedia 圓剛",
+      "model": "PW315",
+      "name": "AverMedia 圓剛 PW315 95廣角1080p高畫質定焦網路攝影機",
+      "tagline": "95度超廣角視野與 AI 智能追蹤，會議與直播最佳夥伴",
+      "buyingTip": "具備實體鏡頭遮蓋，兼顧隱私安全無虞。",
+      "msrp_twd": 1890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": null
+      },
+      "pros": [
+        "95度超廣角視野表現優異",
+        "內建雙麥克風與 AI 人臉追蹤功能"
+      ],
+      "cons": [
+        "最高僅支援 1080p 解析度",
+        "定焦設計無法手動調整光學變焦"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-kiyo-v2-x",
+      "categoryId": "webcams-mics",
+      "brand": "Razer 雷蛇",
+      "model": "Kiyo V2 X",
+      "name": "RAZER 雷蛇 Kiyo V2 X 網路攝影機",
+      "tagline": "1440p 60FPS 高畫質與快速自動對焦，遊戲實況必備",
+      "buyingTip": "支援高更新率高解析度，畫面流暢度表現極佳。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": null
+      },
+      "pros": [
+        "支援 1440p 60 FPS 高清流暢畫面",
+        "快速且準確的自動對焦能力"
+      ],
+      "cons": [
+        "缺少內建物理隱私鏡頭蓋",
+        "軟體自訂功能需要安裝專屬應用程式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-blue-yeti-2",
+      "categoryId": "webcams-mics",
+      "brand": "Logitech 羅技",
+      "model": "BLUE YETI 2",
+      "name": "Logitech 羅技 BLUE YETI 2 USB 麥克風",
+      "tagline": "搭載自動調整設定與 AI 驅動降噪的專業 USB 電容式麥克風",
+      "buyingTip": "適合實況主與Podcast創作者，內建 AI 降噪功能可有效過濾環境雜音。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "具備 AI 驅動降噪技術，聲音更純淨",
+        "支援 10 段等化器與進階音訊控制"
+      ],
+      "cons": [
+        "體積較大佔用桌面空間",
+        "價格相對一般入門麥克風高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "avermedia-pw313d",
+      "categoryId": "webcams-mics",
+      "brand": "AVerMedia 圓剛",
+      "model": "PW313D",
+      "name": "AverMedia 圓剛 PW313D 雙鏡頭子母畫面 1080p/1944p 網路攝影機",
+      "tagline": "支援雙鏡頭子母畫面與 AI 降噪的遠距視訊與線上授課專用視訊鏡頭",
+      "buyingTip": "適合需要同時拍攝文件與人像的線上教學與商務會議。",
+      "msrp_twd": 4590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "獨特雙鏡頭子母畫面設計",
+        "內建雙全向性麥克風與 AI 降噪"
+      ],
+      "cons": [
+        "設定與雙鏡頭切換需要熟悉操作",
+        "售價較單鏡頭視訊鏡頭高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-at2020usbx",
+      "categoryId": "webcams-mics",
+      "brand": "audio-technica 鐵三角",
+      "model": "AT2020USBX",
+      "name": "audio-technica 鐵三角 心形指向性電容型 USB 麥克風 AT2020USBX",
+      "tagline": "高解析 A/D 轉換器與零延遲混音監聽的專業級 USB 電容麥克風",
+      "buyingTip": "適合人聲錄音、直播與線上語音，具備 24-bit/96kHz 高解析採樣率。",
+      "msrp_twd": 4980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "支援 24-bit/96kHz 高解析音訊採樣",
+        "前端設有觸控靜音按鍵與 LED 指示燈"
+      ],
+      "cons": [
+        "電容式麥克風較易收進環境雜音",
+        "不支援 XLR 類比輸出"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "fifine-am8-pros",
+      "categoryId": "webcams-mics",
+      "brand": "FIFINE",
+      "model": "AM8 PROS",
+      "name": "FIFINE AM8 PROS 進階動圈式直播電競麥克風",
+      "tagline": "純淨音質與炫彩燈效風格自訂的進階動圈式直播麥克風",
+      "buyingTip": "適合預算有限但追求外型與動圈麥克風抗噪特性的遊戲實況主。",
+      "msrp_twd": 3290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": "USB-C + XLR 雙介面",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "具備 USB 與 XLR 雙介面擴充彈性高",
+        "內建炫彩燈效與專屬軟體風格自訂"
+      ],
+      "cons": [
+        "動圈麥克風需要較靠近收音源",
+        "品牌知名度在台灣市場較小"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "blue-yeti",
+      "categoryId": "webcams-mics",
+      "brand": "Blue",
+      "model": "Yeti",
+      "name": "美國Blue Yeti 雪怪USB 麥克風",
+      "tagline": "極致專業的 USB 麥克風，多種模式選擇滿足各種情境",
+      "buyingTip": "具備四種收音模式，非常適合 Podcast、直播與樂器錄音。",
+      "msrp_twd": 5890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "三振膜電容設計，音質細緻",
+        "支援多種指向性切換"
+      ],
+      "cons": [
+        "體積較重且佔空間",
+        "容易收進環境雜音"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "avermedia-pw513",
+      "categoryId": "webcams-mics",
+      "brand": "AVerMedia 圓剛",
+      "model": "PW513",
+      "name": "AverMedia 圓剛 PW513 Live Streamer CAM 4K 廣角視訊鏡頭",
+      "tagline": "4K 高畫質與 94 度超廣角，隨插即用的實況利器",
+      "buyingTip": "支援 4K 30fps 與 1080p 60fps，適合直播主與商務視訊使用。",
+      "msrp_twd": 4090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "支援 4K 30fps 頂級高畫質",
+        "94度超廣角視野"
+      ],
+      "cons": [
+        "不具備 AI 自動追蹤功能",
+        "無 3.5mm 監聽孔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "avermedia-pw515",
+      "categoryId": "webcams-mics",
+      "brand": "AVerMedia 圓剛",
+      "model": "PW515",
+      "name": "AverMedia 圓剛 PW515 4K HDR AI 自動對焦視訊鏡頭",
+      "tagline": "旗艦級 4K HDR 與 AI 智慧對焦，滿足專業商務與內容創作",
+      "buyingTip": "具備 AI 自動對焦、手勢辨識與 3DNR 降噪，昏暗環境表現優異。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "支援 4K HDR 與 3DNR 降噪技術",
+        "內建 AI 控制自動對焦與手勢辨識"
+      ],
+      "cons": [
+        "價格相對較高",
+        "高負載下需搭配效能較好的電腦主機"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "fifine-k678",
+      "categoryId": "webcams-mics",
+      "brand": "FIFINE",
+      "model": "K678",
+      "name": "FIFINE K678 USB心型指向電容式麥克風",
+      "tagline": "心型指向隨插即用，具備零延遲監聽的高 CP 值電容麥克風",
+      "buyingTip": "適合預算有限但追求清晰收音與實用監聽功能的入門玩家",
+      "msrp_twd": 1680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "USB 隨插即用免驅動",
+        "內建 3.5mm 零延遲耳機輸出"
+      ],
+      "cons": [
+        "體積稍大佔用桌面空間",
+        "無進階 DSP 軟體支援"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "rode-xdm-100",
+      "categoryId": "webcams-mics",
+      "brand": "RODE X",
+      "model": "XDM-100",
+      "name": "RODE X XDM-100 專業動圈式 USB 麥克風",
+      "tagline": "卓越室內噪音抑制與內部 DSP 處理，打造錄音室等級語音",
+      "buyingTip": "適合遊戲實況主與Podcast主持人，有效阻隔環境雜音",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "優秀的室內噪音抑制能力",
+        "內建 APHEX® 語音處理內部 DSP"
+      ],
+      "cons": [
+        "UNIFY 軟體僅完整支援 Windows",
+        "價格偏中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "avermedia-pw313",
+      "categoryId": "webcams-mics",
+      "brand": "AVerMedia 圓剛",
+      "model": "PW313",
+      "name": "AverMedia 圓剛 PW313 Live Streamer CAM Full HD 1080p高畫質直播網路攝影機",
+      "tagline": "1080p 高畫質與雙麥克風收音，視訊會議與直播的經濟好幫手",
+      "buyingTip": "適合遠距教學、線上會議與基礎直播使用",
+      "msrp_twd": 990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "具備實體鏡頭遮蓋保護隱私",
+        "內建雙麥克風收音設計"
+      ],
+      "cons": [
+        "僅支援 USB 2.0 介面",
+        "畫質最高僅到 1080p"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "elgato-facecam-4k",
+      "categoryId": "webcams-mics",
+      "brand": "Elgato",
+      "model": "Facecam 4K",
+      "name": "ELGATO Facecam 4K 網路攝影機",
+      "tagline": "眼見為憑的卓越畫質，動態影像依然流暢晶瑩剔透",
+      "buyingTip": "適合實況主與高畫質視訊需求者，注意電腦硬體效能是否支援4K解碼。",
+      "msrp_twd": 5931,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "4K/1080p 視訊鏡頭",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "支援 4K 高畫質輸出",
+        "動態影像流暢清晰"
+      ],
+      "cons": [
+        "價格相對較高",
+        "無內建麥克風"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "fifine-a6v",
+      "categoryId": "webcams-mics",
+      "brand": "FIFINE",
+      "model": "A6V",
+      "name": "FIFINE A6V USB心型指向電容式RGB麥克風",
+      "tagline": "心型指向精準捕捉前方人聲，搭載 RGB 七種漸變色彩",
+      "buyingTip": "入門遊戲實況與語音通話的高 CP 值選擇，隨插即用免驅動。",
+      "msrp_twd": 1719,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": true,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "價格親民且帶有 RGB 燈效",
+        "USB 隨插即用安裝便利"
+      ],
+      "cons": [
+        "塑料感較重",
+        "抗噪能力有限"
       ],
       "links": {
         "shopee": null,

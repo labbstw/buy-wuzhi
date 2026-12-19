@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-18T23:11:42+08:00",
+  "lastUpdated": "2026-12-19T10:29:59+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -188,35 +188,33 @@
       "categoryId": "cameras",
       "brand": "Sony 索尼",
       "model": "ILCE-7CM2",
-      "name": "SONY 索尼 Alpha 7C II 小型全片幅相機 單機身",
-      "tagline": "輕巧全片幅隨身機，搭載 AI 晶片提供強悍對焦與十種風格濾鏡",
-      "buyingTip": "追求高畫質與輕量化隨身攜帶的玩家首選，注意單機身需另外搭配 E 接環鏡頭。",
-      "msrp_twd": 51680,
+      "name": "SONY Alpha 7C II + TAMRON 70-180mm F/2.8 G2 鏡頭組",
+      "tagline": "輕巧全片幅隨身機搭配大光圈望遠鏡頭，全方位拍攝組合",
+      "buyingTip": "結合輕量化全片幅機身與高畫質望遠變焦鏡，適合風景、人像與旅遊紀錄。",
+      "msrp_twd": 88130,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": "https://store.sony.com.tw/resource/product_files/ILCE-7CM2L-B/ILCE-7CM2L-B_pi.jpg",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 33,
+        "megapixels": 33.0,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 514
       },
       "pros": [
-        "3300 萬像素全片幅感光元件，畫質細膩",
-        "搭載專屬 AI 處理元件，主體辨識與追蹤極為精準",
-        "輕量化機身設計，長時間攜帶無負擔",
-        "內建機身五軸防手震與 4K 60p 專業錄影能力"
+        "輕巧便攜的全片幅機身設計",
+        "搭配恆定 F2.8 大光圈望遠鏡頭，散景表現優秀"
       ],
       "cons": [
-        "單記憶卡插槽設計，商業拍攝需多加留意資料備份",
-        "長時間 4K 錄影仍有過熱的可能性"
+        "搭配大型望遠鏡頭時會破壞整體輕便平衡",
+        "組合包裝體積較大"
       ],
       "links": {
         "shopee": null,
@@ -505,33 +503,33 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z f",
-      "name": "Nikon Z f 附 Z 40mm F2 SE 定焦鏡組 全片幅無反微單眼相機",
-      "tagline": "經典復古造型結合強悍現代性能的全片幅相機",
-      "buyingTip": "追求底片機質感外觀，同時需要現代頂級防手震與對焦技術的不二之選。",
-      "msrp_twd": 59095,
+      "name": "Nikon 尼康 ZF BODY 單機身 銀色",
+      "tagline": "延續 FM2 經典復古外觀與強悍全片幅性能的完美結合",
+      "buyingTip": "復古控首選，單機身需另外搭配 Z 接環鏡頭使用。",
+      "msrp_twd": 54320,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 2450,
+        "megapixels": 245,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 710
       },
       "pros": [
-        "絕美復古外觀設計與黃銅撥盤質感",
-        "機身防手震規格高達 8 階，具備 4K 60p 錄影"
+        "極具質感與懷舊感的 FM2 經典機械外觀",
+        "強大的機身五軸防手震與卓越高感光表現"
       ],
       "cons": [
-        "握把較為平坦，需另購外接握把提升握持感",
-        "金屬機身配重較為紮實有份量"
+        "握持手感因復古造型而略顯平直，建議搭配手柄",
+        "機身重量相對同級全片幅微單偏重"
       ],
       "links": {
         "shopee": null,
@@ -820,33 +818,33 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z8",
-      "name": "Nikon Z8 全片幅微單眼相機 附 Z 24-120mm F4 S 鏡頭組 (公司貨)",
-      "tagline": "承襲 Z9 旗艦性能的全能高畫素無反工作機",
-      "buyingTip": "適合婚禮紀錄、商業攝影與生態攝影等高負荷專業情境需求。",
+      "name": "Nikon 尼康 Z8 KIT 附 Z 24-120mm F4 S 旅遊鏡組",
+      "tagline": "旗艦級無反效能，專業攝影與頂級動態捕捉的全能王者",
+      "buyingTip": "預算充足且追求頂級拍攝效能的專業攝影師與進階玩家首選。",
       "msrp_twd": 120884,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 45.7,
+        "megapixels": 457,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 910
       },
       "pros": [
-        "4570 萬高畫素堆疊式感光元件與強悍對焦辨識系統",
-        "支援 8K/60p 及 4K/120p 高規格無裁切錄影"
+        "擁有與旗艦 Z9 同等級的強悍對焦與層次畫質",
+        "4軸垂直及水平翻揭式螢幕，取景角度極佳"
       ],
       "cons": [
-        "機身含電池重量達 910g，長時間手持負擔較重",
-        "總價位較高，屬於專業發燒級預算定位"
+        "機身體積與重量對日常攜帶負擔較大",
+        "價格高昂，門檻較高"
       ],
       "links": {
         "shopee": null,
@@ -910,19 +908,19 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "ZR",
-      "name": "Nikon RED ZR Cinema 全片幅電影單眼相機 Body (公司貨)",
-      "tagline": "結合 RED 錄影基因與 Z 接環系統的高效能全片幅電影相機",
-      "buyingTip": "專為高品質影音創作與動態錄影設計，適合專業團隊與影音創作者選購。",
-      "msrp_twd": 61005,
+      "name": "Nikon 尼康 ZR KIT 附 Z 24-200mm VR 旅遊鏡組 (公司貨)",
+      "tagline": "整合 RED 電影色彩技術與 32-Bit Float 浮點錄音的全片幅電影級微單眼",
+      "buyingTip": "專為專業動態錄影與影音創作者設計，若主要需求為靜態拍攝建議選擇 Z6III 或 Z f",
+      "msrp_twd": 85835,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
         "megapixels": null,
@@ -931,12 +929,12 @@
         "weight_g": null
       },
       "pros": [
-        "專業電影級高動態色彩科學與動態錄影性能",
-        "具備機身防手震與高畫質 4K 60fps 以上錄影格式"
+        "內建 RED R3D 色彩方案與 9 款預設電影風格",
+        "支援 32-Bit Float 浮點音訊高動態收音"
       ],
       "cons": [
-        "對純平面拍照為主的用戶性價比較低",
-        "單機身周邊專業擴充配件成本較高"
+        "機身功能高度偏向動態錄影，靜態攝影控制較少",
+        "高規格錄影格式對記憶卡寫入速度與容量要求極高"
       ],
       "links": {
         "shopee": null,
@@ -955,19 +953,19 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z fc",
-      "name": "Nikon Z fc 附 NIKKOR Z DX 16-50mm F3.5-6.3 VR 鏡頭組 (公司貨)",
-      "tagline": "復古機械美學設計與輕巧隨拍的最佳街拍微單",
-      "buyingTip": "適合追求機身顏值、日常隨拍與輕便旅遊 Vlog 的攝影愛好者。",
+      "name": "Nikon Z fc + NIKKOR Z DX 16-50mm 鏡頭組 (公司貨)",
+      "tagline": "復古外型融合現代科技，APS-C 片幅文青風格無反相機",
+      "buyingTip": "外型復古吸睛，搭配 16-50mm 輕巧鏡頭非常適合日常隨拍與街拍。",
       "msrp_twd": 31490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "APS-C",
         "megapixels": 20.9,
@@ -976,12 +974,12 @@
         "weight_g": 445
       },
       "pros": [
-        "經典 FM2 復古黃銅轉盤造型，精緻度極高",
-        "機身輕巧便利，搭配側翻式觸控螢幕方便自拍"
+        "經典 FM2 復古外觀設計，質感極佳",
+        "翻轉觸控螢幕，自拍與多角度取景便利"
       ],
       "cons": [
-        "機身無內建五軸防手震 (IBIS)",
-        "錄影規格最高僅支援至 4K 30fps"
+        "機身本身無內建五軸防手震",
+        "握持手感較平，建議搭配手把使用"
       ],
       "links": {
         "shopee": null,
@@ -1304,6 +1302,636 @@
         "pchome": null,
         "coupang": null,
         "official": "https://store.sony.com.tw/product/ILCE-6700K"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-eos-r6-iii",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "EOS R6 III",
+      "name": "Canon 佳能 EOS R6 III RF 24-105mm F4-7.1 IS STM 鏡頭組 (公司貨)",
+      "tagline": "3,250 萬畫素強悍畫質，搭配 40 FPS 高速連拍與 7K RAW 錄影全能旗艦",
+      "buyingTip": "兼具極高靜態連拍 speed 與專業錄影能力，為全方位商業攝影師的強大工作機",
+      "msrp_twd": 84900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 3250,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": null
+      },
+      "pros": [
+        "電子快門支援高達 40 FPS 連拍與預先連續拍攝",
+        "支援高達 7K 60p RAW (Light) 影片錄製"
+      ],
+      "cons": [
+        "搭配 KIT 鏡光圈較小，室內暗光環境需注意感光度",
+        "錄製超高畫質 7K 時記憶卡與發熱控制需額外留意"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-alpha-7c-ii",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "Alpha 7C II",
+      "name": "SONY 索尼 Alpha 7C II BODY + TAMRON 28-75mm F/2.8 鏡頭組",
+      "tagline": "輕巧全片幅α7C II搭配恆定大光圈變焦鏡，應對各種拍攝題材。",
+      "buyingTip": "一機一鏡組合，適合剛踏入全片幅領域的攝影愛好者。",
+      "msrp_twd": 78630,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": null,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": null
+      },
+      "pros": [
+        "搭配TAMRON 28-75mm F2.8實用大光圈鏡頭",
+        "機身輕巧且具備強悍對焦與防手震表現"
+      ],
+      "cons": [
+        "套裝組合總價較單機身為高",
+        "副廠鏡頭轉接相容性需自行留意"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-lumix-dc-s9",
+      "categoryId": "cameras",
+      "brand": "Panasonic 國際牌",
+      "model": "LUMIX DC-S9",
+      "name": "Panasonic 國際牌 LUMIX DC-S9N 18-40mm 公司貨",
+      "tagline": "輕量化全片幅隨身機，搭配18-40mm鏡頭滿足日常街拍與風景紀錄。",
+      "buyingTip": "適合喜歡輕便外出一機走天涯的全片幅創作者。",
+      "msrp_twd": 47120,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 2420,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": null
+      },
+      "pros": [
+        "2420萬畫素全片幅感光元件畫質細膩",
+        "支援每秒30張高速連拍與混合變焦"
+      ],
+      "cons": [
+        "機身輕量化設計導致缺少部分實體按鍵",
+        "電池續航力表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ilce-7m4",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ILCE-7M4",
+      "name": "SONY 索尼 A7M4 A7IV 全片幅單機身",
+      "tagline": "均衡的全片幅相機標竿，兼顧高畫質靜態與專業動態錄影。",
+      "buyingTip": "攝影與錄影兼修的熱門主流選擇，工作與生活紀錄兩相宜。",
+      "msrp_twd": 58800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://store.sony.com.tw/resource/product_files/ILCE-7M4/ILCE-7M4_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 33.0,
+        "ibis_stabilization": true,
+        "video_4k60": false,
+        "weight_g": 658
+      },
+      "pros": [
+        "3300萬畫素畫質細膩，動靜皆宜",
+        "搭載機身五軸防手震與側翻式螢幕"
+      ],
+      "cons": [
+        "4K 60p 錄影具有Super 35mm裁切",
+        "上市時間較久但價格依然堅挺"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ILCE-7M4"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-alpha-9-iii",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "Alpha 9 III",
+      "name": "SONY 索尼 Alpha 9 III 全片幅微單眼相機 (ILCE-9M3)",
+      "tagline": "全球首款全域快門系統全片幅機皇，實現 120 fps 無黑屏高速連拍",
+      "buyingTip": "專為頂級體育賽事、飛鳥動態與新聞攝影打造，適合對連拍 speed 有極致要求的專業人士",
+      "msrp_twd": 170981,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 2460,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 703
+      },
+      "pros": [
+        "搭載全域快門技術，徹底杜絕果凍效應與閃爍頻閃問題",
+        "支援全快門速度下的閃光燈同步與最高 120 fps 無黑屏連拍"
+      ],
+      "cons": [
+        "產品售價高昂，定位極度偏向專業體育領域",
+        "原生最低感光度為 ISO 250，高 ISO 純淨度與動態範圍略受全域快門結構限制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-powershot-v1",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "PowerShot V1",
+      "name": "Canon 佳能 PowerShot V1 旗艦級Vlog相機 (公司貨)",
+      "tagline": "專為內容創作者打造的旗艦級Vlog相機，兼具輕巧機身與卓越畫質。",
+      "buyingTip": "適合Vlogger與影音創作者，內建散熱風扇與美肌短片模式。",
+      "msrp_twd": 23400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": null,
+        "megapixels": 2230,
+        "ibis_stabilization": false,
+        "video_4k60": true,
+        "weight_g": null
+      },
+      "pros": [
+        "1.4吋大型CMOS感測器帶來出色畫質",
+        "內建散熱風扇長時間錄影更穩定"
+      ],
+      "cons": [
+        "未標明機身防手震規格",
+        "固定鏡頭無法更換"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nikon-zr-body",
+      "categoryId": "cameras",
+      "brand": "Nikon 尼康",
+      "model": "ZR BODY",
+      "name": "Nikon 尼康 ZR BODY 單機身 (公司貨)",
+      "tagline": "結合Nikon與RED技術的全片幅電影相機，提供專業級R3D內錄。",
+      "buyingTip": "專為專業影視創作與進階錄影需求所設計的全片幅電影機。",
+      "msrp_twd": 61005,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": null,
+        "ibis_stabilization": null,
+        "video_4k60": null,
+        "weight_g": null
+      },
+      "pros": [
+        "支援最新R3D NE內錄與9款RED色彩方案",
+        "搭載32-Bit Float浮點音訊與4吋DCI-P3螢幕"
+      ],
+      "cons": [
+        "單機身價格高昂且需專業周邊配合",
+        "詳細規格資訊較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-eos-r6-v",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "EOS R6 V",
+      "name": "Canon EOS R6 V + RF20-50mm f/4L IS USM PZ 鏡頭組 (公司貨)",
+      "tagline": "全片幅高效能混合相機，兼具強悍錄影與高畫質拍攝",
+      "buyingTip": "高階全片幅機種，具備內建散熱風扇與強大 7K 錄影規格，適合專業創作者。",
+      "msrp_twd": 98900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 32.5,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 670
+      },
+      "pros": [
+        "內建五軸機身防手震與散熱風扇，長時間錄影更穩定",
+        "高畫質全片幅感光元件，動靜皆宜"
+      ],
+      "cons": [
+        "機身價格與體積相對較高",
+        "專業規格設定較複雜，需花時間熟悉"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ilce-7cr",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ILCE-7CR",
+      "name": "SONY 索尼 小型全片幅相機 ILCE-7CR (公司貨)",
+      "tagline": "高畫質6100萬畫素結合輕巧全片幅機身，AI對焦精準捕捉每個瞬間。",
+      "buyingTip": "適合追求極致畫質又希望攜帶相對輕便的全片幅使用者。",
+      "msrp_twd": 82430,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://store.sony.com.tw/resource/product_files/ILCE-7CR-B/ILCE-7CR-B_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 6100,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": null
+      },
+      "pros": [
+        "擁有高達6100萬像素的旗艦級解像力",
+        "搭載全新AI處理元件，對焦極其精準"
+      ],
+      "cons": [
+        "高畫素檔案容量大，消耗記憶卡空間",
+        "機身定價較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ILCE-7CR"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ilce-7m5",
+      "categoryId": "cameras",
+      "brand": "Sony 索尼",
+      "model": "ILCE-7M5",
+      "name": "SONY A7V / A7m5 單機身 (公司貨)",
+      "tagline": "新世代全片幅 AI 智能無反相機，極速對焦與無黑屏連拍",
+      "buyingTip": "搭載先進 AI 處理元件與堆疊式感光元件，追求極致對焦與連拍速度的專業首選。",
+      "msrp_twd": 69550,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://store.sony.com.tw/resource/product_files/ILCE-7M5/ILCE-7M5_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 33.0,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 658
+      },
+      "pros": [
+        "強大的 AI 辨識對焦系統，精準捕捉主體",
+        "30 fps 無黑屏高速連拍表現優異"
+      ],
+      "cons": [
+        "單機身價格不斐，周邊鏡頭投資成本高",
+        "選單功能繁多，新手需要時間上手"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/ILCE-7M5"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-dc-s9n",
+      "categoryId": "cameras",
+      "brand": "Panasonic 國際牌",
+      "model": "DC-S9N",
+      "name": "Panasonic LUMIX DC-S9 + 18-40mm 鏡頭組 (公司貨)",
+      "tagline": "極致輕量化全片幅無反，隨身記錄生活美學",
+      "buyingTip": "LUMIX S 系列中最輕巧的機種，適合重視便攜性與日常 VLOG 創作的玩家。",
+      "msrp_twd": 47120,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 24.2,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 403
+      },
+      "pros": [
+        "極致輕巧的全片幅機身，攜帶無負擔",
+        "搭配 18-40mm 鏡頭焦段實用，適合風景與日常"
+      ],
+      "cons": [
+        "取消了實體機械快門與觀景窗",
+        "長時間高畫質錄影可能有過熱疑慮"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-eos-r6-ii",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "EOS R6 II",
+      "name": "Canon 佳能 EOS R6 II 單機身",
+      "tagline": "兼具高速連拍與強悍防手震的全片幅無反微單眼相機",
+      "buyingTip": "追求動態捕捉與極致防手震表現的進階攝影玩家首選。",
+      "msrp_twd": 55980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 242,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 670
+      },
+      "pros": [
+        "最高可達8級防手震",
+        "電子快門高達40FPS連拍"
+      ],
+      "cons": [
+        "平行輸入保固需注意維修管道",
+        "單機身價格門檻較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-lumix-s9",
+      "categoryId": "cameras",
+      "brand": "Panasonic 國際牌",
+      "model": "LUMIX S9",
+      "name": "Panasonic 國際牌 LUMIX S9 18-40mm 變焦鏡組",
+      "tagline": "輕巧隨身全片幅微單，搭載高水準防手震與直覺觸控操作",
+      "buyingTip": "適合追求輕量化出行並重視隨拍即傳Vlog創作者。",
+      "msrp_twd": 49100,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 242,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 486
+      },
+      "pros": [
+        "2420萬像素全片幅CMOS感應器",
+        "高達6.5級Dual I.S. 2五軸混合防震"
+      ],
+      "cons": [
+        "未搭載機械快門",
+        "無內建電子觀景窗（EVF）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-dc-s9",
+      "categoryId": "cameras",
+      "brand": "Panasonic 國際牌",
+      "model": "DC-S9",
+      "name": "Panasonic 國際牌 Lumix S9 18-40mm 鏡組 鈦金色",
+      "tagline": "輕巧隨身全片幅，高畫質與高效能影音創作利器",
+      "buyingTip": "適合追求輕量化且重視全片幅畫質的Vlogger與隨拍族群。",
+      "msrp_twd": 50900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 242,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 403
+      },
+      "pros": [
+        "極致輕巧的全片幅機身設計",
+        "支援 6K 影片拍攝與強大即時 LUT 創作功能"
+      ],
+      "cons": [
+        "缺少機械快門與電子觀景窗（EVF）",
+        "長時間 4K 60p 錄影可能受限於散熱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
       },
       "sources": [
         "台灣電商公開規格",

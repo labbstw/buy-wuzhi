@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-18T23:08:00+08:00",
+  "lastUpdated": "2026-12-19T10:26:30+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -1053,6 +1053,271 @@
       },
       "sources": [
         "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "homeco",
+      "categoryId": "humidifiers",
+      "brand": "Homeco",
+      "model": "智能數顯濕度雙噴加濕器",
+      "name": "Homeco 智能數顯濕度雙噴加濕器 USB大噴霧靜音加濕機 1300ml",
+      "tagline": "大容量雙噴霧與智能數顯，打造長效保濕的水潤環境。",
+      "buyingTip": "適合小空間桌面使用，具備雙噴霧與數顯功能。",
+      "msrp_twd": 409,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": 1.3,
+        "uv_or_antibacterial": true,
+        "noise_db_min": null
+      },
+      "pros": [
+        "1300ml大容量水箱",
+        "具備UV紫光燈抑菌功能",
+        "三種模式可自由切換"
+      ],
+      "cons": [
+        "超音波水霧式需注意長期使用可能產生的水垢問題",
+        "品牌知名度相對較低"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "boneco-u350",
+      "categoryId": "humidifiers",
+      "brand": "BONECO 瑞士",
+      "model": "U350",
+      "name": "BONECO 瑞士 冷/暖奈米超潤加濕香氛機 U350",
+      "tagline": "瑞士原創設計奈米雲製霧系統，感測環境濕度自動調節，打造大坪數舒適空間。",
+      "buyingTip": "適合需要大加濕量且注重質感外觀與香氛功能的使用者。",
+      "msrp_twd": 7999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": null,
+        "uv_or_antibacterial": null,
+        "noise_db_min": null
+      },
+      "pros": [
+        "適用 18 坪大空間，加濕量達 500g/h",
+        "具備感測環境濕度與自動暫停加濕功能"
+      ],
+      "cons": [
+        "超音波水霧式需定期清潔以防白粉殘留",
+        "價格定位相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "stadler-zoe-mobile",
+      "categoryId": "humidifiers",
+      "brand": "Stadler Form",
+      "model": "Zoe mobile",
+      "name": "Stadler Form Zoe mobile 無線版 香氛水氧機",
+      "tagline": "無線續航 6 小時，獨特燭光情境設計，兼具香氛與療癒水氧效果。",
+      "buyingTip": "適合隨身攜帶或小空間桌面使用，享受無線香氛氛圍。",
+      "msrp_twd": 1780,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": 0.08,
+        "uv_or_antibacterial": null,
+        "noise_db_min": null
+      },
+      "pros": [
+        "無線續航達 6 小時，擺放不受線材限制",
+        "獨特燭光情境氣氛營造效果佳"
+      ],
+      "cons": [
+        "水箱容量僅 80ml，需頻繁加水",
+        "主要為香氛水氧機，加濕範圍有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boneco-u200",
+      "categoryId": "humidifiers",
+      "brand": "BONECO 瑞士",
+      "model": "U200",
+      "name": "BONECO 瑞士-奈米超潤加濕香氛機 U200",
+      "tagline": "瑞士原創研發設計，搭載最新超音波震盪製霧系統，守護呼吸道健康。",
+      "buyingTip": "超音波水霧式運作，建議定期清潔水箱以維持最佳加濕與香氛效果。",
+      "msrp_twd": 4590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": null,
+        "uv_or_antibacterial": null,
+        "noise_db_min": null
+      },
+      "pros": [
+        "瑞士原創設計，質感外型兼具",
+        "濕度輸出達300g/h，快速舒緩乾燥"
+      ],
+      "cons": [
+        "超音波水霧式需注意周遭地面潮濕",
+        "無標示最低運轉噪音數值"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "stadler-zoe",
+      "categoryId": "humidifiers",
+      "brand": "Stadler Form",
+      "model": "Zoe",
+      "name": "Stadler Form Zoe 香氛水氧機 (沉靜白)",
+      "tagline": "瑜珈與冥想的完美夥伴，獨特燭光情境營造放鬆氛圍。",
+      "buyingTip": "具備 80ml 容量與有線插電設計，適合小空間與桌面使用。",
+      "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": 0.08,
+        "uv_or_antibacterial": null,
+        "noise_db_min": null
+      },
+      "pros": [
+        "獨特燭光情境設計，營造放鬆氛圍",
+        "適合搭配精油使用，兼具香氛與水氧功能"
+      ],
+      "cons": [
+        "水箱容量僅 80ml，需頻繁加水",
+        "有線插電使用受限於插座位置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boneco-u7146",
+      "categoryId": "humidifiers",
+      "brand": "BONECO 瑞士",
+      "model": "U7146",
+      "name": "BONECO 瑞士 隨行加濕機U7146",
+      "tagline": "小巧收納隨行出發，市售寶特瓶即可作水箱的歐系美型加濕機",
+      "buyingTip": "適合經常出差或辦公室桌面使用，自備寶特瓶即可變身加濕水箱。",
+      "msrp_twd": 2800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": 0.5,
+        "uv_or_antibacterial": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "體積小巧便攜，輕鬆放入包包隨時出行",
+        "可直接使用市售 500ml 內寶特瓶作為水箱",
+        "旋鈕開關無段可調式，操作直覺簡易"
+      ],
+      "cons": [
+        "水箱容量依寶特瓶大小受限，需經常留意補充",
+        "無自動恆濕與進階空氣淨化功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

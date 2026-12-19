@@ -1,6 +1,6 @@
 {
   "categoryId": "handheld-consoles",
-  "lastUpdated": "2026-12-18T23:46:51+08:00",
+  "lastUpdated": "2026-12-19T10:46:33+08:00",
   "products": [
     {
       "id": "asus-rog-ally-x",
@@ -1699,6 +1699,96 @@
       "cons": [
         "Windows 掌機在高效能運作下電池續航力較為受限",
         "原廠規格未詳細列出螢幕尺寸與重量數據"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-ps-portal",
+      "categoryId": "handheld-consoles",
+      "brand": "Sony 索尼",
+      "model": "PS Portal",
+      "name": "PlayStation SONY PS Portal 遙控遊玩機-午夜黑",
+      "tagline": "隨時隨地透過Wi-Fi遠端暢玩PS5遊戲，完美支援DualSense震撼觸覺回饋。",
+      "buyingTip": "必須具備穩定的 Wi-Fi 環境與 PS5 主機方可使用，非獨立運作掌機。",
+      "msrp_twd": 8180,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "platform_os": null,
+        "screen_size_inch": 8.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "內建 DualSense 無線控制器完整功能（自適應扳機與觸覺回饋）",
+        "8吋高畫質 LCD 螢幕，串流遊玩細緻流暢"
+      ],
+      "cons": [
+        "無法獨立運行遊戲，必須搭配 PS5 主機使用",
+        "高度依賴無線網路環境品質"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-portal",
+      "categoryId": "handheld-consoles",
+      "brand": "Sony 索尼",
+      "model": "Portal",
+      "name": "PlayStation Portal 遙控遊玩機 午夜黑",
+      "tagline": "PS5玩家專屬隨身伴侶，隨時隨地享受高畫質遙控遊玩。",
+      "buyingTip": "僅限連接 PS5 主機並透過穩定 Wi-Fi 使用，無法獨立執行遊戲。",
+      "msrp_twd": 8980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "platform_os": null,
+        "screen_size_inch": 8.0,
+        "oled_screen": false,
+        "battery_wh": null,
+        "weight_g": null
+      },
+      "pros": [
+        "8吋鮮豔 Full HD LCD 螢幕",
+        "支援 1080p 60FPS 流暢遙控遊玩"
+      ],
+      "cons": [
+        "必須隨時連線 PS5 與良好 Wi-Fi 網路",
+        "不具備獨立運作遊戲的效能"
       ],
       "links": {
         "shopee": null,

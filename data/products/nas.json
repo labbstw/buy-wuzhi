@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-18T23:57:45+08:00",
+  "lastUpdated": "2026-12-19T10:48:11+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -1836,6 +1836,951 @@
       "cons": [
         "定價昂貴，屬於企業與頂級發燒友定位",
         "原生未內建 10GbE 網卡（需經由 PCIe 擴充）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "qnap-ts-432x-4g",
+      "categoryId": "nas",
+      "brand": "QNAP 威聯通",
+      "model": "TS-432X-4G",
+      "name": "QNAP 威聯通 TS-432X-4G 4-Bay NAS",
+      "tagline": "四核心高效能 4Bay NAS，內建雙埠 10GbE SFP+ 網路孔",
+      "buyingTip": "適合需要高速萬兆網路連接的中小型辦公室與進階玩家。",
+      "msrp_twd": 23999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "內建雙埠 10GbE SFP+ 網路連接埠",
+        "支援記憶體擴充至 16 GB"
+      ],
+      "cons": [
+        "出廠僅配備 4GB non-ECC 記憶體",
+        "不含硬碟需另外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as3302t-v2",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS3302T v2",
+      "name": "ASUSTOR 華芸 AS3302T v2 2Bay NAS 網路儲存伺服器",
+      "tagline": "免工具硬碟拆裝與安靜低噪音設計，現代家庭備份良伴",
+      "buyingTip": "適合重視外觀、安靜度與簡易安裝的家庭用戶",
+      "msrp_twd": 10999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": null,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援免工具硬碟拆裝，操作直覺",
+        "內建 2.5GbE 高速網路孔"
+      ],
+      "cons": [
+        "記憶體無法擴充",
+        "無 M.2 插槽配置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ugreen-dh2300",
+      "categoryId": "nas",
+      "brand": "UGREEN 綠聯",
+      "model": "DH2300",
+      "name": "綠聯 UGREEN DH2300 2Bay NAS 網絡儲存伺服器",
+      "tagline": "AI 智慧相簿自動分類，輕鬆建構超大容量私有雲",
+      "buyingTip": "適合手機相片自動備份與家庭成員共用的簡易私有雲裝置。",
+      "msrp_twd": 19390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0785/4181/6027/files/2300_plus.png?v=1762825707",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": false,
+        "warranty_years": 2
+      },
+      "pros": [
+        "具備 AI 智慧相簿自動分類管理",
+        "搭載 8 核心處理器運行流暢"
+      ],
+      "cons": [
+        "網路孔速率僅 1Gbps",
+        "生態系成熟度相較傳統 NAS 品牌稍弱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.ugreen.com/products/usa-95087"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as3304t-v2",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS3304T V2",
+      "name": "ASUSTOR 華芸 AS3304T V2 4Bay 網路儲存伺服器",
+      "tagline": "強悍效能支援硬體 4K 解碼，安靜運轉且免工具硬碟拆裝。",
+      "buyingTip": "適合家庭劇院與日常檔案備份，操作簡易且運作安靜。",
+      "msrp_twd": 13999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 0,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "4Bay 大容量配置",
+        "支援 2.5GbE 高速網路連接"
+      ],
+      "cons": [
+        "記憶體無法擴充",
+        "未內建 M.2 SSD 插槽"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ugreen-dh4300-plus",
+      "categoryId": "nas",
+      "brand": "UGREEN 綠聯",
+      "model": "DH4300 Plus",
+      "name": "UGREEN 綠聯 DH4300 Plus 4Bay NAS網路儲存伺服器",
+      "tagline": "四盤位最高 128TB 儲存彈性，八核心效能與 2.5GbE 高速傳輸私有雲",
+      "buyingTip": "適合需要大容量且注重 AI 相簿與影音串流的家庭與個人工作室使用者。",
+      "msrp_twd": 11999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0785/4181/6027/files/06a79dee0f164e39a321a4d4db790103.png?v=1762322101",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": null,
+        "ram_expandable": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "四硬碟槽具備高達 128TB 儲存彈性",
+        "內建 2.5GbE 高速網路傳輸流暢"
+      ],
+      "cons": [
+        "原廠詳細保固與記憶體擴充規格較少公開說明",
+        "品牌生態系仍在發展階段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.ugreen.com/products/usa-65651"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "qnap-tvs-h874-i7-32g",
+      "categoryId": "nas",
+      "brand": "QNAP 威聯通",
+      "model": "TVS-h874-i7-32G",
+      "name": "QNAP 威聯通 TVS-h874-i7-32G 8Bay 2.5GbE NAS 網路儲存伺服器",
+      "tagline": "搭載第 12 代 Intel Core i7 與 M.2 NVMe 插槽，極致效能企業級 NAS",
+      "buyingTip": "高階企業與虛擬化應用的強悍選擇，具備絕佳擴充能力與 3 年原廠保固。",
+      "msrp_twd": 129000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 8,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "配備高效能第 12 代 Intel Core i7 六核心處理器",
+        "雙 PCIe 擴充槽與 M.2 NVMe 插槽支援高效快取與虛擬化"
+      ],
+      "cons": [
+        "價格昂貴，主要面向專業企業市場",
+        "功耗與噪音在滿載時相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-fs6706t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "FS6706T",
+      "name": "ASUSTOR 華芸 FS6706T 6Bay SSD NAS 網路儲存伺服器",
+      "tagline": "極速六槽 M.2 SSD 創作基地，支援高音質 S/PDIF 輸出",
+      "buyingTip": "適合影音創作者與需要極致存取速度的高階工作者",
+      "msrp_twd": 12999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": null,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 6,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "提供高達 6 個 M.2 NVMe SSD 插槽",
+        "具備 S/PDIF 無損音訊輸出與雙 2.5GbE"
+      ],
+      "cons": [
+        "僅能使用 M.2 SSD，無法安裝 3.5 吋硬碟",
+        "預設記憶體容量較小"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as1202t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS1202T",
+      "name": "ASUSTOR 華芸 AS1202T 2Bay NAS網路儲存伺服器",
+      "tagline": "精巧設計四核心處理器，入門級檔案分享與 4K 影音串流中心",
+      "buyingTip": "適合初次接觸 NAS、僅需基礎檔案備份與照片管理的精打細算族群。",
+      "msrp_twd": 6488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "售價親民好入手，入門門檻低",
+        "體積精巧不佔空間，耗電量低"
+      ],
+      "cons": [
+        "僅配備 1GbE 網路孔與 1GB RAM",
+        "不支援記憶體擴充與高速網路"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as6702t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS6702T",
+      "name": "ASUSTOR 華芸 AS6702T 2Bay NAS 網路儲存伺服器",
+      "tagline": "支援 4 個 M.2 SSD 彈性配置，兼具效能與擴充性的 2Bay NAS",
+      "buyingTip": "適合想要傳統大容量結合 M.2 快取的進階玩家",
+      "msrp_twd": 28290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 4,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "可同時安裝 4 個 M.2 SSD",
+        "支援記憶體擴充與 2.5GbE 網路"
+      ],
+      "cons": [
+        "單價以 2Bay 機種來說偏高",
+        "傳統硬碟槽僅有 2 個"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as6702tv2",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS6702Tv2",
+      "name": "ASUSTOR 華芸 AS6702Tv2 2Bay SSD NAS網路儲存伺服器",
+      "tagline": "升級 5GbE 雙網孔與 Intel N5105 四核心，頂級效能 2Bay NAS",
+      "buyingTip": "追求極致網路傳輸速度與豐富擴充彈性的專業玩家與小型工作室優選。",
+      "msrp_twd": 28299,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 4,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "內建雙 5GbE 高速網路連接埠",
+        "支援 4 個 M.2 NVMe SSD 插槽與 Intel 高效處理器"
+      ],
+      "cons": [
+        "以 2Bay 機種而言價格偏高",
+        "傳統硬碟槽數量有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as5402t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS5402T",
+      "name": "ASUSTOR 華芸 AS5402T 2Bay NAS 網路儲存伺服器",
+      "tagline": "搭載 Intel 四核心與 4 個 M.2 槽，兼具高速傳輸與多媒體串流",
+      "buyingTip": "適合追求高效能影音串流與 SSD 快取加速的使用者",
+      "msrp_twd": 11888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 4,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "內建 4 個 M.2 NVMe SSD 插槽，擴充與快取彈性極佳",
+        "雙 2.5 GbE 網路孔支援高速傳輸與網路聚合"
+      ],
+      "cons": [
+        "記憶體無法自行擴充",
+        "僅有 2 個傳統硬碟槽"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as1204t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS1204T",
+      "name": "ASUSTOR 華芸 AS1204T 4Bay NAS網路儲存伺服器",
+      "tagline": "高性價比 4Bay NAS，支援 4K 影片流暢轉碼與免工具拆裝。",
+      "buyingTip": "適合預算有限但需要 4Bay 大容量與 4K 串流播放的使用者。",
+      "msrp_twd": 9999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": 0,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具備 4Bay 大容量空間",
+        "支援 4K 影片硬體解碼串流"
+      ],
+      "cons": [
+        "僅配備 1Gbps 網路孔",
+        "記憶體無法擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as6806t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS6806T",
+      "name": "ASUSTOR 華芸 AS6806T NAS 網路儲存伺服器",
+      "tagline": "旗艦級 6Bay 儲存利器，雙 10GbE 與雙 5GbE 帶來飆速體驗。",
+      "buyingTip": "適合企業級或專業影音創作者，追求極致傳輸速度與大容量者。",
+      "msrp_twd": 55980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 6,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": 4,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "內建 16GB ECC DDR5 記憶體",
+        "配備雙 10GbE 與雙 5GbE 超高速網路連接埠"
+      ],
+      "cons": [
+        "價格高昂，非一般家庭能輕易入手",
+        "運作功耗與噪音相對較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as5404t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS5404T",
+      "name": "ASUSTOR 華芸 AS5404T 4Bay NAS 網路儲存伺服器",
+      "tagline": "4Bay 大容量搭配 Intel 四核心與多重網路喚醒技術",
+      "buyingTip": "適合需要大容量儲存空間與多媒體應用的中小型工作室",
+      "msrp_twd": 23900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 4,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "4Bay 傳統硬碟槽搭配 M.2 SSD 插槽",
+        "支援雙網路喚醒技術 (WOL/WOW)"
+      ],
+      "cons": [
+        "記憶體擴充性受限",
+        "機身運作時的散熱風扇音量需留意"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-fs6806x",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "FS6806X",
+      "name": "ASUSTOR 華芸 FS6806X NAS 網路儲存伺服器",
+      "tagline": "全快閃記憶體架構，搭載 DDR5 與 10GbE 打造疾速備份新境界。",
+      "buyingTip": "專為全 SSD 高速存取設計，適合高頻率讀寫與虛擬化應用的專業用戶。",
+      "msrp_twd": 34980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 6,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "採用高效 DDR5-4800 記憶體",
+        "具備 10GbE 高速傳輸與 USB4 支援"
+      ],
+      "cons": [
+        "僅支援 SSD 槽位，單容量成本較高",
+        "機身定位較為小眾專業"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as6704tv2",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS6704Tv2",
+      "name": "ASUSTOR 華芸 AS6704Tv2 4Bay SSD NAS網路儲存伺服器",
+      "tagline": "結合傳統硬碟與 M.2 SSD 插槽，雙 5GbE 飆速再起。",
+      "buyingTip": "適合需要大容量同時追求快取加速與高速網路的進階玩家。",
+      "msrp_twd": 34599,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 4,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 4 個 M.2 PCIe 3.0 SSD 插槽",
+        "雙 5GbE 網路埠提供優異傳輸效能"
+      ],
+      "cons": [
+        "定價偏高",
+        "需額外投資 M.2 SSD 才能發揮最大效能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as6706t-v2",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS6706Tv2",
+      "name": "ASUSTOR 華芸 AS6706Tv2 創作者系列 6Bay NAS 網路儲存伺服器",
+      "tagline": "升級雙 5GbE 高速傳輸的創作者專用 6Bay NAS",
+      "buyingTip": "適合需要高速區域網路傳輸與多硬碟擴充的專業團隊",
+      "msrp_twd": 29999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 6,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具備 6Bay 大容量硬碟擴充能力",
+        "支援高速網路連接埠與網路喚醒"
+      ],
+      "cons": [
+        "價格帶較高",
+        "體積較大需要足夠擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-fs6812x",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "FS6812X",
+      "name": "ASUSTOR 華芸 FS6812X 全快閃 NAS 網路儲存伺服器",
+      "tagline": "頂級 16GB ECC 記憶體搭配雙 10GbE 與 USB4，極速備份首選",
+      "buyingTip": "專為專業影音創作者打造的高階全快閃儲存方案",
+      "msrp_twd": 52980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": null,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "搭載 16GB DDR5 ECC 高效記憶體",
+        "配備雙 10GbE 網路埠與 USB4 介面"
+      ],
+      "cons": [
+        "價格昂貴，適合企業或專業工作室",
+        "未明確標示傳統硬碟槽規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as6804t",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS6804T",
+      "name": "ASUSTOR 華芸 AS6804T 4Bay NAS 網路儲存伺服器",
+      "tagline": "16GB DDR5 搭配雙 10GbE 與雙 5GbE，極致效能 4Bay 機種",
+      "buyingTip": "適合需要大容量且追求極限網速的高階使用者",
+      "msrp_twd": 47980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 4,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "內建 16GB ECC DDR5 記憶體",
+        "支援 10GbE 及 5GbE 多重高速網路孔"
+      ],
+      "cons": [
+        "售價偏高",
+        "體積與散熱需求較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-as1102tl",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "AS1102TL",
+      "name": "ASUSTOR 華芸 AS1102TL 2Bay NAS 網路儲存伺服器",
+      "tagline": "高性價比入門首選，支援 4K 影片流暢轉碼",
+      "buyingTip": "適合預算有限且主要用於檔案備份與基礎影音串流的入門族群",
+      "msrp_twd": 4888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "入手價格親民，CP 值高",
+        "支援 4K 影片硬體轉碼"
+      ],
+      "cons": [
+        "僅配備 1Gbps 網路孔",
+        "記憶體固定無法擴充且容量較小"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asustor-fs6712x",
+      "categoryId": "nas",
+      "brand": "ASUSTOR 華芸",
+      "model": "FS6712X",
+      "name": "ASUSTOR 華芸 FS6712X 12Bay SSD NAS 網路儲存伺服器",
+      "tagline": "12 個 M.2 槽與 10GbE 高速傳輸，打造巨量快閃儲存空間",
+      "buyingTip": "適合極度要求讀寫速度與巨量 SSD 儲存空間的企業級應用",
+      "msrp_twd": 29980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": null,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": 12,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "提供高達 12 個 M.2 NVMe SSD 插槽",
+        "內建 10GbE 高速網路傳輸能力"
+      ],
+      "cons": [
+        "完全依賴 M.2 SSD，建置成本高",
+        "需注意長時間運作下的廢熱處理"
       ],
       "links": {
         "shopee": null,

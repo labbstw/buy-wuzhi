@@ -1,6 +1,6 @@
 {
   "categoryId": "routers",
-  "lastUpdated": "2026-12-18T23:41:13+08:00",
+  "lastUpdated": "2026-12-19T10:46:00+08:00",
   "products": [
     {
       "id": "asus-rt-be88u",
@@ -546,34 +546,34 @@
       "id": "asus-rt-be58-go",
       "categoryId": "routers",
       "brand": "ASUS 華碩",
-      "model": "RT-BE58 Go",
-      "name": "ASUS 華碩 RT-BE58 Go 雙頻 WiFi 7 迷你型路由器",
-      "tagline": "輕巧可攜式雙頻 WiFi 7 路由器，支援全方位 VPN 與三模連線",
-      "buyingTip": "非常適合出差差旅、商旅住宿以及需要跨國 VPN 連線的使用者",
+      "model": "RT-BE58GO",
+      "name": "ASUS 華碩 RT-BE58GO 雙頻 WiFi 7 迷你型路由器",
+      "tagline": "小巧便攜的 Wi-Fi 7 路由器，支援全方位 VPN",
+      "buyingTip": "適合租屋族、商旅人士或小空間的高效能連線需求。",
       "msrp_twd": 3299,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "wifi_standard": "Wi-Fi 7",
         "has_6ghz": false,
         "max_lan_gbps": 2.5,
-        "mesh_support": true,
+        "mesh_support": null,
         "warranty_years": 3
       },
       "pros": [
-        "機身小巧便攜，具備攜帶、工作與家用三種模式",
-        "配備 2.5G WAN 連接埠並支援 USB 手機熱點分享"
+        "體積迷你具備可攜式設計",
+        "支援最新 Wi-Fi 7 雙頻規格"
       ],
       "cons": [
-        "雙頻規格無 6GHz 頻段",
-        "天線為內建設計，大坪數覆蓋能力較有限"
+        "雙頻規格未包含 6GHz 頻段",
+        "天線為內置式，覆蓋範圍有限"
       ],
       "links": {
         "shopee": null,
@@ -861,20 +861,20 @@
       "id": "asus-rt-be58u-v2",
       "categoryId": "routers",
       "brand": "ASUS 華碩",
-      "model": "RT-BE58U V2",
-      "name": "ASUS 華碩 RT-BE58U V2 雙頻 WiFi 7 可擴充路由器",
-      "tagline": "實惠升級 WiFi 7 首選，智慧 AiMesh 輕鬆掃除死角",
-      "buyingTip": "適合想要體驗 WiFi 7 新技術且已有 AiMesh 設備欲擴充的家庭",
+      "model": "RT-BE58U-V2",
+      "name": "ASUS 華碩 RT-BE58U-V2 BE3600 AiMesh 雙頻WiFi 7 無線Gigabit路由器",
+      "tagline": "華碩平價 Wi-Fi 7 路由器，支援靈活的 AiMesh 擴充",
+      "buyingTip": "適合信任華碩品牌、想建構 Wi-Fi 7 AiMesh 系統的家庭。",
       "msrp_twd": 3999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "wifi_standard": "Wi-Fi 7",
         "has_6ghz": false,
@@ -883,12 +883,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "支援 Smart AiMesh，串接擴充極為便利",
-        "價格平實即可入手 WiFi 7 世代機型"
+        "支援 AiMesh 可輕鬆擴充網路範圍",
+        "具備 MLO 多重連接與 2.5G 連接埠"
       ],
       "cons": [
-        "僅為雙頻規格，不含 6GHz 頻段",
-        "多裝置高負載下的總吞吐量不及三頻高階機型"
+        "雙頻配置缺少 6GHz 頻段",
+        "價格比傳統 Wi-Fi 6 略高一些"
       ],
       "links": {
         "shopee": null,
@@ -1582,7 +1582,7 @@
     {
       "id": "mercusys-mr27be",
       "categoryId": "routers",
-      "brand": "Mercusys",
+      "brand": "Mercusys 水星",
       "model": "MR27BE",
       "name": "Mercusys 水星 MR27BE WiFi 7 BE3600 雙頻 2.5G 路由器",
       "tagline": "超高CP值的 Wi-Fi 7 入門首選神器",
@@ -1611,6 +1611,1860 @@
       "cons": [
         "品牌知名度與高階功能不及旗艦品牌",
         "雙頻設計且未搭載 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-x50",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco X50",
+      "name": "TP-Link Deco X50 AX3000 真Mesh雙頻無線網路WiFi 6路由器",
+      "tagline": "全球市佔率第一，AI 智慧漫遊的 Mesh 路由器首選",
+      "buyingTip": "適合大坪數、透天厝或有多房隔間需要無縫漫遊的使用者。",
+      "msrp_twd": 2999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/Deco_X50_Pro(3-pack)_Overview_normal_20230323091138k.png",
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "AI 智慧漫遊技術，走到哪連到哪",
+        "設定簡單且具備中文 App 管理介面"
+      ],
+      "cons": [
+        "有線網路孔最高僅支援 1Gbps",
+        "不支援最新的 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/deco-x50-pro/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "d-r95",
+      "categoryId": "routers",
+      "brand": "D-Link 友訊",
+      "model": "R95",
+      "name": "D-Link 友訊 R95 BE9500 Wi-Fi 7 三頻無線路由器",
+      "tagline": "支援 Wi-Fi 7 與 MLO 多重連接的高效能三頻路由器",
+      "buyingTip": "適合追求極速、多設備同時高負載連線的科技玩家。",
+      "msrp_twd": 5999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援新一代 Wi-Fi 7 與三頻效能",
+        "具備多重連接模式 (MLO) 提升穩定度"
+      ],
+      "cons": [
+        "價格相對一般 Wi-Fi 6 機型高",
+        "終端設備需支援 Wi-Fi 7 才能發揮全力"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-rbe772",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "RBE772",
+      "name": "Netgear Orbi BE11000 三頻 WiFi7 Mesh 延伸系統",
+      "tagline": "大坪數網路救星，旗艦級三頻 WiFi 7 Mesh 延伸系統",
+      "buyingTip": "預算充足且需要跨樓層、大坪數頂級網速覆蓋的豪宅首選。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "頂級 BE11000 三頻 Wi-Fi 7 效能",
+        "強大的跨樓層無縫漫遊與資安防護"
+      ],
+      "cons": [
+        "價格昂貴，入手門檻高",
+        "體積相對較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mercusys-mr60x",
+      "categoryId": "routers",
+      "brand": "Mercusys 水星",
+      "model": "MR60X",
+      "name": "Mercusys 水星 MR60X AX1500 Gigabit 雙頻 WiFi 6 無線網路路由器 3入組",
+      "tagline": "高 CP 值的 Wi-Fi 6 三入組，輕鬆達成全屋覆蓋",
+      "buyingTip": "適合預算有限但希望升級 Wi-Fi 6 與 Mesh 覆蓋的精打細算族群。",
+      "msrp_twd": 2277,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "三入組價格極具競爭力",
+        "支援 EasyMesh 與 WPA3 安全加密"
+      ],
+      "cons": [
+        "最高速僅 AX1500 適合一般光纖網路",
+        "連接埠速率僅 1Gbps"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-ax3000t",
+      "categoryId": "routers",
+      "brand": "Xiaomi 小米",
+      "model": "AX3000T",
+      "name": "Xiaomi 小米 路由器 AX3000T",
+      "tagline": "平價全速 Wi-Fi 6，小資族的效能首選",
+      "buyingTip": "租屋族或小資族升級 Wi-Fi 6 的高性價比入門選擇。",
+      "msrp_twd": 1199,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "價格極為親民，入手無負擔",
+        "雙核心處理器搭配 3000Mbps 速率"
+      ],
+      "cons": [
+        "原廠保固期較短",
+        "不支援 6GHz 頻段與高階有線孔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-radix-axe6600",
+      "categoryId": "routers",
+      "brand": "MSI 微星",
+      "model": "RadiX AXE6600",
+      "name": "MSI 微星 RadiX AXE6600 WiFi 6E Tri-Band Gaming Router 三頻電競路由器",
+      "tagline": "為遊戲玩家打造的三頻 Wi-Fi 6E 電競路由器",
+      "buyingTip": "適合重度線上遊戲玩家及擁有 Wi-Fi 6E 支援裝置的使用者。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6E",
+        "has_6ghz": true,
+        "max_lan_gbps": 2.5,
+        "mesh_support": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援干擾較少的 6GHz 頻段",
+        "具備 AI QoS 與獨特電競外型設計"
+      ],
+      "cons": [
+        "外型較為張揚不適合簡約裝潢",
+        "不支援 Mesh 網狀組網功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "cudy-wr3600",
+      "categoryId": "routers",
+      "brand": "Cudy",
+      "model": "WR3600",
+      "name": "cudy WR3600 BE3600 Wi-Fi 7 雙頻無線路由器",
+      "tagline": "平價體驗 Wi-Fi 7 飆速快感的雙頻路由器",
+      "buyingTip": "適合想用極低預算嚐鮮 Wi-Fi 7 與 4K-QAM 技術的玩家。",
+      "msrp_twd": 2290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "市場少見的高性價比 Wi-Fi 7 機型",
+        "支援 MLO 雙頻穩定同步與 2.5G 有線孔"
+      ],
+      "cons": [
+        "品牌知名度相對主流大廠低",
+        "不支援 6GHz 頻段與 Mesh"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-wrx560",
+      "categoryId": "routers",
+      "brand": "Synology 群暉",
+      "model": "WRX560",
+      "name": "Synology 群暉科技 WRX560 AX3000 雙頻 Wi-Fi 6 Mesh路由器",
+      "tagline": "搭載強大 SRM 系統，兼具網管與高效能的 Wi-Fi 6 路由器",
+      "buyingTip": "適合對網路安全性、家長監控與進階流量管理有高要求的進階用戶。",
+      "msrp_twd": 6899,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "強大的 Synology Router Manager (SRM) 作業系統",
+        "支援 Threat Prevention 與 VLAN 網路分割"
+      ],
+      "cons": [
+        "以 Wi-Fi 6 AX3000 規格而言售價偏高",
+        "外型較為商務風格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-archer-be600",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Archer BE600",
+      "name": "TP-Link Archer BE600 BE9700 三頻 Wi-Fi 7 路由器",
+      "tagline": "9.7 Gbps 三頻 Wi-Fi 7 路由器，支援 10G 有線連接與 MLO 技術。",
+      "buyingTip": "適合追求極速 Wi-Fi 7 體驗且具備 10G 網通設備的進階家庭或工作室。",
+      "msrp_twd": 6999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/Archer_BE9700_US_1.6_overview_01_normal_20250417031948z.jpg",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援最新的 Wi-Fi 7 標準與 MLO 多重連接操作",
+        "配備 10G 有線連接埠，傳輸速度極快"
+      ],
+      "cons": [
+        "價格相對一般 Wi-Fi 6 路由器高",
+        "體積與外接天線較佔空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/archer-be600/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-be22",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco BE22",
+      "name": "TP-Link Deco BE22 BE3600 Mesh WiFi 7 無線路由器《三入組》",
+      "tagline": "最新 Wi-Fi 7 BE3600 三入組 Mesh 路由器，全面提升大坪數覆蓋率。",
+      "buyingTip": "適合大坪數或透天厝，需要全屋無縫 Wi-Fi 7 覆蓋的用戶。",
+      "msrp_twd": 6499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/Deco_BE22_JP_1.0_overview_3-pack_normal_20250126033026s.png",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "三入組提供極佳的透天與大坪數訊號覆蓋",
+        "支援無線和有線回程，降低延遲"
+      ],
+      "cons": [
+        "有線孔最高速率僅 1Gbps",
+        "未搭載 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/deco-be22/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "d-g572",
+      "categoryId": "routers",
+      "brand": "D-Link 友訊",
+      "model": "G572",
+      "name": "D-Link 友訊 G572 5G NR Wi-Fi 7 BE7200 無線路由器",
+      "tagline": "結合 5G 行動網路與 Wi-Fi 7 BE7200 的室內型雙頻路由器。",
+      "buyingTip": "適合需要 5G SIM 卡備援或無法牽固定寬頻網路的營業場所或特殊環境。",
+      "msrp_twd": 16999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援 5G 行動網路與 4G SIM 卡隨插即用",
+        "具備網際網路自動備援功能"
+      ],
+      "cons": [
+        "單價偏高",
+        "不支援 Mesh 網狀組網"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-wax214-v2",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "WAX214 v2",
+      "name": "Netgear 網件 WAX214 v2 AX1800 WiFi 6 商用雙頻無線AP",
+      "tagline": "支援 PoE 供電與多 SSID 功能的 AX1800 商用無線 AP。",
+      "buyingTip": "適合小型辦公室或商業空間架設多重安全無線網路。",
+      "msrp_twd": 5985,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 PoE 供電，安裝佈線更靈活",
+        "具備四組 SSID 功能，便於權限管理"
+      ],
+      "cons": [
+        "僅具備 1Gbps 有線連接埠",
+        "主要為商用設計，家用功能較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mercusys-mr80x",
+      "categoryId": "routers",
+      "brand": "Mercusys 水星",
+      "model": "MR80X",
+      "name": "Mercusys 水星網路 MR80X AX3000 Gigabit 雙頻 WiFi 6 無線網路路由器",
+      "tagline": "超高 CP 值的 AX3000 雙頻 Wi-Fi 6 無線路由器。",
+      "buyingTip": "預算有限但想升級 Wi-Fi 6 高速網路的租屋族或小家庭首選。",
+      "msrp_twd": 1599,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "價格極具競爭力，CP 值高",
+        "提供 3000Mbps 的 Wi-Fi 6 傳輸速度"
+      ],
+      "cons": [
+        "不支援 Mesh 網狀組網擴充",
+        "有線孔速率僅支援 1Gbps"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-be19000-pro",
+      "categoryId": "routers",
+      "brand": "Xiaomi 小米",
+      "model": "BE19000 Pro",
+      "name": "Xiaomi 小米 BE19000 Pro 三頻雙 10G 路由器",
+      "tagline": "頂規三頻 Wi-Fi 7 路由器，搭載雙 10G 乙太網路連接埠。",
+      "buyingTip": "適合擁有 NAS 或極高速光纖網路的大型極客家庭。",
+      "msrp_twd": 11999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "三頻超高速無線效能搭配 12 支訊號放大器",
+        "雙 10G 乙太網路連接埠滿足極速傳輸需求"
+      ],
+      "cons": [
+        "體積龐大且價格較高",
+        "部分地區保固與維修依循小米在地規範"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-archer-ax72",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Archer AX72",
+      "name": "TP-Link Archer AX72 Wi-Fi 6 AX5400 雙頻路由器",
+      "tagline": "高效能 AX5400 雙頻 Wi-Fi 6 路由器，支援 EasyMesh 與 MOD。",
+      "buyingTip": "適合一般家庭需要穩定涵蓋 60 坪與連接多台設備的中大型空間。",
+      "msrp_twd": 2888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/overview_1_normal_20221208073854e.jpg",
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 EasyMesh 方便後續組網擴充",
+        "內建 QoS 流量管理與家長監護功能"
+      ],
+      "cons": [
+        "有線孔速率僅 1Gbps",
+        "不支援 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/archer-ax72-pro/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-x50-outdoor",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco X50-Outdoor",
+      "name": "TP-Link Deco X50-Outdoor Wi-Fi 6 AX3000 戶外防水 Mesh 路由器",
+      "tagline": "具備 IP65 防水防塵與 PoE 供電的戶外專用 Mesh 路由器。",
+      "buyingTip": "適合庭院、戶外營業場所或跨棟透天需要延伸 Wi-Fi 訊號的場景。",
+      "msrp_twd": 2999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/Deco-X50-outdoor-F-cmyk_normal_20230128021923b.png",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具備 IP65 防水防塵，專為戶外環境設計",
+        "支援 PoE 供電，佈線更具彈性且可與其他 Deco 型號串聯"
+      ],
+      "cons": [
+        "單機戶外定位，無內建豐富的多網孔配置",
+        "最高有線速率僅 1Gbps"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/deco-x50-outdoor/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "d-s15",
+      "categoryId": "routers",
+      "brand": "D-Link 友訊",
+      "model": "S15",
+      "name": "D-Link 友訊 S15 AX1500 Gigabit Wi-Fi 6 無線路由器",
+      "tagline": "平價入門 Wi-Fi 6 選擇，輕鬆升級高速無線網路",
+      "buyingTip": "適合小資族或小坪數空間升級 Wi-Fi 6 使用。",
+      "msrp_twd": 1199,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 Wi-Fi 6 高速傳輸",
+        "提供 3 年原廠保固"
+      ],
+      "cons": [
+        "有線網路僅支援 1 Gbps",
+        "無線速率較基本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-wbe710",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "WBE710",
+      "name": "Netgear 網件 WBE710 BE9400 三頻 WiFi 7 POE商用雙頻無線AP",
+      "tagline": "支援 POE 供電的商用級 Wi-Fi 7 無線基地台",
+      "buyingTip": "適合重視網路穩定度與安全性之商辦環境。",
+      "msrp_twd": 19950,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 2.5,
+        "mesh_support": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "支援最新 Wi-Fi 7 三頻技術",
+        "提供長達 5 年原廠保固"
+      ],
+      "cons": [
+        "價格偏高，主要針對商用市場",
+        "需搭配相容之 POE 設備或交換器"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mercusys-mr47be",
+      "categoryId": "routers",
+      "brand": "Mercusys 水星",
+      "model": "MR47BE",
+      "name": "Mercusys 水星 MR47BE BE9300 2.5Gbps Gigabit 三頻 Wi-Fi 7 路由器",
+      "tagline": "高性價比三頻 Wi-Fi 7 路由器，搭載 2.5G 連接埠",
+      "buyingTip": "追求極致網速與多重 2.5G 有線擴充的高 CP 值首選。",
+      "msrp_twd": 4999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 2.5,
+        "mesh_support": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "配備 4 個 2.5G 連接埠",
+        "支援三頻 Wi-Fi 7 飆網體驗"
+      ],
+      "cons": [
+        "品牌知名度相對一線大廠略低",
+        "外型體積較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-be85",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco BE85",
+      "name": "TP-Link Deco BE85 BE22000 完整家庭 Mesh WiFi 7 三頻網狀路由器系統",
+      "tagline": "頂級三頻 Wi-Fi 7 Mesh 系統，全屋無死角超高速覆蓋",
+      "buyingTip": "適合大坪數、透天厝或追求極致無縫漫遊的高階使用者。",
+      "msrp_twd": 17999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 320 MHz 頻道與 6GHz 頻段",
+        "具備最高 10Gbps 有線連接能力"
+      ],
+      "cons": [
+        "單入價格昂貴",
+        "體積較為笨重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-orbi-rbe973s",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "Orbi RBE973S",
+      "name": "Netgear 網件 Orbi RBE973S BE27000 四頻 WiFi 7 Mesh 延伸系統",
+      "tagline": "旗艦級四頻 Wi-Fi 7 Mesh 系統，極致穩定與效能",
+      "buyingTip": "適合預算無上限、追求頂級商用或豪宅級無縫網路體驗的買家。",
+      "msrp_twd": 66570,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "獨家專利四頻技術極度穩定",
+        "跨樓層漫遊無縫切換"
+      ],
+      "cons": [
+        "價格極高，一般家庭難以入手",
+        "佔用空間較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-archer-be225",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Archer BE225",
+      "name": "TP-Link Archer BE225 WiFi 7 BE3600 雙頻 2.5G 路由器",
+      "tagline": "親民價格體驗 Wi-Fi 7 高速與低延遲新世代",
+      "buyingTip": "具備 2.5G WAN 埠與 MLO 技術，適合升級光世代高速網路的日常家庭。",
+      "msrp_twd": 2599,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援最新 Wi-Fi 7 及 MLO 技術",
+        "配備 2.5G 網路連接埠"
+      ],
+      "cons": [
+        "不支援 6GHz 頻段",
+        "單台覆蓋範圍有限，大坪數需搭配 Mesh"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-x20",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco X20",
+      "name": "TP-Link Deco X20 Wi-Fi 6 AX1800 雙頻 Mesh 路由器 (1入組)",
+      "tagline": "全屋無縫覆蓋的入門 Wi-Fi 6 Mesh 好選擇",
+      "buyingTip": "若透天厝或大坪數需要全屋零死角，可透過 Deco 全系列擴充串聯。",
+      "msrp_twd": 2490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "設定簡單且支援 AI 無縫漫遊",
+        "支援不分主副機與 Deco 家族混搭"
+      ],
+      "cons": [
+        "連接埠僅支援 1Gbps",
+        "Wi-Fi 規格為 AX1800，極速表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-rs100",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "RS100",
+      "name": "Netgear 夜鷹 NIGHTHAWK RS100 BE3600 雙頻 WiFi 7 分享器",
+      "tagline": "夜鷹系列 Wi-Fi 7 入門高效能無線路由器",
+      "buyingTip": "擁有 2.5G WAN 埠，能滿足高速光纖寬頻的傳輸需求。",
+      "msrp_twd": 3499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援 Wi-Fi 7 雙倍頻寬技術",
+        "2.5G WAN 埠口對應高速寬頻"
+      ],
+      "cons": [
+        "未明確標示原廠保固年限",
+        "不支援 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mercusys-halo-h80x",
+      "categoryId": "routers",
+      "brand": "Mercusys 水星",
+      "model": "Halo H80X",
+      "name": "Mercusys 水星 Halo H80X Wi-Fi 6 AX3000 Mesh 路由器 (3入組)",
+      "tagline": "大坪數高 CP 值的 Wi-Fi 6 全屋網狀系統",
+      "buyingTip": "三入組大範圍覆蓋透天厝，預算有限又想用 Wi-Fi 6 Mesh 的好選擇。",
+      "msrp_twd": 5499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "三入組超高覆蓋面積達 200 坪",
+        "具備波束成形與 BSS 色彩干擾抑制"
+      ],
+      "cons": [
+        "有線孔僅支援 1Gbps",
+        "不支援最新的 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-archer-ge400",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Archer GE400",
+      "name": "TP-Link Archer GE400 WiFi 7 雙頻 BE6500 電競路由器",
+      "tagline": "專為玩家打造的雙 2.5G Wi-Fi 7 電競路由器",
+      "buyingTip": "具備專屬遊戲加速與酷炫外型，適合重度手遊與 PC 玩家。",
+      "msrp_twd": 4999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "雙 2.5G 連接埠與賽車風 RGB 燈效",
+        "內建 Turbo 遊戲加速降低延遲"
+      ],
+      "cons": [
+        "體積較一般路由器龐大",
+        "無 6GHz 頻段配置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-be25-outdoor",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco BE25-Outdoor",
+      "name": "TP-Link Deco BE25-Outdoor Wi-Fi 7 BE5000 雙頻 2.5G 真 Mesh 路由器",
+      "tagline": "戶外防水 Wi-Fi 7 雙2.5G Mesh 路由器，全屋訊號無死角",
+      "buyingTip": "適合有戶外空間或透天外牆延伸網狀組網需求的用戶。",
+      "msrp_twd": 3999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援最新 Wi-Fi 7 與 MLO 技術",
+        "具備雙 2.5G 有線連接埠",
+        "戶外防水設計，串聯彈性高"
+      ],
+      "cons": [
+        "僅為雙頻規格，無專用 6GHz 回程",
+        "單入組定位偏向延伸擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-rs600",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "RS600",
+      "name": "Netgear 網件 夜鷹 Nighthawk RS600 BE18000 三頻 WiFi 7 旗艦級分享器",
+      "tagline": "頂規硬體與旗艦效能，解鎖 Wi-Fi 7 三頻飆速新體驗",
+      "buyingTip": "適合預算充足、追求極致網速與多裝置高負載的大坪數或 SOHO 環境。",
+      "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援最新 Wi-Fi 7 三頻技術，飆速高達 18Gbps",
+        "搭載 2G 四核心 CPU，高負載下穩定不熱當"
+      ],
+      "cons": [
+        "單機價格較高，需衡量實際設備支援度",
+        "體積與外型較具存在感"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-archer-nx505",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Archer NX505",
+      "name": "TP-Link Archer NX505 Wi-Fi 6 雙頻 AX3000 5G/4G無線路由器",
+      "tagline": "插卡即用支援 5G 高速行動網路，完美對應多裝置與彈性場景",
+      "buyingTip": "適合租屋族、辦公室備援或無法牽固定網路的場所使用。",
+      "msrp_twd": 7999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/Archer_NX500_EU_2.0_overview_normal_20260210061609l.png",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援台灣三大電信 5G/4G SIM卡，插卡即用",
+        "支援 EasyMesh 網狀組網與 QoS 流量管理"
+      ],
+      "cons": [
+        "價格比一般純有線路由器稍高",
+        "行動網路速度受限於當地基地台訊號狀況"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/archer-nx505/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-be77",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco BE77",
+      "name": "TP-Link Deco BE77 Wi-Fi 7 BE17000 三頻 10G 真Mesh路由器 (3入組)",
+      "tagline": "AI 全屋無縫漫遊，透天大坪數首選的 10G Wi-Fi 7 Mesh 系統",
+      "buyingTip": "推薦給大坪數、透天厝或有光世代 10G 寬頻需求的高階使用者。",
+      "msrp_twd": 20999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/listpage3-pack_normal_20250724075213z.png",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "10G 連接埠對應超高速光世代網路",
+        "MLO 多重連接模式帶來低延遲與穩定漫遊"
+      ],
+      "cons": [
+        "整組價格帶較高",
+        "佔用較多擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/deco-be77/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "d-dbr-560",
+      "categoryId": "routers",
+      "brand": "D-Link 友訊",
+      "model": "DBR-560",
+      "name": "D-Link 友訊 DBR-560 AX6000 Wi-Fi 6 SOHO無線路由器",
+      "tagline": "360度全面覆蓋與豐富 VPN 支援，SOHO 族的理想高效能選擇",
+      "buyingTip": "適合遠距辦公、小型工作室需要多重安全遠端連線的使用者。",
+      "msrp_twd": 5999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援高達 10 個安全可靠的遠端 VPN 網路連線",
+        "先進天線設計提供 360 度全面覆蓋"
+      ],
+      "cons": [
+        "不支援最新的 6GHz 頻段",
+        "未強調內建 Mesh 擴充彈性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-rbe970b",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "RBE970B",
+      "name": "Netgear 網件 Orbi RBE970B BE27000 四頻 WiFi 7 Mesh 延伸系統衛星 (騎士黑)",
+      "tagline": "旗艦級四頻 Wi-Fi 7 Mesh 衛星，頂級覆蓋絕不降速",
+      "buyingTip": "適合擁有超大坪數豪宅、頂級別墅並已採購 Orbi 主機的擴充需求。",
+      "msrp_twd": 24900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "美國獨家專利四頻技術，延伸訊號絕對不降速",
+        "單台即可提供高達 92 坪的超強覆蓋範圍"
+      ],
+      "cons": [
+        "單機價格極高，建置成本昂貴",
+        "需搭配同系列主機使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mercusys-halo-h25be",
+      "categoryId": "routers",
+      "brand": "Mercusys 水星",
+      "model": "Halo H25BE",
+      "name": "Mercusys 水星 Halo H25BE Wi-Fi 7 雙頻 BE3600 全1G埠 真Mesh路由器 (3入組)",
+      "tagline": "高CP值的 Wi-Fi 7 全屋網狀系統，輕鬆實現大空間無縫漫遊",
+      "buyingTip": "推薦給想用實惠預算體驗 Wi-Fi 7 與 Mesh 無縫覆蓋的中大型家庭。",
+      "msrp_twd": 6699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "高通四核心處理器，支援 MLO 多頻並行更穩定",
+        "3入組價格親民，覆蓋範圍達 200 坪"
+      ],
+      "cons": [
+        "有線網路連接埠僅支援 1Gbps",
+        "雙頻規格未包含 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-archer-be400",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Archer BE400",
+      "name": "TP-Link Archer BE400 Wi-Fi 7 BE6500 雙頻 2.5 Gigabit 無線網路路由器",
+      "tagline": "高CP值入門 Wi-Fi 7 路由器，流暢支援 4K/8K 串流",
+      "buyingTip": "適合想升級 Wi-Fi 7 但預算有限的家庭用戶。",
+      "msrp_twd": 4399,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/Archer_BE6500_US_1.0_overview_01_normal_20240704032045h.png",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "價格親民的 Wi-Fi 7 機種",
+        "外接 6 天線訊號涵蓋範圍廣",
+        "支援 2.5G 有線連接埠"
+      ],
+      "cons": [
+        "雙頻配置無 6GHz 頻段",
+        "體積較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/archer-be400/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-orbi-rbe973sb",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "Orbi RBE973SB",
+      "name": "Netgear 網件 Orbi RBE973SB BE27000 四頻 Wi-Fi 7 Mesh 延伸系統 (1主機+2衛星)",
+      "tagline": "旗艦級四頻 Wi-Fi 7 Mesh 系統，極致無縫漫遊體驗",
+      "buyingTip": "適合超大坪數、豪宅或追求頂級網路效能與多裝置連線的頂端用戶。",
+      "msrp_twd": 66570,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "美國獨家專利四頻技術與專用無線回程",
+        "支援高達 10G 有線連接埠",
+        "多人連線極度穩定流暢"
+      ],
+      "cons": [
+        "價格非常高昂",
+        "體積偏大且佔空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mercusys-halo-h27be",
+      "categoryId": "routers",
+      "brand": "Mercusys 水星",
+      "model": "Halo H27BE",
+      "name": "Mercusys 水星 Halo H27BE Wi-Fi 7 雙頻 BE3600 2.5G 3入組 Mesh 路由器",
+      "tagline": "大坪數透天厝首選，Wi-Fi 7 雙頻高速網狀系統",
+      "buyingTip": "適合多樓層透天或大坪數需要大範圍無縫漫遊的家庭。",
+      "msrp_twd": 5699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "3入組高覆蓋率達 200 坪",
+        "搭載 2.5G 連接埠突破 1G 網速限制",
+        "支援 MLO 多重連接技術"
+      ],
+      "cons": [
+        "雙頻規格無 6GHz 頻段",
+        "高負載下雙頻回程可能分掉部分無線頻寬"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-archer-ge800",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Archer GE800",
+      "name": "TP-Link Archer GE800 Wi-Fi 7 BE19000 三頻電競路由器",
+      "tagline": "頂級三頻電競路由器，雙 10G 埠與四重遊戲加速",
+      "buyingTip": "適合重度電競玩家、實況主及追求極致網速的高階科技愛好者。",
+      "msrp_twd": 16999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/Archer_GE800_02_normal_20240629052455i.png",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "雙 10G 埠與 2.5G 遊戲專用埠",
+        "三頻 Wi-Fi 7 總速率高達 BE19000",
+        "炫彩 RGB 燈效與專屬遊戲加速面板"
+      ],
+      "cons": [
+        "機身龐大且外型張揚",
+        "價格較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/archer-ge800/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tp-deco-x50-poe",
+      "categoryId": "routers",
+      "brand": "TP-Link",
+      "model": "Deco X50-PoE",
+      "name": "TP-Link Deco X50-PoE Wi-Fi 6 AX3000 雙頻 2.5G Mesh 路由器 (3入組)",
+      "tagline": "支援 PoE 供電與壁掛吸頂安裝的彈性 Wi-Fi 6 Mesh 系統",
+      "buyingTip": "適合裝潢有預留網路線、希望簡化電源線佈局的商辦或質感住宅。",
+      "msrp_twd": 7999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://static.tp-link.com/upload/image-header/PNG-3_normal_20231213093711z.png",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "支援 PoE 網路線供電，擺脫插座限制",
+        "可壁掛或吸頂安裝，美觀不佔空間",
+        "具備 2.5G 有線連接埠"
+      ],
+      "cons": [
+        "僅支援 Wi-Fi 6 標準",
+        "若無 PoE 交換器仍需使用隨附變壓器"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.tp-link.com/tw/support/download/deco-x50-poe/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "d-dbr-330-g",
+      "categoryId": "routers",
+      "brand": "D-Link 友訊",
+      "model": "DBR-330-G",
+      "name": "D-Link 友訊 DBR-330-G 5G NR AX3000 Wi-Fi 6 無線路由器",
+      "tagline": "行動辦公與行動聯網利器，內建大容量電池的 5G 行動路由器",
+      "buyingTip": "適合經常需要行動辦公、展場臨時網路或偏遠地區備援網路的用戶。",
+      "msrp_twd": 14999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援 5G 行動網路高速連線",
+        "內建 5260mAh 充電電池提供長效續航",
+        "台灣製造且內建 VPN Client"
+      ],
+      "cons": [
+        "單機價格偏高",
+        "有線孔速率僅支援 1Gbps"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "netgear-orbi-rbe373",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "Orbi RBE373",
+      "name": "Netgear 網件 Orbi RBE373 BE5000 雙頻 Wi-Fi 7 Mesh 延伸系統 (路由器+2衛星)",
+      "tagline": "大容量記憶體加持，穩定高效的 Wi-Fi 7 Mesh 系統",
+      "buyingTip": "適合想要體驗 Netgear 穩定品質與 Wi-Fi 7 效能的智慧家庭用戶。",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "內建 1GB 記憶體，多工處理流暢",
+        "App 設定簡單易上手",
+        "Orbi 系列連線穩定度口碑良好"
+      ],
+      "cons": [
+        "有線連接埠僅支援 1Gbps",
+        "雙頻規格無專用 6GHz 回程"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mercusys-mr25be",
+      "categoryId": "routers",
+      "brand": "Mercusys 水星",
+      "model": "MR25BE",
+      "name": "Mercusys 水星 MR25BE Wi-Fi 7 雙頻 BE3600 無線路由器",
+      "tagline": "親民好上手的 Wi-Fi 7 路由器，全 Gigabit 埠高效穩定",
+      "buyingTip": "適合預算有限但想嚐鮮 Wi-Fi 7 新技術的小資族或租屋族。",
+      "msrp_twd": 2099,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "極具競爭力的價格即可入手 Wi-Fi 7",
+        "支援 EasyMesh 擴充與 MLO 多重連接",
+        "提供原廠 3 年保固與 3 年換新"
+      ],
+      "cons": [
+        "有線連接埠僅有 1Gbps，無法完整發揮超高速光纖",
+        "雙頻規格無 6GHz 頻段支援"
       ],
       "links": {
         "shopee": null,

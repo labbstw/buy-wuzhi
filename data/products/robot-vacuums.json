@@ -1,6 +1,6 @@
 {
   "categoryId": "robot-vacuums",
-  "lastUpdated": "2026-12-19T00:00:14+08:00",
+  "lastUpdated": "2026-12-19T10:48:39+08:00",
   "products": [
     {
       "id": "roborock-qrevo-master",
@@ -1586,37 +1586,38 @@
       "categoryId": "robot-vacuums",
       "brand": "Narwal 雲鯨",
       "model": "Flow",
-      "name": "narwal 雲鯨 Flow 自游履神 熱活水履帶 AI掃拖機器人",
-      "tagline": "真雙目 AI 全智能避障感知與動態熱水洗活水履帶拖地",
-      "buyingTip": "適合重視智慧避障安全性與履帶式深度洗地清潔的家庭",
+      "name": "narwal 雲鯨 Flow《自游履神》熱活水履帶 AI掃拖機器人",
+      "tagline": "搭載活水履帶與雙目AI避障，提供高效拖地與動態熱水洗功能",
+      "buyingTip": "適合重視拖地潔淨度與自動化清洗的家庭，履帶設計清潔力強。",
       "msrp_twd": 24980,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "suction_pa": null,
-        "mop_auto_lift": null,
-        "edge_mop_arm": null,
-        "anti_tangle_brush": null,
-        "auto_empty_dust": null,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
         "hot_water_mop_wash": true,
-        "hot_air_drying": null,
+        "hot_air_drying": true,
         "ai_obstacle_avoidance": true,
         "body_height_mm": null
       },
       "pros": [
-        "搭載真雙目 AI 視覺感知，辨識與避障能力出色",
-        "活水履帶拖地結合動態熱水洗布，能持續以潔淨面拖地"
+        "真雙目AI全智能避障，辨識精準",
+        "活水履帶設計，拖地效率高且不悶臭",
+        "具備動態熱水洗拖布與熱風烘乾功能"
       ],
       "cons": [
-        "未標明最大吸力與機身高度尺寸",
-        "履帶模組結構相對傳統抹布需更留意定期維護"
+        "官方定價較高，需一定預算",
+        "機身尺寸與基站佔用空間較大"
       ],
       "links": {
         "shopee": null,
@@ -2074,6 +2075,203 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hobot-legee-q10-pro",
+      "categoryId": "robot-vacuums",
+      "brand": "HOBOT 玻妞",
+      "model": "LEGEE-Q10 PRO",
+      "name": "HOBOT 玻妞 雷姬環保壓縮掃拖地機器人旗艦版LEGEE-Q10 PRO",
+      "tagline": "獨特環保壓縮技術與自動清洗拖布，清潔無死角污水不殘留",
+      "buyingTip": "適合注重環保垃圾壓縮功能以及角落細節清潔的用戶。",
+      "msrp_twd": 19800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": null,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": false,
+        "auto_empty_dust": false,
+        "hot_water_mop_wash": false,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": null
+      },
+      "pros": [
+        "40度暖風烘乾與自動清洗拖布",
+        "輪廓洗布清潔無死角，污水回收設計佳",
+        "環保垃圾壓縮功能，減少清理頻率"
+      ],
+      "cons": [
+        "未搭載熱水洗布功能",
+        "自動集塵規格需視基站配置而定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dyson-spot-scrub-ai-rb05",
+      "categoryId": "robot-vacuums",
+      "brand": "Dyson 戴森",
+      "model": "Spot+Scrub Ai RB05",
+      "name": "Dyson 戴森 Spot+Scrub Ai RB05掃拖機器人",
+      "tagline": "結合強勁吸力與60°C熱活水洗地滾筒，精準智慧感測清潔",
+      "buyingTip": "適合戴森品牌愛好者，追求強效吸塵與硬質地板濕拖表現的消費者。",
+      "msrp_twd": 23888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": null,
+        "mop_auto_lift": true,
+        "edge_mop_arm": false,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": false,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": false,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": null
+      },
+      "pros": [
+        "60°C熱活水洗地搭配27cm超寬幅洗地滾筒",
+        "Ai智慧感測系統，精準辨識多種物品",
+        "戴森強勁吸力不衰減與環保零塵袋設計"
+      ],
+      "cons": [
+        "單機與組合價格偏高",
+        "機身高度與配件體積較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "viomi-alpha3",
+      "categoryId": "robot-vacuums",
+      "brand": "Viomi 雲米",
+      "model": "Alpha3",
+      "name": "VIOMI 雲米 AI洗烘除菌掃地機器人 Alpha3",
+      "tagline": "具備自動清洗拖布與熱風烘乾功能的全方位掃拖機器人",
+      "buyingTip": "支援自動集塵與拖布烘乾，適合預算有限又想享受免手洗便利的使用者",
+      "msrp_twd": 9999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": null,
+        "mop_auto_lift": null,
+        "edge_mop_arm": null,
+        "anti_tangle_brush": null,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": null,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": null
+      },
+      "pros": [
+        "支援自動清洗拖布與熱風烘乾",
+        "內建電解水除菌功能提升衛生"
+      ],
+      "cons": [
+        "詳細吸力與高度規格官方未明確標示",
+        "APP 生態系與後續維修需留意"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sampo-ec-w19011sbl",
+      "categoryId": "robot-vacuums",
+      "brand": "SAMPO 聲寶",
+      "model": "EC-W19011SBL",
+      "name": "SAMPO 聲寶 EC-W19011SBL 掃地機器人",
+      "tagline": "EPSON陀螺儀精準定位，智慧分區清掃",
+      "buyingTip": "適合預算有限且著重基礎自動清掃的小資族，無複雜濕拖與基站功能。",
+      "msrp_twd": 5100,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": null,
+        "mop_auto_lift": false,
+        "edge_mop_arm": false,
+        "anti_tangle_brush": false,
+        "auto_empty_dust": false,
+        "hot_water_mop_wash": false,
+        "hot_air_drying": false,
+        "ai_obstacle_avoidance": false,
+        "body_height_mm": null
+      },
+      "pros": [
+        "採用 EPSON 陀螺儀定位，路徑規劃精準",
+        "支援分區清掃與自動認路"
+      ],
+      "cons": [
+        "缺乏高階基站與自動集塵功能",
+        "無 AI 避障與先進拖地規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

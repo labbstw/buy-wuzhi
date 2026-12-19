@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-18T23:07:18+08:00",
+  "lastUpdated": "2026-12-19T10:26:02+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -1086,6 +1086,58 @@
       "cons": [
         "曲面螢幕並非所有人都能接受",
         "不支援無線充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-iphone-16e",
+      "categoryId": "smartphones",
+      "brand": "Apple 蘋果",
+      "model": "iPhone 16e",
+      "name": "Apple iPhone 16e (512G)",
+      "tagline": "搭載 A18 處理器與超 Retina XDR 螢幕，提供卓越效能與高畫質表現。",
+      "buyingTip": "追求高容量與長效更新的果粉適合選擇此款。",
+      "msrp_twd": 26590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os": "iOS",
+        "chipset": "Apple A18",
+        "ram_gb": null,
+        "storage_gb": 512,
+        "screen_size_inch": null,
+        "refresh_rate_hz": null,
+        "telephoto_lens": false,
+        "battery_mah": null,
+        "fast_charge_w": null,
+        "wireless_charging": null,
+        "ip_rating": "IP68",
+        "weight_g": null
+      },
+      "pros": [
+        "搭載效能強悍的 A18 處理器",
+        "具備 512GB 大容量儲存空間"
+      ],
+      "cons": [
+        "螢幕更新率細節未完全公布",
+        "價格相對較高"
       ],
       "links": {
         "shopee": null,

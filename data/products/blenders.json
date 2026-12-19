@@ -1,6 +1,6 @@
 {
   "categoryId": "blenders",
-  "lastUpdated": "2026-12-18T23:19:46+08:00",
+  "lastUpdated": "2026-12-19T10:39:33+08:00",
   "products": [
     {
       "id": "vitamix-e320",
@@ -22,7 +22,7 @@
       "last_updated": "2026-12-18",
       "specs": {
         "power_w": 1640,
-        "jar_capacity_l": 2.0,
+        "jar_capacity_l": 2,
         "auto_heating": false,
         "warranty_years": 7
       },
@@ -154,7 +154,7 @@
       "last_updated": "2026-12-17",
       "specs": {
         "power_w": null,
-        "jar_capacity_l": 2.0,
+        "jar_capacity_l": 2,
         "auto_heating": false,
         "warranty_years": null
       },
@@ -198,7 +198,7 @@
       "last_updated": "2026-12-18",
       "specs": {
         "power_w": 1640,
-        "jar_capacity_l": 2.0,
+        "jar_capacity_l": 2,
         "auto_heating": false,
         "warranty_years": 10
       },
@@ -242,7 +242,7 @@
       "last_updated": "2026-12-18",
       "specs": {
         "power_w": 2238,
-        "jar_capacity_l": 2.0,
+        "jar_capacity_l": 2,
         "auto_heating": false,
         "warranty_years": null
       },
@@ -377,7 +377,7 @@
       "last_updated": "2026-12-18",
       "specs": {
         "power_w": 1640,
-        "jar_capacity_l": 2.0,
+        "jar_capacity_l": 2,
         "auto_heating": false,
         "warranty_years": 10
       },
@@ -760,32 +760,32 @@
       "categoryId": "blenders",
       "brand": "Blendtec",
       "model": "885",
-      "name": "美國Blendtec高效能食物調理機 超靜音885-尊爵黑",
-      "tagline": "頂級商用級超靜音隔音罩設計，業界強悍馬力快速攪碎。",
-      "buyingTip": "適合對運轉音量有嚴格要求或商業營業用途的高階使用者。",
+      "name": "Blendtec 高效能食物調理機 超靜音885-尊爵黑",
+      "tagline": "獨家一體成型隔音罩，3.8匹業界最強馬力快速攪碎",
+      "buyingTip": "適合商業營業場所或對靜音與高效能有極致要求的專業玩家。",
       "msrp_twd": 55600,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-19",
       "specs": {
         "power_w": null,
         "jar_capacity_l": null,
         "auto_heating": false,
-        "warranty_years": 3
+        "warranty_years": null
       },
       "pros": [
-        "獨家一體成型隔音罩，攪拌更安靜",
-        "內建多達42種預設模式與快捷鍵"
+        "配備獨家隔音罩，大幅降低運作噪音",
+        "具備3.8匹馬力與高達42種預設模式"
       ],
       "cons": [
-        "售價非常高昂",
-        "體積較大需較多擺放空間"
+        "價格昂貴，入手門檻極高",
+        "機身較大，需較多擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -1390,7 +1390,7 @@
       "last_updated": "2026-12-18",
       "specs": {
         "power_w": 1500,
-        "jar_capacity_l": 2.0,
+        "jar_capacity_l": 2,
         "auto_heating": false,
         "warranty_years": null
       },
@@ -1462,33 +1462,1045 @@
       "id": "joyoung",
       "categoryId": "blenders",
       "brand": "Joyoung 九陽",
-      "model": "免清洗多功能破壁調理機",
-      "name": "Joyoung 九陽 免清洗多功能 破壁調理機",
-      "tagline": "飲品製作完成自動沖洗，冷熱兼備的全自動免洗破壁機",
-      "buyingTip": "極致討厭洗杯子、喜歡喝熱豆漿或濃湯等熱飲家庭的絕佳選擇",
+      "model": "免清洗破壁調理機",
+      "name": "Joyoung 九陽 免清洗多功能破壁調理機",
+      "tagline": "具備8種冷熱飲功能與自動清洗技術，帶來細膩破壁效果。",
+      "buyingTip": "追求懶人免清洗、需冷熱飲兼顧的全功能家庭首選。",
       "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "飲品完成後自動清洗極便利",
+        "支援8種冷熱飲功能與高轉速破壁"
+      ],
+      "cons": [
+        "價格帶偏高",
+        "機器重量較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nutribullet-nb-101b",
+      "categoryId": "blenders",
+      "brand": "Nutribullet 紐粹樂",
+      "model": "NB-101B",
+      "name": "Nutribullet 600W 營養子彈機 果汁機 調理機 (金屬灰)",
+      "tagline": "獨家旋風動力萃取技術，600W領先同級馬力。",
+      "buyingTip": "適合小家庭或單身族日常快速製作蔬果汁。",
+      "msrp_twd": 2290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 600,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "600W強勁馬力，萃取營養迅速",
+        "操作簡單，體積小巧不佔空間"
+      ],
+      "cons": [
+        "不支援加熱煮湯功能",
+        "容杯容量未公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-hr3041",
+      "categoryId": "blenders",
+      "brand": "Philips 飛利浦",
+      "model": "HR3041",
+      "name": "PHILIPS 飛利浦 超活氧調理機 (HR3041)",
+      "tagline": "大容量2L玻璃壺體，900W食材瞬碎冷熱雙打。",
+      "buyingTip": "玻璃壺身耐用好清洗，適合製作多份量冷熱飲品。",
+      "msrp_twd": 3488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 900,
+        "jar_capacity_l": 2,
+        "auto_heating": false,
+        "warranty_years": 2
+      },
+      "pros": [
+        "900W高功率馬達，瞬間碎冰超容易",
+        "2L大容量玻璃壺體，安全衛生"
+      ],
+      "cons": [
+        "玻璃壺身較為重手",
+        "無內建加熱煮湯功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-mx-ep3101",
+      "categoryId": "blenders",
+      "brand": "Panasonic 國際牌",
+      "model": "MX-EP3101",
+      "name": "Panasonic 國際牌 1.0L 果汁機 (MX-EP3101)",
+      "tagline": "301不鏽鋼刀設計，1段轉速搭配瞬轉功能。",
+      "buyingTip": "基礎入門款果汁機，適合製作簡單果汁。",
+      "msrp_twd": 1071,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": 1,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "1.0公升有效容量適中",
+        "301不鏽鋼刀耐用衛生"
+      ],
+      "cons": [
+        "馬力與瓦數規格未明確標示",
+        "僅有1段轉速變化較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "joyoung-dj10m-k96g",
+      "categoryId": "blenders",
+      "brand": "Joyoung 九陽",
+      "model": "DJ10M-K96G",
+      "name": "Joyoung 九陽 免清洗多功能破壁豆漿機 (DJ10M-K96G)",
+      "tagline": "自動清洗超方便，每分鐘2萬轉並具備3-24小時預約模式。",
+      "buyingTip": "懶人必備，主打免清洗與破壁加熱功能。",
+      "msrp_twd": 8690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
       "specs": {
         "power_w": null,
         "jar_capacity_l": null,
         "auto_heating": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "內建自動清洗功能，省去手洗麻煩",
+        "高達20,000轉破壁效果，豆漿細緻免濾"
+      ],
+      "cons": [
+        "機身重量與體積較大",
+        "價格相對一般果汁機高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-tm-767",
+      "categoryId": "blenders",
+      "brand": "小太陽",
+      "model": "TM-767",
+      "name": "小太陽 專業級冰沙蔬果調理機",
+      "tagline": "專業不鏽鋼強化刀頭，輕鬆搞定冰沙、生機調理與醬料",
+      "buyingTip": "適合營業使用或喜愛大容量生機飲食調理的家庭。",
+      "msrp_twd": 3480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "經典耐操機型，性價比高",
+        "採用專業不鏽鋼強化刀頭，破壁能力強"
+      ],
+      "cons": [
+        "運轉聲音較大",
+        "外觀設計較為傳統工業風"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nutribullet-nb-500",
+      "categoryId": "blenders",
+      "brand": "Nutribullet 紐粹樂",
+      "model": "NB-500",
+      "name": "Nutribullet 紐粹樂 Ultra 1200W 頂級勁速營養瞬萃果汁機",
+      "tagline": "1200W頂級勁速馬達，搭配LED智能觸控與鈦塗層刀頭",
+      "buyingTip": "追求高轉速與高效萃取營養的果汁機首選。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 1200,
+        "jar_capacity_l": null,
+        "auto_heating": false,
         "warranty_years": null
       },
       "pros": [
-        "製作完成自動進行洗滌，徹底解放雙手免除繁瑣清潔",
-        "支援8種冷熱飲功能，具備加熱破壁煮豆漿與濃湯能力"
+        "1200W大功率與獨家旋風動力萃取技術",
+        "採用 Tritan Renew 環保杯身與鈦塗層刀頭"
       ],
       "cons": [
-        "機體結構較複雜，需定期維護餘水與廢水盒",
-        "機身重量較重，缺乏單獨移出杯身隨手倒出的便利性"
+        "不支援自動加熱煮湯功能",
+        "售價相對一般隨行果汁機高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-hr1501-03",
+      "categoryId": "blenders",
+      "brand": "Philips 飛利浦",
+      "model": "HR1501/03",
+      "name": "PHILIPS 飛利浦 小廚神料理機/萬用調理機",
+      "tagline": "450W搭配2段變速，1L大容量輕鬆滿足日常烘焙與料理需求。",
+      "buyingTip": "若需進行基礎食材攪拌與料理，此款性價比高。",
+      "msrp_twd": 1490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 450,
+        "jar_capacity_l": 1,
+        "auto_heating": false,
+        "warranty_years": 2
+      },
+      "pros": [
+        "刀頭可拆清洗便利",
+        "2段變速靈活操作"
+      ],
+      "cons": [
+        "功率相對較低，不適合強力破壁",
+        "無加熱煮湯功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-mx-xpt103",
+      "categoryId": "blenders",
+      "brand": "Panasonic 國際牌",
+      "model": "MX-XPT103",
+      "name": "Panasonic 國際牌 隨行杯果汁機",
+      "tagline": "杯蓋防漏美型設計，搭配301鋸齒狀不鏽鋼刀，高切削率好攜帶。",
+      "buyingTip": "適合單身貴族或喜愛隨身攜帶新鮮果汁的外出族。",
+      "msrp_twd": 1380,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "杯蓋防漏美型設計適合外出",
+        "301鋸齒狀不鏽鋼刀切削率高"
+      ],
+      "cons": [
+        "容量較小僅適合單人使用",
+        "無加熱功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-x-501",
+      "categoryId": "blenders",
+      "brand": "貴夫人",
+      "model": "X-501",
+      "name": "貴夫人 生機萃取果菜機",
+      "tagline": "微調轉速便利旋鈕搭配三軸六片式鋼刀，快速切削各種食材。",
+      "buyingTip": "適合喜歡手動微調轉速、製作生機飲食的家庭。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "微調轉速旋鈕操作直覺",
+        "三軸六片式鋼刀切削快速"
+      ],
+      "cons": [
+        "無自動加熱煮湯功能",
+        "體積較大佔用空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-tm-737",
+      "categoryId": "blenders",
+      "brand": "小太陽",
+      "model": "TM-737",
+      "name": "小太陽 專業級冰沙蔬果調理機 TM-737",
+      "tagline": "專業級冰沙與生機調理，輕鬆製作新鮮果汁與醬料",
+      "buyingTip": "高CP值的商用/家用冰沙調理機，操作直覺但運作音量可能較大。",
+      "msrp_twd": 3480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "適合製作冰沙與生機果汁",
+        "兩段式開關操作簡單方便"
+      ],
+      "cons": [
+        "無內建加熱煮湯功能",
+        "無提供容量與功率確切數值"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nutribullet-nb-201",
+      "categoryId": "blenders",
+      "brand": "Nutribullet 紐粹樂",
+      "model": "NB-201",
+      "name": "Nutribullet 900W Pro 營養子彈機/果汁機/調理機",
+      "tagline": "獨家旋風動力萃取技術，900W領先同級馬力",
+      "buyingTip": "適合追求快速製作高纖果汁與營養補充品的單人或小家庭。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 900,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "900W強效馬達，攪打細緻快速",
+        "專利營養萃取技術，釋放食材深層營養"
+      ],
+      "cons": [
+        "無加熱煮湯功能",
+        "未明確標示容杯具體容量"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-hr7510-02",
+      "categoryId": "blenders",
+      "brand": "Philips 飛利浦",
+      "model": "HR7510/02",
+      "name": "PHILIPS 飛利浦 輕巧型食物調理機",
+      "tagline": "800瓦強力馬達，輕鬆組裝具備29項豐富功能",
+      "buyingTip": "適合需要多功能切碎、混合與調理食材的家庭廚房。",
+      "msrp_twd": 3288,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 800,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 2
+      },
+      "pros": [
+        "800W強力馬達，支援多達29項功能",
+        "配件組裝簡易，清潔便利"
+      ],
+      "cons": [
+        "不具備自動加熱煮湯功能",
+        "占用的收納空間較單一果汁機多"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-mx-eg5301",
+      "categoryId": "blenders",
+      "brand": "Panasonic 國際牌",
+      "model": "MX-EG5301",
+      "name": "Panasonic 國際牌 1.5L果汁機",
+      "tagline": "1.5公升有效容量搭配玻璃果汁杯，301不鏽鋼刀耐用安心",
+      "buyingTip": "適合日常打製一般果汁、冰沙的實用派家庭選擇。",
+      "msrp_twd": 1650,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": 1.5,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "1.5L大容量玻璃果汁杯，衛生耐用",
+        "採用301不鏽鋼刀頭"
+      ],
+      "cons": [
+        "未標示具體馬達功率",
+        "不支援加熱調理"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ladyship-cp-77",
+      "categoryId": "blenders",
+      "brand": "貴夫人 Ladyship",
+      "model": "CP-77",
+      "name": "貴夫人 Ladyship 輕巧食品調理機",
+      "tagline": "輕巧不佔空間，附研磨杯現磨五穀雜糧與辛香料",
+      "buyingTip": "適合小資族、租屋族或需要少量研磨辛香料的消費者。",
+      "msrp_twd": 1488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": 0.6,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "機身輕巧不佔空間，清洗方便",
+        "附帶200ml研磨杯，可處理五穀雜糧與辛香料"
+      ],
+      "cons": [
+        "馬達功率較小，不適合大量重度攪打",
+        "主杯容量僅600ml，容量有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oster-blst220bk",
+      "categoryId": "blenders",
+      "brand": "Oster 美國",
+      "model": "BLST220BK",
+      "name": "美國 Oster 隨鮮GO果汁機 晨光白",
+      "tagline": "350W強大馬力，ECOZEN環保隨行杯設計",
+      "buyingTip": "適合通勤族、學生或習慣隨身攜帶新鮮果汁的族群。",
+      "msrp_twd": 1450,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 350,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "350W馬力在隨行杯果汁機中表現優異",
+        "採用ECOZEN環保材質，冷熱皆宜"
+      ],
+      "cons": [
+        "容量較小，僅適合個人單次飲用",
+        "不適合處理過於堅硬或大塊的冷凍食材"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-hr2038",
+      "categoryId": "blenders",
+      "brand": "Philips 飛利浦",
+      "model": "HR2038",
+      "name": "PHILIPS 飛利浦 破壁營養冷熱豆漿調理機 HR2038",
+      "tagline": "冷熱雙打多樣美味，12小時預熱與8小時保溫的輕巧豆漿機",
+      "buyingTip": "適合小家庭或單身族，600ml 輕巧份量且具備加熱煮湯功能。",
+      "msrp_twd": 2488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": 0.6,
+        "auto_heating": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援冷熱雙打，用途廣泛",
+        "具備預約與保溫功能，使用更便利"
+      ],
+      "cons": [
+        "容杯容量僅 600ml，不適合大家庭",
+        "官方未明確標示馬達功率"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-hr2510",
+      "categoryId": "blenders",
+      "brand": "Philips 飛利浦",
+      "model": "HR2510",
+      "name": "PHILIPS 飛利浦 迷你活氧調理機 HR2510",
+      "tagline": "350瓦同級夠力馬力與可分離式刀組，輕巧好清洗",
+      "buyingTip": "適合日常快速打果汁、好拆洗的輕量型調理機。",
+      "msrp_twd": 2488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 350,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "可分離式刀組，方便拆卸清洗",
+        "兩段變速設計，操作靈活"
+      ],
+      "cons": [
+        "功率僅 350W，不適合處理過硬食材",
+        "不具備加熱煮湯功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-mx-v288",
+      "categoryId": "blenders",
+      "brand": "Panasonic 國際牌",
+      "model": "MX-V288",
+      "name": "Panasonic 國際牌 MX-V288 1.8公升多功能果汁機",
+      "tagline": "一機多用冰沙碎冰果汁，IPX3防水係數守護馬達安全",
+      "buyingTip": "適合日常基礎果汁、冰沙與碎冰製作，具備基本防水與大容量。",
+      "msrp_twd": 1999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": 1.8,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "有效容量達 1800ml，滿足全家需求",
+        "具備 IPX3 防水係數與內部導水機構防止按鍵受損"
+      ],
+      "cons": [
+        "原廠未標示具體馬達功率",
+        "無內建加熱煮湯功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-cp-76",
+      "categoryId": "blenders",
+      "brand": "貴夫人",
+      "model": "CP-76",
+      "name": "貴夫人 生機食品調理果汁機 CP-76",
+      "tagline": "榨汁研磨一機搞定，果杯即為飲杯方便副食品調理",
+      "buyingTip": "適合有製作幼兒副食品或長者生機調理需求的家庭。",
+      "msrp_twd": 1980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "榨汁與研磨一機搞定",
+        "果杯即為飲杯設計，便於攜帶與清洗"
+      ],
+      "cons": [
+        "容量與瓦數規格資訊較少",
+        "無自動加熱功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nutribullet-nbf-14",
+      "categoryId": "blenders",
+      "brand": "Nutribullet 紐粹樂",
+      "model": "NBF-14",
+      "name": "Nutribullet 紐粹樂 1500W SmartSense智能感應營養瞬萃調理機 NBF-14",
+      "tagline": "1500W大功率與AI智慧判定，冷熱食一機搞定",
+      "buyingTip": "追求高效破壁、精準口感控制與智慧烹調的高階使用者首選。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 1500,
+        "jar_capacity_l": null,
+        "auto_heating": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "具備 1500W 強大馬達功率",
+        "AI 智慧判定與 5 段多頻變速，冷熱食皆宜"
+      ],
+      "cons": [
+        "價格相對較高",
+        "未標明具體容杯公升數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-hr2038-30",
+      "categoryId": "blenders",
+      "brand": "Philips 飛利浦",
+      "model": "HR2038/30",
+      "name": "PHILIPS 飛利浦 營養冷熱調理機/豆漿機/破壁機 HR2038/30",
+      "tagline": "小巧機身適合小家庭，每分鐘22,700轉高轉速破壁",
+      "buyingTip": "適合小家庭日常製作豆漿、濃湯及多種冷熱飲品。",
+      "msrp_twd": 2488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": true,
+        "warranty_years": 2
+      },
+      "pros": [
+        "具備 8 種預設冷熱烹調攪拌程式",
+        "轉速高達每分鐘 22,700 轉，口感細緻"
+      ],
+      "cons": [
+        "原廠未直接列出額定瓦數與容杯容量",
+        "機身小巧故單次容量有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oster-blstmm-brd",
+      "categoryId": "blenders",
+      "brand": "Oster 美國",
+      "model": "BLSTMM-BRD",
+      "name": "OSTER 美國 Ball Mason Jar隨鮮瓶果汁機 (紅)",
+      "tagline": "結合百年經典Mason Jar設計，隨打隨飲輕巧便利的隨鮮瓶果汁機。",
+      "buyingTip": "適合單身族、小資族日常製作隨身果汁與冰沙。",
+      "msrp_twd": 1280,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "結合Ball經典梅森瓶時尚外型",
+        "隨打即飲，清洗與攜帶皆十分方便"
+      ],
+      "cons": [
+        "容量較小，不適合多人家庭",
+        "無加熱煮湯功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "joyoung-l18m-y6g",
+      "categoryId": "blenders",
+      "brand": "Joyoung 九陽",
+      "model": "L18M-Y6G",
+      "name": "Joyoung 九陽 多功能變頻輕音冷熱調理機 Y6G",
+      "tagline": "具備變頻輕音與冷熱烹調功能，滿足全家人的豆漿與濃湯需求。",
+      "buyingTip": "在意運轉噪音與需要加熱煮豆漿功能的家庭首選。",
+      "msrp_twd": 13490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "變頻輕音設計，運轉噪音相對較低",
+        "冷熱兩用並內建加熱烹調程式"
+      ],
+      "cons": [
+        "機身重量較重，需固定擺放",
+        "價格區間偏高"
       ],
       "links": {
         "shopee": null,
