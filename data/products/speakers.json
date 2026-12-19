@@ -1,6 +1,6 @@
 {
   "categoryId": "speakers",
-  "lastUpdated": "2026-12-19T10:24:07+08:00",
+  "lastUpdated": "2026-12-19T22:26:16+08:00",
   "products": [
     {
       "id": "marshall-emberton-iii",
@@ -279,34 +279,33 @@
       "categoryId": "speakers",
       "brand": "Marshall 英國馬歇爾",
       "model": "Acton III",
-      "name": "Marshall Acton III 家用式藍牙喇叭",
-      "tagline": "經典復古外型與藍牙 5.2 技術，讓房間充滿音樂",
-      "buyingTip": "適合臥室或書房空間，性價比高且外型質感出眾。",
+      "name": "Marshall Acton III 居家藍牙喇叭",
+      "tagline": "搖滾傳奇復古造型，帶來充沛空間感聲場",
+      "buyingTip": "具備直覺的黃銅旋鈕與動態響度功能，為 Marshall 最熱銷的精巧型居家插電喇叭。",
       "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "speaker_type": "居家插電式藍牙喇叭",
-        "output_power_w": null,
+        "output_power_w": 60,
         "battery_hrs": null,
         "water_dust_rating": "無防水（室內專用）",
-        "weight_kg": null
+        "weight_kg": 2.85
       },
       "pros": [
-        "藍牙 5.2 技術連線穩定",
-        "具備 3.5mm 音源輸入與實體旋鈕",
-        "聲音表現較前代更廣闊"
+        "標誌性搖滾復古皮革與金屬細節設計",
+        "具備動態響度調整，不同音量下皆保持平衡音質"
       ],
       "cons": [
-        "無內建電池需插電使用",
-        "不支援電視 HDMI 連接"
+        "需連接市電運作，無內建電池",
+        "機身未提供任何防水防塵防護"
       ],
       "links": {
         "shopee": null,
@@ -1003,8 +1002,8 @@
       "brand": "Audioengine",
       "model": "A2+",
       "name": "Audioengine A2+ 主動式立體聲藍牙書架喇叭",
-      "tagline": "精巧身形釋放震撼細緻音質，支援藍牙5.0與aptX HD高音質無線傳輸。",
-      "buyingTip": "適合近場聆聽與桌面空間有限但追求高音質的玩家。",
+      "tagline": "支援 aptX HD 無線傳輸與多種有線輸入的主動式書架喇叭",
+      "buyingTip": "適合桌面空間有限但講究音質的電腦族。",
       "msrp_twd": 12000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1020,14 +1019,14 @@
         "output_power_w": 60,
         "battery_hrs": null,
         "water_dust_rating": "無防水（室內專用）",
-        "weight_kg": 3
+        "weight_kg": 2.75
       },
       "pros": [
-        "支援 aptX HD 藍牙高音質解碼",
-        "體積小巧不佔桌面空間，金屬質感外型精緻"
+        "體積小巧不佔桌面空間",
+        "支援藍牙 5.0 搭配 aptX HD 高音質傳輸"
       ],
       "cons": [
-        "低音下潛受限於小尺寸單體",
+        "極低頻表現受限於小單體",
         "價格定位偏高"
       ],
       "links": {
@@ -1045,7 +1044,7 @@
     {
       "id": "harman-luna-2",
       "categoryId": "speakers",
-      "brand": "Harman Kardon",
+      "brand": "Harman Kardon 哈曼卡頓",
       "model": "Luna 2",
       "name": "Harman Kardon 哈曼卡頓 Luna 2 便攜防水藍牙喇叭",
       "tagline": "結合時尚工藝與優異音質的質感便攜防水藍牙喇叭",
@@ -1090,11 +1089,11 @@
     {
       "id": "yamaha-hs3",
       "categoryId": "speakers",
-      "brand": "YAMAHA",
+      "brand": "YAMAHA 山葉",
       "model": "HS3",
-      "name": "YAMAHA 山葉 HS3 3.5吋 監聽喇叭",
-      "tagline": "高效能 70W 輸出與無共鳴箱體設計，專業錄音室等級監聽音質。",
-      "buyingTip": "適合音樂創作者、編曲師或追求原音重現的桌上型音響愛好者。",
+      "name": "YAMAHA HS3 3.5吋主動式錄音室監聽喇叭",
+      "tagline": "傳承 HS 系列聲學設計，70W 高效能真實原音重現",
+      "buyingTip": "專為創作者與精緻音樂聆聽者設計的桌面監聽喇叭，能精準還原無沾染的真實聲音。",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1110,15 +1109,15 @@
         "output_power_w": 70,
         "battery_hrs": null,
         "water_dust_rating": "無防水（室內專用）",
-        "weight_kg": null
+        "weight_kg": 2.8
       },
       "pros": [
-        "具備高效能 70W 總輸出功率",
-        "HS 系列經典箱體設計有效消除無用共鳴"
+        "提供高達 70W 大輸出功率，音訊還原度極高且失真低",
+        "特別防共鳴箱體設計，有效減少聲學振動噪訊"
       ],
       "cons": [
-        "偏向監聽用途，調音風格較為直白",
-        "未強調藍牙無線連接功能"
+        "無內建電池需連接電源，且機身較不適合移動",
+        "監聽風格偏向平直原音，習慣濃郁重低音者可能需自行調整 EQ"
       ],
       "links": {
         "shopee": null,
@@ -1540,7 +1539,7 @@
     {
       "id": "harman-aura-studio-5",
       "categoryId": "speakers",
-      "brand": "Harman Kardon",
+      "brand": "Harman Kardon 哈曼卡頓",
       "model": "Aura Studio 5",
       "name": "Harman Kardon 哈曼卡頓 Aura Studio 5 五代無線水母藍牙喇叭",
       "tagline": "透明水母藝術美學結合 Auracast 多喇叭串聯，視聽雙重享受。",
@@ -1946,10 +1945,10 @@
       "id": "bose-soundlink-flex-ii",
       "categoryId": "speakers",
       "brand": "Bose",
-      "model": "Soundlink Flex II",
-      "name": "Bose Soundlink Flex II 防水防塵 IP67 輕巧可攜式藍牙揚聲器",
-      "tagline": "具備 PositionIQ 自動偵測技術的輕巧高音質藍牙喇叭",
-      "buyingTip": "適合戶外活動、登山露營或浴室等經常面臨水花環境的使用者。",
+      "model": "SoundLink Flex II",
+      "name": "Bose Soundlink Flex Ⅱ 防水防塵IP67 織帶掛環輕巧可攜式藍牙揚聲器",
+      "tagline": "IP67防水防塵與PositionIQ技術，隨身攜帶的好聲音",
+      "buyingTip": "適合戶外活動與隨身攜帶，二代群組無法與一代向下相容需注意。",
       "msrp_twd": 5900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1968,12 +1967,12 @@
         "weight_kg": null
       },
       "pros": [
-        "具備 IP67 防水防塵等級與便利織帶掛環",
-        "PositionIQ 技術可自動調整不同放置方向的音質"
+        "具備 IP67 防水防塵等級",
+        "PositionIQ 技術自動調整最佳音質"
       ],
       "cons": [
-        "二代群組功能無法與舊款向下相容",
-        "低音表現受限於小巧體積"
+        "二代群組功能無法與一代相容",
+        "官方規格未明列輸出功率與續航時數"
       ],
       "links": {
         "shopee": null,
@@ -2082,33 +2081,33 @@
       "categoryId": "speakers",
       "brand": "B&O",
       "model": "Beolit 20",
-      "name": "B&O Beolit 20 藍牙喇叭",
-      "tagline": "北歐美學質感 360 度全方位音域隨身藍牙喇叭",
-      "buyingTip": "適合注重居家美學裝潢、追求頂級工藝與均衡音質的品味人士。",
+      "name": "B&O Beolit 20 無線藍芽喇叭",
+      "tagline": "經典北歐美學設計，內建無線充電台的頂級藍牙喇叭",
+      "buyingTip": "外型極具質感，頂部支援Qi無線充電，適合注重生活品味的居家空間。",
       "msrp_twd": 22000,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2020,
+      "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
-        "speaker_type": "居家插電式藍牙喇叭",
-        "output_power_w": 70,
-        "battery_hrs": null,
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 8,
         "water_dust_rating": "無防水（室內專用）",
         "weight_kg": null
       },
       "pros": [
-        "頂級皮革提把與鋁質網罩，工藝質感極佳",
-        "頂部內建 Qi 認證無線充電面板，實用性高"
+        "頂部內建 Qi 無線充電台",
+        "支援雙喇叭串聯立體聲音效"
       ],
       "cons": [
-        "單價偏高，且無顯著的防水防塵能力",
-        "體積與重量不適合長時間徒步攜帶"
+        "8小時續航力以攜帶式喇叭來說稍短",
+        "定價昂貴"
       ],
       "links": {
         "shopee": null,
@@ -2128,15 +2127,15 @@
       "brand": "Sonos",
       "model": "Five",
       "name": "SONOS Five 無線 Hi-Fi 級智慧音響喇叭",
-      "tagline": "支援多房串流與 Hi-Fi 級震撼音質的高階智慧音響",
-      "buyingTip": "適合建構全屋智慧音響系統、追求高解析串流音樂的發燒友。",
+      "tagline": "即插即用 Hi-Fi 級智慧音響，共享高音質音頻",
+      "buyingTip": "適合追求頂級音質並建構多房間智慧音響系統的玩家。",
       "msrp_twd": 22900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2020,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
@@ -2148,12 +2147,12 @@
         "weight_kg": null
       },
       "pros": [
-        "提供錄音室等級的純淨 Hi-Fi 音質",
-        "無縫整合 Apple AirPlay 與多房智慧串流"
+        "Hi-Fi 級高音質表現",
+        "支援 Apple 裝置音頻共享與多房串聯"
       ],
       "cons": [
-        "依賴 Wi-Fi 與專屬 App 設定，攜帶不便",
-        "價格昂貴且體積重"
+        "價格較為高昂",
+        "體積偏重且需插電"
       ],
       "links": {
         "shopee": null,
@@ -2170,7 +2169,7 @@
     {
       "id": "harman-aura-studio-4",
       "categoryId": "speakers",
-      "brand": "Harman Kardon",
+      "brand": "Harman Kardon 哈曼卡頓",
       "model": "Aura Studio 4",
       "name": "Harman Kardon AURA-STUDIO 4 無線藍牙喇叭",
       "tagline": "360度環繞立體音效搭配夢幻鑽石光效，兼具視聽饗宴的居家藝術品。",
@@ -2443,15 +2442,15 @@
       "brand": "Kanto",
       "model": "YU2",
       "name": "Kanto YU2 立體聲書架喇叭",
-      "tagline": "內建高解析 DAC 支援 USB 輸入，深色胡桃木紋展現溫潤高質感。",
-      "buyingTip": "適合搭配電腦使用、追求桌面高音質與木質美學的玩家。",
+      "tagline": "支援 USB 音效解碼的高質感木紋主動式立體聲書架喇叭。",
+      "buyingTip": "適合桌面上空間有限但追求高解析電腦近場聆聽音質的發燒友。",
       "msrp_twd": 9500,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2020,
+      "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
@@ -2460,15 +2459,15 @@
         "output_power_w": 100,
         "battery_hrs": null,
         "water_dust_rating": "無防水（室內專用）",
-        "weight_kg": 3.2
+        "weight_kg": null
       },
       "pros": [
-        "內建 USB DAC，可直接連接電腦解碼播放",
-        "胡桃木外觀質感極佳，做工精細"
+        "內建高規格 DAC，支援 USB 數位直輸",
+        "深色胡桃木紋外觀做工精緻"
       ],
       "cons": [
-        "未內建藍牙無線功能（需外接接收器）",
-        "重低音表現受限於體積"
+        "未內建藍牙無線功能",
+        "低頻下潛需額外搭配重低音喇叭"
       ],
       "links": {
         "shopee": null,
@@ -2514,6 +2513,1401 @@
       "cons": [
         "音場規模受限於圓筒狀隨身尺寸",
         "低頻量感在戶外開放空間略顯不足"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-the-one-plus",
+      "categoryId": "speakers",
+      "brand": "Klipsch 古力奇",
+      "model": "The One Plus",
+      "name": "Klipsch The One Plus 主動式喇叭",
+      "tagline": "融合復古輕奢金屬觸感與現代藍牙 5.3 連結的質感主動式喇叭。",
+      "buyingTip": "適合擺放於客廳或書房，重視外型設計與細緻人聲表現的消費者。",
+      "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "支援最新藍牙 5.3 無線與 USB-C 數位輸入",
+        "金屬旋鈕與木紋外觀設計，質感輕奢百搭"
+      ],
+      "cons": [
+        "內建無電池，需插電使用",
+        "體積較大不適合隨身攜帶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-srs-ult10",
+      "categoryId": "speakers",
+      "brand": "Sony 索尼",
+      "model": "SRS-ULT10",
+      "name": "SONY SRS-ULT10 ULT FIELD 1 無線藍牙喇叭",
+      "tagline": "一鍵開啟 ULT 強勁低音，全天候防水防塵隨行",
+      "buyingTip": "專為重低音愛好者設計的攜帶型喇叭，IP67 高防護係數非常適合露營與戶外活動。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://store.sony.com.tw/resource/product_files/SRS-ULT10-L/SRS-ULT10-L_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 12,
+        "water_dust_rating": "IP67",
+        "weight_kg": 0.65
+      },
+      "pros": [
+        "具備 IP67 防水防塵防摔等級，適應各種戶外環境",
+        "配置獨家 ULT 鍵，可一鍵增強重低音震撼度"
+      ],
+      "cons": [
+        "聲音調校較偏重低音導向，高音細緻度稍弱",
+        "最大音量下續航時間會相對縮短"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/SRS-ULT10"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bose-soundlink-plus",
+      "categoryId": "speakers",
+      "brand": "Bose",
+      "model": "SoundLink Plus",
+      "name": "Bose SoundLink Plus 可攜式防水藍牙揚聲器",
+      "tagline": "震撼紮實音效與 IP67 防護，可作行動電源備用",
+      "buyingTip": "具備一鍵雙喇叭串聯功能與反向供電設計，是戶外露營與休閒的頂級隨行夥伴。",
+      "msrp_twd": 9500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 12,
+        "water_dust_rating": "IP67",
+        "weight_kg": null
+      },
+      "pros": [
+        "支援 IP67 防水防塵，水面上浮力設計利於戶外水上使用",
+        "機身可充當行動电源為智慧型手機應急充電"
+      ],
+      "cons": [
+        "品牌定價相對較高，CP 值依使用者預算而定",
+        "充電完全充滿所需時間稍長"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sonos-era-100",
+      "categoryId": "speakers",
+      "brand": "Sonos",
+      "model": "Era 100",
+      "name": "SONOS Era 100 無線 Wi-Fi 藍牙觸控智慧喇叭",
+      "tagline": "細膩立體聲與深沉低音，智慧空間適應的現代家庭音響",
+      "buyingTip": "支援 Wi-Fi 無線串流與多房間播放，適合建立全室智慧音響系統。",
+      "msrp_twd": 10600,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "支援 Wi-Fi 串流與藍牙多種播放方式",
+        "小巧機身能自動適應各種空間進行音場優化"
+      ],
+      "cons": [
+        "需要穩定網路環境與專屬App設定",
+        "價格定位偏中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beosound-explore",
+      "categoryId": "speakers",
+      "brand": "B&O",
+      "model": "Beosound Explore",
+      "name": "B&O Beosound Explore 攜帶式無線藍牙防水喇叭",
+      "tagline": "專為戶外探險打造的高質感防刮陽極氧化鋁外殼便攜喇叭。",
+      "buyingTip": "適合戶外露營、登山活動，且對北歐工藝美學有堅持的品味人士。",
+      "msrp_twd": 8490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 27,
+        "water_dust_rating": "IP67",
+        "weight_kg": 0.63
+      },
+      "pros": [
+        "IP67 防塵防水並採用防刮鋁合金材質",
+        "提供長達數十小時的優異續航力"
+      ],
+      "cons": [
+        "低音量感在戶外開放空間較薄弱",
+        "金屬外殼碰撞時易留下凹痕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "harman-luna",
+      "categoryId": "speakers",
+      "brand": "Harman Kardon 哈曼卡頓",
+      "model": "Luna",
+      "name": "Harman Kardon Luna 便攜防水藍牙喇叭",
+      "tagline": "精緻工藝與40W強悍輸出，打造高質感隨身音樂體驗",
+      "buyingTip": "支援兩顆喇叭立體聲音效配對，追求更寬廣音場可考慮買兩顆。",
+      "msrp_twd": 5490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": 40,
+        "battery_hrs": null,
+        "water_dust_rating": "IP67",
+        "weight_kg": null
+      },
+      "pros": [
+        "輸出功率達40W，音量與音質表現出色",
+        "具備IP67防水防塵，適合戶外攜帶使用"
+      ],
+      "cons": [
+        "官方未明確標示具體電池續航時數",
+        "價格相對一般入門便攜喇叭稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-r33bt",
+      "categoryId": "speakers",
+      "brand": "Edifier 漫步者",
+      "model": "R33BT",
+      "name": "Edifier R33BT 2.0 電腦藍牙喇叭",
+      "tagline": "木質音箱搭配絲膜高音，人聲厚實清晰的桌上型好夥伴",
+      "buyingTip": "適合小空間桌面擺放，兼具藍牙與有線連接需求的使用者。",
+      "msrp_twd": 1950,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "MDF厚實木質音箱有效降低諧振共鳴",
+        "性價比高，兼具藍牙高效傳輸與穩定性"
+      ],
+      "cons": [
+        "低音表現受限於3.5吋單體尺寸，重低音愛好者可能需外接重低音",
+        "需插電使用，無法攜帶外出"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-the-three-plus",
+      "categoryId": "speakers",
+      "brand": "Klipsch 古力奇",
+      "model": "The Three Plus",
+      "name": "Klipsch 古力奇 The Three Plus 主動式喇叭",
+      "tagline": "復古黑膠美學與輕奢金屬觸感，兼具現代串流的大功率喇叭",
+      "buyingTip": "內建Phono RCA端子，非常適合黑膠唱片玩家直接連接。",
+      "msrp_twd": 17800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "復古木紋與輕奢金屬旋鈕，外型質感極佳",
+        "支援 Phono 唱機輸入與 USB-C 多元連接"
+      ],
+      "cons": [
+        "體積較大且需插電，擺放需佔用一定空間",
+        "價格昂貴，適合重度居家品味玩家"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bose-soundlink-micro",
+      "categoryId": "speakers",
+      "brand": "Bose",
+      "model": "SoundLink Micro (第二代)",
+      "name": "Bose SoundLink Micro 第二代防水防塵藍牙喇叭",
+      "tagline": "小巧口袋身形搭配強韌提帶，隨時隨地享受震撼低音",
+      "buyingTip": "具備強悍IP67防水與矽膠掛帶，適合戶外運動、登山或淋浴時使用。",
+      "msrp_twd": 4800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 12,
+        "water_dust_rating": "IP67",
+        "weight_kg": null
+      },
+      "pros": [
+        "體積小巧並配有防撕裂提帶，便攜性極佳",
+        "擁有高達12小時的電池續航力與IP67防護"
+      ],
+      "cons": [
+        "受限於機身大小，最大音量無法涵蓋大型戶外派對",
+        "高低音調校偏向流行樂，大編制交響樂表現有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beosound-emerge",
+      "categoryId": "speakers",
+      "brand": "B&O",
+      "model": "Beosound Emerge",
+      "name": "B&O Beosound Emerge WiFi家用音響 香檳金",
+      "tagline": "市場上最纖薄的全頻率WiFi音響，展現北歐極致美學",
+      "buyingTip": "適合追求居家美學與全頻率環繞音效的消費者。",
+      "msrp_twd": 35000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": 1.38
+      },
+      "pros": [
+        "纖薄一體式設計，完美融入居家裝潢",
+        "提供寬廣180度聆聽範圍與深沉低音"
+      ],
+      "cons": [
+        "售價偏高",
+        "不具備內建電池，僅限室內插電使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "yamaha-msp3a",
+      "categoryId": "speakers",
+      "brand": "YAMAHA 山葉",
+      "model": "MSP3A",
+      "name": "YAMAHA 山葉 MSP3A 4吋 主動式監聽喇叭 一對",
+      "tagline": "便攜性與多樣化安裝方式，帶來更清晰的低音表現",
+      "buyingTip": "適合音樂工作者與小型錄音室監聽使用。",
+      "msrp_twd": 17000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": 22,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": 3.6
+      },
+      "pros": [
+        "前置控制面板操作便利",
+        "具備優異的便攜性與多樣化安裝支援"
+      ],
+      "cons": [
+        "藍牙連接功能需額外選配",
+        "低頻下潛受限於4吋單體尺寸"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "harman-onyx-studio-9",
+      "categoryId": "speakers",
+      "brand": "Harman Kardon 哈曼卡頓",
+      "model": "Onyx Studio 9",
+      "name": "Harman Kardon 哈曼卡頓 Onyx Studio 9 可攜式藍牙喇叭",
+      "tagline": "全新的恆定音場技術，自動校準環境最佳聲音",
+      "buyingTip": "重視自動環境校準與精緻外型的藍牙喇叭買家首選。",
+      "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": null,
+        "weight_kg": null
+      },
+      "pros": [
+        "具備自動環境校準功能",
+        "支援 Harman Kardon One 應用程式輕鬆設定"
+      ],
+      "cons": [
+        "詳細防水等級未明確標示",
+        "體積較大攜帶稍不便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-boombox-4",
+      "categoryId": "speakers",
+      "brand": "JBL",
+      "model": "BOOMBOX 4",
+      "name": "JBL BOOMBOX 4 可攜型防水藍牙喇叭",
+      "tagline": "最高34小時超長續航，支援多喇叭串聯與可更換式電池",
+      "buyingTip": "戶外派對與大音量需求的戶外咖必備。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 34,
+        "water_dust_rating": "IP67",
+        "weight_kg": null
+      },
+      "pros": [
+        "高達34小時續航力",
+        "具備可更換式電池設計與多喇叭串聯"
+      ],
+      "cons": [
+        "體積重量偏重",
+        "價格相對高昂"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-s2000mkiii",
+      "categoryId": "speakers",
+      "brand": "Edifier 漫步者",
+      "model": "S2000MKIII",
+      "name": "Edifier S2000MKIII 2.0 經典主動式喇叭",
+      "tagline": "130W震撼功率與Hi-Res高解析音質認證",
+      "buyingTip": "追求高性價比與豐富EQ模式的桌上型音響買家首選。",
+      "msrp_twd": 14230,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2019,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": 130,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "具備四種專業調校聲音模式",
+        "支援 Hi-Res 高解析音質認證與 130W 大功率"
+      ],
+      "cons": [
+        "體積較大需預留桌面空間",
+        "重量較重搬動不易"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-austin",
+      "categoryId": "speakers",
+      "brand": "Klipsch 古力奇",
+      "model": "Austin",
+      "name": "Klipsch 古力奇 Austin 攜帶式藍牙喇叭",
+      "tagline": "藍牙 5.3 連線與 IP67 防水防塵，戶外音樂隨行",
+      "buyingTip": "喜愛戶外活動且重視品牌音效的輕便攜選擇。",
+      "msrp_twd": 4490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 12,
+        "water_dust_rating": "IP67",
+        "weight_kg": null
+      },
+      "pros": [
+        "具備 IP67 防水防塵等級",
+        "搭載藍牙 5.3 晶片，連線更穩定廣泛"
+      ],
+      "cons": [
+        "輸出功率相對較小",
+        "續航力12小時中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kanto-uki",
+      "categoryId": "speakers",
+      "brand": "Kanto",
+      "model": "UKI",
+      "name": "Kanto UKI 書架式藍牙喇叭",
+      "tagline": "小巧有型設計與飽滿音質，支援外接重低音升級",
+      "buyingTip": "適合想擴充低音體驗的入門桌上型音響買家。",
+      "msrp_twd": 7980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "外型小巧有質感",
+        "支援外接重低音喇叭擴充聆聽體驗"
+      ],
+      "cons": [
+        "瓦數與詳細規格資訊較少",
+        "單獨使用的低頻有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bose-tv-speaker",
+      "categoryId": "speakers",
+      "brand": "Bose",
+      "model": "TV Speaker",
+      "name": "Bose TV Speaker 藍牙電視音響 第二代",
+      "tagline": "升級所有觀影體驗，人聲與背景音清晰分離",
+      "buyingTip": "適合想要大幅提升電視音質、追求人聲清晰的居家使用者。",
+      "msrp_twd": 11550,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "有效增強語音清晰度",
+        "低音渾厚提升觀影震撼"
+      ],
+      "cons": [
+        "體積較挑電視櫃擺放空間",
+        "無內建電池需插電使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beosound-a5",
+      "categoryId": "speakers",
+      "brand": "B&O",
+      "model": "Beosound A5",
+      "name": "B&O Beosound A5 炭灰編織",
+      "tagline": "北歐工藝美學，提供超廣 360 度聆聽體驗",
+      "buyingTip": "兼具頂級設計感與戶外防護能力的奢華攜帶式喇叭。",
+      "msrp_twd": 46160,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": null,
+        "weight_kg": null
+      },
+      "pros": [
+        "頂級編織與鋁材觸覺體驗",
+        "RoomSense 自適應音效與 360 度環繞"
+      ],
+      "cons": [
+        "定價極高",
+        "防水等級未達 IP67/IP68 泡水標準"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "yamaha-hs4",
+      "categoryId": "speakers",
+      "brand": "YAMAHA 山葉",
+      "model": "HS4",
+      "name": "YAMAHA 山葉 HS4 4.5吋主動式監聽喇叭一對",
+      "tagline": "保持原聲不帶音染，專業音樂製作與日常聆聽首選",
+      "buyingTip": "適合音樂創作者或喜歡原音重現的發燒友。",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "真實原音重現無修飾",
+        "業界領先噪音消除技術"
+      ],
+      "cons": [
+        "需雙顆擺放佔用桌面空間",
+        "無內建藍牙功能需透過有線連接"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "harman-enchant-speaker",
+      "categoryId": "speakers",
+      "brand": "Harman Kardon 哈曼卡頓",
+      "model": "Enchant Speaker",
+      "name": "Harman Kardon Enchant Speaker 無線藍牙喇叭",
+      "tagline": "支援 Dolby Atmos 3D 空間音效與自動聲音校準",
+      "buyingTip": "適合追求環繞音場與時尚外型的居家空間。",
+      "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "支援 Dolby Atmos 3D 空間音效",
+        "具備自動聲音校準與 Wi-Fi 連線"
+      ],
+      "cons": [
+        "插電式設計攜帶不便",
+        "體積較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-go-5",
+      "categoryId": "speakers",
+      "brand": "JBL",
+      "model": "GO 5",
+      "name": "JBL GO 5 可攜式防水藍牙喇叭",
+      "tagline": "小巧便攜最高 10 小時續航，全新雙燈條設計",
+      "buyingTip": "適合戶外活動、日常隨身攜帶的輕量使用者。",
+      "msrp_twd": 1980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 10,
+        "water_dust_rating": null,
+        "weight_kg": null
+      },
+      "pros": [
+        "輕巧便攜並具備 10 小時續航",
+        "支援兩台靠近自動配對"
+      ],
+      "cons": [
+        "受限於體積低音表現有限",
+        "輸出音量不適合大型戶外派對"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-r20bt",
+      "categoryId": "speakers",
+      "brand": "Edifier 漫步者",
+      "model": "R20BT",
+      "name": "Edifier R20BT 2.0 電腦藍牙喇叭",
+      "tagline": "8.3cm 輕巧身形不佔空間，專為桌搭打造",
+      "buyingTip": "適合桌面空間有限、重視外型燈效與近場音效的電腦族。",
+      "msrp_twd": 1430,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "極窄機身寬度不佔桌面空間",
+        "具備 RGB 燈效、專屬 App 與 8 度黃金仰角"
+      ],
+      "cons": [
+        "低頻下潛受限於小尺寸單體",
+        "雙聲道連線需實體線材連接"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audioengine-a5",
+      "categoryId": "speakers",
+      "brand": "Audioengine",
+      "model": "A5+",
+      "name": "Audioengine A5+ 主動式立體聲藍牙書架喇叭",
+      "tagline": "支援 aptX HD 高解析無線傳輸，發燒級主動式書架喇叭",
+      "buyingTip": "適合對音質有高要求、桌面空間充裕的音樂愛好者。",
+      "msrp_twd": 19800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "支援藍牙 5.0 與 aptX HD 高音質傳輸",
+        "提供豐富的有線輸入介面（RCA、3.5mm）"
+      ],
+      "cons": [
+        "體積與重量較大",
+        "無內建電池需插電使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "wiim-sound",
+      "categoryId": "speakers",
+      "brand": "WiiM",
+      "model": "SOUND",
+      "name": "WiiM SOUND 無線串流智慧喇叭",
+      "tagline": "100W 峰值輸出與空間音頻校正，智慧串流新選擇",
+      "buyingTip": "適合想要建構高輸出功率、智慧無線串流音樂環境的使用者。",
+      "msrp_twd": 13800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": 100,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "具備 100W 峰值強悍輸出",
+        "內建空間音頻校正與智慧串流功能"
+      ],
+      "cons": [
+        "需插電使用不可攜帶",
+        "品牌知名度在傳統音響界尚在建立中"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sonos-move-2",
+      "categoryId": "speakers",
+      "brand": "Sonos",
+      "model": "Move 2",
+      "name": "SONOS Move 2 可攜式 防水 Wi-Fi 無線智慧藍牙喇叭",
+      "tagline": "自動Trueplay調音與24小時超長續航，戶外智慧音箱首選",
+      "buyingTip": "支援Wi-Fi與藍牙雙模，適合重視音質與智慧串流的居家與戶外使用者。",
+      "msrp_twd": 22800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 24,
+        "water_dust_rating": null,
+        "weight_kg": null
+      },
+      "pros": [
+        "長達 24 小時電池續航力",
+        "自動 Trueplay 調音優化環境音效"
+      ],
+      "cons": [
+        "價格帶偏高",
+        "防水防塵等級僅 IP56 未達完全防水"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "harman-soundsticks-5",
+      "categoryId": "speakers",
+      "brand": "Harman Kardon 哈曼卡頓",
+      "model": "SoundSticks 5",
+      "name": "Harman Kardon 哈曼卡頓 藍牙喇叭 SoundSticks 5 水母喇叭 五代",
+      "tagline": "經典透明水母造型升級，支援HDMI ARC與藍牙5.4的2.1聲道系統",
+      "buyingTip": "適合搭配電腦或電視使用，兼具視覺藝術與震撼低音。",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "全新升級藍牙 5.4 與 Auracast 支援",
+        "具備 HDMI ARC 連接電視更便利"
+      ],
+      "cons": [
+        "透明材質較易沾惹灰塵與指紋",
+        "體積較大需要一定的桌面空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-g1000ii",
+      "categoryId": "speakers",
+      "brand": "Edifier 漫步者",
+      "model": "G1000II",
+      "name": "Edifier G1000II 2.0 電競遊戲喇叭",
+      "tagline": "10度仰角與專屬App調音，小巧不佔空間的電競音效良伴",
+      "buyingTip": "適合桌面空間有限、追求高CP值遊戲與影音娛樂的使用者。",
+      "msrp_twd": 1690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "機身小巧深度僅 9.2 cm",
+        "支援三種 EQ 音效模式與專屬 App"
+      ],
+      "cons": [
+        "低音表現受限於單體尺寸",
+        "功率較小適合近場聆聽"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "hp-dhs-4200s",
+      "categoryId": "speakers",
+      "brand": "HP 惠普",
+      "model": "DHS-4200S",
+      "name": "HP 惠普 DHS-4200S Soundbar 多媒體長型喇叭",
+      "tagline": "平價實惠的長型 Soundbar，具備氣氛燈條與便利的無段式音量旋鈕。",
+      "buyingTip": "適合預算有限、桌面空間精簡且想提升電腦音效的學生或上班族。",
+      "msrp_twd": 1380,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "桌上型 2.0 主動書架喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": null
+      },
+      "pros": [
+        "支援藍牙與 AUX 有線雙模式切換",
+        "前方內建節奏氛圍光條，增添桌面電競感"
+      ],
+      "cons": [
+        "大音壓下音質可能出現失真",
+        "低音表現受限於體積"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sonos-roam-2",
+      "categoryId": "speakers",
+      "brand": "Sonos",
+      "model": "Roam 2",
+      "name": "SONOS Roam 2 超便攜智慧喇叭",
+      "tagline": "兼具藍牙與 Wi-Fi 雙模的輕巧耐用智慧型便攜喇叭。",
+      "buyingTip": "適合已經使用 Sonos 生態系或需要戶外與室內無縫切換音訊的愛樂者。",
+      "msrp_twd": 7900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": null,
+        "water_dust_rating": "IP67",
+        "weight_kg": null
+      },
+      "pros": [
+        "支援藍牙與 Wi-Fi 智慧雙模式",
+        "具備 IP67 高防塵防水與堅固耐用設計"
+      ],
+      "cons": [
+        "價格相較同尺寸便攜喇叭偏高",
+        "依賴 Sonos App 進行初始設定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "harman-soundsticks-4",
+      "categoryId": "speakers",
+      "brand": "Harman Kardon 哈曼卡頓",
+      "model": "SoundSticks 4",
+      "name": "Harman Kardon SoundSticks 4 藍牙2.1聲道多媒體水母喇叭",
+      "tagline": "經典透明水母造型結合震撼 2.1 聲道多媒體藍牙音響。",
+      "buyingTip": "適合追求前衛極簡藝術品外觀，並重視桌面重低音震撼感的居家與辦公空間。",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "居家插電式藍牙喇叭",
+        "output_power_w": 140,
+        "battery_hrs": null,
+        "water_dust_rating": "無防水（室內專用）",
+        "weight_kg": 4.43
+      },
+      "pros": [
+        "極具標誌性的透明藝術美型設計",
+        "獨立重低音單體帶來震撼低頻表現"
+      ],
+      "cons": [
+        "體積龐大且衛星喇叭線長受限",
+        "透明材質容易沾染指紋與灰塵"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-go-4",
+      "categoryId": "speakers",
+      "brand": "JBL",
+      "model": "GO 4",
+      "name": "JBL GO 4 可攜式藍牙喇叭",
+      "tagline": "極致小巧隨身帶著走，支援 Auracast 串聯與 APP 自訂 EQ 的口袋喇叭。",
+      "buyingTip": "適合隨身攜帶、喜愛戶外運動或想掛在背包上隨時聽音樂的學生族群。",
+      "msrp_twd": 3190,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "speaker_type": "攜帶式藍牙喇叭",
+        "output_power_w": null,
+        "battery_hrs": 9,
+        "water_dust_rating": "IP67",
+        "weight_kg": null
+      },
+      "pros": [
+        "超輕巧口袋尺寸，便於隨身攜帶",
+        "支援 Auracast 多喇叭串聯與 IP67 防水"
+      ],
+      "cons": [
+        "受限於體積，無法呈現深沉低音",
+        "最大音量無法應付大型戶外派對"
       ],
       "links": {
         "shopee": null,

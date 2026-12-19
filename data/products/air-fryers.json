@@ -1,6 +1,6 @@
 {
   "categoryId": "air-fryers",
-  "lastUpdated": "2026-12-19T10:38:51+08:00",
+  "lastUpdated": "2026-12-19T22:28:55+08:00",
   "products": [
     {
       "id": "philips-hd9257",
@@ -50,21 +50,21 @@
     {
       "id": "xiaomi-air-fryer-6-5l",
       "categoryId": "air-fryers",
-      "brand": "Xiaomi 小米",
-      "model": "智慧氣炸鍋 6.5L",
-      "name": "Xiaomi 小米 智慧氣炸鍋 6.5L",
-      "tagline": "360度對流加熱大容量，高溫去油脂吃得更健康",
-      "buyingTip": "6.5L大容量且免翻轉，適合多人口家庭使用。",
-      "msrp_twd": 2599,
+      "brand": "KINYO",
+      "model": "旋鈕式多功能氣炸鍋6.5L",
+      "name": "KINYO 旋鈕式多功能氣炸鍋6.5L",
+      "tagline": "雙旋鈕直覺操控，大容量不沾塗層氣炸鍋",
+      "buyingTip": "適合預算有限、偏好機械式旋鈕操作的消費者。",
+      "msrp_twd": 1979,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "specs": {
         "capacity_l": 6.5,
         "power_w": null,
@@ -73,12 +73,12 @@
         "dual_basket": false
       },
       "pros": [
-        "6.5L大容量可輕鬆應付多元料理",
-        "360度對流加熱無需翻轉"
+        "6.5L大容量，料理空間充足",
+        "旋鈕操作簡單直覺，長輩也能輕易上手"
       ],
       "cons": [
-        "體積較大需預留擺放空間",
-        "缺乏實體可視窗觀看"
+        "無透明可視窗，烹調過程需拉出炸籃確認",
+        "功能較為單一基礎"
       ],
       "links": {
         "shopee": null,
@@ -817,33 +817,32 @@
       "brand": "Arlink",
       "model": "SB02",
       "name": "Arlink 可純蒸氣炸5公升 可透視蒸氣氣炸鍋 SB02",
-      "tagline": "純蒸氣與氣炸三合一，5公升大容量滿足家庭需求",
-      "buyingTip": "結合純蒸與氣炸功能，適合注重健康且常做蒸煮料理的家庭。",
+      "tagline": "純蒸、蒸烤、氣炸三合一，5公升大容量透視蒸氣氣炸鍋",
+      "buyingTip": "適合想嘗試蒸氣氣炸、注重食物口感與健康的家庭。",
       "msrp_twd": 3612,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
-        "capacity_l": 5,
+        "capacity_l": 5.0,
         "power_w": null,
         "viewing_window": true,
         "dishwasher_safe": null,
         "dual_basket": false
       },
       "pros": [
-        "純蒸、蒸烤與氣炸三合一功能",
-        "具備透明可視窗方便觀察料理進度",
-        "5L超大容量，適合小家庭及大家庭"
+        "三合一功能，兼具純蒸與氣炸",
+        "可透視設計方便觀察食材烹調狀況"
       ],
       "cons": [
-        "消耗功率原廠未明確標示",
-        "機身較大需預留廚房檯面空間"
+        "水箱清潔與保養需額外費心",
+        "5L容量對大家庭而言可能略顯不足"
       ],
       "links": {
         "shopee": null,
@@ -863,8 +862,8 @@
       "brand": "Arlink",
       "model": "SB10",
       "name": "Arlink 獨特蒸氣烤 13公升 蒸氣氣炸烤箱 SB10",
-      "tagline": "13公升大容量蒸氣氣炸烤箱，獨家蒸氣嫩烤技術",
-      "buyingTip": "適合喜歡烘焙與多樣化烤箱料理的家庭。",
+      "tagline": "13公升大容量蒸氣氣炸烤箱，鎖住食材鮮美原味",
+      "buyingTip": "適合喜愛烘焙與多樣化料理，且需要蒸氣嫩烤功能的家庭。",
       "msrp_twd": 4912,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -876,19 +875,20 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
-        "capacity_l": 13,
+        "capacity_l": 13.0,
         "power_w": null,
         "viewing_window": true,
         "dishwasher_safe": null,
         "dual_basket": false
       },
       "pros": [
-        "13公升大容量蒸氣氣炸烤箱",
-        "可視雙層玻璃清楚觀看烹調過程"
+        "13公升超大容量，可烤全雞",
+        "具備125度恆溫速蒸與3D循環無油氣炸",
+        "雙層玻璃可視窗方便隨時觀察烹調進度"
       ],
       "cons": [
-        "體積較大佔用廚房空間",
-        "清潔範圍較一般單品廣"
+        "機身較重且佔用較多檯面空間",
+        "價格相對一般小容量氣炸鍋高"
       ],
       "links": {
         "shopee": null,
@@ -898,7 +898,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -1625,35 +1625,35 @@
       "id": "mimax-8l",
       "categoryId": "air-fryers",
       "brand": "mimax 米覓",
-      "model": "8L多功能蒸氣氣炸鍋",
+      "model": "多功能蒸氣氣炸鍋 8L",
       "name": "mimax 米覓 多功能蒸氣氣炸鍋 8L",
-      "tagline": "8公升超大容量，14種料理模式一機搞定",
-      "buyingTip": "大容量且具備清蒸與川燙等多功能，適合多口之家。",
-      "msrp_twd": 4980,
+      "tagline": "結合純蒸與氣炸功能的8L大容量智慧氣炸鍋",
+      "buyingTip": "適合需要大容量且重視蒸氣料理、希望減少油膩感的家庭使用。",
+      "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
-        "capacity_l": 8,
+        "capacity_l": 8.0,
         "power_w": null,
         "viewing_window": true,
         "dishwasher_safe": null,
         "dual_basket": false
       },
       "pros": [
-        "8L超大容量，可應付全家聚餐料理",
-        "內建14種豐富料理模式",
-        "支援清蒸、川燙與烘烤等多重用途"
+        "8L大容量可滿足多人聚餐需求",
+        "具備純蒸與氣炸混和模式，應用更多元",
+        "配備透明可視窗與照明燈"
       ],
       "cons": [
-        "機身尺寸偏大，占用廚房空間較多",
-        "詳細功率數據未完整標示"
+        "體積較大需預留廚房空間",
+        "詳細消耗功率原廠未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -1663,8 +1663,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2383,10 +2382,10 @@
       "id": "kitchenspring-3-5l",
       "categoryId": "air-fryers",
       "brand": "kitchenspring",
-      "model": "3.5L",
+      "model": "健康氣炸鍋3.5L",
       "name": "kitchenspring 健康氣炸鍋 3.5L",
-      "tagline": "3.5公升精巧容量，具備抽鍋自動斷電與360度高速循環功能。",
-      "buyingTip": "適合單身或小家庭日常簡易氣炸料理。",
+      "tagline": "3.5L精巧容量，抽鍋自動斷電，360度高速循環健康減油。",
+      "buyingTip": "適合單身或小家庭日常使用，3.5L容量適中且具備安全斷電設計。",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2400,17 +2399,17 @@
       "specs": {
         "capacity_l": 3.5,
         "power_w": null,
-        "viewing_window": null,
+        "viewing_window": false,
         "dishwasher_safe": null,
         "dual_basket": false
       },
       "pros": [
-        "具備抽鍋自動斷電安全設計",
-        "分離式炸籃便於油品與食材分離"
+        "具備抽鍋自動斷電安全機制",
+        "分離式炸籃設計，油料分離更健康"
       ],
       "cons": [
-        "容量3.5L較適合1至3人使用",
-        "無透明可視窗掌握烹調進度較不便"
+        "容量3.5L較適合單身或小家庭",
+        "無透明可視窗需拉開才能查看食材狀況"
       ],
       "links": {
         "shopee": null,
@@ -2826,6 +2825,981 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "cuisinart-cso-500tw",
+      "categoryId": "air-fryers",
+      "brand": "Cuisinart 美膳雅",
+      "model": "CSO-500TW",
+      "name": "Cuisinart 美膳雅 20L多功能蒸氣氣炸烤箱 CSO-500TW",
+      "tagline": "結合直噴蒸氣與氣炸功能，大容量多功能蒸氣氣炸烤箱",
+      "buyingTip": "適合追求蒸烤雙效、需要烹調多樣化料理的家庭使用。",
+      "msrp_twd": 9999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 20.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "具備直噴蒸氣功能，能鎖住食材水分",
+        "20L超大容量，可滿足家庭烘焙與烹調需求"
+      ],
+      "cons": [
+        "機身尺寸較大，需預留足夠廚房空間",
+        "售價相對一般氣炸鍋高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tefal",
+      "categoryId": "air-fryers",
+      "brand": "Tefal 法國特福",
+      "model": "胖福鍋",
+      "name": "Tefal 特福 法國製 胖福鍋氣炸鍋",
+      "tagline": "具備自動拌炒與龍捲風動態熱流，料理更多元免翻面",
+      "buyingTip": "適合常做拌炒類料理、重視法國製造質感與自動化功能的族群。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": null,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "自動拌炒設計，烹調時無須手動翻面",
+        "透視上蓋設計，隨時掌握烹調進度"
+      ],
+      "cons": [
+        "機型體積與形狀較特殊，收納需考量空間",
+        "價格略高於一般陽春型氣炸鍋"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "recolte-air-oven",
+      "categoryId": "air-fryers",
+      "brand": "recolte 麗克特",
+      "model": "Air Oven",
+      "name": "recolte 麗克特 日本 Air Oven 氣炸鍋",
+      "tagline": "日系美型設計，小巧精緻多功能氣炸鍋",
+      "buyingTip": "適合單身貴族、小家庭或重視廚房美學的消費者。",
+      "msrp_twd": 2680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": null,
+        "power_w": null,
+        "viewing_window": false,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "外型日系美觀，體積小巧不佔空間",
+        "隨附專業料理食譜，新手好上手"
+      ],
+      "cons": [
+        "容量較小，不適合多人聚餐料理",
+        "無透明可視窗設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oem-7011dxw",
+      "categoryId": "air-fryers",
+      "brand": "OEM",
+      "model": "7011DXW",
+      "name": "7L大容量空氣炸鍋可視上下加熱AIRFRYER多功能電炸鍋",
+      "tagline": "7L大容量搭配彩色觸控屏與可視窗口",
+      "buyingTip": "適合追求大容量與現代觸控面板的實惠選擇。",
+      "msrp_twd": 3723,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 7.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "7公升大容量滿足家庭需求",
+        "配備可視窗口與彩色觸控屏"
+      ],
+      "cons": [
+        "品牌知名度較低",
+        "長期耐用度需列入考量"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "cuisinart-amw-90tw",
+      "categoryId": "air-fryers",
+      "brand": "Cuisinart 美膳雅",
+      "model": "AMW-90TW",
+      "name": "Cuisinart 美膳雅 25.5L旗艦級三合一多功能微波氣炸烤箱",
+      "tagline": "微波、氣炸、烤箱三機一體，25.5L旗艦級超大容量",
+      "buyingTip": "適合廚房空間有限但希望集成微波與氣炸烤箱功能的家庭。",
+      "msrp_twd": 9999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 25.5,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "三機一體設計，有效節省廚房檯面空間",
+        "25.5L超大容量，可應付大型聚餐烹調"
+      ],
+      "cons": [
+        "機身龐大且重量較重",
+        "售價偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dike-hke251sl",
+      "categoryId": "air-fryers",
+      "brand": "DIKE",
+      "model": "HKE251SL",
+      "name": "DIKE 6.5L蒸氣氣炸鍋 HKE251SL",
+      "tagline": "6.5L大容量分離炸籃，預設菜單直覺操作，少油烹調更健康。",
+      "buyingTip": "大容量設計適合多人家庭，結合蒸氣與氣炸功能更多元。",
+      "msrp_twd": 2090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 6.5,
+        "power_w": null,
+        "viewing_window": null,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "6.5L大容量滿足家庭聚餐需求",
+        "分離炸籃附不沾塗層清洗便利"
+      ],
+      "cons": [
+        "機身尺寸較大需預留廚房空間",
+        "無雙獨立溫控籃設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "cuisinart-toa-60tw",
+      "categoryId": "air-fryers",
+      "brand": "Cuisinart 美膳雅",
+      "model": "TOA-60TW",
+      "name": "Cuisinart 美膳雅 17L多功能氣炸烤箱 TOA-60TW",
+      "tagline": "17L超大容量多功能氣炸烤箱，高速風扇快速加熱逼出油脂。",
+      "buyingTip": "兼具烤箱與氣炸功能，適合喜愛烘焙與大份量料理的使用者。",
+      "msrp_twd": 4980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 17.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "17L超大容量可放多層食材",
+        "結合氣炸與烤箱功能應用廣泛"
+      ],
+      "cons": [
+        "機身佔用空間較大",
+        "耗電量相對一般小型氣炸鍋高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "solac-saf-702w",
+      "categoryId": "air-fryers",
+      "brand": "sOlac",
+      "model": "SAF-702W",
+      "name": "sOlac 膠囊空氣烤炸鍋 SAF-702W",
+      "tagline": "小體積大容量的時尚膠囊造型氣炸鍋",
+      "buyingTip": "適合單身貴族或廚房空間有限的小家庭，兼具美觀與實用性。",
+      "msrp_twd": 2480,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 1.2,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "小體積外型美觀不佔空間",
+        "配備防燙手把與玻璃罩方便拿取"
+      ],
+      "cons": [
+        "1.2公升容量較小，僅適合少量烹調",
+        "瓦數與詳細規格資訊較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "cookpower-af-1290w",
+      "categoryId": "air-fryers",
+      "brand": "CookPower 鍋寶",
+      "model": "AF-1290W",
+      "name": "CookPower 鍋寶 智能健康氣炸烤箱-12L",
+      "tagline": "12L多功能智能氣炸烤箱，派對聚餐快速上菜",
+      "buyingTip": "適合常需要烘烤多層料理或烤全雞的大家庭及派對聚餐使用。",
+      "msrp_twd": 2399,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 12.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "12L超大空間，可輕鬆放入4斤全雞",
+        "多層烘烤設計，料理效率倍增",
+        "附瀝油不沾烤盤清洗更便利"
+      ],
+      "cons": [
+        "機身尺寸較大，需確認廚房收納空間",
+        "配件較多需妥善收納"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "songen-sg-200af",
+      "categoryId": "air-fryers",
+      "brand": "SONGEN 松井",
+      "model": "SG-200AF",
+      "name": "SONGEN 松井 食煮義減脂氣炸鍋",
+      "tagline": "雙旋鈕直覺操作的高速熱旋循環減脂氣炸鍋",
+      "buyingTip": "適合預算有限且喜歡簡單好上手、機械式雙旋鈕操作的使用者。",
+      "msrp_twd": 1580,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": null,
+        "power_w": null,
+        "viewing_window": false,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "雙旋鈕設計直覺好操作",
+        "價格親民，CP值高",
+        "高速熱旋循環技術幫助減油酥脆"
+      ],
+      "cons": [
+        "無透明可視窗，需抽開炸籃才能看見食材狀態",
+        "容量與瓦數規格標示較為陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "sampo-kz-xa20b",
+      "categoryId": "air-fryers",
+      "brand": "SAMPO 聲寶",
+      "model": "KZ-XA20B",
+      "name": "SAMPO 聲寶 20公升微電腦氣炸烤箱 KZ-XA20B",
+      "tagline": "20公升大容量微電腦氣炸烤箱，1500W超大火力與多重烹調功能",
+      "buyingTip": "適合有烘焙與全雞烘烤需求的小家庭，注意擺放空間是否足夠。",
+      "msrp_twd": 4490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 20,
+        "power_w": 1500,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "20公升大容量，可應付多樣化烤箱料理",
+        "雙層隔熱強化玻璃門，使用更安全"
+      ],
+      "cons": [
+        "體積較大需預留廚房空間",
+        "詳細洗碗機對應規格未明"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "sampo-kz-ba04g",
+      "categoryId": "air-fryers",
+      "brand": "SAMPO 聲寶",
+      "model": "KZ-BA04G",
+      "name": "SAMPO 聲寶 4.2L 微蒸氣玻璃氣炸鍋 KZ-BA04G",
+      "tagline": "3至4人份家庭最適容量，結合微蒸氣與高硼矽耐高溫玻璃鍋",
+      "buyingTip": "喜歡隨時觀察食材變化且偏好玻璃材質者首選。",
+      "msrp_twd": 2840,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 4.2,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "方形加厚高硼矽耐高溫玻璃鍋，安心看見烹調過程",
+        "具備11種烘烤功能，日常料理輕鬆上手"
+      ],
+      "cons": [
+        "玻璃材質較重需小心拿取",
+        "未標註確切消耗功率瓦數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "jinkon-jk-7216",
+      "categoryId": "air-fryers",
+      "brand": "JINKON 晶工牌",
+      "model": "JK-7216",
+      "name": "JINKON 晶工牌 16L 多功能蒸氣氣炸烤箱 JK-7216",
+      "tagline": "蒸氣烘烤技術結合頂部注水加濕，外酥內嫩口感大提升",
+      "buyingTip": "適合喜愛蒸氣烘烤、追求肉質軟嫩多汁的消費者。",
+      "msrp_twd": 2080,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 16,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "蒸氣烘烤技術可鎖住鮮嫩口感",
+        "頂部注水加濕功能打造獨特嫩Q風味"
+      ],
+      "cons": [
+        "液脹式溫控需手動細心微調",
+        "功率瓦數資訊未提供"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "g-gp-j02",
+      "categoryId": "air-fryers",
+      "brand": "G-PLUS 拓勤",
+      "model": "GP-J02",
+      "name": "G-PLUS 拓勤 樂透鍋 智慧玻璃氣炸鍋 GP-J02",
+      "tagline": "光波滲透加熱與360度熱風循環，搭配NTC精準控溫",
+      "buyingTip": "3公升容量適合單身或頂客族日常簡易氣炸需求。",
+      "msrp_twd": 2880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 3,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "光波滲透加熱結合全透明玻璃鍋身",
+        "微電腦NTC精準控溫確保食物口感"
+      ],
+      "cons": [
+        "容量3公升相對較小，不適合大家庭",
+        "消耗功率瓦數未標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "sampo-kz-b22181bl",
+      "categoryId": "air-fryers",
+      "brand": "SAMPO 聲寶",
+      "model": "KZ-B22181BL",
+      "name": "SAMPO 聲寶 1.7L免油料理玻璃氣炸鍋 KZ-B22181BL",
+      "tagline": "玻璃炸鍋美味看得到，微電腦觸控操作更直覺",
+      "buyingTip": "容量較小（1.7L），適合單身或小資族使用。",
+      "msrp_twd": 2880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 1.7,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "玻璃炸鍋材質烹調過程一目了然",
+        "微電腦觸控面板搭配液晶顯示螢幕"
+      ],
+      "cons": [
+        "1.7L容量偏小，不適合大家庭",
+        "官方規格未明確標示消耗功率與洗碗機對應性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "item-jk-7615",
+      "categoryId": "air-fryers",
+      "brand": "晶工牌",
+      "model": "JK-7615",
+      "name": "晶工牌 15L蒸好烤全能蒸烤氣炸烤箱 JK-7615",
+      "tagline": "蒸、烤、炸、烘一機滿足，大容量全能料理好幫手",
+      "buyingTip": "具備15L大容量與蒸氣功能，適合喜愛多樣化烘焙與蒸烤的家庭。",
+      "msrp_twd": 6980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 15.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": null,
+        "dual_basket": false
+      },
+      "pros": [
+        "結合蒸、烤、炸、烘多功能於一機",
+        "內建43種智慧菜單操作簡便"
+      ],
+      "cons": [
+        "體積較大需預留廚房擺放空間",
+        "消耗功率與洗碗機相容性資訊未完整公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "item-so-e425",
+      "categoryId": "air-fryers",
+      "brand": "尚朋堂",
+      "model": "SO-E425",
+      "name": "尚朋堂 4.5L旋鈕氣炸鍋SO-E425",
+      "tagline": "4.5公升大容量與360度循環熱風，輕鬆搞定家庭日常料理",
+      "buyingTip": "採用傳統旋鈕設計，適合偏好直覺操作、不需要複雜智慧選單的長輩與新手。",
+      "msrp_twd": 1690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 4.5,
+        "power_w": null,
+        "viewing_window": false,
+        "dishwasher_safe": false,
+        "dual_basket": false
+      },
+      "pros": [
+        "4.5L容量適中，滿足小家庭日常需求",
+        "360度循環熱風讓加熱更均勻"
+      ],
+      "cons": [
+        "旋鈕控溫與定時精準度較數位面板略低",
+        "無透明可視窗，需抽出炸籃才能確認食材狀態"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "tefal-ey111b70",
+      "categoryId": "air-fryers",
+      "brand": "Tefal 法國特福",
+      "model": "EY111B70",
+      "name": "Tefal 特福 Ultra氣炸鍋 4.2L",
+      "tagline": "8種智能行程一鍵搞定，不沾塗層內鍋清洗更省時",
+      "buyingTip": "具備螢幕顯示與精準控溫，兼具大容量與便利清潔特性，是高CP值的入門好選擇。",
+      "msrp_twd": 1690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 4.2,
+        "power_w": null,
+        "viewing_window": false,
+        "dishwasher_safe": true,
+        "dual_basket": false
+      },
+      "pros": [
+        "內建8種智能行程，料理更輕鬆",
+        "不沾塗層內鍋方便清潔且可機洗"
+      ],
+      "cons": [
+        "無透明可視窗設計",
+        "火力瓦數資訊未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "oster-11l",
+      "categoryId": "air-fryers",
+      "brand": "Oster 美國",
+      "model": "雙煮星11L",
+      "name": "OSTER 雙煮星 11L四合一雙槽氣炸烤箱",
+      "tagline": "11L大容量與分區料理模式，滿足多元烘烤需求",
+      "buyingTip": "具備雙槽獨立控溫與可拆卸隔板，適合喜歡同時料理多道菜餚的家庭。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 11.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": false,
+        "dual_basket": true
+      },
+      "pros": [
+        "11L超大容量，支援分區獨立控溫",
+        "內建儲物抽屜與多合一烹調模式"
+      ],
+      "cons": [
+        "機身尺寸較大，需要較多廚房檯面空間",
+        "價格定位相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "fujitek-ftd-a31",
+      "categoryId": "air-fryers",
+      "brand": "Fujitek 富士電通",
+      "model": "FTD-A31",
+      "name": "Fujitek 富士電通 3.2L智慧型氣炸鍋",
+      "tagline": "高速空氣循環原理，小巧好上手的不沾氣炸鍋",
+      "buyingTip": "3.2L容量適合單身貴族或頂客族，體積精巧不佔空間。",
+      "msrp_twd": 1580,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 3.2,
+        "power_w": null,
+        "viewing_window": false,
+        "dishwasher_safe": false,
+        "dual_basket": false
+      },
+      "pros": [
+        "體積小巧，適合小家庭或租屋族",
+        "不沾塗層內鍋清洗方便"
+      ],
+      "cons": [
+        "容量較小，不適合大型聚餐料理",
+        "缺少透明視窗與雙槽功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "sampo-kz-ka22b",
+      "categoryId": "air-fryers",
+      "brand": "SAMPO 聲寶",
+      "model": "KZ-KA22B",
+      "name": "SAMPO 聲寶 22L不鏽鋼碳素雙發熱氣炸電烤箱",
+      "tagline": "22L超大容量與碳素雙發熱管，烘焙燒烤一次搞定",
+      "buyingTip": "結合氣炸與烤箱功能，具備NTC精準溫控與多根發熱管，適合熱愛烘焙與大份量料理的使用者。",
+      "msrp_twd": 4390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": 22.0,
+        "power_w": null,
+        "viewing_window": true,
+        "dishwasher_safe": false,
+        "dual_basket": false
+      },
+      "pros": [
+        "22L大容量，可放入全雞或多層烘烤",
+        "碳素管與不鏽鋼管混搭加熱速度快"
+      ],
+      "cons": [
+        "體積龐大，需確認廚房收納空間",
+        "無雙籃獨立溫控"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "sanlux-sk-f820",
+      "categoryId": "air-fryers",
+      "brand": "SANLUX 台灣三洋",
+      "model": "SK-F820",
+      "name": "SANLUX 台灣三洋 3D熱循環氣炸鍋",
+      "tagline": "3D熱循環與304不鏽鋼網籃，食安與效能兼顧",
+      "buyingTip": "採用#304不鏽鋼網籃，在意材質安全的消費者可優先考慮。",
+      "msrp_twd": 2330,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "capacity_l": null,
+        "power_w": null,
+        "viewing_window": false,
+        "dishwasher_safe": false,
+        "dual_basket": false
+      },
+      "pros": [
+        "配備#304不鏽鋼網籃，清洗安心",
+        "LCD顯示幕操作直覺"
+      ],
+      "cons": [
+        "具體容量規格未詳細標示",
+        "無透明可視窗設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

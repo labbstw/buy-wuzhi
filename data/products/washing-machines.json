@@ -1,6 +1,6 @@
 {
   "categoryId": "washing-machines",
-  "lastUpdated": "2026-12-19T10:36:52+08:00",
+  "lastUpdated": "2026-12-19T22:26:35+08:00",
   "products": [
     {
       "id": "lg-wd-s15tbd",
@@ -1581,17 +1581,17 @@
       "id": "toshiba-twd-t35bp160mwta-mg",
       "categoryId": "washing-machines",
       "brand": "Toshiba 東芝",
-      "model": "TWD-T35BP160MWTA(MG)",
-      "name": "TOSHIBA 東芝 15kg變頻洗脫烘滾筒洗衣機TWD-T35BP160MWTA(MG)",
-      "tagline": "搭載 Ag+ 銀離子除菌與衣物留香科技，洗後衣物常保清新。",
-      "buyingTip": "推薦給重視衣物除菌、留香以及高CP值15公斤洗脫烘需求的家庭。",
-      "msrp_twd": 29900,
+      "model": "TWD-T35BP160MWTA-MG",
+      "name": "TOSHIBA 東芝 15公斤變頻洗脫烘滾筒黑色洗衣機",
+      "tagline": "大容量洗脫烘一體，時尚尊爵黑外觀，滿足大家庭日常洗衣需求。",
+      "buyingTip": "大容量設計，適合衣物較多的家庭，購買前請先確認擺放空間尺寸。",
+      "msrp_twd": 29867,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -1603,12 +1603,12 @@
         "wifi_app_control": null
       },
       "pros": [
-        "15公斤大容量，滿足日常與中型衣物清洗",
-        "具備 Ag+ 銀離子高效除菌與 AROMA+ 衣物留香科技"
+        "15公斤大容量洗滌",
+        "洗脫烘一體節省曬衣空間"
       ],
       "cons": [
-        "烘衣容量官方簡介未明確標示",
-        "無智慧自動投洗功能"
+        "機身尺寸較大需預留安裝空間",
+        "部分進階智慧功能未詳列"
       ],
       "links": {
         "shopee": null,
@@ -2256,11 +2256,11 @@
       "id": "toshiba-twd-t33b135uwta-ws",
       "categoryId": "washing-machines",
       "brand": "Toshiba 東芝",
-      "model": "TWD-T33B135UWTA-WS",
-      "name": "TOSHIBA 東芝 12.5公斤變頻洗脫烘滾筒洗衣機 TWD-T33B135UWTA-WS",
-      "tagline": "小家庭洗脫烘優選，窄身好擺放入門款",
-      "buyingTip": "適合陽台空間有限、預算在兩萬元左右的小家庭或租屋族。",
-      "msrp_twd": 20802,
+      "model": "TWD-T33B135UWTA(WS)",
+      "name": "TOSHIBA 東芝 12.5kg變頻洗脫烘滾筒洗衣機 极地白",
+      "tagline": "全新升級沖浪洗淨，搭載APP智慧遠端操控與衣物留香科技。",
+      "buyingTip": "適合小家庭的洗脫烘一體選擇，兼具遠端遙控與香氛洗淨功能。",
+      "msrp_twd": 20900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
@@ -2272,18 +2272,18 @@
       "last_updated": "2026-12-19",
       "specs": {
         "wash_kg": 12.5,
-        "dry_kg": 8,
+        "dry_kg": null,
         "heat_pump_drying": false,
         "auto_dosing": false,
         "wifi_app_control": true
       },
       "pros": [
-        "價格平實親民，兩萬元出頭即可入手洗脫烘滾筒",
-        "體積相對精巧，適合中小坪數陽台空間"
+        "具備 AROMA+ 衣物留香科技",
+        "支援 APP 智慧遠端操控"
       ],
       "cons": [
-        "烘衣容量較小（8kg），厚重被單無法一次烘乾",
-        "無洗劑自動投入功能"
+        "烘衣容量未明確標示完整規格",
+        "僅單一極地白顏色選擇"
       ],
       "links": {
         "shopee": null,
@@ -2509,6 +2509,96 @@
       "cons": [
         "安裝場所有排水限制",
         "不支援遠端 App 控制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "whirlpool-xwgd131001bg",
+      "categoryId": "washing-machines",
+      "brand": "Whirlpool 惠而浦",
+      "model": "XWGD131001BG",
+      "name": "Whirlpool 惠而浦 13公斤+10公斤智能活氧熱泵式洗乾衣機 XWGD131001BG",
+      "tagline": "智能活氧與熱泵乾衣，洗脫烘一機搞定高效呵護衣物",
+      "buyingTip": "具備熱泵低溫除濕烘衣與自動洗劑投入，適合在意衣物護理與省電的家庭。",
+      "msrp_twd": 65900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wash_kg": 13,
+        "dry_kg": 10,
+        "heat_pump_drying": true,
+        "auto_dosing": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "搭載熱泵式低溫除濕烘衣，衣物不易縮水受損",
+        "具備 Load & Go 自動洗劑投入技術，使用更便利"
+      ],
+      "cons": [
+        "機身尺寸與容量較大，購買前務必確認擺放與搬運空間",
+        "售價相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sampo-es-pd10dh",
+      "categoryId": "washing-machines",
+      "brand": "SAMPO 聲寶",
+      "model": "ES-PD10DH",
+      "name": "SAMPO 聲寶 10公斤蒸能洗變頻蒸洗脫烘滾筒洗衣機 ES-PD10DH",
+      "tagline": "小巧尺寸兼具蒸氣洗與冷凝烘衣，小家庭與套房的高CP值首選",
+      "buyingTip": "烘衣容量通常小於洗衣容量，適合衣物量不大的個人或雙人小家庭。",
+      "msrp_twd": 11990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wash_kg": 10.0,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": false,
+        "wifi_app_control": false
+      },
+      "pros": [
+        "具備蒸汽預洗與四段溫水功能，有效瓦解頑垢與除菌",
+        "機身尺寸相對精巧，適合空間有限的陽台或室內"
+      ],
+      "cons": [
+        "採用傳統冷凝式乾衣，耗電量較熱泵式稍高",
+        "洗衣與烘衣容量有限，不適合大型被單或大家庭"
       ],
       "links": {
         "shopee": null,

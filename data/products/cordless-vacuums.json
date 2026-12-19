@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-19T13:23:40+08:00",
+  "lastUpdated": "2026-12-19T22:29:46+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -2487,7 +2487,7 @@
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
-        "weight_kg": 2.0,
+        "weight_kg": 2,
         "max_runtime_min": 50,
         "auto_empty_station": false,
         "green_laser_dust": false,
@@ -2810,6 +2810,686 @@
       "cons": [
         "吸力與高階主機相比有限",
         "配件較為陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-gas-18v-1-li",
+      "categoryId": "cordless-vacuums",
+      "brand": "Bosch 博世",
+      "model": "GAS 18V-1 LI",
+      "name": "BOSCH 雙4.0AH鋰電池 德國 GAS 18V-1 LI 無線充電式吸塵器",
+      "tagline": "源自德國專業工具品牌的強悍吸塵器，耐用可靠。",
+      "buyingTip": "適合重視工具耐用度、已有Bosch 18V電池系統的專業或DIY使用者。",
+      "msrp_twd": 9090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "工業級耐用設計，品質堅固",
+        "相容博世 18V 鋰電池系列，電池資源共用"
+      ],
+      "cons": [
+        "外型較為工業風，缺乏家用美學設計",
+        "配件以基本清潔為主，無智慧吸頭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "electrolux-zb3324b",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "ZB3324B",
+      "name": "Electrolux 伊萊克斯 完美管家3合1吸塵器HEPA除螨版-流沙金",
+      "tagline": "經典完美管家 3 合 1 設計，附 UV 床墊吸頭與毛髮截斷科技",
+      "buyingTip": "適合需要直立與手持兩用、且重視床墊除蟎與毛髮不糾結的家庭。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 48,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "最長續航可達 48 分鐘",
+        "內含 UV 床墊吸頭有效減少過敏源",
+        "獨家毛髮截斷科技減少清理負擔"
+      ],
+      "cons": [
+        "全配重量原廠未明確揭露",
+        "機型上市時間較早，電池為內建式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dyson-v12s-sv46",
+      "categoryId": "cordless-vacuums",
+      "brand": "Dyson 戴森",
+      "model": "V12s SV46",
+      "name": "Dyson 戴森 V12s SV46 Detect Slim Submarine 乾濕全能洗地吸塵器",
+      "tagline": "三機一體乾濕全能，集結吸塵、洗地與除蟎科技於一身",
+      "buyingTip": "追求全面清潔與輕巧轉向的寵物家庭與現代小家庭首選。",
+      "msrp_twd": 22900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": true,
+        "removable_battery": true
+      },
+      "pros": [
+        "具備 Submarine 洗地滾筒吸頭與智慧雷射偵測",
+        "一機兼具吸塵、洗地與除蟎多功能"
+      ],
+      "cons": [
+        "價格帶偏高",
+        "詳細重量與最大續航依模式而異"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efp81835s",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFP81835S",
+      "name": "Electrolux 伊萊克斯 極適家居800無線濕拖吸塵器(自動集塵/毛髮截斷)",
+      "tagline": "結合自動集塵與強效濕拖，雙電池提供超長續航力的旗艦選擇。",
+      "buyingTip": "適合坪數較大、家中有毛小孩且重視自動集塵便利性的家庭。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 180,
+        "auto_empty_station": true,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "配備自動集塵座，傾倒垃圾不沾手",
+        "雙電池配置，最高可達180分鐘總續航",
+        "具備毛髮截斷技術，減少滾刷糾結"
+      ],
+      "cons": [
+        "機身與自動集塵座佔用空間需預先評估",
+        "官方定價較高，入手門檻稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efp81824",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFP81824",
+      "name": "Electrolux 伊萊克斯 極適家居800無線濕拖吸塵器 星辰藍",
+      "tagline": "雙電池超強勁續航與電動旋轉濕拖，強效除塵再拋光。",
+      "buyingTip": "適合需要強效濕拖與超長續航的大坪數空間家庭。",
+      "msrp_twd": 15900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 180,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "雙電池提供高達180分鐘超長續航力",
+        "配備電動旋轉LED智能灑水濕拖吸頭"
+      ],
+      "cons": [
+        "機身重量相對較重",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ogula",
+      "categoryId": "cordless-vacuums",
+      "brand": "Ogula 小倉",
+      "model": "十五節兩電",
+      "name": "Ogula 小倉 家車兩用無線吸塵器",
+      "tagline": "一機四用高CP值，輕鬆應對車載與居家多場景清潔。",
+      "buyingTip": "適合預算有限且需要車用與局部清潔的消費者。",
+      "msrp_twd": 3498,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "具備吸塵、吹塵、抽真空、充氣一機四用功能",
+        "價格親民，性價比高"
+      ],
+      "cons": [
+        "續航與詳細規格資訊較少",
+        "不適合大坪數全室主力清潔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efp61713",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFP61713",
+      "name": "Electrolux 伊萊克斯 極適家居600無線吸塵器 (礫岩灰)",
+      "tagline": "極適家居600無線吸塵器，集塵率高達100%，一鍵秒清不沾手。",
+      "buyingTip": "適合重視日常居家清潔效率與極佳集塵效果的使用者。",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 50,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "集塵率高達100%全室清潔徹底",
+        "一鍵秒清集塵盒髒汙不沾手",
+        "單次充電即享50分鐘長效續航"
+      ],
+      "cons": [
+        "不支援可替換式電池設計",
+        "無自動集塵基座"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efs32518sh",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFS32518SH",
+      "name": "Electrolux 伊萊克斯 超級完美管家旗艦版 (EFS32518SH) 鉑光白",
+      "tagline": "超級完美管家旗艦版，0.5kg輕手感，專利毛髮截斷不沾手。",
+      "buyingTip": "適合家中有寵物或長髮成員，常需要清理毛髮糾結的家庭。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": 0.5,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "0.5kg輕手感操作輕鬆省力",
+        "專利毛髮截斷一腳踩斷纏繞不沾手",
+        "升級可水洗HEPA鎖死微塵"
+      ],
+      "cons": [
+        "未標示最長續航時間",
+        "無綠光顯塵或自動集塵功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-wq61-1ogg",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "WQ61-1OGG",
+      "name": "Electrolux 伊萊克斯 Well Q6 無線吸塵器 毛髮截斷吸頭基本款 WQ61-1OGG",
+      "tagline": "搭載自動毛髮截斷科技，HEPA等級濾網打造清新居家環境",
+      "buyingTip": "適合有寵物或長髮成員的家庭，能有效解決吸頭纏毛困擾。",
+      "msrp_twd": 4888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "內建自動BRC毛髮截斷科技",
+        "五重高效過濾系統含HEPA等級濾網"
+      ],
+      "cons": [
+        "詳細手持重量與續航力官方未明確標示",
+        "基本款配件相對精簡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efp81825",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFP81825",
+      "name": "Electrolux 伊萊克斯 極適家居800無線濕拖吸塵器 暮夜灰",
+      "tagline": "吸塵濕拖雙效合一，雙電池超長續航力應對大坪數空間",
+      "buyingTip": "附帶電動旋轉LED智能灑水濕拖吸頭，適合重視地板拋光與濕拖需求的家庭。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 180,
+        "auto_empty_station": false,
+        "green_laser_dust": true,
+        "removable_battery": true
+      },
+      "pros": [
+        "雙電池組合提供高達180分鐘長效續航",
+        "電動旋轉LED智能灑水濕拖吸頭",
+        "乾吸濕拖一機搞定"
+      ],
+      "cons": [
+        "單價較高，適合預算充足者",
+        "全配機身重量較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "yaber-l10",
+      "categoryId": "cordless-vacuums",
+      "brand": "Yaber Home",
+      "model": "L10",
+      "name": "Yaber Home L10 無線手持吸塵器",
+      "tagline": "38KPA大吸力搭配防纏繞設計，輕鬆搞定整屋日常清潔",
+      "buyingTip": "高CP值的直立式無線吸塵器，適合小資族或租屋族日常清潔使用。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 45,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "具備38KPA大吸力",
+        "45分鐘續航力滿足一般房型需求",
+        "防毛髮纏繞設計與一鍵倒塵"
+      ],
+      "cons": [
+        "品牌知名度相對較低",
+        "不支援自動集塵基座"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efp92715sw",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFP92715SW",
+      "name": "Electrolux 伊萊克斯 900系列 極淨塔 Plus+ 自動集塵吸塵器 EFP92715SW",
+      "tagline": "配備自動集塵基座與智慧LCD介面，高效除菌清潔不費力。",
+      "buyingTip": "適合重視自動集塵與過敏原清潔的家庭選購。",
+      "msrp_twd": 18888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": true,
+        "green_laser_dust": false,
+        "removable_battery": null
+      },
+      "pros": [
+        "搭載自動集塵系統，清潔過程不沾手",
+        "附UV床墊電動吸頭，強效除菌及過敏原"
+      ],
+      "cons": [
+        "機身價格較高",
+        "全配重量規格未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efs71435",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFS71435",
+      "name": "Electrolux 伊萊克斯 極適家居700直立濕拖吸塵器(EFS71435靜謐棕)",
+      "tagline": "具備免手洗淨汙分流系統與自主站立功能，打掃更安靜。",
+      "buyingTip": "適合需要吸塵與濕拖同步進行且希望主機可自主站立的使用者。",
+      "msrp_twd": 9888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": null
+      },
+      "pros": [
+        "免手洗淨汙分流系統",
+        "具備自主站立設計，收納方便"
+      ],
+      "cons": [
+        "詳細續航與重量數據未完全公開",
+        "無自動集塵基座"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "niconico-ni-dv2531",
+      "categoryId": "cordless-vacuums",
+      "brand": "NICONICO",
+      "model": "NI-DV2531",
+      "name": "NICONICO 自動集塵無線吸塵器(NI-DV2531)",
+      "tagline": "無刷高速馬達結合自動集塵系統，塵不落地免沾手。",
+      "buyingTip": "預算有限又想體驗自動集塵便利性的好選擇。",
+      "msrp_twd": 4256,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": true,
+        "green_laser_dust": false,
+        "removable_battery": null
+      },
+      "pros": [
+        "具備自動集塵系統，清潔更省力",
+        "搭載無刷高速馬達提供強勁吸力"
+      ],
+      "cons": [
+        "詳細續航時間未明確標示",
+        "品牌知名度與售後據點需納入考量"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efp91814wh",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFP91814WH",
+      "name": "Electrolux 伊萊克斯 極適家居900無線濕拖吸塵器 皓雪白(EFP91814WH)",
+      "tagline": "擁有120分鐘長效電力與獨家淨汙分流濕拖系統，高效打掃。",
+      "buyingTip": "適合大坪數空間，需要超長續航與濕拖功能的家庭。",
+      "msrp_twd": 8888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 120,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": null
+      },
+      "pros": [
+        "提供高達120分鐘長效電力",
+        "獨家淨汙分流清洗槽，先吸後拖效率高"
+      ],
+      "cons": [
+        "未配置自動集塵基座",
+        "重量規格未明確標示"
       ],
       "links": {
         "shopee": null,

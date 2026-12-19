@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-19T13:16:44+08:00",
+  "lastUpdated": "2026-12-19T22:21:17+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -503,10 +503,10 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z f",
-      "name": "Nikon Z f 復古全片幅微單眼相機 (Z 40mm F2 SE 鏡組)",
-      "tagline": "融合 FM2 經典外型與強悍全片幅性能的復古微單眼",
-      "buyingTip": "復古外觀搭配強大防手震與對焦表現，適合喜愛底片機手感與現代畫質的玩家。",
-      "msrp_twd": 61960,
+      "name": "Nikon 尼康 ZF KIT 附 Z 40mm F2 SE 定焦鏡組 全片幅無反微單眼相機",
+      "tagline": "延續經典 FM2 外型設計，結合現代全片幅高畫質與強悍機身性能。",
+      "buyingTip": "復古控與街拍族的最佳選擇，操作手感與外型兼具。",
+      "msrp_twd": 59095,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
@@ -518,18 +518,18 @@
       "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 245,
+        "megapixels": 24.5,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 710
       },
       "pros": [
-        "極具質感的 FM2 經典復古外型與轉盤操作",
-        "強悍的機身五軸防手震與先進的 AI 主體偵測對焦"
+        "極具質感的復古機身設計",
+        "支援機身五軸防手震與 4K 錄影"
       ],
       "cons": [
-        "單手握持手感較平，建議搭配原廠或副廠把手",
-        "重量以無反相機來說稍重"
+        "握持手感相較現代機身較平，建議搭配把手使用",
+        "機身重量稍重"
       ],
       "links": {
         "shopee": null,
@@ -818,9 +818,9 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z8",
-      "name": "Nikon 尼康 Z8 KIT 附 Z 24-120mm F4 S 旅遊鏡組",
-      "tagline": "旗艦級全片幅微單眼，兼顧極致畫質與專業動態錄影需求。",
-      "buyingTip": "預算充足且追求頂級專業拍攝效能與高畫質的專業攝影師必備。",
+      "name": "Nikon 尼康 Z8 全片幅微單眼相機 (公司貨)",
+      "tagline": "旗艦級全片幅微單眼，兼具頂級靜態畫質與 8K 錄影效能。",
+      "buyingTip": "適合專業攝影師與進階影音創作者，預算充足且追求極致效能者的首選。",
       "msrp_twd": 120884,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -833,18 +833,19 @@
       "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 457,
+        "megapixels": 4570,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 910
       },
       "pros": [
-        "頂級 4570 萬畫素與無機械快門設計",
-        "4軸垂直及水平翻揭式螢幕，取景角度靈活"
+        "搭載 4570 萬高畫素全片幅感光元件",
+        "支援高畫質 4K 60fps 與 8K 錄影功能",
+        "具備機身五軸防手震與多角度翻折螢幕"
       ],
       "cons": [
-        "體積與重量較大",
-        "價格昂貴，門檻較高"
+        "機身重量較重，長時間手持負擔較大",
+        "官方定價與整體入手門檻偏高"
       ],
       "links": {
         "shopee": null,
@@ -908,16 +909,16 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "ZR",
-      "name": "Nikon 尼康 ZR KIT 附 Z 24-200mm VR 旅遊鏡組 (公司貨)",
-      "tagline": "整合 RED 電影色彩技術與 32-Bit Float 浮點錄音的全片幅電影級微單眼",
-      "buyingTip": "專為專業動態錄影與影音創作者設計，若主要需求為靜態拍攝建議選擇 Z6III 或 Z f",
-      "msrp_twd": 85835,
+      "name": "Nikon 尼康 ZR KIT 附 Z 24-70mm F4 S 變焦鏡組",
+      "tagline": "結合 RED 色彩科學的旗艦級全片幅電影微單眼相機",
+      "buyingTip": "專業級影音創作者首選，支援內錄 R3D 及 32-Bit 浮點音訊",
+      "msrp_twd": 80105,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -929,12 +930,12 @@
         "weight_g": null
       },
       "pros": [
-        "內建 RED R3D 色彩方案與 9 款預設電影風格",
-        "支援 32-Bit Float 浮點音訊高動態收音"
+        "搭載 NIKON 與 RED 聯手打造的 9 款 RED 色彩方案",
+        "支援 32-Bit Float 浮點音訊與 DCI-P3 專業監看螢幕"
       ],
       "cons": [
-        "機身功能高度偏向動態錄影，靜態攝影控制較少",
-        "高規格錄影格式對記憶卡寫入速度與容量要求極高"
+        "機身售價高昂，針對專業錄影市場",
+        "體積與重量較一般隨身機沉重"
       ],
       "links": {
         "shopee": null,
@@ -2033,10 +2034,10 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-T5",
-      "name": "FUJIFILM X-T5 單機身 APS-C 微單眼相機",
-      "tagline": "專為純粹攝影而生的高畫素 APS-C 旗艦微單",
-      "buyingTip": "搭載 4000 萬畫素與三向翻折螢幕，是風景與街拍愛好者的攻頂首選。",
-      "msrp_twd": 52790,
+      "name": "FUJIFILM 富士 X-T5 16-50mm 銀色 公司貨",
+      "tagline": "旗艦級 APS-C 效能結合 7 級機身防震的專業之選",
+      "buyingTip": "適合需要 6.2K 錄影與高速連拍的進階攝影玩家",
+      "msrp_twd": 68200,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
@@ -2048,18 +2049,18 @@
       "last_updated": "2026-12-19",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 402,
+        "megapixels": 40.2,
         "ibis_stabilization": true,
         "video_4k60": true,
-        "weight_g": 557
+        "weight_g": null
       },
       "pros": [
-        "高達 4020 萬畫素的細節表現力",
-        "最高 7.0 階五軸機身防手震"
+        "4,020 萬像素與 7 級機身防震表現優異",
+        "具備防塵防水滴設計與 6.2K30p 拍片能力"
       ],
       "cons": [
-        "三向翻折螢幕對純 Vlogger 自拍較不便",
-        "高畫素對記憶卡與電腦效能要求較高"
+        "機身價格偏高",
+        "高畫素對記憶卡寫入速度有一定要求"
       ],
       "links": {
         "shopee": null,
@@ -2124,15 +2125,15 @@
       "brand": "Fujifilm 富士",
       "model": "X-E5",
       "name": "FUJIFILM 富士 X-E5 單機身 恆昶公司貨",
-      "tagline": "復古美學與 4020 萬高畫素，輕巧機身蘊含強悍拍攝機能。",
-      "buyingTip": "追求底片模擬風格與輕便隨身相機的絕佳選擇。",
+      "tagline": "搭載 4020 萬畫素的輕巧復古旁軸風無反相機",
+      "buyingTip": "追求高畫質與街拍隨身攜帶者的夢幻逸品",
       "msrp_twd": 48100,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -2144,12 +2145,148 @@
         "weight_g": null
       },
       "pros": [
-        "4020 萬畫素 X-Trans CMOS 5 HR 感光元件",
-        "內建多樣底片模擬與全新經典模式"
+        "約 4,020 萬畫素 X-Trans CMOS 5 HR 感光元件",
+        "內建強力機身防手震與 20 種底片模擬風格"
       ],
       "cons": [
-        "單機身供貨較少",
-        "握持手感需搭配外接手把改善"
+        "熱門搶手貨源較少",
+        "單機身不含鏡頭需另外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "canon-r6-mark-iii",
+      "categoryId": "cameras",
+      "brand": "Canon 佳能",
+      "model": "R6 Mark III",
+      "name": "Canon 佳能 R6 Mark III 單機身 公司貨",
+      "tagline": "全能型全片幅無反，兼顧高速連拍與高畫質錄影",
+      "buyingTip": "針對動態與靜態拍攝都有頂級表現的專業級選擇。",
+      "msrp_twd": 79900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": 325,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": 670
+      },
+      "pros": [
+        "支援每秒 40 張高速連拍與預先連續拍攝",
+        "支援 7K 30p Open Gate RAW 錄影規格"
+      ],
+      "cons": [
+        "官方定價較高，入手門檻大",
+        "高畫素檔案對記憶卡與電腦效能要求較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ricoh-gr-iiix",
+      "categoryId": "cameras",
+      "brand": "RICOH 理光",
+      "model": "GR IIIx",
+      "name": "RICOH 理光 GR IIIx 標準版 隨身微單眼相機",
+      "tagline": "街拍之王 40mm 焦段，隨身攜帶捕捉最真實的日常街頭。",
+      "buyingTip": "專為街頭紀實攝影打造，畫質純淨且機身極度輕巧。",
+      "msrp_twd": 46900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": "APS-C",
+        "megapixels": 2424,
+        "ibis_stabilization": true,
+        "video_4k60": false,
+        "weight_g": 262
+      },
+      "pros": [
+        "搭載 APS-C 大尺寸感光元件於極致小巧機身",
+        "40mm 視角自然，非常適合街頭紀實與人文拍攝",
+        "內建多種獨特且濃郁的底片模擬色彩風格"
+      ],
+      "cons": [
+        "電池續航力較弱，建議多備用電池",
+        "對焦速度在暗部環境下偶有遲疑"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "fujifilm-x-hf1",
+      "categoryId": "cameras",
+      "brand": "Fujifilm 富士",
+      "model": "X-HF1",
+      "name": "FUJIFILM 富士 X-half X-HF1 數位半格相機 恆昶公司貨",
+      "tagline": "融合復古底片風格與數位半格創作的獨特隨身相機",
+      "buyingTip": "適合喜愛軟片模擬與獨特2-in-1組圖創作的文青攝影愛好者",
+      "msrp_twd": 23880,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "sensor_size": null,
+        "megapixels": null,
+        "ibis_stabilization": false,
+        "video_4k60": false,
+        "weight_g": null
+      },
+      "pros": [
+        "具備富士經典軟片模擬與創意濾鏡",
+        "獨特 2-in-1 組圖功能創造無限樂趣"
+      ],
+      "cons": [
+        "感光元件與規格配置相對輕量",
+        "不支援高階專業 4K60 錄影"
       ],
       "links": {
         "shopee": null,

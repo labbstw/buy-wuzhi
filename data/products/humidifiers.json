@@ -1,6 +1,6 @@
 {
   "categoryId": "humidifiers",
-  "lastUpdated": "2026-12-19T13:09:34+08:00",
+  "lastUpdated": "2026-12-19T22:09:58+08:00",
   "products": [
     {
       "id": "dyson-ph04",
@@ -1307,6 +1307,95 @@
       "cons": [
         "水箱容量依寶特瓶大小受限，需經常留意補充",
         "無自動恆濕與進階空氣淨化功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "stadler-sophie",
+      "categoryId": "humidifiers",
+      "brand": "Stadler Form",
+      "model": "Sophie",
+      "name": "Stadler Form Sophie 無線香氛水氧機",
+      "tagline": "露營燈造型無線香氛水氧機，結合美學與便利性",
+      "buyingTip": "適合需要戶外或室內隨處移動、注重香氛與氣氛營造的使用者",
+      "msrp_twd": 3980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": 0.1,
+        "uv_or_antibacterial": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "內建電池可無線使用，室內外皆宜",
+        "具備 IP44 防濺水設計與精緻露營燈造型",
+        "竹製手把設計，便於攜帶"
+      ],
+      "cons": [
+        "水箱容量僅 100ml，主要用於香氛與小範圍加濕",
+        "售價相較一般水氧機稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "stadler-sophie-little",
+      "categoryId": "humidifiers",
+      "brand": "Stadler Form",
+      "model": "Sophie Little",
+      "name": "Stadler Form 無線香氛水氧機 Sophie Little",
+      "tagline": "無線設計搭配 IP44 防濺水，室內外皆可輕鬆享受香氛水氧。",
+      "buyingTip": "具備無線與 IP44 防濺水特性，適合戶外或浴室等多元場域使用，主打香氛水氧功能。",
+      "msrp_twd": 2980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "humidify_type": "超音波水霧式",
+        "tank_capacity_l": null,
+        "uv_or_antibacterial": false,
+        "noise_db_min": null
+      },
+      "pros": [
+        "支援無線使用，擺脫線材拘束",
+        "具備 IP44 防濺水設計與精緻竹製手把"
+      ],
+      "cons": [
+        "未標示詳細水箱容量與運轉噪音數據",
+        "以香氛水氧與氛圍營造為主，大空間加濕效果有限"
       ],
       "links": {
         "shopee": null,

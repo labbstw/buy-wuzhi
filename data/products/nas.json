@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-19T10:48:11+08:00",
+  "lastUpdated": "2026-12-19T22:28:14+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -2573,34 +2573,35 @@
       "id": "asustor-as6706t-v2",
       "categoryId": "nas",
       "brand": "ASUSTOR 華芸",
-      "model": "AS6706Tv2",
-      "name": "ASUSTOR 華芸 AS6706Tv2 創作者系列 6Bay NAS 網路儲存伺服器",
-      "tagline": "升級雙 5GbE 高速傳輸的創作者專用 6Bay NAS",
-      "buyingTip": "適合需要高速區域網路傳輸與多硬碟擴充的專業團隊",
+      "model": "AS6706T V2",
+      "name": "ASUSTOR 華芸 AS6706T V2 6Bay 網路儲存伺服器",
+      "tagline": "搭載四核心處理器與雙 5GbE 高速傳輸的 6 Bay 效能型 NAS。",
+      "buyingTip": "適合需要中大型儲存容量與高速網路傳輸的中小企業或專業玩家。",
       "msrp_twd": 29999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
         "drive_bays": 6,
-        "lan_speed_gbps": 2.5,
-        "m2_nvme_slots": null,
+        "lan_speed_gbps": null,
+        "m2_nvme_slots": 4,
         "ram_expandable": true,
         "warranty_years": 3
       },
       "pros": [
-        "具備 6Bay 大容量硬碟擴充能力",
-        "支援高速網路連接埠與網路喚醒"
+        "搭載高效能 Intel 四核心處理器",
+        "具備多達 4 個 M.2 NVMe 插槽可作為快取或儲存",
+        "支援雙網路喚醒技術與高速傳輸"
       ],
       "cons": [
-        "價格帶較高",
-        "體積較大需要足夠擺放空間"
+        "內建網路孔速率規格需額外搭配對應交換器",
+        "價格較一般入門機種高"
       ],
       "links": {
         "shopee": null,
@@ -2781,6 +2782,52 @@
       "cons": [
         "完全依賴 M.2 SSD，建置成本高",
         "需注意長時間運作下的廢熱處理"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "qnap-hs-264-8g",
+      "categoryId": "nas",
+      "brand": "QNAP 威聯通",
+      "model": "HS-264-8G",
+      "name": "QNAP 威聯通 HS-264-8G 雙 2.5GbE NAS 網路儲存伺服器",
+      "tagline": "靜音無風扇設計，完美融入居家視聽空間的 2 Bay 網路儲存伺服器。",
+      "buyingTip": "適合放置於客廳與影音設備結合，但記憶體無法擴充，選購前請評估需求。",
+      "msrp_twd": 22549,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 2,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 2,
+        "ram_expandable": false,
+        "warranty_years": 3
+      },
+      "pros": [
+        "無風扇極靜音設計，適合客廳影音環境",
+        "內建雙 2.5GbE 網路埠提供高速傳輸",
+        "配備雙 HDMI 2.0 輸出，可直接連接螢幕或電視"
+      ],
+      "cons": [
+        "記憶體無法自行擴充升級",
+        "僅有 2 個硬碟槽，擴充性相對有限"
       ],
       "links": {
         "shopee": null,
