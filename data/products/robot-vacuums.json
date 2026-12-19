@@ -1,6 +1,6 @@
 {
   "categoryId": "robot-vacuums",
-  "lastUpdated": "2026-12-19T22:21:44+08:00",
+  "lastUpdated": "2026-12-20T03:52:23+08:00",
   "products": [
     {
       "id": "roborock-qrevo-master",
@@ -1587,8 +1587,8 @@
       "brand": "Narwal 雲鯨",
       "model": "Flow",
       "name": "narwal 雲鯨 Flow《自游履神》熱活水履帶 AI掃拖機器人",
-      "tagline": "搭載真雙目 AI 避障與活水履帶，實現高效清潔不悶臭。",
-      "buyingTip": "適合追求極致地面清潔、經常需要清理頑固汙漬與重視避障能力的家庭。",
+      "tagline": "真雙目AI全智能避障與熱活水履帶，高效拖地不悶臭",
+      "buyingTip": "著重履帶式拖布與強大避障能力的消費者可優先考慮",
       "msrp_twd": 24980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1611,12 +1611,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "搭載真雙目 AI 全智能避障，精準辨識障礙物",
-        "配備活水履帶與動態熱水洗拖布，清潔力強且不易悶臭"
+        "配備真雙目 AI 全智能避障感知",
+        "採用動態熱水洗拖布與活水履帶設計"
       ],
       "cons": [
-        "機身售價較高，適合預算充足的消費者",
-        "基站體積可能較大，需預留擺放空間"
+        "官方未明確標示具體吸力數字",
+        "履帶結構日常保養需多加留意"
       ],
       "links": {
         "shopee": null,
@@ -2363,6 +2363,202 @@
         "shopee": null,
         "momo": null,
         "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mova-z70-ultra-roller-complete",
+      "categoryId": "robot-vacuums",
+      "brand": "MOVA",
+      "model": "Z70 Ultra Roller Complete",
+      "name": "MOVA Z70 ULTRA ROLLER COMPLETE 旗艦滾筒活水掃拖機器人",
+      "tagline": "36000Pa超強吸力與100℃熱水洗烘，打造深度旗艦清潔體驗",
+      "buyingTip": "適合預算充足且追求極致活水滾筒與寵物清潔的使用者",
+      "msrp_twd": 32980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": 36000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": null
+      },
+      "pros": [
+        "擁有高達 36000Pa 的極致大吸力",
+        "具備 100℃ 熱水洗與 70℃ 熱風烘乾功能"
+      ],
+      "cons": [
+        "機身售價偏高，適合大坪數或重度清潔需求",
+        "體積較大需預留足夠擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mova-s70-ultra-roller",
+      "categoryId": "robot-vacuums",
+      "brand": "MOVA",
+      "model": "S70 Ultra Roller",
+      "name": "MOVA S70 Ultra Roller 極薄滾筒掃拖機器人-旗艦版",
+      "tagline": "9公分極薄機身搭配32000Pa吸力，輕鬆深入低矮家具底下",
+      "buyingTip": "適合低矮家具較多且需要滾筒活水清潔的家庭",
+      "msrp_twd": 25980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": 32000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 90
+      },
+      "pros": [
+        "9cm 極薄機身設計穿梭自如",
+        "升級 32000Pa 吸力與 100 度熱水清洗"
+      ],
+      "cons": [
+        "高溫熱水洗淨基站耗能較高",
+        "價格定位於中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mova-e50-pro-ultra",
+      "categoryId": "robot-vacuums",
+      "brand": "MOVA",
+      "model": "E50 Pro Ultra",
+      "name": "MOVA E50 Pro Ultra 雙機械臂防纏繞掃拖機器人",
+      "tagline": "30000Pa大吸力結合三重防纏繞與雙機械臂，性價比出眾",
+      "buyingTip": "預算有限但希望擁有雙機械臂與熱水洗功能的實惠選擇",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": 30000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": null
+      },
+      "pros": [
+        "具備雙機械臂與 100℃ 熱水自動清洗",
+        "擁有 30000Pa 強大吸力且價格親民"
+      ],
+      "cons": [
+        "部分高階感測配置可能略有簡化",
+        "基站體積在平價機種中相對較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "mova-mobius-60",
+      "categoryId": "robot-vacuums",
+      "brand": "MOVA",
+      "model": "Mobius 60",
+      "name": "MOVA Mobius 60 AI雙機械臂智換拖布掃拖機器人",
+      "tagline": "AI雙機械臂與智能換布系統，全面升級清掃覆蓋率",
+      "buyingTip": "推薦給注重角落清潔與自動化換布機制的進階使用者",
+      "msrp_twd": 23912,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": 30000,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": null
+      },
+      "pros": [
+        "智能換布系統適應多變地面環境",
+        "30000Pa 颶風大吸力與 100°C 熱水清潔"
+      ],
+      "cons": [
+        "智能換布模組需定期檢查維護",
+        "機身定價略高於一般標準版"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },

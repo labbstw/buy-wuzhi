@@ -1,6 +1,6 @@
 {
   "categoryId": "washing-machines",
-  "lastUpdated": "2026-12-19T22:26:35+08:00",
+  "lastUpdated": "2026-12-20T03:54:43+08:00",
   "products": [
     {
       "id": "lg-wd-s15tbd",
@@ -2256,17 +2256,17 @@
       "id": "toshiba-twd-t33b135uwta-ws",
       "categoryId": "washing-machines",
       "brand": "Toshiba 東芝",
-      "model": "TWD-T33B135UWTA(WS)",
-      "name": "TOSHIBA 東芝 12.5kg變頻洗脫烘滾筒洗衣機 极地白",
-      "tagline": "全新升級沖浪洗淨，搭載APP智慧遠端操控與衣物留香科技。",
-      "buyingTip": "適合小家庭的洗脫烘一體選擇，兼具遠端遙控與香氛洗淨功能。",
-      "msrp_twd": 20900,
+      "model": "TWD-T33B135UWTA-WS",
+      "name": "TOSHIBA 東芝 12.5公斤變頻洗脫烘滾筒洗衣機 TWD-T33B135UWTA-WS",
+      "tagline": "12.5公斤洗脫烘容量，滿足小家庭全方位日常洗衣與烘乾需求。",
+      "buyingTip": "支援洗脫烘一體，適合陽台空間有限或不想額外添購乾衣機的使用者。",
+      "msrp_twd": 20802,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -2275,15 +2275,15 @@
         "dry_kg": null,
         "heat_pump_drying": false,
         "auto_dosing": false,
-        "wifi_app_control": true
+        "wifi_app_control": false
       },
       "pros": [
-        "具備 AROMA+ 衣物留香科技",
-        "支援 APP 智慧遠端操控"
+        "具備洗脫烘功能，節省曬衣空間與時間",
+        "價格親民，具備高效洗脫烘的實惠選擇"
       ],
       "cons": [
-        "烘衣容量未明確標示完整規格",
-        "僅單一極地白顏色選擇"
+        "烘衣容量與規格細節未完全標示需進一步確認",
+        "不支援智慧聯網遠端控制功能"
       ],
       "links": {
         "shopee": null,
@@ -2599,6 +2599,51 @@
       "cons": [
         "採用傳統冷凝式乾衣，耗電量較熱泵式稍高",
         "洗衣與烘衣容量有限，不適合大型被單或大家庭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "whirlpool-wehc10bbs",
+      "categoryId": "washing-machines",
+      "brand": "Whirlpool 惠而浦",
+      "model": "WEHC10BBS",
+      "name": "Whirlpool 惠而浦 10公斤Essential Clean溫水洗脫烘變頻滾筒洗衣機",
+      "tagline": "10公斤溫水洗脫烘，具備8小時自動清新除皺與金級省水標章。",
+      "buyingTip": "適合小家庭或空間有限但有烘衣需求的用戶。",
+      "msrp_twd": 12490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "wash_kg": 10,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": false,
+        "wifi_app_control": false
+      },
+      "pros": [
+        "具備8小時自動清新除皺功能",
+        "擁有金級省水標章，節能環保"
+      ],
+      "cons": [
+        "烘衣容量未明確標示或需留意實際乾衣量",
+        "無智慧自動投入洗劑功能"
       ],
       "links": {
         "shopee": null,

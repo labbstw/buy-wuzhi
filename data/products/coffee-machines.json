@@ -1,6 +1,6 @@
 {
   "categoryId": "coffee-machines",
-  "lastUpdated": "2026-12-19T13:22:14+08:00",
+  "lastUpdated": "2026-12-20T03:59:50+08:00",
   "products": [
     {
       "id": "philips-ep3246",
@@ -2462,11 +2462,11 @@
     {
       "id": "illy-y3-3",
       "categoryId": "coffee-machines",
-      "brand": "ILLY",
+      "brand": "illy",
       "model": "Y3.3",
       "name": "ILLY 意利膠囊咖啡機 Y3.3 升級版",
-      "tagline": "義式美學設計，操作直覺的極簡風格膠囊咖啡機。",
-      "buyingTip": "適合追求居家美學與極簡操作風格的使用者。",
+      "tagline": "義大利大師設計，小巧時尚在家輕鬆享受咖啡師級咖啡",
+      "buyingTip": "使用專用膠囊，適合重視外型與快速便利的居家空間",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2474,8 +2474,8 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
         "machine_type": "膠囊咖啡機",
@@ -2485,12 +2485,12 @@
         "water_tank_l": null
       },
       "pros": [
-        "外型極簡時尚不佔空間",
-        "操作簡單直覺"
+        "Piero Lissoni 操刀設計，外型質感出眾",
+        "雙水量設計可輕鬆沖煮濃縮或美式咖啡"
       ],
       "cons": [
-        "耗材膠囊選擇較單一",
-        "無內建奶泡功能"
+        "僅適用特定膠囊規格",
+        "無內建奶泡系統"
       ],
       "links": {
         "shopee": null,
@@ -2510,8 +2510,8 @@
       "brand": "Jura 優瑞",
       "model": "WE8",
       "name": "Jura WE8 全自動咖啡機",
-      "tagline": "媲美咖啡師品質的商用家用兼具全自動咖啡機，支援客製化調整與一鍵清洗。",
-      "buyingTip": "適合追求高階品質、辦公室或家庭多人使用的全自動咖啡機愛好者。",
+      "tagline": "媲美咖啡師品質的可客製化全自動義式咖啡機，滿足商辦與家庭的高質感咖啡需求。",
+      "buyingTip": "適合追求頂級口感與一鍵全自動操作的辦公室或重度咖啡愛好者。",
       "msrp_twd": 84000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2519,23 +2519,23 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
         "machine_type": "全自動義式",
-        "pressure_bar": null,
+        "pressure_bar": 15,
         "built_in_grinder": true,
         "auto_milk_frother": true,
-        "water_tank_l": null
+        "water_tank_l": 3
       },
       "pros": [
-        "可客製化調整咖啡風味",
-        "具備一鍵清洗與除垢功能"
+        "支援多種咖啡品項與客製化調整",
+        "具備一鍵清洗與除垢功能，維護便利"
       ],
       "cons": [
-        "價格較高昂",
-        "機身尺寸可能需要較大擺放空間"
+        "機身價格較高，佔用空間較大",
+        "需定期使用專用清潔錠維護"
       ],
       "links": {
         "shopee": null,
@@ -2734,8 +2734,8 @@
       "brand": "GAGGIA",
       "model": "ANIMA PRESTIGE",
       "name": "GAGGIA 卓耀型 ANIMA PRESTIGE 義式全自動咖啡機",
-      "tagline": "全自動高溫奶泡系統與極靜音研磨，頂級咖啡饗宴",
-      "buyingTip": "適合拿鐵愛好者及希望享受一鍵全自動奶咖啡便利性的家庭",
+      "tagline": "義大利經典品牌，具備高輸出瞬熱渦輪與全自動高溫奶泡系統。",
+      "buyingTip": "追求義式濃厚Crema與全自動奶泡功能的居家咖啡玩家首選。",
       "msrp_twd": 44800,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2743,8 +2743,8 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
         "machine_type": "全自動義式",
@@ -2754,12 +2754,12 @@
         "water_tank_l": 1.8
       },
       "pros": [
-        "具備一鍵自動拿鐵與奶壺自動清洗功能",
-        "不鏽鋼面板搭配LED圖像介面質感出眾"
+        "全自動奶泡系統附帶奶壺自動清洗",
+        "義大利原裝進口，具備極靜音低溫研磨器"
       ],
       "cons": [
-        "機身較大且售價偏高",
-        "奶壺零件清洗需定期維護"
+        "機身較重且需定期深度保養",
+        "售價定位中高階"
       ],
       "links": {
         "shopee": null,
@@ -3131,12 +3131,412 @@
     {
       "id": "osner-dmo",
       "categoryId": "coffee-machines",
-      "brand": "Osner 韓國歐紳",
+      "brand": "Osner",
       "model": "Dmo",
       "name": "Osner 韓國歐紳 Dmo半自動義式雙膠囊咖啡機",
-      "tagline": "雙膠囊與美式義式多用，20Bar高壓復古奶白造型",
-      "buyingTip": "適合同時想用多種膠囊與咖啡粉、追求高CP值與美型的租屋族。",
+      "tagline": "支援多品牌膠囊與美式義式沖煮的20Bar高壓半自動咖啡機",
+      "buyingTip": "適合想同時體驗多種膠囊與咖啡粉的高CP值買家",
       "msrp_twd": 4080,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "半自動義式",
+        "pressure_bar": 20,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "支援 Nespresso 與 Dolce Gusto 多種膠囊及咖啡粉",
+        "頂級義大利水泵提供 20Bar 高壓萃取"
+      ],
+      "cons": [
+        "無內建磨豆機",
+        "奶泡功能需手動操作"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "siroca-sc-c2510",
+      "categoryId": "coffee-machines",
+      "brand": "siroca",
+      "model": "SC-C2510",
+      "name": "siroca 全自動石臼式研磨咖啡機",
+      "tagline": "無段式調整研磨粗細，豆粉雙模式自動偵測水量。",
+      "buyingTip": "喜愛現磨手沖口感又不想手動操作的咖啡迷必備日系美型機。",
+      "msrp_twd": 5490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "石臼式低速研磨保留豆香",
+        "支援豆粉兩用與無段式粗細調整"
+      ],
+      "cons": [
+        "磨豆聲音無法完全避免",
+        "非高壓義式濃縮機型"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nespresso-essenza-mini",
+      "categoryId": "coffee-machines",
+      "brand": "Nespresso",
+      "model": "Essenza Mini",
+      "name": "Nespresso 膠囊咖啡機 Essenza Mini",
+      "tagline": "迷你輕巧時尚多色，滿足日常美好咖啡時光的膠囊咖啡機",
+      "buyingTip": "適合空間有限、追求快速且品項多樣的膠囊咖啡族群",
+      "msrp_twd": 4310,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "膠囊咖啡機",
+        "pressure_bar": null,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "迷你輕巧不佔空間，居家美學設計",
+        "操作簡單快速，輕鬆享用各種風味膠囊"
+      ],
+      "cons": [
+        "需依賴專用膠囊耗材",
+        "無內建磨豆機與奶泡系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "siroca-sc-a2720",
+      "categoryId": "coffee-machines",
+      "brand": "siroca",
+      "model": "SC-A2720",
+      "name": "Siroca 全自動研磨咖啡機 台灣特仕版",
+      "tagline": "一鍵全自動研磨沖煮，新增24小時預約與雙重風味選擇",
+      "buyingTip": "適合小資族或新手，能以實惠價格在家享受現磨咖啡香。",
+      "msrp_twd": 3090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": 0.58
+      },
+      "pros": [
+        "具備自動磨豆功能，CP值高",
+        "支援24小時預約定時，起床即享咖啡"
+      ],
+      "cons": [
+        "水箱容量較小，適合單人或情侶使用",
+        "美式滴漏型態，壓力與義式濃縮有落差"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gaggia-classic",
+      "categoryId": "coffee-machines",
+      "brand": "GAGGIA",
+      "model": "Classic",
+      "name": "GAGGIA 新版義大利 CLASSIC 專業半自動咖啡機",
+      "tagline": "經典傳承專業半自動，結合直立式熱水鍋爐與金屬質感",
+      "buyingTip": "適合對拉花與咖啡萃取有研究、享受手作樂趣的進階玩家。",
+      "msrp_twd": 19800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "半自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": 2.1
+      },
+      "pros": [
+        "商用級材質與專業直立式鍋爐，穩定耐用",
+        "可玩性高，能打出細緻綿密奶泡"
+      ],
+      "cons": [
+        "需額外購買磨豆機並學習填壓技巧",
+        "機身較重且需手動操作多個步驟"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jura-e8",
+      "categoryId": "coffee-machines",
+      "brand": "Jura 優瑞",
+      "model": "E8 Ⅳ",
+      "name": "Jura 家用系列 E8 Ⅳ 全自動咖啡機",
+      "tagline": "17項特色飲品選項，脈衝式咖啡萃取技術展現極致風味",
+      "buyingTip": "適合預算充足、追求頂級全自動便利性與多變咖啡種類的品味人士。",
+      "msrp_twd": 72500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": 15,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": 1.9
+      },
+      "pros": [
+        "一鍵即可製作多達17種咖啡與奶香飲品",
+        "P.E.P.脈衝式萃取技術，咖啡口感更圓潤香醇"
+      ],
+      "cons": [
+        "售價高昂，佔用空間較大",
+        "機器維護與管線清潔需按時執行"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "siroca-sc-a3520",
+      "categoryId": "coffee-machines",
+      "brand": "siroca",
+      "model": "SC-A3520",
+      "name": "Siroca SC-A3520 自動研磨咖啡機",
+      "tagline": "24小時貼心預約，質感LED螢幕顯示的自動研磨咖啡機",
+      "buyingTip": "適合喜愛現磨咖啡香但預算有限的小資族與家庭",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "具備24小時預約功能，起床即可享用",
+        "搭載質感LED螢幕與可拆式水箱，清潔補水方便"
+      ],
+      "cons": [
+        "無自動奶泡系統",
+        "無提供幫浦壓力規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "panasonic-nc-a701",
+      "categoryId": "coffee-machines",
+      "brand": "Panasonic 國際牌",
+      "model": "NC-A701",
+      "name": "Panasonic 國際牌 全自動美式咖啡機 NC-A701",
+      "tagline": "一鍵自動管路清潔與多功能LED觸控介面的全自動美式咖啡機",
+      "buyingTip": "重視日常清潔與操作便利性的消費者首選",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "可拆式水箱、豆箱、研磨頭與儲豆盒，方便全面清洗",
+        "一鍵自動管路清潔功能減少維護負擔"
+      ],
+      "cons": [
+        "非義式高壓幫浦機種",
+        "無一鍵自動拿鐵奶泡系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "gaggia-classic-pro",
+      "categoryId": "coffee-machines",
+      "brand": "GAGGIA",
+      "model": "CLASSIC Pro",
+      "name": "GAGGIA CLASSIC Pro 專業半自動咖啡機",
+      "tagline": "義大利原廠進口專業半自動咖啡機，搭載直立式熱水鍋爐",
+      "buyingTip": "適合對咖啡萃取有專業追求、喜歡手動打奶泡的玩家",
+      "msrp_twd": 23800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "半自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "專業型直立式熱水鍋爐，溫度穩定",
+        "義大利100%原廠進口質感優異"
+      ],
+      "cons": [
+        "需自行搭配磨豆機與手動操作",
+        "體積較大且價格較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "illy-easy",
+      "categoryId": "coffee-machines",
+      "brand": "illy",
+      "model": "Easy",
+      "name": "ILLY Easy 咖啡機",
+      "tagline": "20 Bar高壓萃取，適用環保E.S.E. Pods易理包",
+      "buyingTip": "支援環保濾紙咖啡包，兼顧便利與環保需求",
+      "msrp_twd": 8888,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
@@ -3154,12 +3554,12 @@
         "water_tank_l": null
       },
       "pros": [
-        "支援多種膠囊與咖啡粉（美式、義式、Nespresso、Dolce Gusto）",
-        "20Bar義大利水泵高壓萃取"
+        "20 Bar高壓穩定萃取",
+        "使用可堆肥濾紙咖啡包，環保方便"
       ],
       "cons": [
-        "無內建奶泡系統",
-        "需手動更換不同膠囊轉接配件"
+        "需使用專用易理包",
+        "袖珍機身水箱容量有限"
       ],
       "links": {
         "shopee": null,
@@ -3169,7 +3569,98 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "balzano-bz-ccm380",
+      "categoryId": "coffee-machines",
+      "brand": "Balzano",
+      "model": "BZ-CCM380",
+      "name": "Balzano 義式半自動4合1膠囊咖啡機",
+      "tagline": "手作與自動雙奶泡系統，20Bar高壓穩定萃取",
+      "buyingTip": "4合1多功能適用性廣，適合喜歡嘗試多種沖煮方式的玩家",
+      "msrp_twd": 6165,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "半自動義式",
+        "pressure_bar": 20,
+        "built_in_grinder": false,
+        "auto_milk_frother": true,
+        "water_tank_l": null
+      },
+      "pros": [
+        "支援自動與手作雙奶泡系統",
+        "大面板觸控圖示設計，操作直覺"
+      ],
+      "cons": [
+        "半自動機型需要手動填壓與清潔",
+        "機身多合一轉接零件需妥善收納"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "illy-x7-1",
+      "categoryId": "coffee-machines",
+      "brand": "illy",
+      "model": "X7.1",
+      "name": "ILLY X7.1 膠囊咖啡機",
+      "tagline": "Trazzi設計義大利復古造型，獨家膠囊設計媲美傳統咖啡機",
+      "buyingTip": "使用專利膠囊，適合喜歡簡易操作且重視復古外觀的咖啡愛好者。",
+      "msrp_twd": 12000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "machine_type": "膠囊咖啡機",
+        "pressure_bar": null,
+        "built_in_grinder": false,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "義大利復古外型設計，質感出眾",
+        "配備蒸氣奶泡棒，可製作經典卡布奇諾"
+      ],
+      "cons": [
+        "需使用特定品牌專利膠囊",
+        "水箱容量與壓力規格官方未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "categoryId": "smartwatches",
-  "lastUpdated": "2026-12-13T10:27:52+08:00",
+  "lastUpdated": "2026-12-20T03:57:30+08:00",
   "products": [
     {
       "id": "apple-watch-series-10",
@@ -1135,20 +1135,20 @@
       "id": "samsung-galaxy-watch9-lte-44mm",
       "categoryId": "smartwatches",
       "brand": "Samsung 三星",
-      "model": "Galaxy Watch 9 LTE 44mm",
-      "name": "Samsung Galaxy Watch 9 LTE 44mm 智慧手錶",
-      "tagline": "三星旗艦智慧手錶，支援 LTE 連線與完整健康追蹤。",
-      "buyingTip": "適合需要獨立通話與全方位健康管理的三星手機用戶。",
+      "model": "Galaxy Watch9 LTE 44mm",
+      "name": "Samsung 三星 Galaxy Watch9 LTE 44mm智慧手錶",
+      "tagline": "搭載旗艦處理器與藍牙 6.0 的頂規智慧手錶",
+      "buyingTip": "適合三星手機用戶，提供 LTE 獨立連線與強悍效能。",
       "msrp_twd": 15900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2026,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-19",
       "specs": {
         "os_compat": "僅限 Android",
         "battery_days": 2,
@@ -1156,15 +1156,15 @@
         "ecg_spo2": true,
         "nfc_payment": true,
         "water_rating": "5ATM (50m)",
-        "weight_g": 33
+        "weight_g": null
       },
       "pros": [
-        "支援 LTE 獨立通話與行動網路",
-        "具備心電圖與血氧等進階健康監測"
+        "升級驍龍 Wear Elite 處理器效能強悍",
+        "支援藍牙 6.0 與 LTE 連線能力"
       ],
       "cons": [
-        "僅支援 Android 系統，iOS 用戶無法使用",
-        "典型續航力較短需頻繁充電"
+        "價格帶偏高",
+        "完整生態系需搭配三星手機"
       ],
       "links": {
         "shopee": null,
@@ -3195,6 +3195,1047 @@
       "cons": [
         "錶身較重且大",
         "售價昂貴"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "google-pixel-watch-5",
+      "categoryId": "smartwatches",
+      "brand": "Google",
+      "model": "Pixel Watch 5",
+      "name": "Google Pixel Watch 5 45mm LTE版 曜石黑",
+      "tagline": "窄邊框高亮度，搭載進階跑步指標的智慧手錶",
+      "buyingTip": "適合 Google Pixel 手機用戶，追蹤日常運動與健康指標。",
+      "msrp_twd": 13990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "僅限 Android",
+        "battery_days": null,
+        "dual_band_gps": null,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "2000nit 高亮度螢幕戶外清晰可見",
+        "縮窄邊框設計帶來更大的顯示視野"
+      ],
+      "cons": [
+        "僅限 Android 系統使用",
+        "詳細續航力有待官方公布"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-watch-ultra-2",
+      "categoryId": "smartwatches",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Watch Ultra 2",
+      "name": "Samsung 三星 Galaxy Watch Ultra 2 LTE 47mm 智慧手錶",
+      "tagline": "旗艦級效能與耐用度，專為極限運動打造的智慧手錶",
+      "buyingTip": "適合三星生態系用戶及追求頂級耐用度的戶外運動愛好者。",
+      "msrp_twd": 22900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "僅限 Android",
+        "battery_days": null,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "升級驍龍 Wear Elite 處理器效能強悍",
+        "支援最新藍牙 6.0 協定與高防水等級"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "體積較大不適合手腕纖細者"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-fenix-8-amoled-51mm",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Fenix 8 AMOLED 51mm",
+      "name": "GARMIN Fenix 8 AMOLED 全方位戶外進階GPS智慧腕錶 51mm",
+      "tagline": "頂級戶外運動GPS腕錶，結合AMOLED高亮度與軍規防護",
+      "buyingTip": "適合專業運動員與戶外探險玩家，功能全面且續航強悍。",
+      "msrp_twd": 33140,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": null,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "AMOLED 螢幕亮度升級且色彩鮮明",
+        "支援休閒潛水 40m 與百種運動模式"
+      ],
+      "cons": [
+        "定價偏高",
+        "錶身尺寸偏大厚重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-band-11-active",
+      "categoryId": "smartwatches",
+      "brand": "Xiaomi 小米",
+      "model": "Band 11 Active",
+      "name": "Xiaomi 小米 手環 11 Active",
+      "tagline": "超長續航與全天候健康追蹤的入門智慧手環",
+      "buyingTip": "預算有限且重視長續航與輕量配戴的使用者首選。",
+      "msrp_twd": 699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2026,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 21,
+        "dual_band_gps": false,
+        "ecg_spo2": false,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "長達 21 天的優異續航力",
+        "具備 5ATM 防水與睡眠追蹤功能"
+      ],
+      "cons": [
+        "未搭載內建 GPS 定位",
+        "缺少進階心電圖或行動支付功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "huawei-watch-fit-5-pro",
+      "categoryId": "smartwatches",
+      "brand": "HUAWEI 華為",
+      "model": "WATCH Fit 5 Pro",
+      "name": "HUAWEI 華為 WATCH Fit 5 Pro",
+      "tagline": "藍寶石玻璃鏡面搭配超高亮度螢幕，兼具質感與實用性",
+      "buyingTip": "支援跨平台系統與高亮度顯示，適合日常與戶外運動配戴",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": null,
+        "dual_band_gps": null,
+        "ecg_spo2": true,
+        "nfc_payment": null,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "藍寶石玻璃鏡面更耐刮",
+        "3000尼特超高亮度戶外清晰可見",
+        "兼容 iOS 與 Android 雙系統"
+      ],
+      "cons": [
+        "未標註確切電池續航天數",
+        "未明確標示是否具備行動支付功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-venu-3",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "VENU 3",
+      "name": "GARMIN VENU 3 GPS 智慧腕錶 光譜黑",
+      "tagline": "亮眼AMOLED螢幕與完整健康管理的多功能智慧腕錶",
+      "buyingTip": "適合日常健康管理、喜愛明亮螢幕與重視長續航的智慧手錶用戶。",
+      "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://www.garmin.com.tw/m/tw/g/products/venu-3-whitestone-cf-lg.jpg",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 14,
+        "dual_band_gps": null,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "1.4 吋 AMOLED 觸控螢幕色彩明亮",
+        "支援小睡偵測與 Garmin Pay 行動支付"
+      ],
+      "cons": [
+        "運動專業度略遜於 Fenix 系列",
+        "不支援離線地圖導航"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.garmin.com.tw/products/intosports/venu-3-whitestone/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-bip-max",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Bip Max",
+      "name": "Amazfit Bip Max 智慧手錶",
+      "tagline": "長效續航與超高亮度AMOLED螢幕的智慧手錶",
+      "buyingTip": "具備長達 20 天續航與 3000nits 峰值亮度，戶外閱讀清晰。",
+      "msrp_twd": 2999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 20,
+        "dual_band_gps": false,
+        "ecg_spo2": null,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "最長 20 天超長電池續航",
+        "3000nits 峰值亮度戶外清晰"
+      ],
+      "cons": [
+        "未明確標示進階健康感測器",
+        "重量資訊未提供"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "google-pixel-watch-5-45mm",
+      "categoryId": "smartwatches",
+      "brand": "Google",
+      "model": "Pixel Watch 5 45mm",
+      "name": "Google Pixel Watch 5 45mm BT版",
+      "tagline": "整合 Gemini AI 助理與最強大 GPS 的智慧手錶",
+      "buyingTip": "適合 Google 生態系使用者，支援快速充電與精確心率追蹤。",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "僅限 Android",
+        "battery_days": 1.5,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "內建 Gemini AI 助理快速互動",
+        "支援快速充電與高精確 GPS"
+      ],
+      "cons": [
+        "僅支援 Android 系統",
+        "電池續航力相對較短"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-fenix-8-pro-amoled-51mm",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Fenix 8 Pro AMOLED 51mm",
+      "name": "GARMIN Fenix 8 Pro AMOLED 全方位戶外進階GPS智慧腕錶 51mm",
+      "tagline": "首款支援衛星通訊的頂級戶外運動 GPS 腕錶",
+      "buyingTip": "適合極限運動員與戶外探險家，具備衛星通訊與軍規認證。",
+      "msrp_twd": 34840,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 14,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 Garmin inReach 衛星通訊科技",
+        "內建 LED 手電筒與軍規防護標準"
+      ],
+      "cons": [
+        "官方定價高昂",
+        "錶徑較大對手腕細的使用者較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-11-nfc",
+      "categoryId": "smartwatches",
+      "brand": "Xiaomi 小米",
+      "model": "手環 11 NFC",
+      "name": "Xiaomi 小米 手環 11 NFC",
+      "tagline": "超薄機身兼具悠遊卡與全方位健康監測的智慧手環",
+      "buyingTip": "高 CP 值入門首選，支援悠遊卡與門禁卡功能。",
+      "msrp_twd": 1599,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 14,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "9.99mm 超薄機身佩戴無負擔",
+        "支援 NFC 悠遊卡與門禁卡便利性高"
+      ],
+      "cons": [
+        "未配置獨立 GPS 晶片",
+        "螢幕尺寸與進階運動數據較手錶陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-forerunner-70",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Forerunner 70",
+      "name": "GARMIN Forerunner 70 GPS智慧跑錶",
+      "tagline": "專業跑者必備的自適應訓練與 AMOLED 跑錶",
+      "buyingTip": "內建 80 多種運動模式與 COACH 自適應訓練課表。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 10,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "內建 COACH 自適應訓練課表",
+        "支援多衛星定位與進階健康追蹤"
+      ],
+      "cons": [
+        "不支援 Garmin Pay 感應支付",
+        "外觀設計較為偏向運動風格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "huawei-watch-fit-5",
+      "categoryId": "smartwatches",
+      "brand": "HUAWEI 華為",
+      "model": "WATCH FIT 5",
+      "name": "HUAWEI WATCH FIT 5",
+      "tagline": "超輕薄全面屏設計，結合腕上微運動與健康偵測功能。",
+      "buyingTip": "適合注重輕量配戴與日常運動追蹤的使用者。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 10,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "超輕薄全面屏，配戴舒適無負擔",
+        "支援多項微運動與跌倒偵測功能"
+      ],
+      "cons": [
+        "不支援行動支付",
+        "未搭載雙頻 GPS"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-t-rex-ultra-2-51mm",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "T-Rex Ultra 2 51mm",
+      "name": "Amazfit T-Rex Ultra 2 51mm 越野智慧手錶",
+      "tagline": "五級鈦合金錶圈與藍寶石鏡面，極致耐用的越野戶外智慧手錶",
+      "buyingTip": "適合專業登山越野與戶外極限運動愛好者，擁有強悍續航與離線地圖導航。",
+      "msrp_twd": 17499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 30,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "1.5吋 3000尼特高亮度 AMOLED 螢幕",
+        "支援雙頻六星定位與全彩離線地貌圖"
+      ],
+      "cons": [
+        "錶體尺寸較大（51mm），手腕較細者需試戴",
+        "無內建行動支付或悠遊卡功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "google-pixel-watch-4-bt-45mm",
+      "categoryId": "smartwatches",
+      "brand": "Google",
+      "model": "Pixel Watch 4 BT 45mm",
+      "name": "Google Pixel Watch 4 BT 45mm 智慧手錶",
+      "tagline": "3000nits 峰值亮度與更長續航，整合 Google 生態系的智慧手錶",
+      "buyingTip": "適合 Android 及 Google 用戶，重視日常運動追蹤與精緻外觀者。",
+      "msrp_twd": 13990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "僅限 Android",
+        "battery_days": 1,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "螢幕峰值亮度提升至 3000nits，戶外清晰可見",
+        "支援 40 多種運動模式與完整的健康追蹤"
+      ],
+      "cons": [
+        "僅相容 Android 手機，iOS 用戶無法使用",
+        "日常續航力相對較短"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-fenix-8-solar-47mm",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Fenix 8 Solar 47mm",
+      "name": "GARMIN Fenix 8 Solar 全方位太陽能戶外進階GPS智慧腕錶 47mm",
+      "tagline": "太陽能充電技術再進化，軍規認證的全方位戶外進階 GPS 智慧腕錶",
+      "buyingTip": "適合三鐵選手、高階戶外運動員與休閒潛水玩家，追求極致電力與全方位數據者。",
+      "msrp_twd": 30590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": null,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "太陽能充電技術大幅延長電力表現",
+        "支援休閒潛水（40m）與百種運動模式"
+      ],
+      "cons": [
+        "價格定位高昂",
+        "錶身較重且厚實"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-t-rex-dual-solar",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "T-Rex Dual Solar",
+      "name": "Amazfit T-Rex Dual Solar 51mm 太陽能手錶",
+      "tagline": "雙面太陽能充電與 AMOLED 螢幕，極限戶外強悍首選",
+      "buyingTip": "適合長時間戶外活動、登山與潛水愛好者",
+      "msrp_twd": 20999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": null,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": null,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "支援雙面太陽能充電延長續航",
+        "具備即時軌跡追蹤與離線路線儲存",
+        "支援負30度C低溫模式與50公尺潛水"
+      ],
+      "cons": [
+        "51mm 錶徑較大，手腕較細者需注意",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-fenix-8-pro-microled",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Fenix 8 Pro MicroLED",
+      "name": "GARMIN Fenix 8 Pro MicroLED 全方位戶外進階GPS智慧腕錶 51mm",
+      "tagline": "首款 MicroLED 智慧腕錶，結合衛星通訊與頂級戶外機能",
+      "buyingTip": "頂級戶外玩家與極限運動者的終极裝備",
+      "msrp_twd": 45040,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://www.garmin.com.tw/m/tw/g/products/fenix-8-pro-microled-cf-lg.jpg",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": null,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 MicroLED 帶來極致明亮與超廣視角",
+        "內建 inReach 科技支援衛星通訊",
+        "符合軍規標準並內建 LED 手電筒"
+      ],
+      "cons": [
+        "售價非常高昂",
+        "51mm 體積重量較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.garmin.com.tw/products/outdoor/fenix-8-pro-microled/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-venu-3s",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "VENU 3S",
+      "name": "GARMIN VENU 3S GPS 智慧腕錶",
+      "tagline": "明亮 AMOLED 螢幕與全方位健康管理，電池續航力最高達 14 天。",
+      "buyingTip": "推薦給重視睡眠分析、日常健康追蹤以及行動支付便利性的女性或小手圍使用者。",
+      "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://www.garmin.com.tw/m/tw/g/products/venu-3s-black-cf-lg.jpg",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 14,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": 40
+      },
+      "pros": [
+        "1.2 吋 AMOLED 觸控螢幕色彩鮮明",
+        "支援 Garmin Pay 行動支付與完整小睡偵測"
+      ],
+      "cons": [
+        "價格相對偏高",
+        "無雙頻 GPS 定位"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.garmin.com.tw/products/wearables/venu-3s-black/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-active-max",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Active Max",
+      "name": "Amazfit Active Max 48mm 混合訓練智慧手錶",
+      "tagline": "擁有 1.5 吋大螢幕與超長 25 天續航力的混合訓練智慧手錶。",
+      "buyingTip": "追求超長續航力與大螢幕視野的運動愛好者首選。",
+      "msrp_twd": 4499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 25,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "1.5 吋大螢幕視野清晰",
+        "最長達 25 天的驚人電池續航力",
+        "內建 4GB 儲存空間可存放音樂"
+      ],
+      "cons": [
+        "48mm 錶徑對手腕較細的使用者可能偏大",
+        "不支援 NFC 行動支付"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-forerunner-165-music",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Forerunner 165 Music",
+      "name": "GARMIN Forerunner 165 Music GPS智慧跑錶",
+      "tagline": "鮮豔AMOLED螢幕與音樂儲存，專為跑者打造的輕量GPS跑錶",
+      "buyingTip": "適合重視跑步訓練數據與離線音樂播放功能的進階及入門跑者。",
+      "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://www.garmin.com.tw/m/tw/g/products/forerunner-165-berry-cf-lg_2.jpg",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 11,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": 39
+      },
+      "pros": [
+        "搭載鮮豔明亮的AMOLED觸控螢幕",
+        "內建音樂儲存功能，不帶手機也能聽歌",
+        "提供每日建議訓練與恢復情形評估"
+      ],
+      "cons": [
+        "未搭載雙頻GPS定位",
+        "防水等級僅支援5ATM"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.garmin.com.tw/products/intosports/forerunner-165-music-berry/"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "huawei-watch-fit-4-pro",
+      "categoryId": "smartwatches",
+      "brand": "HUAWEI 華為",
+      "model": "Watch Fit 4 Pro",
+      "name": "HUAWEI 華為 Watch Fit 4 Pro 運動智慧錶",
+      "tagline": "藍寶石玻璃鏡面與超高亮度，支援專業潛水功能的運動智慧錶",
+      "buyingTip": "追求高性價比、戶外運動與自由潛水需求的消費者可多加關注。",
+      "msrp_twd": 6111,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 10,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "配備高階藍寶石玻璃鏡面",
+        "3000nits超高亮度戶外辨識度極佳",
+        "支援40米自由潛水防護與模式"
+      ],
+      "cons": [
+        "部分地區行動支付功能可能受限",
+        "iOS系統部分進階功能需搭配特定App"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-balance-2-47mm",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Balance 2 47mm",
+      "name": "Amazfit Balance 2 47mm 綜合訓練軍規智慧手錶",
+      "tagline": "21天超長續航與豐富離線地圖，全方位軍規綜合訓練智慧手錶",
+      "buyingTip": "適合戶外探險、高爾夫愛好者以及需要超長續航力的使用者。",
+      "msrp_twd": 8099,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 21,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "高達21天的優異電池續航力",
+        "內建離線地貌圖、等高線圖與高爾夫球場地圖",
+        "支援雙頻六星定位與10ATM防水等級"
+      ],
+      "cons": [
+        "47mm錶徑對於手腕較細的使用者可能偏大",
+        "智慧生態系豐富度不及Apple或Google"
       ],
       "links": {
         "shopee": null,

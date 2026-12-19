@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-19T22:20:33+08:00",
+  "lastUpdated": "2026-12-20T03:53:56+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -884,11 +884,11 @@
     {
       "id": "jinkon-14l",
       "categoryId": "toaster-ovens",
-      "brand": "晶工牌",
+      "brand": "JINKON 晶工牌",
       "model": "14L",
       "name": "JINKON 晶工牌 14L鏡面直立式溫控電烤箱",
-      "tagline": "直立式美型省空間，多段溫度隨心所欲",
-      "buyingTip": "直立式設計適合桌面空間有限的小家庭與單身族。",
+      "tagline": "鏡面直立式設計，多段溫度選擇好上手",
+      "buyingTip": "直立式設計節省桌面空間，適合簡單日常加熱與烘烤",
       "msrp_twd": 1980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -906,12 +906,13 @@
         "max_temp_c": 230
       },
       "pros": [
-        "直立式鏡面造型，節省廚房空間",
-        "配備底部可抽取式集屑盤，清潔便利"
+        "直立式鏡面造型，節省空間且外觀時尚",
+        "配備底部可抽取式集屑盤，清潔十分方便",
+        "70~230度多段溫度選擇，操作簡單直覺"
       ],
       "cons": [
-        "容量相對較小，不適合大型全雞料理",
-        "無內建蒸氣補水機能"
+        "無內建蒸氣補水機能",
+        "容量有限，不適合大型烘焙"
       ],
       "links": {
         "shopee": null,
@@ -1370,9 +1371,9 @@
       "categoryId": "toaster-ovens",
       "brand": "JINKON 晶工牌",
       "model": "16L蒸氣氣炸烤箱",
-      "name": "JINKON 晶工牌 16L多功能蒸氣氣炸烤箱",
-      "tagline": "頂部注水蒸氣水分子加熱，打造外酥內嫩好口感",
-      "buyingTip": "適合小家庭烤吐司與日常料理烘烤，蒸氣補水可防止麵包乾硬。",
+      "name": "晶工牌 16L多功能蒸氣氣炸烤箱",
+      "tagline": "頂部注水蒸氣機能，打造外酥內嫩完美口感的 16L 多功能烤箱。",
+      "buyingTip": "具備注水蒸氣功能與上下獨立發熱管，適合重視烘焙口感與多功能的家庭。",
       "msrp_twd": 2680,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1380,22 +1381,23 @@
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
-        "heating_tech": "蒸氣＋精準溫控",
+        "heating_tech": "傳統上下獨立溫控",
         "capacity_l": 16,
         "steam_function": true,
         "max_temp_c": null
       },
       "pros": [
-        "頂部注水蒸氣功能，烘烤吐司能保持內部濕潤口感",
-        "採用液脹式溫控搭配上下不銹鋼發熱管，加熱穩定均勻"
+        "頂部可注水蒸氣功能，能保持食材水分打造嫩Q口感",
+        "爐內採用菱形鑽紋設計，反射熱能使加熱更均勻",
+        "配備液脹式溫控，溫度控制相對穩定"
       ],
       "cons": [
-        "16 公升容量較不適合大份量烘焙或全雞烘烤",
-        "無獨立溫控開關"
+        "容量為 16 公升，若需烘烤大型全雞空間較為有限",
+        "最高設定溫度原廠未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -1405,8 +1407,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2284,6 +2285,92 @@
       },
       "sources": [
         "PChome 24h 商品規格",
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "item-jk-7615",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "JK-7615",
+      "name": "晶工牌 15L蒸好烤全能蒸烤氣炸烤箱 JK-7615",
+      "tagline": "蒸、烤、炸、烘一機滿足，內建多樣智慧菜單輕鬆料理。",
+      "buyingTip": "適合小家庭或追求多功能合一的料理愛好者。",
+      "msrp_twd": 6980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "蒸氣＋精準溫控",
+        "capacity_l": 15,
+        "steam_function": true,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "結合蒸氣、氣炸與烤箱多功能",
+        "內建多達43種智慧菜單"
+      ],
+      "cons": [
+        "15L容量對大家庭而言稍小",
+        "多合一機型需注意清潔維護"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "item-jk-7223",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "JK-7223",
+      "name": "晶工牌 24L多功能氣炸烤箱 JK-7223",
+      "tagline": "氣炸鍋、烤箱與乾果機三合一，360度旋轉烘烤更均勻。",
+      "buyingTip": "大容量設計，適合經常製作烘焙或烤雞的族群。",
+      "msrp_twd": 3312,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 24,
+        "steam_function": false,
+        "max_temp_c": null
+      },
+      "pros": [
+        "24L大容量，三合一功能高CP值",
+        "透明雙層玻璃便於觀察食材狀態"
+      ],
+      "cons": [
+        "無內建蒸氣補水功能",
+        "體積較大需預留廚房擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
         "台灣電商公開規格"
       ]
     }

@@ -1,6 +1,6 @@
 {
   "categoryId": "blenders",
-  "lastUpdated": "2026-12-19T22:26:58+08:00",
+  "lastUpdated": "2026-12-20T03:56:41+08:00",
   "products": [
     {
       "id": "vitamix-e320",
@@ -272,33 +272,33 @@
       "categoryId": "blenders",
       "brand": "Vitamix 維他美仕",
       "model": "TQO",
-      "name": "Vitamix 維他美仕 數位程式隔音罩三匹馬力全方位鈍利雙杯調理機 TQO",
-      "tagline": "三匹馬力商用級效能，搭載隔音罩與雙杯設計，全方位滿足極致調理需求。",
-      "buyingTip": "適合追求極致靜音、營業使用或高階家庭調理的使用者。",
+      "name": "Vitamix 維他美仕 數位程式隔音罩三匹馬力全方位鈍利雙杯調理機TQO",
+      "tagline": "三匹馬力商用級全方位調理，內建多種數位程式與隔音罩設計。",
+      "buyingTip": "具備強大商業級馬力與隔音罩，適合高階玩家或開店營業使用。",
       "msrp_twd": 55800,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-19",
       "specs": {
-        "power_w": 2238,
+        "power_w": null,
         "jar_capacity_l": null,
         "auto_heating": false,
         "warranty_years": null
       },
       "pros": [
+        "34個內建程式與94種手動微調速度",
         "配備隔音罩有效降低運轉噪音",
-        "3匹馬力與多達34個內建程式",
-        "附帶鈍利雙杯彈性應對不同食材"
+        "雙杯配置滿足不同調理需求"
       ],
       "cons": [
-        "機身售價高昂",
-        "體積龐大需要較大擺放空間"
+        "售價非常高昂",
+        "體積龐大佔用廚房空間"
       ],
       "links": {
         "shopee": null,
@@ -761,8 +761,8 @@
       "brand": "Blendtec",
       "model": "885",
       "name": "Blendtec 高效能食物調理機 超靜音885-尊爵黑",
-      "tagline": "獨家一體成型隔音罩與業界最強3.8匹馬力，頂級商用調理機",
-      "buyingTip": "適合追求極致靜音、營業使用或高階生機飲食家庭的高預算族群。",
+      "tagline": "獨家隔音罩設計與超強馬力，提供商用及頂級家庭的高效靜音攪拌體驗。",
+      "buyingTip": "具備強大3.8匹馬力與42種預設模式，適合營業或追求極致效能的使用者。",
       "msrp_twd": 55600,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -780,12 +780,12 @@
         "warranty_years": null
       },
       "pros": [
-        "獨家隔音罩設計，運作時大幅降低噪音",
-        "具備42種預設模式與6種快捷鍵，操作直覺"
+        "獨家一體成型隔音罩，大幅降低運轉噪音",
+        "擁有 42 種預設模式與 6 種快捷鍵，操作直覺便利"
       ],
       "cons": [
-        "價格極高，非一般家庭入門首選",
-        "機身與隔音罩佔用較大空間"
+        "機身售價偏高，適合專業或重度使用者",
+        "體積較大，需預留足夠的廚房擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -795,7 +795,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2474,16 +2475,16 @@
       "categoryId": "blenders",
       "brand": "Joyoung 九陽",
       "model": "L18M-Y6G",
-      "name": "九陽 多功能變頻輕音冷熱調理機(Y6G)",
-      "tagline": "多功能變頻輕音設計，冷熱皆宜的全方位調理機",
-      "buyingTip": "適合需要自動加熱煮豆漿或湯品，且重視運轉音量大小的消費者。",
-      "msrp_twd": 13490,
+      "name": "Joyoung 九陽 免清洗多功能破壁調理機 (Y6G)",
+      "tagline": "8種冷熱飲功能與自動清洗，一鍵享受細膩破壁效果",
+      "buyingTip": "具備自動清洗與加熱煮湯功能，適合懶人及需要多功能料理的家庭。",
+      "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -2494,12 +2495,13 @@
         "warranty_years": 1
       },
       "pros": [
-        "具備冷熱調理與自動加熱煮湯功能",
-        "變頻輕音設計降低攪打噪音"
+        "飲品完成後自動清洗",
+        "8種冷熱飲功能滿足全家需求",
+        "四葉雷諾刀頭破壁效果細膩"
       ],
       "cons": [
-        "價格帶相對較高",
-        "體積較大需預留擺放空間"
+        "機身售價較高",
+        "未明確標示瓦數與容積規格"
       ],
       "links": {
         "shopee": null,
@@ -2775,33 +2777,34 @@
       "id": "philips",
       "categoryId": "blenders",
       "brand": "Philips 飛利浦",
-      "model": "超活氧果汁機",
-      "name": "PHILIPS 飛利浦 超活氧果汁機 950瓦",
-      "tagline": "950瓦高轉速六向刀頭，附600ml隨行杯，隨打隨帶著走",
-      "buyingTip": "適合重視打碎效率、喜愛運動隨行杯隨身攜帶新鮮果汁的族群。",
-      "msrp_twd": 3488,
+      "model": "超活氧迷你果汁機",
+      "name": "PHILIPS 飛利浦 超活氧迷你果汁機",
+      "tagline": "350W高效省時，食材活氧保鮮與兩段變速的迷你果汁機",
+      "buyingTip": "適合單身或小家庭日常製作新鮮果汁，操作簡單且體積精巧。",
+      "msrp_twd": 1288,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
-        "power_w": 950,
-        "jar_capacity_l": 2.0,
+        "power_w": 350,
+        "jar_capacity_l": null,
         "auto_heating": false,
-        "warranty_years": null
+        "warranty_years": 2
       },
       "pros": [
-        "950W高功率搭配六向刀頭，打擊纖維能力強",
-        "附贈600ml隨行杯，實用性高"
+        "350W馬達高效省時",
+        "兩段變速自由調整",
+        "體積小巧不占空間"
       ],
       "cons": [
-        "玻璃壺身本體重量較重",
-        "無智慧加熱功能"
+        "不支援加熱功能",
+        "容杯容量未公開"
       ],
       "links": {
         "shopee": null,
@@ -2811,7 +2814,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2845,6 +2849,96 @@
       "cons": [
         "未標註確切容杯公升數",
         "無內建加熱煮湯功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-mj-l500",
+      "categoryId": "blenders",
+      "brand": "Panasonic 國際牌",
+      "model": "MJ-L500",
+      "name": "Panasonic 國際牌 鮮活蔬果慢磨機 MJ-L500",
+      "tagline": "低速迴轉原萃天然營養，不鏽鋼螺旋研磨器輕鬆研磨",
+      "buyingTip": "慢磨機能保留較多蔬果營養與原汁原味，適合注重養生的族群。",
+      "msrp_twd": 5390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": null,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": 1
+      },
+      "pros": [
+        "每分鐘45迴低速迴轉原萃營養",
+        "不鏽鋼螺旋研磨器堅固耐用",
+        "具備可逆轉開關排除阻塞"
+      ],
+      "cons": [
+        "未標示具體馬達功率",
+        "不支援加熱或煮湯功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oster-go",
+      "categoryId": "blenders",
+      "brand": "Oster 美國",
+      "model": "隨鮮GO果汁機",
+      "name": "OSTER 隨鮮GO果汁機(曜金黑)+替杯300ml*2",
+      "tagline": "350W強大馬力，ECOZEN環保材質，隨行暢飲超便利。",
+      "buyingTip": "附有多個替杯，適合單人或上班族快速製作日常果汁。",
+      "msrp_twd": 1680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "power_w": 350,
+        "jar_capacity_l": null,
+        "auto_heating": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "350W強大馬力擊碎冰塊",
+        "採用ECOZEN環保材質安全耐用",
+        "附帶多個替杯方便替換"
+      ],
+      "cons": [
+        "容量較小不適合多人分享",
+        "無法加熱煮湯"
       ],
       "links": {
         "shopee": null,

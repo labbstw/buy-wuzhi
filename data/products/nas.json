@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-19T22:28:14+08:00",
+  "lastUpdated": "2026-12-20T03:54:57+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -2828,6 +2828,52 @@
       "cons": [
         "記憶體無法自行擴充升級",
         "僅有 2 個硬碟槽，擴充性相對有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "qnap-ts-855x",
+      "categoryId": "nas",
+      "brand": "QNAP 威聯通",
+      "model": "TS-855X",
+      "name": "QNAP 威聯通 TS-855X-8G 8-Bay NAS",
+      "tagline": "搭載 Intel 8 核心處理器與 10GbE 網路埠的高效能 8-Bay NAS",
+      "buyingTip": "適合需要高效能運算、虛擬化應用與高速傳輸的中大型企業或工作室。",
+      "msrp_twd": 62205,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 8,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "內建 10GbE 網路埠，提供高速傳輸能力",
+        "支援 M.2 NVMe SSD 雙插槽，可設定快取加速",
+        "記憶體最高支援 128GB 且具備 ECC 功能"
+      ],
+      "cons": [
+        "價格較高，適合進階專業用戶",
+        "體積與運作音量相對較大"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-19T22:16:16+08:00",
+  "lastUpdated": "2026-12-20T03:54:26+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -714,9 +714,9 @@
       "categoryId": "webcams-mics",
       "brand": "Shure 舒爾",
       "model": "MV7+",
-      "name": "SHURE MV7+ White 雙輸出動圈麥克風",
-      "tagline": "USB-C 與 XLR 雙介面，支援語音隔離與觸控面板",
-      "buyingTip": "適合實況主與Podcaster，具備雙介面彈性與即時監聽功能。",
+      "name": "SHURE MV7+ 動圈式麥克風",
+      "tagline": "專業級 USB 與 XLR 雙介面動圈麥克風，內建語音隔離技術與 LED 觸控面板",
+      "buyingTip": "適合追求高階音質、需要防噪與雙介面彈性的專業創作者與實況主",
       "msrp_twd": 9990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -734,12 +734,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "具備 USB-C 與 XLR 雙輸出，適應多種錄音環境",
-        "內建語音隔離技術與 LED 觸控靜音面板"
+        "具備 USB-C 與 XLR 雙介面，擴充性極佳",
+        "語音隔離技術有效降低環境背景噪音"
       ],
       "cons": [
-        "售價相對較高",
-        "體積與重量較具份量"
+        "官方售價偏高",
+        "需搭配專屬軟體發揮完整功能"
       ],
       "links": {
         "shopee": null,
@@ -759,8 +759,8 @@
       "brand": "Shure 舒爾",
       "model": "MV7i",
       "name": "SHURE MV7i 智慧麥克風+錄音介面",
-      "tagline": "Podcasting 播客與直播利器，結合實體 XLR 與 USB 雙介面",
-      "buyingTip": "內建 DSP 音訊處理，可透過 MOTIV 軟體調整自動增益與人聲聲色。",
+      "tagline": "內建錄音介面與智慧功能的專業動圈/電容混合麥克風",
+      "buyingTip": "支援雙介面與免實體錄音介面功能，適合專業創作者。",
       "msrp_twd": 11990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -778,12 +778,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "頂級動圈收音單體，有效過濾環境雜音",
-        "觸控面板一鍵靜音，且支援 3.5mm 耳機即時監聽"
+        "具備 USB 與 XLR 雙介面",
+        "可透過 MOTIV Apps 擴充與雙軌錄音"
       ],
       "cons": [
-        "動圈麥克風靈敏度較低，使用 XLR 時需搭配推力充足的前級擴大機",
-        "價格相較純 USB 電容麥克風偏高"
+        "價格較高",
+        "需花時間熟悉專屬軟體設定"
       ],
       "links": {
         "shopee": null,
@@ -1725,17 +1725,17 @@
       "id": "blue-yeti",
       "categoryId": "webcams-mics",
       "brand": "Blue",
-      "model": "YETI",
-      "name": "Blue 美國 YETI 雪怪 USB麥克風",
-      "tagline": "四種收音模式切換，經典USB電容式麥克風",
-      "buyingTip": "支援心型、全向、雙指向、立體聲，多用途錄音首選。",
-      "msrp_twd": 4990,
+      "model": "Yeti",
+      "name": "Blue 雪怪 USB 電容式麥克風",
+      "tagline": "經典多模式收音電容麥克風，滿足直播與多媒體創作需求",
+      "buyingTip": "支援四種收音模式，適合多人訪談、直播及樂器錄音。",
+      "msrp_twd": 4690,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2020,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
@@ -1746,12 +1746,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "四種切換收音模式，滿足各種情境需求",
-        "內建零延遲耳機輸出與增益控制"
+        "內建四種收音模式（心型、全向、雙指向、立體聲）",
+        "隨插即用 USB 介面，操作直覺"
       ],
       "cons": [
-        "麥克風本體較重且佔用桌面空間",
-        "電容式麥克風易收錄環境雜音"
+        "體積較大且重量較重",
+        "容易收進環境噪音"
       ],
       "links": {
         "shopee": null,
@@ -2035,17 +2035,17 @@
       "brand": "FIFINE",
       "model": "A6V",
       "name": "FIFINE A6V USB心型指向電容式RGB麥克風-白色款",
-      "tagline": "心型指向精準收音搭配 RGB 炫彩燈效，遊戲實況主入門好選擇",
-      "buyingTip": "隨插即用且外型亮眼，適合預算有限的遊戲實況與語音玩家。",
+      "tagline": "心型指向精準捕捉人聲，具備七彩 RGB 燈效的隨插即用電容麥克風。",
+      "buyingTip": "適合直播、遊戲語音與日常線上會議，外觀具備炫彩燈效與簡易操作。",
       "msrp_twd": 1800,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
         "device_type": "USB 電容式麥克風",
@@ -2054,12 +2054,13 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "USB Type-C 隨插即用免驅動",
-        "內建七種漸變色彩 RGB 燈效"
+        "心型指向精準捕捉前方人聲",
+        "USB Type-C 隨插即用，無須安裝驅動",
+        "內建七種漸變 RGB 色彩"
       ],
       "cons": [
-        "電容式麥克風較易收進環境噪音",
-        "無實體一鍵靜音或監聽孔設計"
+        "不支援 3.5mm 零延遲監聽耳機孔",
+        "指向性固定為心型，調整彈性較低"
       ],
       "links": {
         "shopee": null,
@@ -2344,8 +2345,8 @@
       "brand": "FIFINE",
       "model": "AM6",
       "name": "FIFINE AM6 電容式直播電競麥克風",
-      "tagline": "炫彩 RGB 氣氛燈效，整合智慧降噪與一鍵靜音功能",
-      "buyingTip": "性價比高的遊戲直播麥克風，內建 3.5mm 耳機孔可進行零延遲監聽。",
+      "tagline": "清晰人聲與智慧降噪，搭配炫彩燈效點燃電競熱血",
+      "buyingTip": "重視高 CP 值與炫彩燈效玩家的入門直播好選擇。",
       "msrp_twd": 2190,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2363,12 +2364,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "具備 3.5mm 零延遲監聽耳機孔與觸控靜音鈕",
-        "RGB 炫彩燈效，極富電競遊戲風格"
+        "內建智慧降噪過濾環境雜音",
+        "具備吸睛的炫彩燈效設計"
       ],
       "cons": [
-        "高靈敏度電容單體對環境雜音較敏感，需依賴降噪模式",
-        "塑膠感較重，質感不如金屬機身麥克風"
+        "燈光效果無法完全自定義",
+        "高音表現略顯單薄"
       ],
       "links": {
         "shopee": null,
@@ -2388,8 +2389,8 @@
       "brand": "FIFINE",
       "model": "A6T",
       "name": "FIFINE A6T USB心型指向電容式RGB麥克風",
-      "tagline": "心型指向精準收音搭配RGB漸變色彩，直播與遊戲玩家的超值之選",
-      "buyingTip": "隨插即用免驅動，適合預算有限的實況主與線上會議使用者。",
+      "tagline": "高CP值電容式 RGB 麥克風，內含支架配件組隨插即用",
+      "buyingTip": "預算有限且喜愛電競 RGB 燈光風格的遊戲實況主首選。",
       "msrp_twd": 2580,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2407,12 +2408,13 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "心型指向精準捕捉前方人聲",
-        "USB Type-C 隨插即用免驅動"
+        "配置懸臂支架與防噴罩，開箱即可直接使用",
+        "具備七種漸變 RGB 色彩，視覺效果出眾",
+        "頂部具備一鍵靜音觸控功能，操作直覺"
       ],
       "cons": [
-        "不支援 XLR 雙介面",
-        "無 3.5mm 零延遲監聽孔"
+        "電容式麥克風較容易收進環境細微雜音",
+        "體積較大，桌面空間需預留擺放位置"
       ],
       "links": {
         "shopee": null,
@@ -2457,6 +2459,95 @@
       "cons": [
         "體積與重量可能較一般小型麥克風重",
         "品牌知名度在台灣市場相對小眾"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "rode-nt1-5gen",
+      "categoryId": "webcams-mics",
+      "brand": "Rode",
+      "model": "NT1 5Gen",
+      "name": "RODE NT1 5Gen USB XLR 兩用電容麥克風",
+      "tagline": "經典大振膜心形電容話筒，結合數位與類比雙介面",
+      "buyingTip": "搭載 HF6 1吋鍍金電容振膜，音質細膩純淨。",
+      "msrp_twd": 9500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C + XLR 雙介面",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "XLR 與 USB 雙輸出設計",
+        "HF6 1英寸鍍金振膜音質優異"
+      ],
+      "cons": [
+        "需要獨立供電與良好環境隔音",
+        "價格定位偏專業"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-atr2100xusb",
+      "categoryId": "webcams-mics",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATR2100XUSB",
+      "name": "audio-technica 鐵三角 心型指向性動圈USB/XLR麥克風 ATR2100XUSB",
+      "tagline": "支援 USB 與 XLR 雙介面，兼具數位與類比輸出的多功能動圈麥克風",
+      "buyingTip": "適合直播、Podcast 創作與歌唱錄音，具備雙介面升級彈性高。",
+      "msrp_twd": 3150,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "device_type": "USB/XLR 動圈式麥克風",
+        "connection": "USB-C + XLR 雙介面",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": true
+      },
+      "pros": [
+        "同時支援 USB 數位輸出與 XLR 類比輸出",
+        "心型指向收音精準，有效降低環境噪音",
+        "隨插即用，免驅動程式設定簡單"
+      ],
+      "cons": [
+        "動圈麥克風靈敏度相對較低，需拉近距離收音",
+        "原廠附贈的金屬桌上支架較輕巧，建議可另購懸臂"
       ],
       "links": {
         "shopee": null,
