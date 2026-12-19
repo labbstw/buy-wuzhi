@@ -1,6 +1,6 @@
 {
   "categoryId": "headphones",
-  "lastUpdated": "2026-12-18T22:58:39+08:00",
+  "lastUpdated": "2026-12-19T10:12:21+08:00",
   "products": [
     {
       "id": "apple-airpods-pro-2-usbc",
@@ -81,8 +81,8 @@
           "LDAC",
           "LC3"
         ],
-        "single_battery_hrs": 8.0,
-        "total_battery_hrs": 24.0,
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 24,
         "multipoint": true,
         "wireless_charging": true,
         "water_resistance": "IPX4"
@@ -896,18 +896,18 @@
       "brand": "Bose",
       "model": "QuietComfort Earbuds",
       "name": "Bose QuietComfort 消噪耳塞",
-      "tagline": "小巧身形蘊含強大消噪效能，支援專屬應用程式深度客製化",
-      "buyingTip": "偏好入耳式設計並極度要求降噪深度的通勤族適用",
+      "tagline": "頂級消噪技術與最高 8.5 小時單次續航，享受純淨音樂空間。",
+      "buyingTip": "追求頂級降噪效果與舒適耳塞體驗的首選。",
       "msrp_twd": 6000,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2022,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-19",
       "specs": {
         "form_factor": "真無線入耳式",
         "anc_support": true,
@@ -918,16 +918,16 @@
         "single_battery_hrs": 8.5,
         "total_battery_hrs": null,
         "multipoint": false,
-        "wireless_charging": true,
-        "water_resistance": "IPX4"
+        "wireless_charging": false,
+        "water_resistance": null
       },
       "pros": [
-        "單次續航高達8.5小時表現優異",
-        "消噪表現名列真無線前茅"
+        "單次續航力高達 8.5 小時",
+        "具備出色的消噪與客製化調整能力"
       ],
       "cons": [
-        "耳塞本體體積略大",
-        "藍牙編碼選擇較少"
+        "官方定價較高",
+        "充電盒等詳細規格需對應特定版本"
       ],
       "links": {
         "shopee": null,
@@ -984,6 +984,4333 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-wf-c700n",
+      "categoryId": "headphones",
+      "brand": "Sony 索尼",
+      "model": "WF-C700N",
+      "name": "SONY 索尼 WF-C700N 真無線降噪藍牙耳機",
+      "tagline": "袖珍輕巧機身，享受沉浸式主動降噪與好音質。",
+      "buyingTip": "適合追求輕巧配戴感與基本降噪功能的預算型買家。",
+      "msrp_twd": 2690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://store.sony.com.tw/resource/product_files/WF-C700N-G/WF-C700N-G_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 7.5,
+        "total_battery_hrs": 15,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "體積小巧，配戴舒適無負擔",
+        "支援 DSEE 音質還原與等化器調整"
+      ],
+      "cons": [
+        "不支援高階 LDAC 藍牙編碼",
+        "充電盒總續航力相對較短"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/WF-C700N"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "shokz-opendots-2-e320",
+      "categoryId": "headphones",
+      "brand": "Shokz",
+      "model": "OpenDots 2 E320",
+      "name": "SHOKZ OpenDots 2 E320 杜比音效開放式耳夾藍牙耳機",
+      "tagline": "零感耳夾開放設計，結合杜比音效與長效續航。",
+      "buyingTip": "適合長時間運動或不喜歡入耳式耳機壓迫感的消費者。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": [],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 40,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": null
+      },
+      "pros": [
+        "6.4g 輕量耳夾設計，久戴不痛",
+        "支援 IP57 防水防塵與 40 小時總續航"
+      ],
+      "cons": [
+        "開放式設計在吵雜環境下易受干擾",
+        "無主動降噪功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bose-quietcomfort",
+      "categoryId": "headphones",
+      "brand": "Bose",
+      "model": "QuietComfort 消噪耳塞",
+      "name": "Bose QuietComfort 消噪耳塞 花瓣粉",
+      "tagline": "頂級消噪實力搭配時尚花瓣粉配色，單次續航高達 8.5 小時",
+      "buyingTip": "重視強悍降噪效果與舒適耳塞體驗，且對耳機外型色彩有要求的消費者",
+      "msrp_twd": 6000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 8.5,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "Bose 標誌性的頂級消噪表現",
+        "單次續航力長達 8.5 小時"
+      ],
+      "cons": [
+        "充電盒體積相對較大",
+        "未支援高階多點連線與 LDAC 編碼"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-hl7bt",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-HL7BT",
+      "name": "audio-technica 鐵三角 ATH-HL7BT 開放式藍牙無線耳機",
+      "tagline": "舒適的開放式耳罩設計，享受無壓迫的自然音場。",
+      "buyingTip": "適合喜歡居家聆聽、不希望完全隔絕外界聲音的音響愛好者。",
+      "msrp_twd": 5500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 20,
+        "total_battery_hrs": 20,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "開放式設計通透自然，久戴無悶熱感",
+        "支援快速充電與多重配對功能"
+      ],
+      "cons": [
+        "無主動降噪能力",
+        "不適合吵雜戶外環境使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-liberty-5",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "Liberty 5",
+      "name": "Anker soundcore Liberty 5 降噪真無線藍牙耳機",
+      "tagline": "極致降噪與杜比環繞音效，打造沉浸聽覺體驗。",
+      "buyingTip": "追求高 CP 值、強效降噪與環繞音效的性價比首選。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "極具競爭力的價格與降噪表現",
+        "支援杜比影院級環繞音效"
+      ],
+      "cons": [
+        "詳細續航數據與編碼支援有限",
+        "品牌知名度與音響老牌相比稍弱"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-sport",
+      "categoryId": "headphones",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "MOMENTUM Sport",
+      "name": "SENNHEISER 森海塞爾 MOMENTUM Sport 旗艦運動真無線藍牙耳機",
+      "tagline": "頂級運動旗艦，結合生理監測生態系統與強悍防護能力。",
+      "buyingTip": "適合專業運動員與對音質有極高要求的戶外運動愛好者。",
+      "msrp_twd": 11990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 24,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "具備防震、防塵、防汗的 IP55 高規格防護",
+        "支援 aptX Adaptive 高解析音頻與無線充電"
+      ],
+      "cons": [
+        "官方售價偏高，入手門檻較高",
+        "運動導向設計在日常商務場合略顯前衛"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nothing-ear-3a",
+      "categoryId": "headphones",
+      "brand": "Nothing",
+      "model": "Ear (3a)",
+      "name": "NOTHING Ear (3a) 真無線藍牙耳機",
+      "tagline": "高達 45dB 寬頻主動降噪與 LDAC 高解析音質，兼具外型與實力。",
+      "buyingTip": "追求獨特設計外觀且重視高音質與降噪表現的科技潮人。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "LDAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "支援高達 45dB 寬頻主動降噪",
+        "支援 LDAC 高解析藍牙音質傳輸"
+      ],
+      "cons": [
+        "未標示具體單次及總續航時數",
+        "透明外觀設計較易沾染指紋"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bowers-px7-s3",
+      "categoryId": "headphones",
+      "brand": "Bowers & Wilkins",
+      "model": "PX7 S3",
+      "name": "Bowers & Wilkins B&W PX7 S3 無線藍牙耳機",
+      "tagline": "頂級高解析音質發燒耳機，細膩呈現每段旋律。",
+      "buyingTip": "適合追求極致 Hifi 音質、對工藝與音色有高要求的發燒友。",
+      "msrp_twd": 14680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "支援 24bit/96kHz 高解析度音質與 USB-C 有線連接",
+        "極具奢華質感的工藝設計"
+      ],
+      "cons": [
+        "價格昂貴",
+        "體積較大攜帶較不便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-w800bt-pro",
+      "categoryId": "headphones",
+      "brand": "Edifier 漫步者",
+      "model": "W800BT PRO",
+      "name": "Edifier W800BT PRO 無線降噪耳罩耳機",
+      "tagline": "高性價比降噪耳罩，具備 45 小時長效續航與低延遲遊戲模式。",
+      "buyingTip": "預算有限但想要耳罩式主動降噪與長續航力的學生或小資族。",
+      "msrp_twd": 1490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 45,
+        "total_battery_hrs": 45,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "千元出頭即享有 ANC 主動降噪與 45 小時續航",
+        "支援 0.06s 低延遲遊戲雙模式與有線無線雙用"
+      ],
+      "cons": [
+        "塑膠感可能較重",
+        "不支援高階藍牙音訊編碼"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-minor-iv",
+      "categoryId": "headphones",
+      "brand": "Marshall 英國馬歇爾",
+      "model": "Minor IV",
+      "name": "Marshall Minor IV 真無線藍牙耳機",
+      "tagline": "經典搖滾外觀設計，提供穩定流暢的 30 小時續航",
+      "buyingTip": "適合喜歡經典搖滾風格設計與輕巧半入耳／入耳體驗的樂迷",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線半入耳式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC",
+          "LC3"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 30,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "標誌性 Marshall 搖滾外型與調音",
+        "藍牙 5.3 連線穩定且總續航達 30 小時"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "不支援無線充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "beats-studio-buds",
+      "categoryId": "headphones",
+      "brand": "Apple / Beats",
+      "model": "Studio Buds+",
+      "name": "Apple Beats Studio Buds+ 真無線降噪入耳式耳機",
+      "tagline": "獨特透明設計搭配升級主動降噪與長效續航，兼具潮流與實用性",
+      "buyingTip": "支援跨平台快速配對，獨特透明外觀吸睛，適合日常通勤與輕運動使用。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 9,
+        "total_battery_hrs": 36,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "主動降噪效果比前代提升顯著",
+        "耳機本體單次續航高達 9 小時",
+        "獨特透明外殼造型極具辨識度"
+      ],
+      "cons": [
+        "充電盒不支援無線充電",
+        "不支援高階藍牙音訊編碼如 LDAC"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-tune-beam-2",
+      "categoryId": "headphones",
+      "brand": "JBL",
+      "model": "Tune Beam 2",
+      "name": "JBL Tune Beam 2 真無線降噪藍牙耳機",
+      "tagline": "具備強大續航力與自適應降噪的實用之選",
+      "buyingTip": "總續航高達48小時，適合長途通勤族。",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 48,
+        "multipoint": false,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "48小時超長總續航",
+        "自適應降噪效果出色"
+      ],
+      "cons": [
+        "未標示詳細防水等級",
+        "高階音頻編碼支援有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nothing-headphone-1",
+      "categoryId": "headphones",
+      "brand": "Nothing",
+      "model": "Headphone (1)",
+      "name": "NOTHING Headphone (1) 無線降噪耳罩式耳機",
+      "tagline": "結合 KEF 聲學調音與實時自適應主動降噪的質感耳罩耳機",
+      "buyingTip": "支援 KEF 聯名調音與長達 80 小時的驚人續航，適合重視外型與續航的耳罩用家。",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": 80,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "Sound by KEF 實時自適應主動降噪",
+        "高達 80 小時的超長播放時間"
+      ],
+      "cons": [
+        "體積較大不便攜帶",
+        "詳細藍牙編碼未完全公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "shokz-openfit-t910",
+      "categoryId": "headphones",
+      "brand": "Shokz",
+      "model": "OpenFit T910",
+      "name": "SHOKZ OPENFIT T910 開放式藍牙耳機",
+      "tagline": "專為舒適配戴與通話清晰打造的開放式藍牙耳機",
+      "buyingTip": "採用開放式設計與 DirectPitch 定向聲場技術，適合長時間運動或辦公配戴不壓迫耳道。",
+      "msrp_twd": 4490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": false,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "開放式設計久戴舒適不入耳",
+        "具備 IP54 防水等級與 AI 智慧通話降噪"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "開放式結構在吵雜環境下容易漏音"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-sq1tw2nc",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-SQ1TW2NC",
+      "name": "audio-technica 鐵三角 ATH-SQ1TW2NC 真無線耳機",
+      "tagline": "兼具時尚外型與主動降噪的便利真無線耳機",
+      "buyingTip": "鐵三角入門級降噪真無線，具備人體工學貼合設計與無線充電功能，適合日常通勤。",
+      "msrp_twd": 2800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": true,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "支援便利的無線充電功能",
+        "人體工學設計與主動式降噪（ANC）"
+      ],
+      "cons": [
+        "高階音訊解碼支援較少",
+        "防水等級僅 IPX4"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-sleep-a30",
+      "categoryId": "headphones",
+      "brand": "Anker",
+      "model": "Sleep A30",
+      "name": "Anker soundcore Sleep A30 專業睡眠降噪耳機",
+      "tagline": "專為側睡與睡眠場景打造的無感降噪耳機",
+      "buyingTip": "採用 3D 記憶海綿耳塞並針對睡眠環境噪音優化，適合淺眠或習慣側睡的族群。",
+      "msrp_twd": 5980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": false,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "專為側睡設計，配戴舒適無異物感",
+        "內建雙耳節拍紓壓音頻幫助入眠"
+      ],
+      "cons": [
+        "主要針對睡眠情境，非全功能日常耳機",
+        "價格偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nothing-ear-3",
+      "categoryId": "headphones",
+      "brand": "Nothing",
+      "model": "Ear (3)",
+      "name": "NOTHING Ear (3) 真無線藍牙耳機",
+      "tagline": "前衛設計融合骨傳導與 AI 通話降噪的真無線耳機",
+      "buyingTip": "適合追求外觀獨特性與創新通話技術的科技潮人。",
+      "msrp_twd": 4610,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "12mm 定制驅動單元與 Super Mic 設計",
+        "搭載骨傳導技術強化 AI 通話降噪"
+      ],
+      "cons": [
+        "詳細續航與編碼規格未在簡介完整揭露",
+        "防水等級未標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bowers-pi8",
+      "categoryId": "headphones",
+      "brand": "Bowers & Wilkins",
+      "model": "Pi8",
+      "name": "Bowers & Wilkins B&W Pi8 旗艦真無線耳機",
+      "tagline": "頂級 Hi-Fi 音質與專用 DSP 晶片，充電盒支援音訊重傳輸",
+      "buyingTip": "追求無妥協音質與獨特音訊重傳輸功能的頂級玩家首選",
+      "msrp_twd": 11990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": true,
+        "water_resistance": null
+      },
+      "pros": [
+        "內建高性能 DSP 與擴大機 DAC",
+        "具備 Apple MFi 認證完美支援 iPhone",
+        "充電盒可作為發射器重新傳輸 aptX Adaptive 音訊"
+      ],
+      "cons": [
+        "定價昂貴",
+        "單次與總續航時間未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-neobuds-planar",
+      "categoryId": "headphones",
+      "brand": "Edifier 漫步者",
+      "model": "Neobuds Planar",
+      "name": "Edifier Neobuds Planar Hi-Fi 平板主動降噪耳機",
+      "tagline": "採用平板單體與高規格解碼的旗艦主動降噪耳機",
+      "buyingTip": "搭載平板振膜單體與 LHDC 5.0，提供極豐富的細節與高水準降噪，性價比極高。",
+      "msrp_twd": 5690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 30,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "支援雙設備連接與無線充電",
+        "IP55 防塵防水與高達 30 小時續航"
+      ],
+      "cons": [
+        "耳機本體與充電盒體積偏大",
+        "平板單體驅動對前端來源較挑剔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-milton-a-n-c",
+      "categoryId": "headphones",
+      "brand": "Marshall 英國馬歇爾",
+      "model": "Milton A.N.C.",
+      "name": "Marshall Milton A.N.C. 藍牙耳罩降噪耳機",
+      "tagline": "兼具經典搖滾外型與新一代自適應降噪的耳罩耳機",
+      "buyingTip": "延續 Marshall 標誌性復古外觀，並加入新一代 Adaptive ANC 與音量補償技術。",
+      "msrp_twd": 6590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "新一代 Adaptive ANC 自適應降噪",
+        "強調耐用性與維修友善設計"
+      ],
+      "cons": [
+        "藍牙支援編碼資訊較少",
+        "重量與耳罩夾緊力需視個人頭型而定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "final-ze3000-sv",
+      "categoryId": "headphones",
+      "brand": "Final",
+      "model": "ZE3000 SV",
+      "name": "Final ZE3000 SV 真無線藍牙耳機",
+      "tagline": "日本音響品牌調音，結合 f-LINK 氣孔設計呈現自然純淨音質",
+      "buyingTip": "追求高解析音質與日系調音風格的發燒友入門首選。",
+      "msrp_twd": 3090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "支援 LDAC 高音質藍牙編碼",
+        "音質細膩、人聲表現優異具發燒級水準",
+        "人體工學耳塞佩戴服貼舒適"
+      ],
+      "cons": [
+        "未搭載主動降噪功能",
+        "續航力與附加功能相對單純"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bang-beo-grace",
+      "categoryId": "headphones",
+      "brand": "Bang & Olufsen",
+      "model": "Beo Grace",
+      "name": "B&O Beo Grace 真無線藍牙音樂耳機",
+      "tagline": "百年工藝精品級真無線耳機，結合天然鋁材與頂級音效",
+      "buyingTip": "頂級奢華定位，適合預算充裕且講究工藝美學與音質的品味人士。",
+      "msrp_twd": 40800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "採用天然拋光鋁材打造，極致奢華質感",
+        "12mm 鈦金屬驅動單體，低音深沉高音細膩",
+        "搭載適應性主動降噪技術"
+      ],
+      "cons": [
+        "價格極高，門檻較高",
+        "重量與體積可能略大於一般真無線"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-soundgear-sense",
+      "categoryId": "headphones",
+      "brand": "JBL",
+      "model": "SoundGear Sense",
+      "name": "JBL SoundGear Sense 開放式藍牙耳機",
+      "tagline": "雙模式靈活佩戴與可調節耳掛，享受開放聆聽不入耳的舒適",
+      "buyingTip": "適合不喜歡耳道異物感、需隨時注意周遭環境的戶外運動或辦公族群。",
+      "msrp_twd": 2699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "頸環可拆卸、耳掛可調，佩戴方式多元",
+        "開放式設計久戴舒適且能聽見環境音",
+        "支援藍牙多點連線功能"
+      ],
+      "cons": [
+        "開放式結構在吵雜環境下容易受干擾",
+        "不具備主動降噪功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-live-780nc",
+      "categoryId": "headphones",
+      "brand": "JBL",
+      "model": "Live 780NC",
+      "name": "JBL Live 780NC 耳罩式降噪藍牙耳機",
+      "tagline": "自適應降噪 2.0 搭配 Hi-Res 高解析音質，沉浸感十足",
+      "buyingTip": "兼顧長效續航與強悍降噪的頭戴式耳罩選擇，支援有線與無線雙模式。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "具備自適應主動降噪 2.0 即時校準",
+        "支援 Hi-Res Audio 且可無線與有線兩用",
+        "支援多點連線，多裝置切換便利"
+      ],
+      "cons": [
+        "耳罩式體積較大，夏季配戴可能較悶熱",
+        "未明確標示完整防水係數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xround-voca-max",
+      "categoryId": "headphones",
+      "brand": "XROUND",
+      "model": "VOCA MAX",
+      "name": "XROUND VOCA MAX 旗艦降噪耳罩耳機",
+      "tagline": "全自動AI降噪與多場景通透模式，打造沈浸且清晰的聆聽體驗",
+      "buyingTip": "適合重視智慧降噪切換、通話品質與長時間配戴舒適度的辦公與影音族群。",
+      "msrp_twd": 4980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "支援 LDAC 與 aptX Adaptive 高解析編碼",
+        "自適應降噪能自動調整室內外強度",
+        "搭載 Voice chamber AI 通話降噪技術"
+      ],
+      "cons": [
+        "耳罩體積收納時佔空間",
+        "官方防水等級未特別著墨"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "shokz-openfit-air-t520",
+      "categoryId": "headphones",
+      "brand": "Shokz",
+      "model": "OpenFit Air T520",
+      "name": "SHOKZ OpenFit Air T520 開放式耳機",
+      "tagline": "輕羽流線造型與低頻聚合技術，實現輕量無壓的開放聆聽",
+      "buyingTip": "專為運動與長時間日常配戴設計的開放式耳機，穩固且不入耳。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0857/5574/files/OpenFit_Air_2-Black-1.webp?v=1785292439",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "輕量化機身與流線設計，久戴無負擔",
+        "雙耳四麥克風 AI 通話降噪，通話清晰",
+        "具備 IP54 防水防塵，適合運動流汗"
+      ],
+      "cons": [
+        "開放式設計不具備主動降噪",
+        "低音表現受限於不入耳結構"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shokz.com/products/openfit-air-2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-twx7",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-TWX7",
+      "name": "audio-technica 鐵三角 ATH-TWX7 真無線耳機",
+      "tagline": "日系高解析音質搭配複合數位降噪，打造專屬寂靜空間。",
+      "buyingTip": "喜愛日系細膩調音且追求輕巧舒適佩戴感的音樂愛好者推薦。",
+      "msrp_twd": 5400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "複合數位降噪技術效果出色",
+        "支援藍牙多點連線，切換裝置方便"
+      ],
+      "cons": [
+        "未明確標示高解析藍牙編碼支援",
+        "單次與總續航力數據相對一般"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-aerofit-2-pro",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "AeroFit 2 Pro",
+      "name": "Anker soundcore AeroFit 2 Pro 開放式降噪耳機",
+      "tagline": "創新開放式降噪與六重感測精準調節，輕盈舒適不入耳。",
+      "buyingTip": "適合運動或長時間佩戴、不喜歡耳塞深入耳道壓迫感的消費者。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "開放式耳掛設計，運動透氣不悶熱",
+        "具備五段調節與主動降噪的開放式結構"
+      ],
+      "cons": [
+        "開放式結構在極度嘈雜環境下降噪效果有限",
+        "高頻藍牙編碼支援較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bowers-pi6",
+      "categoryId": "headphones",
+      "brand": "Bowers & Wilkins",
+      "model": "Pi6",
+      "name": "Bowers & Wilkins B&W Pi6 真無線耳機",
+      "tagline": "旗艦級 12mm 生物纖維單體，帶來Hi-Fi級的細緻聽感。",
+      "buyingTip": "推薦給追求頂級音響品牌調音、重視高解析音樂細節的發燒友。",
+      "msrp_twd": 6980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 24,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "搭載 12mm 生物纖維單體，音質表現極佳",
+        "支援藍牙 5.4 與 aptX Adaptive 高解析編碼"
+      ],
+      "cons": [
+        "充電盒不支援無線充電",
+        "價格定位偏向中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-w830nb",
+      "categoryId": "headphones",
+      "brand": "Edifier 漫步者",
+      "model": "W830NB",
+      "name": "Edifier W830NB 無線降噪耳罩耳機",
+      "tagline": "-45dB 主動降噪搭配誇張 94 小時續航，高CP值降噪耳罩首選。",
+      "buyingTip": "預算有限但又渴望長效續航與強效降噪的使用者最佳選擇。",
+      "msrp_twd": 2590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 94,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "驚人的 94 小時超長續航力",
+        "具備 -45dB 深度主動降噪與 Hi-Res 雙金標認證"
+      ],
+      "cons": [
+        "耳罩式體積較大，收納攜帶不如入耳式方便",
+        "無官方明確防水等級認證"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "marshall-major-v",
+      "categoryId": "headphones",
+      "brand": "Marshall 英國馬歇爾",
+      "model": "Major V",
+      "name": "Marshall Major V 藍牙耳罩式耳機",
+      "tagline": "搖滾復古風格與破百小時超長續航的經典耳罩耳機",
+      "buyingTip": "適合重視外型風格、品牌調性以及極長續航力的搖滾樂迷。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 100,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": true,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "高達 100 小時的驚人藍牙播放續航",
+        "支援無線充電與經典搖滾外型設計"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "不具備防水防塵認證"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "final-ze8000-mk2",
+      "categoryId": "headphones",
+      "brand": "Final",
+      "model": "ZE8000 MK2",
+      "name": "Final ZE8000 MK2 真無線藍牙耳機",
+      "tagline": "全新8K SOUND極致細節與耳塞鰭片設計，帶來更沈浸的聆聽體驗",
+      "buyingTip": "追求極致音質與樂器細節解析力的發燒友首選",
+      "msrp_twd": 9990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "8K SOUND帶來極高音質與樂器細節",
+        "全新耳塞鰭片設計提升配戴舒適度"
+      ],
+      "cons": [
+        "藍牙編碼支援選擇較少",
+        "官方售價定位較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beoplay-ex",
+      "categoryId": "headphones",
+      "brand": "B&O",
+      "model": "Beoplay EX",
+      "name": "B&O Beoplay EX 真無線雙降噪音樂耳機",
+      "tagline": "頂級工藝結合康寧玻璃觸控，提供奢華音質與混合式降噪",
+      "buyingTip": "適合重視外型質感、品牌工藝與高水準音質的品味買家",
+      "msrp_twd": 13990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": null
+      },
+      "pros": [
+        "奢華康寧玻璃觸控面版與極致外型",
+        "支援藍牙多點連接與高音質aptX Adaptive"
+      ],
+      "cons": [
+        "價格昂貴，入手門檻高",
+        "防水等級規格在防水防塵選項中無完全對應"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-wave-buds-2",
+      "categoryId": "headphones",
+      "brand": "JBL",
+      "model": "Wave Buds 2",
+      "name": "JBL Wave Buds 2 真無線降噪藍牙耳機",
+      "tagline": "自適應降噪與 IP54 防水防塵，隨時隨地享受沉浸聆聽。",
+      "buyingTip": "適合重視防護力、日常通勤需要基本降噪的實惠選擇。",
+      "msrp_twd": 1690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "具備自適應降噪有效隔絕環境音",
+        "具備 IP54 防水防塵認證",
+        "價格親民好入手"
+      ],
+      "cons": [
+        "未標示詳細續航時數",
+        "未支援高階藍牙音訊編碼"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "cleer-alpha",
+      "categoryId": "headphones",
+      "brand": "Cleer",
+      "model": "ALPHA",
+      "name": "Cleer ALPHA 智能降噪耳罩無線耳機",
+      "tagline": "雙芯旗艦降噪搭配Hi-Res高保真音質，打造沈浸無干擾聆聽",
+      "buyingTip": "追求高性價比、深度降噪與舒適配戴感的耳罩式耳機族群",
+      "msrp_twd": 4980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "Sony與高通雙晶片加持，降噪深度達40dB",
+        "支援Hi-Res高保真音質與高解析編碼"
+      ],
+      "cons": [
+        "耳罩式體積較大，攜帶較不便",
+        "未搭載無線充電功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-s300bt",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-S300BT",
+      "name": "audio-technica 鐵三角 ATH-S300BT 降噪無線耳罩式耳機",
+      "tagline": "驚人的90小時超長續航力，複合數位降噪打造專屬寂靜",
+      "buyingTip": "充電恐慌症者或需要長時間連線辦公、追劇的長效首選",
+      "msrp_twd": 3980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 90,
+        "total_battery_hrs": 90,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "高達90小時的恐怖無線續航表現",
+        "支援多重配對（Multi-point）方便切換裝置"
+      ],
+      "cons": [
+        "藍牙編碼支援較為基礎",
+        "不支援無線充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-r60i-nc",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "R60i NC",
+      "name": "Anker soundcore R60i NC 主動降噪真無線藍牙耳機",
+      "tagline": "自適應降噪與個人化EQ，享受專屬寧靜好聲音",
+      "buyingTip": "追求高CP值且需要強效降噪與聽力個人化設定的入門首選",
+      "msrp_twd": 1690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "支援高達 -52dB 的自適應主動降噪",
+        "搭載 11mm 單體並獲得 Hi-Res 認證",
+        "支援 HearID 4.0 個人化 EQ 調音"
+      ],
+      "cons": [
+        "未詳細標示藍牙音訊編碼支援",
+        "防水防塵等級官方未明確標註"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sennheiser-momentum-true-wireless-5",
+      "categoryId": "headphones",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "Momentum True Wireless 5",
+      "name": "SENNHEISER 森海塞爾 Momentum True Wireless 5 旗艦款真無線藍牙耳機",
+      "tagline": "頂級旗艦音質，結合藍牙 6.0 與強化的主動降噪技術",
+      "buyingTip": "預算充足且追求頂級音質與最新藍牙連線技術的發燒友必備",
+      "msrp_twd": 10990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": null
+      },
+      "pros": [
+        "採用最新藍牙 6.0 技術提供極佳穩定度",
+        "大幅提升通話品質與主動降噪效果",
+        "配戴舒適穩固且便攜"
+      ],
+      "cons": [
+        "價格高昂，適合預算充裕的消費者",
+        "特定詳細規格資訊較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nothing-ear-open",
+      "categoryId": "headphones",
+      "brand": "Nothing",
+      "model": "Ear (open)",
+      "name": "NOTHING Ear (open) 開放耳掛式真無線藍牙耳機",
+      "tagline": "獨特開放式聲音技術，兼顧環境感知與全天舒適",
+      "buyingTip": "適合運動或不喜歡入耳式異物感、需要隨時聆聽周遭環境的使用者",
+      "msrp_twd": 5121,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": 30,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "開放式耳掛設計，長時間配戴無壓迫感",
+        "雙麥克風搭配 AI 演算法確保通話清晰",
+        "具備總續航達 30 小時的電力表現"
+      ],
+      "cons": [
+        "開放式設計不具備主動降噪功能",
+        "戶外吵雜環境下可能受背景噪音影響"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-wh950nb",
+      "categoryId": "headphones",
+      "brand": "Edifier 漫步者",
+      "model": "WH950NB",
+      "name": "Edifier WH950NB 無線降噪耳罩耳機",
+      "tagline": "Hi-Res 雙金標認證與 LDAC 解碼，支援多場景音效模式",
+      "buyingTip": "需要長效續航、有線無線兩用且重視高解析音質的實惠耳罩選擇",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "LDAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "具備 Hi-Res 雙金標與 LDAC 高音質解碼",
+        "40mm 鈦合金薄膜單體音質表現出色",
+        "支援 3.5mm 有線連接與多聲效模式切換"
+      ],
+      "cons": [
+        "耳罩式體積較大，攜帶性略遜於入耳式",
+        "未支援無線充電功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "beats-powerbeats-pro-2",
+      "categoryId": "headphones",
+      "brand": "Beats",
+      "model": "Powerbeats Pro 2",
+      "name": "Beats Powerbeats Pro 2 高機能入耳式耳機",
+      "tagline": "專為運動而生，結合主動降噪與 45 小時超強續航",
+      "buyingTip": "熱愛高強度運動、需要極致穩固耳掛設計與降噪功能的運動族群首選",
+      "msrp_twd": 8790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": 45,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "耳掛設計穩固，運動時絕不脫落",
+        "同時具備主動降噪與通透模式",
+        "擁有高達 45 小時的電池總續航力"
+      ],
+      "cons": [
+        "體積與充電盒相對笨重",
+        "價格偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "final-ze300",
+      "categoryId": "headphones",
+      "brand": "Final",
+      "model": "ZE300",
+      "name": "Final ZE300 真無線藍牙耳機",
+      "tagline": "單側僅 4g 的極致輕盈，搭載睡眠友善觸控關閉功能",
+      "buyingTip": "耳道較小或有側睡聆聽音樂需求的輕量使用者最佳選擇",
+      "msrp_twd": 1490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": false,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "單側僅 4g，佩戴輕盈無負擔",
+        "兼具音質與隔音性能的主動降噪",
+        "具備專為睡眠設計的觸控操作關閉功能"
+      ],
+      "cons": [
+        "未標示支援藍牙高音質編碼",
+        "不支援無線充電與多點連線"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beoplay-hx",
+      "categoryId": "headphones",
+      "brand": "B&O",
+      "model": "Beoplay HX",
+      "name": "B&O Beoplay HX 舒適型主動降噪藍牙音樂耳機",
+      "tagline": "頂級柔軟羊皮與鈦金屬單體，打造奢華舒適的自適應降噪體驗",
+      "buyingTip": "追求頂級工藝、奢華材質與優異配戴舒適度的品味人士必收",
+      "msrp_twd": 19990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "採用柔軟羊皮耳罩與舒適頭帶，質感極佳",
+        "客製化 40mm 鈦金屬驅動器帶來純正音質",
+        "支援自適應主動降噪與藍牙多點連線"
+      ],
+      "cons": [
+        "售價極高，屬於奢侈品級別定位",
+        "不支援無線充電功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "vivo-tws-3e",
+      "categoryId": "headphones",
+      "brand": "vivo",
+      "model": "TWS 3e",
+      "name": "vivo TWS 3e 真無線藍牙耳機",
+      "tagline": "智慧主動降噪與高解析揚聲器驅動單元，兼具高CP值的真無線耳機。",
+      "buyingTip": "預算有限又想要主動降噪功能的日常通勤族好選擇。",
+      "msrp_twd": 1790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "具備智慧主動降噪功能",
+        "支援 DeepX 立體音效"
+      ],
+      "cons": [
+        "未詳細標示進階藍牙高音質編碼支援",
+        "續航力細節資訊較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-tune-flex-2",
+      "categoryId": "headphones",
+      "brand": "JBL",
+      "model": "Tune Flex 2",
+      "name": "JBL Tune Flex 2 真無線降噪藍牙耳機",
+      "tagline": "獨特雙模設計，同時滿足入耳與半入耳兩種配戴需求的降噪耳機。",
+      "buyingTip": "適合喜歡依情境自由切換耳塞配戴感的消費者。",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": 48,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "內附入耳及半入耳耳塞，一機兩用",
+        "總播放時間高達 48 小時且支援快充"
+      ],
+      "cons": [
+        "未明確標示防水等級",
+        "體積因雙模式設計可能稍有不同"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "shokz-openfit-2-t921",
+      "categoryId": "headphones",
+      "brand": "Shokz",
+      "model": "OpenFit 2 + T921",
+      "name": "SHOKZ OpenFit 2 + T921 開放式藍牙耳機",
+      "tagline": "海豚弧耳掛搭配開放式聆聽設計，運動揮汗穩固舒適。",
+      "buyingTip": "適合長時間運動且不喜歡耳道受壓迫的使用者。",
+      "msrp_twd": 5690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "海豚弧耳掛設計久戴舒適穩固",
+        "具備 IP55 抗汗抗雨防水防塵等級"
+      ],
+      "cons": [
+        "開放式設計不適合吵雜環境降噪",
+        "價格定位相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-liberty-buds",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "Liberty Buds",
+      "name": "Anker soundcore Liberty Buds 半入耳式降噪藍牙耳機",
+      "tagline": "半入耳式不塞耳道搭配彈性耳翼，結合自適應主動降噪零負擔。",
+      "buyingTip": "不喜歡傳統入耳式異物感，又希望有降噪功能的通勤族首選。",
+      "msrp_twd": 2690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線半入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "半入耳設計搭配彈性耳翼，久戴舒適穩固",
+        "搭載 Adaptive ANC 3.0 自適應主動降噪"
+      ],
+      "cons": [
+        "半入耳降噪極限略遜於全入耳式",
+        "未詳細標示完整防水係數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bowers-px8-s2-mclaren-edition",
+      "categoryId": "headphones",
+      "brand": "Bowers & Wilkins",
+      "model": "Px8 S2 McLaren Edition",
+      "name": "Bowers & Wilkins Px8 S2 McLaren Edition 麥拉倫聯名版",
+      "tagline": "頂級奢華 Nappa 皮革與碳膜單元，極致工藝降噪耳罩",
+      "buyingTip": "適合預算充足、追求頂級音質與超跑聯名設計的發燒友",
+      "msrp_twd": 26980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 30,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "頂級質感 Nappa 皮革與麥拉倫經典配色",
+        "40mm 碳膜單元帶來旗艦級音質"
+      ],
+      "cons": [
+        "價格極高",
+        "體積與重量不適合運動使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-es850nb",
+      "categoryId": "headphones",
+      "brand": "Edifier 漫步者",
+      "model": "ES850NB",
+      "name": "Edifier ES850NB 無線降噪耳罩耳機",
+      "tagline": "Hi-Res 雙金標認證，兼具深度降噪與高性價比的頭戴耳機",
+      "buyingTip": "適合需要長時間辦公、線上開會與追求高性價比降噪耳機的上班族。",
+      "msrp_twd": 2870,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "具備 -45dB 4 段式 ANC 深度降噪",
+        "支援藍牙雙設備連接與 Hi-Res 雙金標音質"
+      ],
+      "cons": [
+        "續航時數未明確標示具體數字",
+        "高階編碼支援較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "final-ze2000",
+      "categoryId": "headphones",
+      "brand": "Final",
+      "model": "ZE2000",
+      "name": "Final ZE2000 真無線藍牙耳機",
+      "tagline": "日本音響名廠調音，追求原音重現的發燒真無線",
+      "buyingTip": "適合對音質有極高要求、偏好日系自然調音的真無線耳機玩家。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive"
+        ],
+        "single_battery_hrs": 7,
+        "total_battery_hrs": 35,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "搭載獨家超低失真單體 f-Core for Wireless",
+        "支援 aptX Adaptive 實現低延遲高音質"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "不支援無線充電與多點連線"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beoplay-h100",
+      "categoryId": "headphones",
+      "brand": "B&O",
+      "model": "Beoplay H100",
+      "name": "B&O Beoplay H100 頭戴式藍牙音樂耳機",
+      "tagline": "奢華頂級工藝、杜比全景聲與旗艦級降噪的極致享受",
+      "buyingTip": "適合層峰級買家、追求頂級真皮質感與旗艦視聽體驗的質感生活家。",
+      "msrp_twd": 56490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "採用 40mm 鈦合金動圈單體與 Dolby Atmos 杜比全景聲支援",
+        "頂級真皮耳罩與精緻鋁製外殼"
+      ],
+      "cons": [
+        "價格極度高昂",
+        "重量與體積攜帶較不便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "qcy-crossky-c50",
+      "categoryId": "headphones",
+      "brand": "QCY",
+      "model": "Crossky C50",
+      "name": "QCY Crossky C50 開放式真無線藍牙耳夾耳機",
+      "tagline": "時尚舒適的開放式耳夾設計，隨境調整智慧音量",
+      "buyingTip": "適合長時間佩戴不想壓迫耳道、重視戶外環境安全的運動與通勤族。",
+      "msrp_twd": 1690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "開放式耳夾設計，久戴舒適且兼顧環境音安全",
+        "具備 10.8mm 雙磁碳纖維單體與智慧音量調整"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "開放式結構在吵雜環境下容易漏音"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jlab-jbuds-anc-3",
+      "categoryId": "headphones",
+      "brand": "JLab",
+      "model": "JBuds ANC 3",
+      "name": "JLab JBuds ANC 3 真無線藍牙耳機",
+      "tagline": "高續航、智慧降噪與多點連線的超高性價比首選",
+      "buyingTip": "適合預算有限但又希望能同時連線手機與電腦的小資族與學生。",
+      "msrp_twd": 1799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 9,
+        "total_battery_hrs": 42,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "總播放續航高達 42 小時以上",
+        "支援藍牙多點連線與專利 Smart ANC 智慧降噪"
+      ],
+      "cons": [
+        "高階藍牙編碼支援較陽春",
+        "充電盒不支援無線充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-liberty-4-pro",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "Liberty 4 Pro",
+      "name": "Anker soundcore Liberty 4 Pro 降噪真無線藍牙耳機",
+      "tagline": "最強自適應降噪與 LDAC 高音質，兼具觸控螢幕充電盒",
+      "buyingTip": "追求頂級降噪效果與高解析音質的旗艦真無線首選。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 7.5,
+        "total_battery_hrs": 30,
+        "multipoint": true,
+        "wireless_charging": true,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "搭載 Adaptive ANC 3.0 自適應降噪技術表現極佳",
+        "通過 Hi-Res Wireless 認證並支援 LDAC 編碼"
+      ],
+      "cons": [
+        "充電盒體積因帶有螢幕設計較大",
+        "價格比前代略微調升"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-neobuds-pro-3",
+      "categoryId": "headphones",
+      "brand": "Edifier 漫步者",
+      "model": "NeoBuds Pro 3",
+      "name": "Edifier NeoBuds Pro 3 旗艦藍牙降噪耳機",
+      "tagline": "圈鐵雙單體搭配高解析音質，兼具 IP54 防塵防水",
+      "buyingTip": "重視音質細節與遊戲低延遲表現的性價比旗艦。",
+      "msrp_twd": 4290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "LDAC"
+        ],
+        "single_battery_hrs": 8,
+        "total_battery_hrs": 36,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "圈鐵雙單體提供優異的高解析低失真音質",
+        "總續航力高達 36 小時且支援雙設備連接"
+      ],
+      "cons": [
+        "充電盒不支援無線充電",
+        "APP 介面設定選項較繁雜"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-c200bt",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-C200BT",
+      "name": "audio-technica 鐵三角 ATH-C200BT 無線耳塞式耳機",
+      "tagline": "親民價格與矽膠機身舒適佩戴，日常聽音樂好選擇",
+      "buyingTip": "預算有限又想要大品牌基礎無線聆聽體驗的好選擇。",
+      "msrp_twd": 1650,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線半入耳式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 9,
+        "total_battery_hrs": 9,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "單次使用續航力高達 9 小時",
+        "矽膠機身觸感舒適且價格親民"
+      ],
+      "cons": [
+        "為頸帶/線控式設計非完全獨立真無線",
+        "無防水認證且不支援主動降噪"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "beats-studio-pro",
+      "categoryId": "headphones",
+      "brand": "Beats",
+      "model": "Studio Pro",
+      "name": "Beats Studio Pro 無線頭戴式耳機",
+      "tagline": "結合無線與有線連接，提供最佳化音效設定檔與極致舒適感的頭戴式耳機。",
+      "buyingTip": "適合重視配戴舒適度及 Apple/Android 跨平台整合的使用者。",
+      "msrp_twd": 10990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 24,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "支援主動降噪與通透模式",
+        "兼具無線與有線多樣化連接方式"
+      ],
+      "cons": [
+        "藍牙編碼支援相對單一",
+        "官方定價稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "final-vr3000-wireless",
+      "categoryId": "headphones",
+      "brand": "Final",
+      "model": "VR3000 Wireless",
+      "name": "Final 日本 VR3000 Wireless 真無線電競降噪耳機",
+      "tagline": "配備USB收發器實現超低延遲，針對遊戲最佳化的混合降噪真無線耳機。",
+      "buyingTip": "專為遊戲玩家打造，附帶專屬收發器與低延遲表現。",
+      "msrp_twd": 4390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": null,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "配備 USB 收發器實現超低延遲",
+        "搭載自主開發 f-Core VR 驅動單元"
+      ],
+      "cons": [
+        "續航與防水規格資訊較少",
+        "針對遊戲導向，音樂泛用性可能需視個人喜好"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beoplay-eleven",
+      "categoryId": "headphones",
+      "brand": "B&O",
+      "model": "Beoplay Eleven",
+      "name": "B&O Beoplay Eleven 尊爵黑 真無線雙降噪音樂耳機",
+      "tagline": "頂級鋁質與玻璃飾面結合，具備強化主動降噪與 IP57 高防水防塵的奢華真無線耳機。",
+      "buyingTip": "適合預算充足、極度講究工藝設計與高保真音質的品味買家。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": true,
+        "water_resistance": null
+      },
+      "pros": [
+        "頂級鋁質材料與玻璃飾面設計",
+        "支援高保真主動降噪與通話降噪、支援 Qi 無線充電"
+      ],
+      "cons": [
+        "價格昂貴，入手門檻高",
+        "詳細藍牙編碼與單次續航規格未完整公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "life-oc1",
+      "categoryId": "headphones",
+      "brand": "Life n Soul",
+      "model": "OC1",
+      "name": "Life n Soul - OC1 開放式藍牙耳機",
+      "tagline": "極輕巧 6.2g 零壓迫感，搭載 DS 定向音頻指向技術的開放式藍牙耳機。",
+      "buyingTip": "適合運動或長時間配戴、不喜歡入耳式異物感的使用者。",
+      "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "單耳僅 6.2g，配戴極輕巧無負擔",
+        "採用 DS 定向音頻指向技術減少漏音"
+      ],
+      "cons": [
+        "不支援主動降噪功能",
+        "開放式設計在吵雜環境下容易受到干擾"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sudio-n3",
+      "categoryId": "headphones",
+      "brand": "SUDIO",
+      "model": "N3",
+      "name": "SUDIO N3 真無線藍牙耳機",
+      "tagline": "北歐簡約設計，具備 30 小時總續航與藍牙 5.4 的真無線藍牙耳機。",
+      "buyingTip": "重視外型質感與高 CP 值的日常通勤族首選。",
+      "msrp_twd": 1580,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 30,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "搭載最新藍牙 5.4 技術",
+        "含充電艙總續航達 30 小時"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "防水與高階編碼支援較陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jbl-live-beam-4",
+      "categoryId": "headphones",
+      "brand": "JBL",
+      "model": "Live Beam 4",
+      "name": "JBL Live Beam 4 觸控螢幕真無線藍牙降噪耳機",
+      "tagline": "創新觸控螢幕充電盒設計，結合 Hi-Res 高解析音質與 48 小時續航的降噪耳機。",
+      "buyingTip": "適合喜歡科技感、需要直覺螢幕操作與長續航力的玩家。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 48,
+        "multipoint": false,
+        "wireless_charging": true,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "充電盒具備觸控螢幕，操作直覺",
+        "支援 Hi-Res Audio 高解析音質與 IP55 防水防塵"
+      ],
+      "cons": [
+        "具備螢幕的充電盒體積可能較厚重",
+        "未明確標示進階藍牙編碼如 LDAC"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "akg-n9-hybrid",
+      "categoryId": "headphones",
+      "brand": "AKG",
+      "model": "N9 HYBRID",
+      "name": "AKG N9 HYBRID 降噪無線耳罩式耳機",
+      "tagline": "提供高達 100 小時驚人續航與 AKG 專業空間音頻的旗艦降噪耳罩耳機。",
+      "buyingTip": "適合極度重視電池續航力與錄音室等級調音的專業聽音族群。",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 100,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "驚人的 100 小時連續播放時間",
+        "具備 AKG 沉浸式空間音頻與高解析音質"
+      ],
+      "cons": [
+        "耳罩式體積較大，不便隨身攜帶",
+        "未強調無線充電功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "shokz-opendots-air-e210",
+      "categoryId": "headphones",
+      "brand": "Shokz",
+      "model": "OpenDots Air E210",
+      "name": "SHOKZ OpenDots Air E210 開放式耳夾耳機",
+      "tagline": "搭載 Bassphere 低頻聚合技術與 AI 智慧通話降噪的舒適開放式耳夾耳機。",
+      "buyingTip": "適合戶外運動、需要兼顧周遭環境安全與通話品質的使用者。",
+      "msrp_twd": 4690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0857/5574/files/OpenDotsAir_PR_1.webp?v=1778636894",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "耳夾式設計穩固且不入耳",
+        "雙麥克風 AI 智慧通話降噪，增強人聲清晰度"
+      ],
+      "cons": [
+        "開放式架構無法提供主動降噪",
+        "低音表現受限於開放式結構"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shokz.com/products/opendots-air"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-m50xbt",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-M50xBT",
+      "name": "audio-technica 鐵三角 ATH-M50xBT 無線耳罩式耳機",
+      "tagline": "承襲經典監聽音質，具備 40 小時超長續航的無線耳罩",
+      "buyingTip": "適合音樂愛好者與需要高解析監聽音質的使用者",
+      "msrp_twd": 6800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 40,
+        "total_battery_hrs": 40,
+        "multipoint": null,
+        "wireless_charging": false,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "40mm 大口徑驅動單元提供優異音質",
+        "長達 40 小時的超強續航表現"
+      ],
+      "cons": [
+        "不支援主動降噪功能",
+        "體積較大不便於隨身攜帶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-liberty-5-pro-max",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "Liberty 5 pro max",
+      "name": "Anker soundcore Liberty 5 pro max AI降噪真無線藍牙耳機",
+      "tagline": "創新 AI 降噪技術與大螢幕充電盒，智慧功能滿載",
+      "buyingTip": "適合追求科技感功能與強力降噪的商務與日常通勤族",
+      "msrp_twd": 7490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "內建 AI 筆記助理與智慧應用",
+        "降噪效果顯著提升"
+      ],
+      "cons": [
+        "充電盒體積可能因螢幕配置而較大",
+        "詳細藍牙編碼未完全公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nothing-ear",
+      "categoryId": "headphones",
+      "brand": "Nothing",
+      "model": "Ear",
+      "name": "NOTHING - Ear 真無線藍牙耳機",
+      "tagline": "獨特透明美學設計，支援 Hi-Res 與智慧主動降噪",
+      "buyingTip": "適合注重外型設計、高音質認證與日常防塵防水的使用者",
+      "msrp_twd": 4328,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "前衛吸睛的透明外觀設計",
+        "具備 Hi-Res 無線音頻認證"
+      ],
+      "cons": [
+        "續航力表現中規中矩",
+        "觸控操作需要一段時間適應"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "edifier-lolliclip",
+      "categoryId": "headphones",
+      "brand": "Edifier 漫步者",
+      "model": "Lolliclip",
+      "name": "Edifier Lolliclip 開放式耳夾降噪藍牙耳機",
+      "tagline": "無感配戴空氣弧軟樑，結合健康偵測與空間音訊",
+      "buyingTip": "適合需要兼顧環境音察覺、戶外運動與長時間舒適配戴的使用者",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": 39,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "IP55"
+      },
+      "pros": [
+        "開放式耳夾設計配戴舒適且不入耳",
+        "具備心率與血氧即時健康偵測功能"
+      ],
+      "cons": [
+        "開放式結構在嘈雜環境下低音可能較弱",
+        "漏音控制需視音量大小而定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "beats-studio3-wireless",
+      "categoryId": "headphones",
+      "brand": "Beats",
+      "model": "Studio3 Wireless",
+      "name": "Beats Studio3 Wireless 耳罩式耳機",
+      "tagline": "即時音訊校準與舒適矽膠機身，全天候沈浸音樂世界",
+      "buyingTip": "適合蘋果生態系用戶以及重視時尚外型與主動降噪的耳罩族",
+      "msrp_twd": 11900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "主動降噪與即時音訊校準表現優異",
+        "佩戴觸感舒適服貼"
+      ],
+      "cons": [
+        "採用較舊的連接埠規格",
+        "價格相比同級競品偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "final-tonalite",
+      "categoryId": "headphones",
+      "brand": "Final",
+      "model": "Tonalite",
+      "name": "Final Tonalite 旗艦級 真無線 藍牙耳機",
+      "tagline": "旗艦級 DTAS 核心驅動與三重混合降噪，追求至臻原音",
+      "buyingTip": "適合追求高階日系調音與精準音質的耳機發燒友",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "旗艦級聲學單體與調音技術",
+        "三重混合式降噪效果卓越"
+      ],
+      "cons": [
+        "售價偏高",
+        "詳細規格資訊較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "b-beoplay-h95",
+      "categoryId": "headphones",
+      "brand": "B&O",
+      "model": "Beoplay H95",
+      "name": "B&O BeoPlay H95 主動降噪無線藍牙旗艦耳罩式耳機",
+      "tagline": "95年工藝大成，頂級鋁合金與羊皮材質的奢華旗艦降噪耳機。",
+      "buyingTip": "適合預算充足、追求頂級質感與卓越音質的音響發燒友。",
+      "msrp_twd": 27900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "頂級鋁合金框架與柔軟羊皮記憶泡棉耳罩",
+        "搭載旗艦級主動降噪與通透模式",
+        "極具收藏價值的精品級工藝"
+      ],
+      "cons": [
+        "價格非常高昂",
+        "體積較大攜帶不如真無線方便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oneodio-openrock-s2",
+      "categoryId": "headphones",
+      "brand": "OneOdio",
+      "model": "OpenRock S2",
+      "name": "OneOdio OPENROCK S2 開放式藍牙耳機",
+      "tagline": "長效續航搭配 IPX5 防水，運動配戴的絕佳選擇",
+      "buyingTip": "適合戶外運動愛好者，能兼顧環境音察覺與持久續航",
+      "msrp_twd": 2390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": 32,
+        "total_battery_hrs": 32,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "單次及總續航力高達 32 小時",
+        "具備 IPX5 防水防汗能力"
+      ],
+      "cons": [
+        "開放式設計在吵雜環境下較易受干擾",
+        "不支援主動降噪"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jlab-jbuds-mini",
+      "categoryId": "headphones",
+      "brand": "JLab",
+      "model": "JBuds Mini",
+      "name": "JLab JBuds Mini 真無線藍牙耳機",
+      "tagline": "史上最小巧的真無線耳機，可當作鑰匙圈隨身攜帶",
+      "buyingTip": "適合追求極致輕巧、口袋收納以及需要多點連線的使用者",
+      "msrp_twd": 1280,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "全球最小級別耳機尺寸與重量",
+        "支援藍牙多點連線與 App 自定義 EQ"
+      ],
+      "cons": [
+        "電池單次續航力較短",
+        "耳塞尺寸極小，大耳道者需挑選合適耳塞"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "cambridge-melomania-p100",
+      "categoryId": "headphones",
+      "brand": "Cambridge Audio",
+      "model": "Melomania P100",
+      "name": "Cambridge Audio Melomania P100 無線降噪耳罩耳機",
+      "tagline": "支援 aptX 無損技術與可更換電池設計的高音質耳罩耳機",
+      "buyingTip": "適合重視發燒級音質、AB 類放大技術以及長久使用維護性的耳機玩家",
+      "msrp_twd": 7590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC",
+          "aptX Adaptive",
+          "aptX Lossless",
+          "LC3"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": true,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "支援 aptX Lossless 無損音訊",
+        "電池與耳罩海綿採可更換設計，延長壽命"
+      ],
+      "cons": [
+        "體積重量對隨身攜帶稍有負擔",
+        "價格定位偏中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "shokz-openfit-pro-t010",
+      "categoryId": "headphones",
+      "brand": "Shokz",
+      "model": "OpenFit Pro (T010)",
+      "name": "SHOKZ OpenFit Pro 開放式濾噪杜比音效耳機",
+      "tagline": "結合開放式設計與主動濾噪技術的旗艦運動音效耳機",
+      "buyingTip": "適合需要長時間舒適配戴、兼顧環境安全與通話降噪品質的商務或運動族群",
+      "msrp_twd": 8190,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0857/5574/files/BK_1.webp?v=1766108924",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "同軸雙振膜單體帶來優異音質",
+        "6 麥克風 AI 通話降噪與開放式濾噪技術"
+      ],
+      "cons": [
+        "定價偏高",
+        "開放式結構無法完全隔絕外界噪音"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shokz.com/products/openfit-pro"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-cks330xbt",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-CKS330XBT",
+      "name": "audio-technica 鐵三角 ATH-CKS330XBT 無線耳塞式耳機",
+      "tagline": "主打重低音海洋與 20 小時持久續航的頸掛/線控式藍牙耳機",
+      "buyingTip": "適合喜愛重低音表現、預算有限且習慣傳統線圈耳機設計的學生族群",
+      "msrp_twd": 1450,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線半入耳式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 20,
+        "total_battery_hrs": 20,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "強勁扎實的重低音調音",
+        "支援快充，充電 10 分鐘可聽 2 小時"
+      ],
+      "cons": [
+        "非完全獨立真無線設計，帶有連接線",
+        "無主動降噪功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-a30i",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "A30i",
+      "name": "Anker soundcore A30i 主動降噪真無線藍牙耳機",
+      "tagline": "羽量級單耳 3.7g 搭配 -35dB 自適應主動降噪",
+      "buyingTip": "適合小耳道、追求極致輕量化與高 CP 值降噪耳機的小資族",
+      "msrp_twd": 1690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": false,
+        "wireless_charging": false,
+        "water_resistance": null
+      },
+      "pros": [
+        "單耳僅 3.7 公克，配戴無負擔",
+        "具備有效降低 -35dB 的自適應主動降噪"
+      ],
+      "cons": [
+        "未支援高解析藍牙編碼",
+        "不具備防水防塵認證"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "final-ze500-for-asmr",
+      "categoryId": "headphones",
+      "brand": "Final",
+      "model": "ZE500 for ASMR",
+      "name": "Final ZE500 for ASMR 真無線藍牙耳機",
+      "tagline": "專為 ASMR 與細緻聆聽打造的超迷你輕量真無線耳機。",
+      "buyingTip": "喜愛聽 ASMR、追求極致輕巧舒適配戴感的聽眾首選。",
+      "msrp_twd": 2490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "超迷你與超輕量機身，配戴無負擔",
+        "專屬 ASMR 模式可關閉提示音",
+        "音量調節優化器調整更細膩"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "高階藍牙編碼支援較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "powerrider-s600",
+      "categoryId": "headphones",
+      "brand": "PowerRider",
+      "model": "S600",
+      "name": "PowerRider Power Rider OWS 開放式舒感藍牙耳機 S600",
+      "tagline": "開放式舒感設計，防誤觸按鍵與清晰通話體驗。",
+      "buyingTip": "適合運動或長時間佩戴、不想塞住耳道的入門使用者。",
+      "msrp_twd": 1290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": true,
+        "bluetooth_codecs": [],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "開放式耳掛設計，久戴舒適且能聽見環境音",
+        "實體按鍵防誤操作設計",
+        "高親民性價比"
+      ],
+      "cons": [
+        "無主動降噪功能",
+        "低音表現受開放式結構限制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-wf-c710n",
+      "categoryId": "headphones",
+      "brand": "Sony 索尼",
+      "model": "WF-C710N",
+      "name": "SONY 索尼 WF-C710N 真無線藍牙耳機",
+      "tagline": "AI DNN通話降噪與DSEE音質還原，兼顧長效續航。",
+      "buyingTip": "預算適中又想擁有大廠品質與智慧降噪功能的最佳平衡點。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://store.sony.com.tw/resource/product_files/WF-C710N-L/WF-C710N-L_pi.jpg",
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": 8.5,
+        "total_battery_hrs": 30,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "單次 8.5 小時、總續航 30 小時的優秀表現",
+        "AI DNN 技術大幅提升通話品質",
+        "支援配戴偵測與 DSEE 音質還原"
+      ],
+      "cons": [
+        "未支援高階 LDAC 編碼",
+        "不支援無線充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://store.sony.com.tw/product/WF-C710N"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "creative-zen-hybrid-sxfi",
+      "categoryId": "headphones",
+      "brand": "Creative",
+      "model": "Zen Hybrid SXFI",
+      "name": "Creative Zen Hybrid SXFI 耳罩式降噪藍牙耳機",
+      "tagline": "結合 Super X-Fi 空間音訊與混合主動降噪的質感耳罩耳機",
+      "buyingTip": "適合喜愛沈浸式空間音訊與長時間配戴耳罩式耳機的消費者。",
+      "msrp_twd": 2680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "搭載 Super X-Fi 空間音訊技術",
+        "具備 ANC 主動混合降噪"
+      ],
+      "cons": [
+        "詳細藍牙編碼與續航規格未明",
+        "防水等級未標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bose-open-earbuds",
+      "categoryId": "headphones",
+      "brand": "Bose",
+      "model": "Open Earbuds",
+      "name": "Bose 開放式運動耳機",
+      "tagline": "兼具穩固配戴與環境警覺的開放式運動耳機",
+      "buyingTip": "適合戶外跑步或騎乘時需要聆聽環境聲音的運動族群。",
+      "msrp_twd": 6600,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "開放式耳掛",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": null,
+        "single_battery_hrs": 7,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "IP54"
+      },
+      "pros": [
+        "IP54 防水防塵防汗",
+        "高達 7 小時單次播放時間"
+      ],
+      "cons": [
+        "開放式設計不具備主動降噪",
+        "總續航力未提供明確數據"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-ath-m50xbt2",
+      "categoryId": "headphones",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATH-M50xBT2",
+      "name": "audio-technica 鐵三角 ATH-M50xBT2 無線耳罩式耳機",
+      "tagline": "忠實呈現原音重現的經典監聽升級無線耳罩耳機",
+      "buyingTip": "適合音樂愛好者與對音質有高要求的創作者。",
+      "msrp_twd": 6300,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "耳罩式",
+        "anc_support": false,
+        "transparency_mode": false,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "無防水認證"
+      },
+      "pros": [
+        "支援高音質 DAC 與等同 Hi-Res 表現",
+        "波束成形技術提升通話清晰度"
+      ],
+      "cons": [
+        "不具備主動降噪功能",
+        "無防水防塵認證"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "anker-r50i-nc",
+      "categoryId": "headphones",
+      "brand": "Anker soundcore",
+      "model": "R50i NC",
+      "name": "Anker soundcore R50i NC 主動降噪真無線藍牙耳機",
+      "tagline": "高性價比自適應主動降噪真無線藍牙耳機",
+      "buyingTip": "預算有限又想要有感降噪與震撼低音的小資族首選。",
+      "msrp_twd": 1490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": null
+      },
+      "pros": [
+        "自適應降噪最高減少 -42dB 噪音",
+        "搭載獨家 BassUp 技術與 AI 通話降噪"
+      ],
+      "cons": [
+        "詳細單次及總續航時數未明",
+        "防水規格未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "beats-fit-pro",
+      "categoryId": "headphones",
+      "brand": "Beats",
+      "model": "Fit Pro",
+      "name": "Beats Fit Pro 真無線入耳式耳機",
+      "tagline": "穩固服貼運動耳翼與空間音訊支援的真無線耳機",
+      "buyingTip": "推薦給 Apple 生態系用戶及需要運動防掉落的使用者。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "form_factor": "真無線入耳式",
+        "anc_support": true,
+        "transparency_mode": true,
+        "bluetooth_codecs": [
+          "AAC"
+        ],
+        "single_battery_hrs": null,
+        "total_battery_hrs": null,
+        "multipoint": null,
+        "wireless_charging": null,
+        "water_resistance": "IPX4"
+      },
+      "pros": [
+        "內建安全翼尖設計，運動時不易脫落",
+        "支援 Apple 尋找功能與雙波束成形麥克風"
+      ],
+      "cons": [
+        "充電盒不支援無線充電",
+        "防水等級僅 IPX4 較為基礎"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
         "coupang": null,
         "official": null
       },
