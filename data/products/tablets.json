@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-17T13:39:30+08:00",
+  "lastUpdated": "2026-12-19T13:21:28+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1435,38 +1435,38 @@
       "id": "samsung-galaxy-tab-s10fe",
       "categoryId": "tablets",
       "brand": "Samsung 三星",
-      "model": "Galaxy Tab S10 FE",
-      "name": "Samsung 三星 Galaxy Tab S10FE WiFi 10.9吋平板電腦 (12G/256GB)",
-      "tagline": "兼具效能與親民價格的 Fan Edition 娛樂生產力平板",
-      "buyingTip": "適合學生族群或輕度辦公，追求高性價比與長效續航的使用者。",
-      "msrp_twd": 17790,
+      "model": "Galaxy Tab S10FE+",
+      "name": "Samsung 三星 Galaxy Tab S10FE+ WiFi SM-X620 13.1吋平板電腦",
+      "tagline": "13.1吋大螢幕搭配八核心處理器與 S Pen",
+      "buyingTip": "適合需要大螢幕記事、繪圖與辦公，且希望隨附 S Pen 的三星生態系用戶。",
+      "msrp_twd": 19990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-19",
       "specs": {
         "os": "Android",
-        "screen_size_inch": 10.9,
+        "screen_size_inch": 13.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 90,
+        "refresh_rate_hz": null,
         "stylus_included": true,
-        "chipset": "Samsung Exynos 1580",
-        "storage_gb": 256,
+        "chipset": "Exynos 1580",
+        "storage_gb": 128,
         "weight_g": null,
         "battery_mah": null
       },
       "pros": [
-        "配備 12GB RAM 與 256GB 儲存，規格誠意十足",
-        "隨附 S Pen，性價比極高"
+        "隨盒直接配備實用的 S Pen",
+        "13.1 吋超大螢幕，視界開闊"
       ],
       "cons": [
-        "螢幕為 LCD 材質而非 AMOLED",
-        "高效能運算表現略遜於旗艦 S 系列"
+        "儲存空間僅 128GB，可能需依賴記憶卡擴充",
+        "機身尺寸較大，攜帶性略低於小尺寸平板"
       ],
       "links": {
         "shopee": null,
@@ -1476,8 +1476,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -1632,24 +1631,24 @@
       "categoryId": "tablets",
       "brand": "Lenovo 聯想",
       "model": "Tab",
-      "name": "Lenovo 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "入門高性價比，滿足日常影音與基本學習需求的十吋平板",
-      "buyingTip": "適合預算有限、主要用於追劇與網頁瀏覽的學生或長輩。",
+      "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
+      "tagline": "強勁續航力 1080P高解析串流 杜比全景聲",
+      "buyingTip": "適合預算有限、用於追劇與基礎日常娛樂的入門消費者。",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-19",
       "specs": {
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 60,
+        "refresh_rate_hz": null,
         "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
@@ -1657,12 +1656,12 @@
         "battery_mah": null
       },
       "pros": [
-        "價格實惠，入手門檻低",
-        "10.1吋大螢幕適合觀看影片"
+        "價格親民，具備高性價比",
+        "支援杜比全景聲，影音娛樂效果提升"
       ],
       "cons": [
-        "規格配置較基本，不適合高效能手遊",
-        "更新率僅60Hz"
+        "處理器與規格較為入門",
+        "不支援高更新率螢幕"
       ],
       "links": {
         "shopee": null,
@@ -1672,8 +1671,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -1729,38 +1727,38 @@
       "id": "lenovo-tab-one-tb305fu",
       "categoryId": "tablets",
       "brand": "Lenovo 聯想",
-      "model": "Tab One (TB305FU)",
-      "name": "LENOVO 聯想 Tab One TB305FU 8.7吋平板電腦 WiFi版 (4G/64G)",
-      "tagline": "8.7 吋小巧便攜機身，隨貨附贈專用皮套",
-      "buyingTip": "8.7 吋小螢幕易於單手握持，隨箱附皮套更便利。",
+      "model": "Tab One TB305FU",
+      "name": "LENOVO 聯想 Tab One TB305FU 8.7吋平板電腦 WiFi版",
+      "tagline": "8.7吋精巧機身搭配聯發科八核心處理器，隨貨內附專用皮套",
+      "buyingTip": "適合追求極致便攜性、單手掌握與輕度閱讀追劇的使用者。",
       "msrp_twd": 5290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-19",
       "specs": {
         "os": "Android",
         "screen_size_inch": 8.7,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 60,
-        "stylus_included": null,
+        "refresh_rate_hz": null,
+        "stylus_included": false,
         "chipset": "MediaTek Helio G85",
         "storage_gb": 64,
         "weight_g": null,
         "battery_mah": null
       },
       "pros": [
-        "8.7 吋精巧尺寸便於單手持握與外出攜帶",
-        "隨機附贈專用皮套 Folio case"
+        "8.7 吋小巧尺寸，單手拿握無負擔",
+        "隨貨附贈專用皮套，性價比高"
       ],
       "cons": [
-        "螢幕解析度僅為 1340x800 HD+",
-        "64GB 記憶體與儲存容量較為緊湊"
+        "解析度僅 HD+ 等級",
+        "64GB 儲存空間偏小，需注意容量管理"
       ],
       "links": {
         "shopee": null,
@@ -1770,8 +1768,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2300,6 +2297,200 @@
       "cons": [
         "價格偏高",
         "小尺寸螢幕不適合長時間文書辦公"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "apple-ipad-air-m3-13",
+      "categoryId": "tablets",
+      "brand": "Apple 蘋果",
+      "model": "iPad Air M3 13吋",
+      "name": "Apple 蘋果 iPad Air M3 13吋 512GB WiFi+Cell",
+      "tagline": "M3 晶片效能強勁流暢多工，13吋大螢幕細膩清晰",
+      "buyingTip": "適合需要強大效能與大螢幕進行生產力工作、繪圖或專業用途的使用者。",
+      "msrp_twd": 35400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os": "iPadOS",
+        "screen_size_inch": 13.0,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": "Apple M3",
+        "storage_gb": 512,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "搭載強悍的 Apple M3 晶片",
+        "13 吋大尺寸 Liquid Retina 顯示器"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "觸控筆與鍵盤需另外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-t3201m5a",
+      "categoryId": "tablets",
+      "brand": "ASUS 華碩",
+      "model": "T3201M5A",
+      "name": "ASUS 華碩 T3201M5A-0023W8792 12.2吋平板 雲朵白",
+      "tagline": "12.2吋 3K OLED 觸控與 144Hz 更新率，輕薄便攜大電量",
+      "buyingTip": "適合追求頂級螢幕畫質與高更新率，同時注重影音與輕薄攜帶性的消費者。",
+      "msrp_twd": 16888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 12.2,
+        "panel_type": "OLED / AMOLED",
+        "refresh_rate_hz": 144,
+        "stylus_included": false,
+        "chipset": "MediaTek MT8792Z",
+        "storage_gb": null,
+        "weight_g": 523,
+        "battery_mah": 9000
+      },
+      "pros": [
+        "12.2吋 3K OLED 螢幕，色彩表現極佳",
+        "支援 144Hz 高更新率與 9000mAh 大電池"
+      ],
+      "cons": [
+        "未明確標示隨附觸控筆",
+        "特定儲存容量規格需依通路為準"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-s6-lite-2024",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab S6 Lite (2024)",
+      "name": "Samsung 三星 Galaxy Tab S6 Lite (2024) 10.4吋 Wi-Fi",
+      "tagline": "經典高CP值手寫平板，原廠盒內附 S Pen 與充電線",
+      "buyingTip": "適合預算有限但又需要觸控筆記事功能的學生與輕度辦公族群。",
+      "msrp_twd": 8412,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 10.4,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": true,
+        "chipset": "Exynos 1280",
+        "storage_gb": 64,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "價格平實且隨附 S Pen",
+        "10.4 吋大小適中，便於攜帶"
+      ],
+      "cons": [
+        "64GB 儲存容量較小",
+        "硬體效能偏向日常輕度應用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "asus-t3201",
+      "categoryId": "tablets",
+      "brand": "ASUS 華碩",
+      "model": "T3201",
+      "name": "ASUS PAD 12.2吋 3K OLED 平板電腦 T3201 雲朵白 (8G/256G)",
+      "tagline": "配備12.2吋雙層OLED螢幕與天璣處理器，打造極致行動劇院與暢快遊戲體驗。",
+      "buyingTip": "追求高畫質OLED螢幕與輕薄便攜的影音娛樂使用者可優先考慮。",
+      "msrp_twd": 16888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 12.2,
+        "panel_type": "OLED / AMOLED",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": "MediaTek Dimensity 8300",
+        "storage_gb": 256,
+        "weight_g": 523,
+        "battery_mah": 9000
+      },
+      "pros": [
+        "搭載 12.2 吋雙層 OLED 螢幕，色彩表現出色",
+        "僅 523 公克與 0.65 公分厚，輕薄好攜帶"
+      ],
+      "cons": [
+        "未隨盒附贈觸控筆需另外選購",
+        "更新率官方規格描述存在分歧"
       ],
       "links": {
         "shopee": null,

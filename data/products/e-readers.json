@@ -1,6 +1,6 @@
 {
   "categoryId": "e-readers",
-  "lastUpdated": "2026-12-19T10:46:18+08:00",
+  "lastUpdated": "2026-12-19T13:09:54+08:00",
   "products": [
     {
       "id": "kobo-libra-colour",
@@ -884,9 +884,9 @@
       "categoryId": "e-readers",
       "brand": "BOOX 文石",
       "model": "Go 7",
-      "name": "文石 BOOX Go 7 7吋電子書閱讀器",
-      "tagline": "7吋高對比Carta 1300顯示幕，輕巧便攜與流暢閱讀的完美結合。",
-      "buyingTip": "適合重視黑白文字對比度與攜帶便利性的純閱讀愛好者。",
+      "name": "文石 BOOX Go 7 吋電子閱讀器",
+      "tagline": "7吋高對比Carta 1300面板，搭載高通八核心與實體按鍵的輕巧閱讀器",
+      "buyingTip": "具備實體翻頁鍵與300 PPI高解析度，適合長時間閱讀小說與文字書的使用者。",
       "msrp_twd": 7980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -906,11 +906,11 @@
         "weight_g": null
       },
       "pros": [
-        "採用最新 Carta 1300 電子紙，文字對比度極佳",
-        "具備實體翻頁鍵，單手操作更加順手"
+        "採用最新 Carta 1300 電子紙顯示面板，對比度極佳",
+        "內建實體翻頁按鍵，單手操作更加順手"
       ],
       "cons": [
-        "僅支援黑白閱讀，無彩色顯示需求者適用",
+        "不支援彩色電子紙顯示",
         "重量規格未詳細列出"
       ],
       "links": {
@@ -1839,6 +1839,52 @@
         "pchome": null,
         "coupang": null,
         "official": "https://shop.boox.com/products/noteair5c"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "boox-picco",
+      "categoryId": "e-readers",
+      "brand": "BOOX 文石",
+      "model": "Picco",
+      "name": "文石 BOOX Picco 3.97 吋電子閱讀器",
+      "tagline": "超迷迪3.97吋黑白電子紙，便攜口袋機隨時隨地輕鬆閱讀",
+      "buyingTip": "尺寸小巧極易攜帶，適合當作隨身口袋閱讀器或搭配簡單筆記。",
+      "msrp_twd": 3280,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0604/6410/3654/files/1_004f8439-0b2d-42cb-98fb-26feec2833f7.jpg?v=1790583753",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "screen_size_inch": 3.97,
+        "color_eink": false,
+        "open_android": true,
+        "stylus_support": false,
+        "physical_buttons": true,
+        "weight_g": null
+      },
+      "pros": [
+        "3.97 吋極致小巧，放口袋毫無負擔",
+        "結合實體按鍵與觸控操作，操作直覺"
+      ],
+      "cons": [
+        "螢幕尺寸較小，不適合閱讀漫畫或PDF文件",
+        "解析度與顯示面積受限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://shop.boox.com/products/picco"
       },
       "sources": [
         "台灣電商公開規格",

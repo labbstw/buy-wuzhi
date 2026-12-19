@@ -1,6 +1,6 @@
 {
   "categoryId": "mice",
-  "lastUpdated": "2026-12-17T13:44:08+08:00",
+  "lastUpdated": "2026-12-19T13:12:56+08:00",
   "products": [
     {
       "id": "logitech-mx-master-3s",
@@ -818,33 +818,33 @@
       "categoryId": "mice",
       "brand": "Razer 雷蛇",
       "model": "Basilisk V3 Pro 35K",
-      "name": "Razer Basilisk V3 Pro 35K 無線電競滑鼠",
-      "tagline": "旗艦級無線人體工學滑鼠，搭載頂規感測器與靈敏無線技術。",
-      "buyingTip": "預算充足且追求頂級無線效能與多按鍵配置的玩家首選。",
+      "name": "RAZER 雷蛇 巴塞利斯蛇 V3 Pro 35K 無線電競滑鼠",
+      "tagline": "旗艦級多功能電競滑鼠，搭載頂級35K感測器與傾斜滾輪",
+      "buyingTip": "功能豐富且手感飽滿，適合喜歡多按鍵與人體工學設計的玩家。",
       "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-14",
+      "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-19",
       "specs": {
         "mouse_category": "輕量化電競",
-        "weight_g": 112,
-        "polling_rate_hz": 1000,
+        "weight_g": null,
+        "polling_rate_hz": null,
         "wireless": true,
         "silent_clicks": false
       },
       "pros": [
-        "搭載 Focus Pro 35K 光學感測器，追蹤精準",
-        "支援 2.4GHz 無線與藍牙多模連線"
+        "配備 Razer HyperScroll 傾斜滾輪",
+        "支援多模連線與高階光學感測器"
       ],
       "cons": [
-        "價格偏高",
-        "滑鼠本體重量較重"
+        "重量相對較重",
+        "體積較大需適應"
       ],
       "links": {
         "shopee": null,
@@ -997,20 +997,20 @@
       "id": "logitech-pro-x-superlight-2",
       "categoryId": "mice",
       "brand": "Logitech G 羅技",
-      "model": "PRO X SUPERLIGHT 2",
-      "name": "Logitech G Pro X SUPERLIGHT 2 無線輕量化電競滑鼠",
-      "tagline": "旗艦級輕量化無線電競滑鼠，頂峰效能表現",
-      "buyingTip": "追求無可挑剔之競技表現的硬派玩家必備",
+      "model": "PRO X Superlight 2",
+      "name": "Logitech 羅技 G PRO X 無線輕量滑鼠二代 桃紅",
+      "tagline": "頂級電競賽事常客，全新桃紅色輕量無線滑鼠",
+      "buyingTip": "追求頂尖競技性能與獨特外觀色彩的玩家必備",
       "msrp_twd": 3390,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-11",
+      "priceUpdatedAt": "2026-12-19",
       "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight-2c-se-pdp/gallery/pro-x-superlight-2c-se-mouse-top-angle-black-gallery-1.png",
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-19",
       "specs": {
         "mouse_category": "輕量化電競",
         "weight_g": null,
@@ -1019,12 +1019,12 @@
         "silent_clicks": false
       },
       "pros": [
-        "頂級旗艦電競規格",
-        "極致輕量化設計"
+        "搭載新一代 HERO 2 感應器",
+        "先進 LIGHTSPEED 無線技術，連線極度穩定"
       ],
       "cons": [
-        "價格相對昂貴",
-        "無自訂側鍵配置空間"
+        "僅支援無線與有線，無藍牙功能",
+        "價格相對高昂"
       ],
       "links": {
         "shopee": null,
@@ -1926,6 +1926,1948 @@
       "cons": [
         "滑鼠重量較重，不適合輕量化需求",
         "高回報率規格在純商務定位下發揮有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-tenz",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "Tenz",
+      "name": "Pulsar Tenz 聯名款 無線電競滑鼠",
+      "tagline": "配備 XS-1 旗艦級感測器的頂級聯名電競滑鼠",
+      "buyingTip": "追求頂級規格與職業聯名外觀玩家的首選",
+      "msrp_twd": 4590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "搭載 XS-1 旗艦級感測器",
+        "支援最高 8K 輪詢率，反應極致靈敏"
+      ],
+      "cons": [
+        "價格偏高",
+        "具體重量規格未詳列"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-harpe-ace",
+      "categoryId": "mice",
+      "brand": "ASUS ROG",
+      "model": "Harpe Ace",
+      "name": "ASUS 華碩 ROG Harpe Ace 無線三模電競滑鼠",
+      "tagline": "54克極輕量設計與 ROG SpeedNova 技術的專業電競滑鼠",
+      "buyingTip": "具備免驅動設定功能與三模連線，適合追求輕量化手感的 FPS 玩家。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 54,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "僅 54g 的超輕量級設計",
+        "支援有線、2.4GHz 與藍牙三模連線"
+      ],
+      "cons": [
+        "最高輪詢率預設為 1000 Hz",
+        "高階功能需配合 Armory Crate 軟體"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-basilisk-v4-hyperspeed",
+      "categoryId": "mice",
+      "brand": "Razer 雷蛇",
+      "model": "Basilisk V4 HyperSpeed",
+      "name": "RAZER 雷蛇 Basilisk V4 HyperSpeed 無線電競滑鼠",
+      "tagline": "具備傾斜滾輪與長效續航的人體工學電競滑鼠",
+      "buyingTip": "適合長時間遊戲且喜愛右手人體工學設計的玩家",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "續航力最高可達 140 小時",
+        "搭載第 2 代 Focus Pro 35K 光學感測器"
+      ],
+      "cons": [
+        "重量規格未明確標示",
+        "體積對小手玩家可能稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-fk1-dw",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "FK1-DW",
+      "name": "ZOWIE FK1-DW 4K 無線電競滑鼠",
+      "tagline": "以人體運動科學打造的對稱型 4K 無線電競滑鼠",
+      "buyingTip": "無須安裝驅動，適合追求純粹競技表現的 FPS 玩家",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援 4K 強化抗干擾無線接收器",
+        "隨插即用，無須安裝驅動程式"
+      ],
+      "cons": [
+        "售價偏高",
+        "較低鼠背設計需要時間適應"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "steelseries-rival-pro-mini",
+      "categoryId": "mice",
+      "brand": "SteelSeries 賽睿",
+      "model": "Rival Pro Mini",
+      "name": "SteelSeries 賽睿 Rival Pro 無線 mini 滑鼠",
+      "tagline": "真正 8K 輪詢率與雙電池替換系統的極致電競滑鼠",
+      "buyingTip": "適合小手抓握、追求零延遲與無限續航的重度玩家",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "真正 8K 輪詢率，點擊延遲低至 0.35ms",
+        "Infinite Power System 雙電池替換系統提供不間斷續航"
+      ],
+      "cons": [
+        "價格極高",
+        "Mini 尺寸不適合手型偏大的玩家"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-nape-pro",
+      "categoryId": "mice",
+      "brand": "Keychron",
+      "model": "Nape Pro",
+      "name": "Keychron Nape Pro 軌跡球滑鼠",
+      "tagline": "三模無線與八向切換的高自定義軌跡球滑鼠",
+      "buyingTip": "適合桌面空間有限或需要軌跡球操作的辦公與輕度遊戲族群",
+      "msrp_twd": 2790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron-Nape-Pro-Wireless-Trackball-Mouse-Features-2.jpg?v=1785297971",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": true
+      },
+      "pros": [
+        "具備按鍵靜音微動，辦公使用安靜不擾人",
+        "支援三模無線與八向切換功能"
+      ],
+      "cons": [
+        "軌跡球操作需要適應期",
+        "不適合高速移動的 FPS 遊戲"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.keychron.com/products/keychron-nape-pro-wireless-trackball-mouse"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-carpe-x",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "CARPE-X",
+      "name": "Pulsar Pro Series CARPE-X 無線電競滑鼠",
+      "tagline": "為追求極致精準穩定而生的專業賽事級滑鼠",
+      "buyingTip": "適合搭配 Link 8K 接收器追求頂級性能的電競選手",
+      "msrp_twd": 4790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "搭配 Link 8K 接收器可直接快速調整效能",
+        "提供賽事等級的可控與可靠性"
+      ],
+      "cons": [
+        "定價偏高",
+        "具體重量數據未提供"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-tuf-gaming-m3-gen-ii",
+      "categoryId": "mice",
+      "brand": "ASUS ROG",
+      "model": "TUF Gaming M3 Gen II",
+      "name": "ASUS TUF Gaming M3 Gen II 電競滑鼠",
+      "tagline": "超輕量人體工學設計兼具防塵防水功能的入門電競滑鼠",
+      "buyingTip": "預算有限又需要輕量化與防護力的入門玩家首選",
+      "msrp_twd": 690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 59,
+        "polling_rate_hz": 1000,
+        "wireless": false,
+        "silent_clicks": false
+      },
+      "pros": [
+        "重量僅 59 公克，極具性價比",
+        "具備 P56 防塵防水能力，耐用度高"
+      ],
+      "cons": [
+        "為有線連接設計",
+        "最高 8000 dpi 規格較為入門"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-deathadder-v3-hyperspeed",
+      "categoryId": "mice",
+      "brand": "Razer 雷蛇",
+      "model": "DeathAdder V3 HyperSpeed",
+      "name": "RAZER 雷蛇 煉獄奎蛇 V3 極速版 無線電競滑鼠",
+      "tagline": "人體工學輕量設計與長效續航的極速無線電競滑鼠",
+      "buyingTip": "支援 Razer HyperSpeed Wireless 與有線雙模，適合追求手感與續航力的玩家。",
+      "msrp_twd": 2490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "長達 100 小時的電池續航力",
+        "舒適的人體工學外型與觸感紋理"
+      ],
+      "cons": [
+        "未標註確切重量數據",
+        "最高輪詢率為 1000 Hz"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-ec3-dw",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "EC3-DW",
+      "name": "ZOWIE EC3-DW 無線電競滑鼠",
+      "tagline": "非對稱人體工學外型結合 4K 抗干擾無線接收器的專業電競滑鼠",
+      "buyingTip": "隨插即用無須安裝驅動，非對稱曲線能有效提升水平移動流暢度。",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "非對稱人體工學設計，握感極佳",
+        "配備 4K 強化抗干擾無線接收器"
+      ],
+      "cons": [
+        "未標註確切重量數據",
+        "無專屬驅動軟體深度自定義"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "steelseries-rival-pro",
+      "categoryId": "mice",
+      "brand": "SteelSeries 賽睿",
+      "model": "Rival Pro",
+      "name": "SteelSeries 賽睿 Rival Pro 無線滑鼠",
+      "tagline": "真正 8K 輪詢率與雙電池替換系統的頂級無線電競滑鼠",
+      "buyingTip": "具備雙電池接力充電設計，提供源源不絕的續航力與極低延遲。",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援真正 8K 輪詢率與 0.35ms 超低延遲",
+        "Infinite Power System 雙電池替換設計"
+      ],
+      "cons": [
+        "售價相對高昂",
+        "未提供詳細重量數值"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-m7-8k",
+      "categoryId": "mice",
+      "brand": "Keychron",
+      "model": "M7 8k",
+      "name": "Keychron M7 8k 無線滑鼠 MAC適用",
+      "tagline": "支援 8K 輪詢率與 MAC 系統優化的人體工學無線滑鼠",
+      "buyingTip": "非常適合 Mac 使用者尋求高效能人體工學滑鼠的選擇。",
+      "msrp_twd": 2290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援高達 8000Hz 輪詢率",
+        "針對 MAC 系統提供極佳相容性與人體工學設計"
+      ],
+      "cons": [
+        "詳細重量規格未明確標示",
+        "外觀設計較為商務低調"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-xlite-crazylight",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "Xlite CrazyLight",
+      "name": "Pulsar Xlite Crazylight 無線滑鼠 電競滑鼠",
+      "tagline": "經典 Xlite 進化超輕量設計，結合 8K 輪詢率與光學微動",
+      "buyingTip": "具備 750 IPS 與 50g 加速度，追求極致輕量與反應速度的玩家首選。",
+      "msrp_twd": 4190,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "超輕量設計與 1 億次壽命光學微動",
+        "支援 8K 輪詢率及高效能追蹤表現"
+      ],
+      "cons": [
+        "價格偏高",
+        "具備多尺寸需仔細挑選符合手型"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-deathadder-v4-pro",
+      "categoryId": "mice",
+      "brand": "Razer 雷蛇",
+      "model": "DeathAdder V4 PRO",
+      "name": "RAZER 雷蛇 DeathAdder V4 PRO 煉獄奎蛇超輕量無線人體工學電競滑鼠",
+      "tagline": "56克超輕量人體工學設計與 45K 光學感測器的頂級電競滑鼠",
+      "buyingTip": "搭載 2 代光學滾輪與 45K 感測器，並提供長達 150 小時續航力。",
+      "msrp_twd": 4490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 56,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "56公克超輕量人體工學機身",
+        "高達 150 小時電池續航力"
+      ],
+      "cons": [
+        "官方定價較高",
+        "標準盒裝可能需另購高輪詢率接收器"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-s2-dw",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "S2-DW",
+      "name": "ZOWIE S2-DW 4K 無線電競滑鼠",
+      "tagline": "對稱型短背飽滿設計與 4K 抗干擾接收器的穩定追蹤電競滑鼠",
+      "buyingTip": "專為運動科學打造，背部短且飽滿，能讓跟槍動作更加穩定。",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "對稱短背飽滿設計，跟槍更穩定",
+        "內附 4K 強化抗干擾無線接收器"
+      ],
+      "cons": [
+        "未標註確切滑鼠重量",
+        "隨插即用無專屬驅動調整"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-pop-mouse",
+      "categoryId": "mice",
+      "brand": "Logitech 羅技",
+      "model": "POP MOUSE",
+      "name": "Logitech 羅技 POP MOUSE 無線藍牙滑鼠 珍珠白",
+      "tagline": "獨特美學與SmartWheel智能滾輪的時尚藍牙滑鼠",
+      "buyingTip": "僅支援藍牙連線且無附贈USB接收器，購買前請確認裝置具備藍牙功能。",
+      "msrp_twd": 990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": 82,
+        "polling_rate_hz": 125,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "具備 SmartWheel 智能滾輪支援高速捲動",
+        "外型時尚且色彩搭配活潑"
+      ],
+      "cons": [
+        "無附帶實體 USB 接收器",
+        "不支援高輪詢率，僅適合一般辦公"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kinyo-usb",
+      "categoryId": "mice",
+      "brand": "KINYO",
+      "model": "USB有線勁速電競滑鼠",
+      "name": "KINYO USB有線勁速電競滑鼠",
+      "tagline": "具備抗干擾磁環與寬型人體工學的有線電競滑鼠",
+      "buyingTip": "適合預算有限且偏好有線穩定連線的使用者。",
+      "msrp_twd": 419,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": false,
+        "silent_clicks": false
+      },
+      "pros": [
+        "搭載抗干擾磁環提升信號穩定度",
+        "具備實用前進與倒退快捷鍵"
+      ],
+      "cons": [
+        "有線設計在桌面配置時受限",
+        "重量與感應器規格較為入門"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "steelseries-sensei-pro-mini",
+      "categoryId": "mice",
+      "brand": "SteelSeries 賽睿",
+      "model": "Sensei Pro 無線mini",
+      "name": "SteelSeries 賽睿 Sensei Pro 無線mini滑鼠",
+      "tagline": "真正 8K 輪詢率與雙電池替換系統的頂級對稱電競滑鼠",
+      "buyingTip": "Mini 尺寸適合習慣指握與緊縮抓握的小手玩家。",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援極致的 8000Hz 輪詢率與 0.35ms 超低延遲",
+        "獨特 Infinite Power System 雙電池替換提供不斷電續航"
+      ],
+      "cons": [
+        "價格定位偏高",
+        "Mini 尺寸對手掌較大的玩家可能不夠舒適"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-pro-series-tenz-2-0",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "Pro Series Tenz 2.0",
+      "name": "Pulsar Pro Series Tenz 2.0 無線滑鼠 霧藍",
+      "tagline": "極致輕量化與 XS-2 旗艦感應器的 8K 電競滑鼠",
+      "buyingTip": "提供 Size1 與 Size2 兩種尺寸，建議根據手掌大小挑選。",
+      "msrp_twd": 5290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "搭載全新 XS-2 旗艦級光學感應器",
+        "支援 8000Hz 超高輪詢率與極致輕量化"
+      ],
+      "cons": [
+        "定價偏高",
+        "霧藍特殊色庫存可能較為稀少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-keris-ii-origin",
+      "categoryId": "mice",
+      "brand": "ASUS ROG",
+      "model": "KERIS II ORIGIN",
+      "name": "ASUS ROG 華碩 KERIS II ORIGIN 無線三模電競滑鼠",
+      "tagline": "65克輕量人體工學設計與三區 RGB 燈效的旗艦電競滑鼠",
+      "buyingTip": "支援三模連線與 8000Hz 輪詢率，兼具手感與效能。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 65,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "僅 65 克極輕量人體工學外型",
+        "支援三區自訂 RGB 燈光與最高 8000Hz 輪詢率"
+      ],
+      "cons": [
+        "高輪詢率模式下較為耗電",
+        "價格屬於中高階水準"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-u2-dw",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "U2-DW",
+      "name": "ZOWIE U2-DW 4K 無線電競滑鼠",
+      "tagline": "基於人體運動科學打造的對稱側內縮電競滑鼠",
+      "buyingTip": "搭配 4K 強化抗干擾接收器，隨插即用不需繁複驅動。",
+      "msrp_twd": 2490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "左右側內縮設計在多角度移動時靈活穩定",
+        "配備 4K 專屬抗干擾接收器"
+      ],
+      "cons": [
+        "未內建免驅動巨集等過多花俏電競軟體功能",
+        "重量數據未在簡介中直接明載"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g-pro-x",
+      "categoryId": "mice",
+      "brand": "Logitech 羅技",
+      "model": "G PRO X 二代",
+      "name": "Logitech 羅技 G PRO X 無線輕量滑鼠二代",
+      "tagline": "頂級電競選手首選，新一代 HERO 2 感應器與極致輕量化",
+      "buyingTip": "追求頂級效能與電競賽事級精準度的玩家首選。",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 60,
+        "polling_rate_hz": 2000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "配備新一代 HERO 2 感應器",
+        "LIGHTSPEED 無線技術極低延遲",
+        "極佳的輕量化手感"
+      ],
+      "cons": [
+        "價格偏高",
+        "僅有基本側鍵配置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "elecom-m-sh10mbsk",
+      "categoryId": "mice",
+      "brand": "ELECOM",
+      "model": "M-SH10MBSK",
+      "name": "ELECOM Shellph靜音雙模3鍵滑鼠(M)",
+      "tagline": "符合人體工學有機曲線與靜音設計的雙模商務滑鼠",
+      "buyingTip": "具備多重配對功能，適合經常切換多台裝置的辦公族。",
+      "msrp_twd": 1097,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": 125,
+        "wireless": true,
+        "silent_clicks": true
+      },
+      "pros": [
+        "靜音按鍵設計在安靜辦公環境不擾人",
+        "支援 2.4GHz 與藍牙雙模且最多可同時連接 3 台設備"
+      ],
+      "cons": [
+        "僅有 3 鍵配置，功能較為基本",
+        "不適合有高效能需求的遊戲玩家"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "steelseries-rival-3-gen-2",
+      "categoryId": "mice",
+      "brand": "SteelSeries 賽睿",
+      "model": "Rival 3 Gen 2",
+      "name": "SteelSeries 賽睿 Rival 3 Gen 2 無線電競滑鼠",
+      "tagline": "雙模連線與高達 8000 萬次壽命的高效能無線電競滑鼠",
+      "buyingTip": "支援 2.4GHz 與藍牙 5.0，適合追求多平台無縫切換的玩家。",
+      "msrp_twd": 2790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援 2.4GHz 與藍牙 5.0 雙模連線",
+        "採用 8000 萬次壽命耐用機械開關"
+      ],
+      "cons": [
+        "未明確標示精確重量規格",
+        "最高輪詢率僅支援 1000Hz"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-bm24",
+      "categoryId": "mice",
+      "brand": "Keychron",
+      "model": "BM24",
+      "name": "Keychron BM24 金屬灰 三模無線靜音滑鼠",
+      "tagline": "專為 Mac 與日常辦公設計的輕量化三模靜音滑鼠",
+      "buyingTip": "具備靜音按鍵與輕量化設計，適合辦公室或圖書館安靜環境使用。",
+      "msrp_twd": 790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron_BM24_Wireless_Mouse_Features.jpg?v=1787919750",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": true
+      },
+      "pros": [
+        "具備靜音按鍵微動設計",
+        "完美支援 Mac 與輕量化外型"
+      ],
+      "cons": [
+        "未提供詳細重量與輪詢率數據",
+        "不適合高強度競技遊戲"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.keychron.com/products/keychron-bm24-wireless-mouse"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-jv-x",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "JV-X",
+      "name": "Pulsar Pro Series JV-X 無線電競滑鼠",
+      "tagline": "職業選手 Jessievash 聯手打造的 56g 超輕量電競滑鼠",
+      "buyingTip": "56公克極輕量搭配掌握式人體工學，適合 FPS 射擊遊戲玩家。",
+      "msrp_twd": 4590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 56,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "僅 56 公克超輕量化設計",
+        "職業選手參與調校的握感"
+      ],
+      "cons": [
+        "價格定位偏高",
+        "未標示最高輪詢率規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-gladius-iii-core",
+      "categoryId": "mice",
+      "brand": "ASUS ROG",
+      "model": "Gladius III Core",
+      "name": "ASUS ROG Gladius III Core 有線電競滑鼠",
+      "tagline": "具備 36,000 dpi 與 79g 輕量化的高性能有線電競滑鼠",
+      "buyingTip": "雖標示有線與三模混用資訊，整體配置以高精準度 AimPoint 感測器為主。",
+      "msrp_twd": 990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 79,
+        "polling_rate_hz": 1000,
+        "wireless": false,
+        "silent_clicks": false
+      },
+      "pros": [
+        "搭載頂級 AimPoint 感測器",
+        "79g 輕量化且價格親民"
+      ],
+      "cons": [
+        "線材可能影響部分無線派玩家喜好",
+        "非最新旗艦型號"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-viper-v4-pro-faker",
+      "categoryId": "mice",
+      "brand": "Razer 雷蛇",
+      "model": "Viper V4 PRO Faker",
+      "name": "RAZER 雷蛇 Viper V4 PRO Faker 聯名款毒蝰超輕量無線電競滑鼠",
+      "tagline": "Faker 六冠王聯名旗艦，搭載 50K 光學感測器的頂級電競滑鼠",
+      "buyingTip": "頂級效能與聯名收藏價值兼具，適合預算充足的電競高玩。",
+      "msrp_twd": 6290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "Faker 獨家聯名外觀設計",
+        "頂級 50K 光學感測器精準度"
+      ],
+      "cons": [
+        "官方售價昂貴",
+        "未明確公布重量與輪詢率詳細數字"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-fk2-dw",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "FK2-DW",
+      "name": "ZOWIE FK2-DW 4K 無線電競滑鼠",
+      "tagline": "專為低鼠背與靈活小幅度操作設計的 4K 無線電競滑鼠",
+      "buyingTip": "具備 4K 接收器與低鼠背對稱手感，適合 FPS 選手精細微調操作。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援 4K 高輪詢率與抗干擾接收器",
+        "低鼠背設計讓小幅度操作更靈活"
+      ],
+      "cons": [
+        "未標示具體克數重量",
+        "價格偏高且外型偏向特定手感"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-m6",
+      "categoryId": "mice",
+      "brand": "Keychron",
+      "model": "M6",
+      "name": "Keychron M6 三模無線滾輪滑鼠",
+      "tagline": "結合人體工學與側邊滾輪設計，MAC 適用高效辦公利器",
+      "buyingTip": "適合需要多模連線與頻繁文書橫向捲動的使用者。",
+      "msrp_twd": 1590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": 78,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "具備實用的側邊滾輪與金屬滾輪",
+        "支援三模無線連線",
+        "對 Mac 系統相容性極佳"
+      ],
+      "cons": [
+        "重量對極致電競玩家而言稍重",
+        "非專業級競技滑鼠"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-x2-crazylight-boardzy",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "X2 Crazylight Boardzy",
+      "name": "Pulsar X2 Crazylight Boardzy 聯名款無線滑鼠",
+      "tagline": "極致輕量化的聯名電競滑鼠，帶來無負擔的滑動體驗",
+      "buyingTip": "重量極輕且搭配圓點腳貼，適合追求極限手感的FPS玩家。",
+      "msrp_twd": 4590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 36,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "超輕量 36 克機身設計",
+        "高達 32,000 DPI 與優異追蹤效能"
+      ],
+      "cons": [
+        "需要適應極輕手感",
+        "價格相對高昂"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-harpe-ii-ace",
+      "categoryId": "mice",
+      "brand": "ASUS ROG",
+      "model": "Harpe II Ace",
+      "name": "ASUS 華碩 ROG Harpe II Ace 無線電競滑鼠",
+      "tagline": "48克超輕量設計結合頂級8K無線技術，滿足頂尖電競需求",
+      "buyingTip": "支援最高8K輪詢率與玻璃追蹤，適合追求極致精準度的玩家。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 48,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "僅 48 克超輕量",
+        "支援 8K Hz 輪詢率與 42,000 DPI"
+      ],
+      "cons": [
+        "售價偏高",
+        "高輪詢率較耗電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-s2-dw-4k",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "S2-DW 4K",
+      "name": "ZOWIE S2-DW 4K 無線電競滑鼠",
+      "tagline": "專為頂尖FPS玩家打造的對稱式4K無線電競滑鼠",
+      "buyingTip": "背部短而飽滿，跟槍穩定，適合抓握與趴握玩家。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "4K 強化抗干擾無線接收器",
+        "人體工學對稱設計跟槍穩定"
+      ],
+      "cons": [
+        "價格昂貴",
+        "無過多花俏燈效"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g502-lightspeed",
+      "categoryId": "mice",
+      "brand": "Logitech G 羅技",
+      "model": "G502 LIGHTSPEED",
+      "name": "Logitech 羅技 G502 LIGHTSPEED 高效能無線電競滑鼠",
+      "tagline": "經典不敗的多按鍵無線電競滑鼠，效能與手感兼具",
+      "buyingTip": "擁有11個可自訂按鍵與雙模式滾輪，適合巨集需求多或多功能遊戲玩家。",
+      "msrp_twd": 2490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502-lightspeed-gaming-mouse/g502-lightspeed-gallery-1.png",
+      "imageAlt": null,
+      "releaseYear": 2019,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "11個可自訂按鍵",
+        "雙模式超高速滾輪"
+      ],
+      "cons": [
+        "重量較重",
+        "採用舊款 Micro-USB 充電或需搭配 PowerPlay"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/g502-lightspeed-wireless-gaming-mouse"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kinyo",
+      "categoryId": "mice",
+      "brand": "KINYO",
+      "model": "無線靜音滑鼠",
+      "name": "KINYO 無線 2.4G 靜音滑鼠",
+      "tagline": "高CP值的靜音無線滑鼠，辦公與日常使用的好幫手",
+      "buyingTip": "具備靜音按鍵，適合圖書館、辦公室等安靜環境使用。",
+      "msrp_twd": 419,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": true
+      },
+      "pros": [
+        "無聲按鍵有效降低噪音",
+        "價格親民好入手"
+      ],
+      "cons": [
+        "無高階電競功能",
+        "僅支援 2.4G 無線"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-bm25",
+      "categoryId": "mice",
+      "brand": "Keychron",
+      "model": "BM25",
+      "name": "Keychron BM25 太空藍 三模無線靜音滑鼠",
+      "tagline": "專為 Mac 與日常辦公設計的三模靜音人體工學滑鼠",
+      "buyingTip": "支援三模連線且主打靜音與輕量化，適合行動辦公族群。",
+      "msrp_twd": 790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://cdn.shopify.com/s/files/1/0059/0630/1017/files/Keychron_BM25_Wireless_Mouse_Features.jpg?v=1787918897",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": true
+      },
+      "pros": [
+        "支援 Mac 系統與三模連接",
+        "靜音按鍵設計"
+      ],
+      "cons": [
+        "不適合高強度電競遊戲",
+        "續航力表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.keychron.com/products/keychron-bm25-wireless-mouse"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-x2-crazylight-t1",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "X2 CrazyLight T1",
+      "name": "Pulsar X2 CrazyLight T1 聯名款無線滑鼠",
+      "tagline": "35克極輕量聯名電競滑鼠，支援8K輪詢率帶來極速反應",
+      "buyingTip": "具備35克極輕量與8K輪詢率，極致追求速度的玩家首選。",
+      "msrp_twd": 4590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 35,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "僅 35 克超輕量化設計",
+        "支援 8K 輪詢率反應迅速"
+      ],
+      "cons": [
+        "價格偏高",
+        "極輕手感見仁見智"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-harpe-ace-extreme",
+      "categoryId": "mice",
+      "brand": "ASUS ROG",
+      "model": "Harpe Ace Extreme",
+      "name": "ASUS ROG 華碩 ROG Harpe Ace Extreme 無線三模電競滑鼠",
+      "tagline": "頂級碳纖維材質打造的47克旗艦電競滑鼠",
+      "buyingTip": "頂級碳纖維外殼與ROG光學微動，適合追求工藝與極致效能的玩家。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 47,
+        "polling_rate_hz": null,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "碳纖維材質僅 47 克",
+        "ROG 光學微動開關手感清脆"
+      ],
+      "cons": [
+        "售價非常高昂",
+        "限量或旗艦定位不好入手"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-za12-dw",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "ZA12-DW",
+      "name": "ZOWIE ZA12-DW 4K 無線電競滑鼠",
+      "tagline": "對稱高鼠背設計，專為電競精準射擊打造的無線滑鼠",
+      "buyingTip": "支援 4K 接收器，對稱高鼠背適合抓握與爪握玩家。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "4K 強化抗干擾無線接收器，連線穩定",
+        "隨插即用無須安裝驅動，設定直覺",
+        "較高鼠背設計提升定位射擊速度"
+      ],
+      "cons": [
+        "售價相對較高",
+        "無繁複燈效與軟體設定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "pulsar-sta-x",
+      "categoryId": "mice",
+      "brand": "Pulsar",
+      "model": "STA-X",
+      "name": "Pulsar Pro Series STA-X 無線電競滑鼠",
+      "tagline": "專為敏銳比賽意識打造的高效能無線電競滑鼠",
+      "buyingTip": "可搭配 Link 8K 接收器升級效能，適合硬派 FPS 玩家。",
+      "msrp_twd": 4790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": null,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "支援高效能即時裝置效能調校",
+        "瞄準精準、反應速度極快",
+        "符合高階電競需求"
+      ],
+      "cons": [
+        "價格較高",
+        "部分高效能配件可能需額外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-keris-wireless-aimpoint",
+      "categoryId": "mice",
+      "brand": "ASUS ROG",
+      "model": "Keris Wireless AimPoint",
+      "name": "ASUS 華碩 ROG Keris Wireless AimPoint 無線三模電競滑鼠",
+      "tagline": "75g 輕量無線三模電競滑鼠，搭載可更換微動插槽 II",
+      "buyingTip": "喜歡輕量化又需要熱插拔微動延長壽命的玩家首選。",
+      "msrp_twd": 2790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 75,
+        "polling_rate_hz": 1000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "75g 輕量化設計",
+        "支援三模連線（有線、2.4GHz、藍牙）",
+        "具備獨家可更換微動開關插槽 II 設計"
+      ],
+      "cons": [
+        "燈效全開時續航力會下降",
+        "鼠形偏中小尺寸"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-viper-v4-pro",
+      "categoryId": "mice",
+      "brand": "Razer 雷蛇",
+      "model": "Viper V4 Pro",
+      "name": "RAZER 雷蛇 Viper V4 Pro 毒蝰無線電競滑鼠",
+      "tagline": "49 公克極致輕量與 50K 光學感測器的旗艦電競滑鼠",
+      "buyingTip": "追求極致輕量與頂尖規格的頂級 FPS 玩家必備。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "輕量化電競",
+        "weight_g": 49,
+        "polling_rate_hz": 8000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "49公克極致輕量化",
+        "180 小時超長續航力",
+        "搭載第 4 代 RAZER 光學滑鼠按鍵軸與 50K 感測器"
+      ],
+      "cons": [
+        "價格定位於旗艦級別",
+        "低背對稱設計需適應"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zowie-ec2-dw",
+      "categoryId": "mice",
+      "brand": "ZOWIE",
+      "model": "EC2-DW",
+      "name": "ZOWIE EC2-DW 無線電競滑鼠",
+      "tagline": "經典非對稱人體工學外型，結合 4K 無線抗干擾接收器",
+      "buyingTip": "偏好右手人體工學曲線、重視水平移動速度的玩家推薦。",
+      "msrp_twd": 3390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "mouse_category": "商務人體工學",
+        "weight_g": null,
+        "polling_rate_hz": 4000,
+        "wireless": true,
+        "silent_clicks": false
+      },
+      "pros": [
+        "非對稱人體工學外型，貼合手掌",
+        "4K 強化抗干擾無線接收器",
+        "流暢曲線設計提升水平移動速度"
+      ],
+      "cons": [
+        "無驅動設計對於喜歡巨集的使用者較不便",
+        "僅支援特定設定"
       ],
       "links": {
         "shopee": null,

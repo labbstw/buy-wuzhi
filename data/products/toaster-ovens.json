@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-19T10:24:44+08:00",
+  "lastUpdated": "2026-12-19T13:10:43+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -884,11 +884,11 @@
     {
       "id": "jinkon-14l",
       "categoryId": "toaster-ovens",
-      "brand": "JINKON 晶工牌",
+      "brand": "晶工牌",
       "model": "14L",
       "name": "JINKON 晶工牌 14L鏡面直立式溫控電烤箱",
-      "tagline": "14L鏡面直立式設計，多段溫度選擇操作簡易",
-      "buyingTip": "直立式設計可節省檯面空間，但橫向放入大尺寸食材較受限",
+      "tagline": "直立式美型省空間，多段溫度隨心所欲",
+      "buyingTip": "直立式設計適合桌面空間有限的小家庭與單身族。",
       "msrp_twd": 1980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -906,12 +906,12 @@
         "max_temp_c": 230
       },
       "pros": [
-        "直立式設計不佔廚房檯面空間",
-        "70~230度多段溫度選擇"
+        "直立式鏡面造型，節省廚房空間",
+        "配備底部可抽取式集屑盤，清潔便利"
       ],
       "cons": [
-        "直立造型不適合過寬的烤盤或大份量食材",
-        "基礎機械式操作無數位定時"
+        "容量相對較小，不適合大型全雞料理",
+        "無內建蒸氣補水機能"
       ],
       "links": {
         "shopee": null,
@@ -1368,18 +1368,18 @@
     {
       "id": "jinkon-16l",
       "categoryId": "toaster-ovens",
-      "brand": "JINKON 晶工牌",
+      "brand": "晶工牌",
       "model": "16L",
-      "name": "JINKON 晶工牌 16L多功能蒸氣氣炸烤箱 電烤箱",
-      "tagline": "頂部注水蒸氣功能打造嫩Q口感，上下獨立發熱管均勻加熱",
-      "buyingTip": "兼具氣炸與蒸氣機能，適合喜歡多樣化料理的小資族",
+      "name": "JINKON 晶工牌 16L多功能蒸氣氣炸烤箱",
+      "tagline": "結合蒸氣與烘烤機能，輕鬆打造外酥內嫩口感",
+      "buyingTip": "具備頂部注水蒸氣功能，烤吐司或肉品時能維持水潤不乾柴。",
       "msrp_twd": 2680,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -1390,12 +1390,12 @@
         "max_temp_c": null
       },
       "pros": [
-        "具備頂部注水蒸氣機能，提升烘焙與烘烤口感",
-        "16L容量適中，性價比高"
+        "具備頂部注水蒸氣功能，料理口感更升級",
+        "上下不鏽鋼發熱管均勻加熱"
       ],
       "cons": [
-        "最高設定溫度原廠未詳細標註廣域上限",
-        "機械式液脹式溫控精準度略遜電子溫控"
+        "最高設定溫度原廠未明確標示",
+        "操作面板較為陽春"
       ],
       "links": {
         "shopee": null,
@@ -1836,6 +1836,268 @@
       "cons": [
         "功能較為單一",
         "無進階控溫或蒸氣機能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "chimei-ev-25b0ak",
+      "categoryId": "toaster-ovens",
+      "brand": "CHIMEI 奇美",
+      "model": "EV-25B0AK",
+      "name": "CHIMEI 奇美 25L家用電烤箱 EV-25B0AK",
+      "tagline": "25公升大容量家用電烤箱，搭載廣域無段溫控與上下加熱管配置。",
+      "buyingTip": "適合小家庭與日常烘焙需求，具备60分鐘定時功能，操作直覺便利。",
+      "msrp_twd": 1788,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 25,
+        "steam_function": false,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "100-230℃廣域無段溫控",
+        "上下加熱管設計受熱均勻"
+      ],
+      "cons": [
+        "不支援蒸氣補水功能",
+        "外觀設計較為傳統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jinkon-jk-8380",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "JK-8380",
+      "name": "JINKON 晶工牌 38L雙溫控旋風電烤箱 JK-8380",
+      "tagline": "38公升大容量雙溫控旋風電烤箱，滿足多層烘烤需求。",
+      "buyingTip": "適合有經常烘焙及大份量料理需求的使用者。",
+      "msrp_twd": 6980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 38.0,
+        "steam_function": false,
+        "max_temp_c": null
+      },
+      "pros": [
+        "38公升大容量，多層架烘烤效率高",
+        "專業液脹式溫控，溫度穩定精準"
+      ],
+      "cons": [
+        "體積較大需預留廚房擺放空間",
+        "無內建蒸氣補水功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "sampo-kz-xc30c",
+      "categoryId": "toaster-ovens",
+      "brand": "SAMPO 聲寶",
+      "model": "KZ-XC30C",
+      "name": "SAMPO 聲寶 30L旋風電烤箱 KZ-XC30C",
+      "tagline": "30公升實用大容量與六種功能選擇，滿足多元烘焙與料理需求。",
+      "buyingTip": "內建多段旋風加熱模式，可彈性調整上火、下火或全開旋風。",
+      "msrp_twd": 1710,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 30,
+        "steam_function": false,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "30L大容量空間配置靈活",
+        "提供六種功能選擇與旋風對流"
+      ],
+      "cons": [
+        "最高溫度僅支援至230℃",
+        "無智慧控溫或蒸氣機能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sampo-kz-xc21b",
+      "categoryId": "toaster-ovens",
+      "brand": "SAMPO 聲寶",
+      "model": "KZ-XC21B",
+      "name": "SAMPO 聲寶 21L隱藏式發熱管氣炸電烤箱 KZ-XC21B",
+      "tagline": "21公升氣炸電烤箱，結合多功能與智慧菜單便利烹調。",
+      "buyingTip": "適合想兼顧氣炸與一般烤箱功能的小家庭使用。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 21.0,
+        "steam_function": false,
+        "max_temp_c": null
+      },
+      "pros": [
+        "內建9大智慧菜單，新手易上手",
+        "NTC感溫探針控溫更精準"
+      ],
+      "cons": [
+        "容量21L對大家庭而言略小",
+        "無蒸氣補水機能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "item-jk-7645",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "JK-7645",
+      "name": "JINKON 晶工牌 43公升雙溫控旋風電烤箱 JK-7645",
+      "tagline": "43公升超大容量，具備上下火獨立溫控與實用發酵功能",
+      "buyingTip": "適合有大量烘焙需求或經常烤全雞的使用者，需預留足夠廚房擺放空間。",
+      "msrp_twd": 2980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 43,
+        "steam_function": false,
+        "max_temp_c": null
+      },
+      "pros": [
+        "43公升超大容量，可輕鬆容納大體積食材",
+        "上下火獨立溫控，滿足專業烘焙需求",
+        "附帶發酵功能，提供絕佳的麵團發酵環境"
+      ],
+      "cons": [
+        "體積較大，佔用較多廚房檯面空間",
+        "無蒸氣補水機能，烤歐式麵包需額外製造蒸氣"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "jinkon-jk-7216",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "JK-7216",
+      "name": "晶工牌 16L 多功能蒸氣氣炸烤箱 JK-7216",
+      "tagline": "結合蒸氣加濕與氣炸功能，打造外酥內嫩的完美口感。",
+      "buyingTip": "具備頂部注水加濕功能，適合喜歡烘焙出外酥內Q口感的消費者。",
+      "msrp_twd": 2050,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "蒸氣＋精準溫控",
+        "capacity_l": 16.0,
+        "steam_function": true,
+        "max_temp_c": null
+      },
+      "pros": [
+        "具備蒸氣烘烤技術能鎖住食材鮮嫩",
+        "液脹式溫控讓溫度穩定掌控"
+      ],
+      "cons": [
+        "16L容量對於大家庭來說略顯不足",
+        "需手動注意頂部注水加濕"
       ],
       "links": {
         "shopee": null,

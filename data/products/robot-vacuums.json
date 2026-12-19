@@ -1,6 +1,6 @@
 {
   "categoryId": "robot-vacuums",
-  "lastUpdated": "2026-12-19T10:48:39+08:00",
+  "lastUpdated": "2026-12-19T13:20:43+08:00",
   "products": [
     {
       "id": "roborock-qrevo-master",
@@ -1587,8 +1587,8 @@
       "brand": "Narwal 雲鯨",
       "model": "Flow",
       "name": "narwal 雲鯨 Flow《自游履神》熱活水履帶 AI掃拖機器人",
-      "tagline": "搭載活水履帶與雙目AI避障，提供高效拖地與動態熱水洗功能",
-      "buyingTip": "適合重視拖地潔淨度與自動化清洗的家庭，履帶設計清潔力強。",
+      "tagline": "真雙目 AI 全智能避障感知，結合高效活水履帶與動態熱水洗拖布。",
+      "buyingTip": "適合重視拖地潔淨度與進階 AI 避障的大坪數空間家庭。",
       "msrp_twd": 24980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1611,13 +1611,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "真雙目AI全智能避障，辨識精準",
-        "活水履帶設計，拖地效率高且不悶臭",
-        "具備動態熱水洗拖布與熱風烘乾功能"
+        "搭載真雙目 AI 避障，能精準辨識障礙物",
+        "具備活水履帶與動態熱水洗拖布功能，清潔力強"
       ],
       "cons": [
-        "官方定價較高，需一定預算",
-        "機身尺寸與基站佔用空間較大"
+        "機身售價較高",
+        "基站體積可能需要較多擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -2272,6 +2271,104 @@
       },
       "sources": [
         "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "mova-s70-roller",
+      "categoryId": "robot-vacuums",
+      "brand": "MOVA",
+      "model": "S70 Roller",
+      "name": "MOVA S70 Roller 極薄滾筒掃拖機器人",
+      "tagline": "極薄 9cm 機身搭配 80°C 熱水清洗拖布，深入低矮死角。",
+      "buyingTip": "適合家具底矮、需要強效熱水自清潔功能的家庭。",
+      "msrp_twd": 14990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": null,
+        "mop_auto_lift": true,
+        "edge_mop_arm": false,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": true,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 90
+      },
+      "pros": [
+        "9cm 極薄機身設計，家具下方清潔更便利",
+        "支援 80°C 熱水清洗拖布與雙線雷射導航"
+      ],
+      "cons": [
+        "無機械臂貼邊拖地功能",
+        "最大吸力數據原廠未明列"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efr82224",
+      "categoryId": "robot-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFR82224",
+      "name": "Electrolux 伊萊克斯 安心管家 800 SLIM 全能掃拖機器人",
+      "tagline": "7.89cm 超薄機身搭配仿生機械臂雙旋轉手臂與 AI 視覺辨識。",
+      "buyingTip": "適合追求北歐美學設計且有超低家具死角的家庭。",
+      "msrp_twd": 16900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "suction_pa": null,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
+        "auto_empty_dust": true,
+        "hot_water_mop_wash": false,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
+        "body_height_mm": 78.9
+      },
+      "pros": [
+        "7.89cm 超薄機身在同級中極具優勢",
+        "配備仿生機械臂雙旋轉手臂，邊角清潔死角少"
+      ],
+      "cons": [
+        "未標配熱水洗拖布功能",
+        "價格定位中高階需考量預算"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "categoryId": "soundbars",
-  "lastUpdated": "2026-12-19T00:04:22+08:00",
+  "lastUpdated": "2026-12-19T13:15:53+08:00",
   "products": [
     {
       "id": "samsung-hw-q990d",
@@ -1932,6 +1932,911 @@
       "cons": [
         "價格昂貴且主機長度較長，需較寬電視櫃空間",
         "若要達到完全無死角後方包覆感仍需額外加購後環繞"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-s95tr",
+      "categoryId": "soundbars",
+      "brand": "LG 樂金",
+      "model": "S95TR",
+      "name": "LG 樂金 Soundbar AI 超維度 6D 立體環繞 聲霸 S95TR",
+      "tagline": "AI 超維度 6D 立體環繞聲霸，完美支援 Dolby Atmos 與中央天空聲道。",
+      "buyingTip": "適合追求頂級多聲道與實體後環繞的高階劇院玩家。",
+      "msrp_twd": 28900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "9.1.5",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "具備實體無線後環繞與重低音",
+        "支援 Dolby Atmos 與中央天空聲道"
+      ],
+      "cons": [
+        "體積較大需要較多擺放空間",
+        "價格相對高昂"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sonos-arc-ultra",
+      "categoryId": "soundbars",
+      "brand": "Sonos",
+      "model": "Arc Ultra",
+      "name": "SONOS Arc Ultra 高級智慧無線聲霸",
+      "tagline": "採用突破性 Sound Motion 技術，帶來前所未有的震撼娛樂體驗",
+      "buyingTip": "高階智慧家庭劇院首選，具備頂級工藝與卓越單體技術。",
+      "msrp_twd": 41900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "9.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "創新 Sound Motion 單體技術",
+        "頂級音質與智慧串流整合",
+        "時尚高雅的外觀設計"
+      ],
+      "cons": [
+        "單機價格昂貴",
+        "若需重低音需另外選購 Sonos 超低音"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sennheiser-ambeo-max",
+      "categoryId": "soundbars",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "AMBEO MAX",
+      "name": "SENNHEISER 森海塞爾 5.1.4聲道 AMBEO MAX Soundbar",
+      "tagline": "十顆喇叭單體濃縮一體，頂級 5.1.4 聲道劇院享受",
+      "buyingTip": "適合預算充足、追求單件式聲霸極致音質的發燒友",
+      "msrp_twd": 84900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "單體配置強大，單支主機即可營造強烈包圍感",
+        "支援 Dolby Atmos 與頂級 AMBEO 3D 音效"
+      ],
+      "cons": [
+        "機身非常笨重且佔空間",
+        "價格昂貴，門檻較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-flexus-core-100-surr-100",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Flexus Core 100 + SURR 100",
+      "name": "Klipsch 古力奇 Flexus Core 100+SURR 100 聲霸後環繞家庭劇院組",
+      "tagline": "日本 Onkyo 擴大機技術加持，支援彈性擴充的家庭劇院組。",
+      "buyingTip": "適合預算有限但又希望擁有實體後環繞包圍感的消費者。",
+      "msrp_twd": 17990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.1",
+        "dolby_atmos": false,
+        "has_subwoofer": false,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "內含實體後環繞喇叭組",
+        "日系擴大機調音技術"
+      ],
+      "cons": [
+        "未支援 Dolby Atmos 全景聲",
+        "重低音需另外擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-s70tr",
+      "categoryId": "soundbars",
+      "brand": "LG 樂金",
+      "model": "S70TR",
+      "name": "LG 樂金 Soundbar S70TR 3重空間立體環繞聲霸",
+      "tagline": "3重空間立體環繞聲霸，完美搭配 LG 智慧顯示器。",
+      "buyingTip": "推薦擁有 LG 電視並希望有完整環繞音效的玩家。",
+      "msrp_twd": 15900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.1.1",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "支援杜比全景聲與 WOW 同步音場",
+        "附帶無線後環繞與重低音"
+      ],
+      "cons": [
+        "需搭配特定 LG 電視才能發揮完整聯控優勢",
+        "天空聲道表現較旗艦款精簡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bluesound-pulse-cinema",
+      "categoryId": "soundbars",
+      "brand": "Bluesound",
+      "model": "PULSE CINEMA",
+      "name": "BLUESOUND PULSE CINEMA 3.2.2聲道無線串流音樂聲霸",
+      "tagline": "支援 MQA 與超過 23 種串流音樂平台的智慧 DSP 聲霸。",
+      "buyingTip": "非常適合高度依賴高解析音樂串流且重視音質的愛樂者。",
+      "msrp_twd": 58800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "3.2.2",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "支援豐富的高音質音樂串流平台與 MQA",
+        "內建智慧 DSP 自動調整發聲方向"
+      ],
+      "cons": [
+        "未附帶實體後環繞",
+        "價格定位偏向高階發燒市場"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-flexus-core-100-sub-100",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Flexus Core 100 + SUB 100",
+      "name": "Klipsch 古力奇 Flexus 聲霸重低音家庭劇院組 (Core 100+SUB 100)",
+      "tagline": "結合 Onkyo 擴大機技術，提供精準細膩的劇院音效",
+      "buyingTip": "適合小空間想追求震撼重低音的租屋族或小家庭",
+      "msrp_twd": 18700,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "2.1",
+        "dolby_atmos": false,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "日本 Onkyo 擴大機技術加持",
+        "內附獨立無線重低音，低頻表現扎實"
+      ],
+      "cons": [
+        "未支援 Dolby Atmos 全景聲",
+        "原生聲道配置較基本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-s80tr",
+      "categoryId": "soundbars",
+      "brand": "LG 樂金",
+      "model": "S80TR",
+      "name": "LG 樂金 Soundbar S80TR 5.1.3 聲道立體環繞聲霸",
+      "tagline": "5.1.3 聲道搭配天空聲道與實體後環繞，完美沉浸影音體驗",
+      "buyingTip": "搭配 LG OLED 電視能發揮最佳的 WOW Orchestra 協同音效",
+      "msrp_twd": 22900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.1.3",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "具備天空聲道與實體後環繞",
+        "支援 AI 空間音效定位 Pro，自動優化音場"
+      ],
+      "cons": [
+        "體積較大需注意擺放空間",
+        "部分進階功能需搭配 LG 電視"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bluesound-pulse-cinema-mini",
+      "categoryId": "soundbars",
+      "brand": "Bluesound",
+      "model": "PULSE CINEMA MINI",
+      "name": "BLUESOUND PULSE CINEMA MINI 2.1聲道無線串流音樂聲霸",
+      "tagline": "支援高解析音樂播放與智慧 DSP 的精品級聲霸",
+      "buyingTip": "適合重視音樂串流音質與質感外觀的高階使用者",
+      "msrp_twd": 38800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "2.1",
+        "dolby_atmos": false,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "支援高解析音樂串流播放",
+        "智慧 DSP 自動調整發聲方向"
+      ],
+      "cons": [
+        "未內附重低音需另外選購",
+        "價格相對偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-flexus-core-300-sub-200-surr-200",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Flexus Core 300 + SUB 200 + SURR 200",
+      "name": "Klipsch 古力奇 Flexus Core 300+SUB 200+SURR 200 7.1.4天空聲霸劇院組",
+      "tagline": "美學與頂級聲學結合，打造真實 7.1.4 天空聲霸劇院",
+      "buyingTip": "追求全方位杜比全景聲與旗艦劇院體驗的最佳套組",
+      "msrp_twd": 69800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "7.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "完整 7.1.4 聲道配置含天空聲道與實體後環繞",
+        "Klipsch 與 Onkyo 技術聯手，動態與細節兼具"
+      ],
+      "cons": [
+        "組合佔用空間較多",
+        "總價帶較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "dike-dsb330bk",
+      "categoryId": "soundbars",
+      "brand": "DIKE",
+      "model": "DSB330BK",
+      "name": "DIKE KTV無線重低音聲霸Soundbar 環繞家庭劇院",
+      "tagline": "結合家庭劇院與無線 K 歌功能的超高 CP 值聲霸組",
+      "buyingTip": "適合喜歡在家歡唱 KTV 且預算有限的家庭",
+      "msrp_twd": 10193,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "2.1",
+        "dolby_atmos": false,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": false
+      },
+      "pros": [
+        "附贈無線麥克風，支援無線 K 歌對唱",
+        "內附無線重低音箱，低頻輸出有感"
+      ],
+      "cons": [
+        "未支援 Dolby Atmos 與 HDMI eARC",
+        "音響細緻度與專業劇院品牌有落差"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-flexus-core-100",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Flexus Core 100",
+      "name": "Klipsch 古力奇 Flexus Core 100 劇院聲霸",
+      "tagline": "日本 Onkyo 擴大機技術，小巧身形展現 Dolby Atmos 模擬音效",
+      "buyingTip": "適合小空間且預算有限的劇院入門者，可依需求自行擴充無線重低音。",
+      "msrp_twd": 9999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "2.1",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "體積小巧不佔空間",
+        "內建雙低音單體具備不俗低頻",
+        "支援 Dolby Atmos 杜比全景聲"
+      ],
+      "cons": [
+        "未附帶實體獨立重低音",
+        "環繞包圍感需額外購買後環繞擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jamo-cinema-3",
+      "categoryId": "soundbars",
+      "brand": "JAMO",
+      "model": "Cinema 3",
+      "name": "JAMO Cinema 3 3.1.2 Dolby Atmos 聲霸",
+      "tagline": "內建天空聲道單體與無線重低音，輕鬆享受沈浸式家庭劇院",
+      "buyingTip": "配置無線重低音與天空聲道，適合追求真實天空音效的劇院玩家。",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "3.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "內建天空聲道單體",
+        "隨附無線重低音喇叭",
+        "支援 HDMI eARC 連線"
+      ],
+      "cons": [
+        "未內附實體無線後環繞",
+        "體積較大需注意電視櫃擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-core-200-surr-100-sub-100",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Core 200+SURR 100+SUB 100",
+      "name": "Klipsch 古力奇 5.1.2 聲道天空聲霸劇院組",
+      "tagline": "日本 Onkyo 擴大機設計，5.1.2 實體天空聲道與無線重低音完整包覆",
+      "buyingTip": "一步到位的頂級組合，適合追求極致環繞與震撼低音的劇院迷。",
+      "msrp_twd": 31900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "包含實體天空聲道與無線後環繞",
+        "隨附獨立無線重低音",
+        "Onkyo 擴大機技術音質保證"
+      ],
+      "cons": [
+        "組合零件較多需較大擺設空間",
+        "價格相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sennheiser-ambeo-soundbar-max",
+      "categoryId": "soundbars",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "AMBEO Soundbar Max",
+      "name": "SENNHEISER 森海塞爾 頂級單件式家庭劇院 AMBEO Soundbar Max",
+      "tagline": "5.1.4 聲道與 13 個單體配置，極致沉浸的頂級單件式劇院體驗",
+      "buyingTip": "適合追求發燒級音質且家中空間有限、不想拉線佈署多顆喇叭的玩家。",
+      "msrp_twd": 84900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "內建 13 個高品質單體",
+        "支援 Dolby Atmos、DTS:X 與 MPEG-H",
+        "自動房間校準功能精準還原空間音場"
+      ],
+      "cons": [
+        "體積非常龐大且重量極重",
+        "售價高昂"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-core-200-sub-100",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Core 200 + SUB 100",
+      "name": "Klipsch 古力奇 3.1.2聲道天空聲霸重低音劇院組",
+      "tagline": "日本Onkyo擴大機設計，結合3.1.2實體天空聲道與震撼重低音",
+      "buyingTip": "適合想要升級 Dolby Atmos 體驗且重視劇院低音表現的消費者。",
+      "msrp_twd": 19850,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "3.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "搭載實體 3.1.2 天空聲道",
+        "內附獨立無線重低音單體"
+      ],
+      "cons": [
+        "未內附實體後環繞揚聲器",
+        "體積較大需注意擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sennheiser-ambeo-plus-ambeo-sub",
+      "categoryId": "soundbars",
+      "brand": "Sennheiser 森海塞爾",
+      "model": "AMBEO Plus + AMBEO Sub",
+      "name": "SENNHEISER 森海塞爾 AMBEO plus + AMBEO Sub 聲霸 Soundbar 家庭劇院",
+      "tagline": "7.1.4旗艦級家庭影院系統，具備自動房間音響校準功能",
+      "buyingTip": "預算充足且追求頂級劇院音質與自動空間校準功能的發燒友首選。",
+      "msrp_twd": 81890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "7.1.4",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "頂級 7.1.4 聲道音場效果",
+        "智慧自動校準可感知房間音響特性"
+      ],
+      "cons": [
+        "價格昂貴，入手門檻高",
+        "未隨附實體後環繞喇叭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-core-200-surr-100-sub-100-x2",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Core 200 + SURR 100 + SUB 100 x2",
+      "name": "Klipsch 古力奇 5.2.2聲道雙重低音聲霸劇院組",
+      "tagline": "搭載雙 10 吋無線重低音與實體天空聲道，打造旗艦級劇院震撼感",
+      "buyingTip": "適合客廳空間大、追求極致雙重低音震撼力的發燒玩家。",
+      "msrp_twd": 41900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.2.2",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "配備雙 10 吋無線重低音",
+        "包含實體環繞與天空聲道"
+      ],
+      "cons": [
+        "占用空間較大",
+        "整體組合預算較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-flexus-core-300",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Flexus Core 300",
+      "name": "Klipsch 古力奇 Flexus Core 300 5.1.2聲道天空聲霸",
+      "tagline": "日本 Onkyo 擴大機設計搭配經典號角高音，呈現震撼無比的立體音場",
+      "buyingTip": "喜歡高解析號角高音風格與完整 5.1.2 聲道體驗的用戶必看。",
+      "msrp_twd": 41600,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "5.1.2",
+        "dolby_atmos": true,
+        "has_subwoofer": false,
+        "has_rear_speakers": false,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "搭載經典號角高音單體",
+        "支援 5.1.2 聲道與 Dolby Atmos"
+      ],
+      "cons": [
+        "單一主體未附重低音與後環繞",
+        "單價偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "klipsch-core-100-surr-100-sub-100",
+      "categoryId": "soundbars",
+      "brand": "Klipsch 古力奇",
+      "model": "Core 100 + SURR 100 + SUB 100",
+      "name": "Klipsch 古力奇 Flexus 4.1聲道Dolby聲霸劇院組",
+      "tagline": "日本 Onkyo 擴大機設計，內含雙低音單體並可彈性擴充",
+      "buyingTip": "尋求高 CP 值、一次購足環繞與重低音劇院組合的租屋或小家庭推薦。",
+      "msrp_twd": 23910,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "channels": "4.1",
+        "dolby_atmos": true,
+        "has_subwoofer": true,
+        "has_rear_speakers": true,
+        "hdmi_earc": true
+      },
+      "pros": [
+        "超值組合包含主機、重低音與後環繞",
+        "內建雙低音單體，低音表現扎實"
+      ],
+      "cons": [
+        "聲道配置為 4.1，無頂部天空聲道",
+        "線材與擺位需額外規劃"
       ],
       "links": {
         "shopee": null,
