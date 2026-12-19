@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import random
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -363,22 +364,36 @@ def process_category(
     existing_models_norm = {
         re.sub(r"[^a-z0-9]", "", p.model.strip().lower()) for p in dataset.products
     }
+    existing_model_phrases = [
+        p.model.strip().lower()
+        for p in dataset.products
+        if len(p.model.strip()) >= 5
+    ]
     existing_by_model = {p.model.strip().lower(): p for p in dataset.products}
 
-    with SpecScraper(min_delay_sec=0.5) as scraper:
+    with SpecScraper(min_delay_sec=0.35) as scraper:
         if auto_discover or full_catalog:
             max_pages = 4 if full_catalog else 1
             per_page = 20 if full_catalog else 8
-            for kw in watch_cfg.get("discover_keywords", []):
+            per_kw_buckets: list[list[tuple[str, str | None, PChomeItem | None]]] = []
+            keywords = list(watch_cfg.get("discover_keywords", []))
+            random.shuffle(keywords)
+            for kw in keywords:
                 discovered = scraper.discover_across_marketplaces(
                     kw, max_pages=max_pages, per_page=per_page
                 )
                 min_price = MIN_PRICE_BY_CATEGORY.get(cat_id, 0)
+                bucket: list[tuple[str, str | None, PChomeItem | None]] = []
                 for d in discovered:
                     if any(acc in d.name for acc in ACCESSORY_KEYWORDS):
                         continue
                     item_price = d.origin_price or d.price or 0
                     if min_price > 0 and item_price > 0 and item_price < min_price:
+                        continue
+                    name_low = d.name.lower()
+                    name_norm = re.sub(r"[^a-z0-9]", "", name_low)
+                    # Skip listings that clearly match a model already in our database
+                    if any(m in name_low for m in existing_model_phrases):
                         continue
                     sig = extract_model_signature(d.name)
                     if sig:
@@ -387,6 +402,8 @@ def process_category(
                             continue
                         seen_sigs.add(sig_norm)
                     else:
+                        if any(len(em) >= 5 and em in name_norm for em in existing_models_norm):
+                            continue
                         fallback_key = d.name[:30].lower()
                         if fallback_key in seen_sigs:
                             continue
@@ -396,7 +413,21 @@ def process_category(
                         d.name.split("(")[0].split("（")[0][:50].strip()
                         or d.name[:50].strip()
                     )
-                    targets.append((candidate_q, None, d))
+                    bucket.append((candidate_q, None, d))
+                if bucket:
+                    per_kw_buckets.append(bucket)
+
+            # Round-robin interleave across ALL keywords so every brand/series gets fair coverage
+            idx_pos = 0
+            while True:
+                progressed = False
+                for b in per_kw_buckets:
+                    if idx_pos < len(b):
+                        targets.append(b[idx_pos])
+                        progressed = True
+                if not progressed:
+                    break
+                idx_pos += 1
 
         if not full_catalog:
             for item in watch_cfg.get("tracked_models", []):

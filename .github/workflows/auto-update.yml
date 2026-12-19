@@ -70,11 +70,11 @@ jobs:
         run: |
           TOTAL_PRODUCTS=$(python -c "import glob, json; print(sum(len(json.load(open(f, encoding='utf-8')).get('products', [])) for f in glob.glob('data/products/*.json')))")
           echo "Current total products: ${TOTAL_PRODUCTS}"
-          if [ "${TOTAL_PRODUCTS}" -lt 2500 ]; then
-            AUTO_MAX_ITEMS="25"
-            AUTO_BATCH_CATS="25"
+          if [ "${TOTAL_PRODUCTS}" -lt 3500 ]; then
+            AUTO_MAX_ITEMS="60"
+            AUTO_BATCH_CATS="20"
           else
-            AUTO_MAX_ITEMS="15"
+            AUTO_MAX_ITEMS="20"
             AUTO_BATCH_CATS="10"
           fi
           CATEGORY="${{ github.event.inputs.category || 'all' }}"
@@ -103,7 +103,7 @@ jobs:
         run: |
           node scripts/auto-clean-data.mjs
           npm ci
-          npm run build
+          npm run build || (echo "Build failed (likely transient next/font network hiccup), retrying in 10s..." && sleep 10 && npm run build)
 
       - name: Commit and push updated datasets
         if: ${{ github.event.inputs.dry_run != 'true' }}

@@ -86,6 +86,8 @@ class SpecScraper:
         self.min_delay_sec = min_delay_sec
         self.max_retries = max_retries
         self._last_request_ts = 0.0
+        self._momo_403_count = 0
+        self._coupang_403_count = 0
         self.client = httpx.Client(
             headers=DEFAULT_HEADERS,
             timeout=timeout_sec,
@@ -200,11 +202,15 @@ class SpecScraper:
 
     def search_momo_public(self, keyword: str, limit: int = 10) -> list[PChomeItem]:
         """Politely fetch public momo mobile search listings; gracefully skip if blocked."""
+        if self._momo_403_count >= 2:
+            return []
         url = f"https://m.momoshop.com.tw/search.momo?searchKeyword={quote_plus(keyword)}"
         self._polite_wait()
         try:
             resp = self.client.get(url)
             if resp.status_code != 200:
+                if resp.status_code in (403, 429):
+                    self._momo_403_count += 1
                 logger.info("momo public search returned HTTP %s; skipping gracefully.", resp.status_code)
                 return []
             html = resp.text
@@ -244,11 +250,15 @@ class SpecScraper:
 
     def search_coupang_public(self, keyword: str, limit: int = 10) -> list[PChomeItem]:
         """Politely fetch public Coupang TW search listings; gracefully skip if blocked."""
+        if self._coupang_403_count >= 2:
+            return []
         url = f"https://www.tw.coupang.com/search?q={quote_plus(keyword)}"
         self._polite_wait()
         try:
             resp = self.client.get(url)
             if resp.status_code != 200:
+                if resp.status_code in (403, 429):
+                    self._coupang_403_count += 1
                 logger.info("Coupang TW public search returned HTTP %s; skipping gracefully.", resp.status_code)
                 return []
             html = resp.text
