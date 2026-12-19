@@ -1,6 +1,6 @@
 {
   "categoryId": "keyboards",
-  "lastUpdated": "2026-12-19T10:49:47+08:00",
+  "lastUpdated": "2026-12-20T07:13:22+08:00",
   "products": [
     {
       "id": "logitech-mx-mechanical",
@@ -1091,9 +1091,9 @@
       "categoryId": "keyboards",
       "brand": "Keychron",
       "model": "R6",
-      "name": "Keychron R6 100% 三模機械鍵盤 RGB 繁體注音版",
-      "tagline": "全尺寸三模無線機械鍵盤，完美支援 Mac 與網頁改鍵",
-      "buyingTip": "適合需要完整數字鍵區且經常在 Mac 與 Windows 間切換的辦公族。",
+      "name": "Keychron R6 100% 三模機械鍵盤",
+      "tagline": "全尺寸注音版本，支援 Mac 系統與網頁 QMK 改鍵。",
+      "buyingTip": "需要完整數字鍵盤且經常使用 Mac 的辦公族首選。",
       "msrp_twd": 2690,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1112,13 +1112,12 @@
         "mac_layout_support": true
       },
       "pros": [
-        "100% 全尺寸配置並內建繁體注音與 RGB 燈效",
-        "支援藍牙、2.4G、有線三模連接",
-        "支援熱插拔與網頁端 QMK 改鍵功能"
+        "完整 100% 全尺寸配置，帶注音印刷",
+        "支援 QMK 網頁端開源改鍵，高度自定義"
       ],
       "cons": [
-        "體積較大佔用桌面空間",
-        "原廠鍵帽材質抗油光表現一般"
+        "全尺寸體積較大，佔用桌面空間",
+        "攜帶外出相對不便"
       ],
       "links": {
         "shopee": null,
@@ -1686,8 +1685,8 @@
       "brand": "Keychron",
       "model": "J9",
       "name": "Keychron J9 75% 矮軸 三模機械鍵盤",
-      "tagline": "75% 緊湊配置的矮軸三模機械鍵盤，完美適應 Mac 與多系統切換。",
-      "buyingTip": "Mac 使用者尋找輕薄矮軸、具備熱插拔功能的高 CP 值好選擇。",
+      "tagline": "支援 Mac 原生鍵位與熱插拔的 75% 輕薄矮軸鍵盤",
+      "buyingTip": "適合 Mac 用戶及喜歡輕薄手感、便於攜帶的辦公與打字族群。",
       "msrp_twd": 2490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1706,12 +1705,12 @@
         "mac_layout_support": true
       },
       "pros": [
-        "75% 配列兼顧功能鍵與桌面空間",
-        "支援熱插拔與藍牙/2.4G/有線三模"
+        "矮軸設計輕薄好攜帶",
+        "原生支援 Mac 鍵位與熱插拔功能"
       ],
       "cons": [
-        "矮軸鍵程較短，習慣傳統機械軸需要適應",
-        "續航表現中規中矩"
+        "矮軸鍵程較短需時間適應",
+        "鍵帽選擇較傳統機械軸少"
       ],
       "links": {
         "shopee": null,
@@ -2048,19 +2047,19 @@
       "id": "lofree-68",
       "categoryId": "keyboards",
       "brand": "Lofree 洛斐",
-      "model": "小翹68",
-      "name": "Lofree洛斐 小翹68三模藍芽機械鍵盤",
-      "tagline": "充滿復古美學與DIY趣味的小翹68三模機械鍵盤。",
-      "buyingTip": "適合重視桌面美學、喜愛獨特復古圓潤造型的文青使用者。",
+      "model": "小翹 68",
+      "name": "Lofree 洛斐 小翹68三模藍芽機械鍵盤",
+      "tagline": "復古美學與DIY自由搭配的 68 鍵三模機械鍵盤",
+      "buyingTip": "具備獨特復古外觀與三模連接，適合喜愛桌面美學與輕巧配置的使用者。",
       "msrp_twd": 3990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
+      "releaseYear": 2022,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
       "specs": {
         "layout": "60% / 65% 精簡",
@@ -2070,13 +2069,12 @@
         "mac_layout_support": true
       },
       "pros": [
-        "復古外型極具辨識度",
-        "支援藍牙等三模連線",
-        "耐磨抗油防護設計"
+        "復古鍵盤設計質感出色",
+        "支援藍牙、2.4G、有線三模連接"
       ],
       "cons": [
-        "注音需額外貼上轉印貼紙",
-        "電池艙設計可能增加鍵盤尾端高度"
+        "68鍵配置需要適應部分功能鍵",
+        "原廠附贈注音需自行轉印"
       ],
       "links": {
         "shopee": null,
@@ -2825,17 +2823,17 @@
       "id": "lofree-100",
       "categoryId": "keyboards",
       "brand": "Lofree 洛斐",
-      "model": "小翹 100",
-      "name": "Lofree洛斐 小翹100三模藍牙機械鍵盤",
-      "tagline": "復古美學與人體工學微翹設計的風格機械鍵盤",
-      "buyingTip": "注重桌面美學與獨特復古外觀的質感生活家必備。",
+      "model": "小翹100",
+      "name": "Lofree洛斐 小翹100三模藍芽機械鍵盤",
+      "tagline": "復古風格造型設計的 100% 配列三模機械鍵盤。",
+      "buyingTip": "重視桌面美學與復古外觀的文書及辦公族群首選。",
       "msrp_twd": 4360,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -2843,17 +2841,16 @@
         "layout": "100% 全尺寸",
         "switch_type": "傳統機械軸",
         "wireless_tri_mode": true,
-        "hot_swappable": true,
-        "mac_layout_support": false
+        "hot_swappable": null,
+        "mac_layout_support": null
       },
       "pros": [
-        "獨特復古打字機風格與微翹人體工學設計",
-        "具備三模藍牙連接能力",
-        "鍵帽材質抗油耐磨，觸感舒適"
+        "獨特復古鍵盤設計，質感出眾",
+        "支援藍牙、2.4G與有線三模連接"
       ],
       "cons": [
-        "台灣通路多為英文或需附贈注音轉印貼紙",
-        "體積較大且重量沉"
+        "鍵帽材質需注意長期使用抗油性",
+        "售價與同級競品相比偏高"
       ],
       "links": {
         "shopee": null,
@@ -2863,8 +2860,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -3373,10 +3369,10 @@
       "id": "wooting-80he",
       "categoryId": "keyboards",
       "brand": "Wooting",
-      "model": "80HE+",
-      "name": "Wooting 80HE+ 磁軸機械式鍵盤",
-      "tagline": "頂級 Lekker 磁軸與 FR4 定位板，發燒級電競神器",
-      "buyingTip": "追求頂尖 Rapid Trigger 性能的硬核玩家首選",
+      "model": "80HE",
+      "name": "Wooting 80HE 磁軸機械式鍵盤 黑色",
+      "tagline": "頂級類比觸發控制的競技級磁軸機械鍵盤",
+      "buyingTip": "具備極致精準的 Rapid Trigger 磁軸功能，是 FPS 玩家的競技神器。",
       "msrp_twd": 8480,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3395,12 +3391,12 @@
         "mac_layout_support": true
       },
       "pros": [
-        "極致的磁軸可調觸發與 Rapid Trigger 效能",
-        "FR4 定位板提供紮實且一致的觸底回饋"
+        "頂級磁軸 Rapid Trigger 觸發迅速",
+        "支援全鍵 RGB 燈效與豐富自定義"
       ],
       "cons": [
-        "價格高昂且入手難度較高",
-        "無內建無線連接功能"
+        "價格相對昂貴",
+        "無線連接能力有限"
       ],
       "links": {
         "shopee": null,
@@ -3408,6 +3404,1620 @@
         "pchome": null,
         "coupang": null,
         "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-strix-scope-ii-x",
+      "categoryId": "keyboards",
+      "brand": "ASUS ROG",
+      "model": "STRIX SCOPE II X",
+      "name": "ASUS ROG Strix Scope II X 機械電競鍵盤",
+      "tagline": "搭載 ROG NX 軸與多媒體滾輪，提供絕佳遊戲手感。",
+      "buyingTip": "有線連接版本，適合不需要無線功能的純遊戲玩家。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "搭載 ROG 自家 NX 軸，手感與回饋出色",
+        "配備多媒體滾輪按鍵，操作直覺便利"
+      ],
+      "cons": [
+        "僅支援有線連接，缺乏無線自由度",
+        "不支援軸體熱插拔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ducky-ok-m",
+      "categoryId": "keyboards",
+      "brand": "Ducky 創傑",
+      "model": "OK-M",
+      "name": "Ducky OK-M 75% 三模機械式鍵盤",
+      "tagline": "75% 精巧配列搭配 Gasket 結構與三模無線，兼顧手感與多裝置連線。",
+      "buyingTip": "適合重視敲擊手感、靜音結構並需要多裝置切換的使用者。",
+      "msrp_twd": 2090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "支援藍牙、2.4GHz 與有線三模連線",
+        "具備 Gasket 結構與五層降噪設計，敲擊聲扎實"
+      ],
+      "cons": [
+        "KTT 段落軸手感較為主觀，初次接觸需適應",
+        "75% 佈局缺少獨立數字鍵區"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nuphy-kick75",
+      "categoryId": "keyboards",
+      "brand": "Nuphy",
+      "model": "Kick75",
+      "name": "Nuphy Kick75 三模機械鍵盤",
+      "tagline": "支援網頁驅動與熱插拔，完美對應 Mac 與行動裝置。",
+      "buyingTip": "適合經常在多平台（Windows/Mac/平板）之間切換的使用者。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "支援網頁驅動改鍵與巨集設定，跨平台便利",
+        "支援軸體熱插拔與 RGB 燈效"
+      ],
+      "cons": [
+        "售價在同級 75% 鍵盤中稍高",
+        "磁吸手托等周邊可能需要額外選購"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-huntsman-v3-tkl",
+      "categoryId": "keyboards",
+      "brand": "Razer 雷蛇",
+      "model": "Huntsman V3 TKL",
+      "name": "RAZER Huntsman V3 TKL 8K 機械式鍵盤",
+      "tagline": "配備類比式光軸與可調觸發距離，極致追求競技反應速度。",
+      "buyingTip": "專為 FPS 電競玩家設計，追求毫秒級極速反應的不二之選。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "磁軸 (Rapid Trigger)",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "搭載最新類比式光軸，觸發距離可自訂（0.1 - 4.0 mm）",
+        "具備專用旋鈕與快捷鍵，方便調整音量與光軸設定"
+      ],
+      "cons": [
+        "價格偏高，且為英文鍵帽版本",
+        "不支援無線連接與軸體熱插拔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g512",
+      "categoryId": "keyboards",
+      "brand": "Logitech 羅技",
+      "model": "G512",
+      "name": "Logitech G512 RGB 機械遊戲鍵盤",
+      "tagline": "航空級鋁合金外殼搭配 GX 軸，經典耐用的實戰利器。",
+      "buyingTip": "預算有限且偏好穩定有線連接的傳統機械軸玩家可考慮。",
+      "msrp_twd": 2290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/flying-v-mx-g512/g512-keyboard-gallery-2-2x-nb.png",
+      "imageAlt": null,
+      "releaseYear": 2020,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "採用堅固耐用的航空級鋁合金材質",
+        "GX 茶軸手感明確，具備防按鍵衝突功能"
+      ],
+      "cons": [
+        "上市時間較早，缺乏現代主流的無線與熱插拔功能",
+        "線材不可拆卸，桌面理線彈性較低"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/g512-mechanical-gaming-keyboard"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g515-tkl",
+      "categoryId": "keyboards",
+      "brand": "Logitech 羅技",
+      "model": "G515 TKL",
+      "name": "Logitech G515 TKL 輕薄無線機械式電競鍵盤",
+      "tagline": "超薄 22 公釐機身搭配 LIGHTSPEED 無線技術，兼顧簡潔外觀與效能。",
+      "buyingTip": "適合喜歡超薄鍵高、追求桌面簡潔美學的辦公與遊戲玩家。",
+      "msrp_twd": 2690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g515-lightspeed-tkl/gallery/g515-keyboard-white-gallery-1-cht.png",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "矮軸機械",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "22mm 極薄機身設計，人體工學表現優異",
+        "支援 LIGHTSPEED 無線與藍牙雙模連線"
+      ],
+      "cons": [
+        "矮軸鍵程較短，傳統機械軸愛好者需要時間適應",
+        "不支援軸體熱插拔"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/g515-tkl-wireless-keyboard"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "steelseries-apex-pro-tkl-wireless-2023",
+      "categoryId": "keyboards",
+      "brand": "SteelSeries 賽睿",
+      "model": "Apex Pro TKL Wireless (2023)",
+      "name": "SteelSeries 賽睿 APEX PRO TKL 無線機械式鍵盤-英文",
+      "tagline": "OmniPoint 2.0 可調整式磁軸，反應速度超群",
+      "buyingTip": "支援磁軸觸發行程調整，但為英文鍵帽，注音使用者需留意",
+      "msrp_twd": 6926,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "磁軸 (Rapid Trigger)",
+        "wireless_tri_mode": true,
+        "hot_swappable": false,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "搭載 OmniPoint 2.0 磁軸，觸發速度極快且行程可自訂",
+        "具備 2.4GHz 與藍牙雙無線連接能力"
+      ],
+      "cons": [
+        "價格偏高",
+        "英文鍵帽對習慣注音的使用者較不友善"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-strix-scope-ii-rx",
+      "categoryId": "keyboards",
+      "brand": "ASUS ROG",
+      "model": "Strix Scope II RX",
+      "name": "ASUS ROG 華碩 Strix Scope II 機械電競鍵盤 (RX PBT中文)",
+      "tagline": "ROG RX 光軸與 IP57 防水防塵，持久耐用",
+      "buyingTip": "具備良好的防潑水防塵能力，並擁有消音矽膠墊提升手感",
+      "msrp_twd": 4190,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "IP57 防水防塵等級，日常意外潑水更安心",
+        "搭載 ROG RX 光軸，觸發穩定且手感清脆"
+      ],
+      "cons": [
+        "為有線連接，無無線模式",
+        "全尺寸體積較大佔用桌面空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ducky-one-x-mini-wireless",
+      "categoryId": "keyboards",
+      "brand": "Ducky 創傑",
+      "model": "One X Mini WIRELESS",
+      "name": "Ducky 創傑 One X Mini WIRELESS 60% 無線機械式鍵盤",
+      "tagline": "60% 精簡配置，高耐磨 PBT 鍵帽",
+      "buyingTip": "適合追求極簡桌面或經常攜帶外出的玩家",
+      "msrp_twd": 4590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "60% / 65% 精簡",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "60% 尺寸極為精巧便攜",
+        "配備高耐磨抗油光 PBT 鍵帽"
+      ],
+      "cons": [
+        "缺少獨立方向鍵與功能鍵，需要組合鍵操作",
+        "英刻版本對純中文輸入者需要適應"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nuphy-node75",
+      "categoryId": "keyboards",
+      "brand": "Nuphy",
+      "model": "Node75",
+      "name": "Nuphy Node75 三模無線矮軸機械鍵盤",
+      "tagline": "質感絕佳、具備點陣 LED 指示燈的高續航三模矮軸鍵盤",
+      "buyingTip": "外型時尚具備點陣指示燈，極推薦給重視桌面美學與矮軸手感的辦公族。",
+      "msrp_twd": 2790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "矮軸機械",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "支援全鍵熱插拔與強勁續航力",
+        "具備特色點陣式LED指示燈"
+      ],
+      "cons": [
+        "矮軸選擇相對傳統機械軸較少",
+        "特殊鍵帽替換選擇有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "keychron-j2-75",
+      "categoryId": "keyboards",
+      "brand": "Keychron",
+      "model": "J2 75%",
+      "name": "Keychron J2 75% 三模機械鍵盤(含旋鈕) RGB Mac適用 熱插拔 注音版本",
+      "tagline": "高CP值三模熱插拔鍵盤，附帶多功能旋鈕",
+      "buyingTip": "預算有限又想要熱插拔與無線三模功能的好選擇",
+      "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "價格親民且具備三模與熱插拔機能",
+        "內建旋鈕方便調整音量或燈效"
+      ],
+      "cons": [
+        "塑料外殼質感相對普通",
+        "續航表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-huntsman-v3-pro",
+      "categoryId": "keyboards",
+      "brand": "Razer 雷蛇",
+      "model": "Huntsman V3 Pro",
+      "name": "RAZER 雷蛇 獵魂光蛛 V3 Pro 光軸 機械式鍵盤 / 中文",
+      "tagline": "最新類比式光軸，支援 0.1 至 4.0 公釐可調整觸發距離",
+      "buyingTip": "專為頂級電競玩家打造的極速反應武器",
+      "msrp_twd": 5290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "磁軸 (Rapid Trigger)",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "搭載類比式光軸，觸發距離可自由微調",
+        "支援中文注音介面，符合多數台灣玩家需求"
+      ],
+      "cons": [
+        "定價較高",
+        "僅支援有線連接，缺乏無線功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-pop-keys",
+      "categoryId": "keyboards",
+      "brand": "Logitech 羅技",
+      "model": "POP KEYS",
+      "name": "Logitech 羅技 POP KEYS 無線機械式鍵盤《魅力桃》",
+      "tagline": "結合復古美學與可自訂表情符號按鍵的無線機械鍵盤",
+      "buyingTip": "採用茶軸手感並支援三裝置切換，適合追求個性化桌搭的年輕族群。",
+      "msrp_twd": 1712,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/keyboards/pop-keys-wireless-mechanical/gallery/wave-2/pop-keys-gallery-cosmo-1.png",
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "外型獨特具備可更換表情符號鍵",
+        "可同時連線三台裝置並快速切換"
+      ],
+      "cons": [
+        "鍵帽形狀為圓形需要時間適應",
+        "無支援熱插拔與藍牙/2.4G完整三模"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/pop-keys-wireless-mechanical"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "corsair-vanguard-96-lcd",
+      "categoryId": "keyboards",
+      "brand": "CORSAIR 海盜船",
+      "model": "VANGUARD 96 LCD",
+      "name": "CORSAIR 海盜船 VANGUARD 先鋒者 96 LCD 電競鍵盤",
+      "tagline": "內建絢麗 LCD 螢幕的 96% 緊湊配置高效電競鍵盤",
+      "buyingTip": "擁有 8,000Hz 超高回報率與即時顯示資訊的 LCD 螢幕，適合高階玩家。",
+      "msrp_twd": 5290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "內建 LCD 螢幕可顯示動態與即時資訊",
+        "8000Hz 超高回報率反應極快"
+      ],
+      "cons": [
+        "體積較大且價格偏高",
+        "缺少完整無線三模自由度"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ducky-okm-2583",
+      "categoryId": "keyboards",
+      "brand": "Ducky 創傑",
+      "model": "OKM 2583",
+      "name": "Ducky 創傑 DK OKM 2583 OK-M 75% 三模機械式鍵盤",
+      "tagline": "配備 Gasket 結構與五層降噪的 75% 熱插拔機械鍵盤",
+      "buyingTip": "敲擊手感軟彈且支援三模與熱插拔，是追求性價比與手感玩家的好選擇。",
+      "msrp_twd": 2090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "具備 Gasket 結構與五層降噪手感優秀",
+        "支援熱插拔與三模無線功能"
+      ],
+      "cons": [
+        "品牌辨識度與設計較為大眾化",
+        "燈光效果表現中規中矩"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nuphy-halo75-v2",
+      "categoryId": "keyboards",
+      "brand": "Nuphy",
+      "model": "Halo75 V2",
+      "name": "Nuphy Halo75 V2 三模機械鍵盤粉綠色",
+      "tagline": "支援 QMK/VIA 自訂與旗艦手感的 75% 三模機械鍵盤",
+      "buyingTip": "高度可自訂性與精緻外觀，搭配自研軸體，是客製化鍵盤入門首選。",
+      "msrp_twd": 4290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "支援 QMK/VIA 開源改鍵自由度極高",
+        "外觀質感極佳並配備獨特燈效環"
+      ],
+      "cons": [
+        "價格略高於一般量產鍵盤",
+        "重量較重攜帶較不便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "razer-huntsman-v3-he-tkl",
+      "categoryId": "keyboards",
+      "brand": "Razer 雷蛇",
+      "model": "Huntsman V3 HE TKL",
+      "name": "RAZER 雷蛇 獵魂光蛛 Huntsman V3 HE TKL 8K 電競機械鍵盤",
+      "tagline": "搭載霍爾效應磁性開關與 8000Hz 超輪詢的頂級電競鍵盤",
+      "buyingTip": "專為頂級電競選手打造，具備可調整驅動點的磁軸與極速反應。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "磁軸 (Rapid Trigger)",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "霍爾效應磁軸支援精準調整驅動點",
+        "8000 Hz 超輪詢反應速度極快"
+      ],
+      "cons": [
+        "僅支援有線連接缺乏無線機能",
+        "價格偏高且定位偏向硬核電競"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-98",
+      "categoryId": "keyboards",
+      "brand": "無品牌",
+      "model": "98配列有線鍵盤",
+      "name": "辦公鍵盤 電競遊戲鍵盤 全鍵無衝 游戲鍵盤 電腦 機械鍵盤 有線鍵盤 98配列 熱插拔軸",
+      "tagline": "高CP值 98 配列有線機械鍵盤，支援全鍵熱插拔與鍵線分離設計。",
+      "buyingTip": "尋找經濟實惠且具備熱插拔功能之入門機械鍵盤的好選擇。",
+      "msrp_twd": 2747,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": true,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "支援全鍵可熱插拔，方便更換喜愛軸體",
+        "採用雙色注塑 PBT 鍵帽，耐磨防油"
+      ],
+      "cons": [
+        "僅支援有線連接，缺乏無線功能",
+        "品牌知名度較低，保固資訊需確認"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "logitech-g-pro-x",
+      "categoryId": "keyboards",
+      "brand": "Logitech 羅技",
+      "model": "G PRO X",
+      "name": "Logitech 羅技 G PRO X 藍牙機械式 TKL鍵盤 時尚黑",
+      "tagline": "專為電競選手打造的無數字鍵精巧 TKL 機械鍵盤。",
+      "buyingTip": "適合桌面空間有限或需要便攜性的專業玩家。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": null,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "先進的 LIGHTSPEED 無線技術提供極低延遲",
+        "無數字鍵台設計讓滑鼠移動空間更大"
+      ],
+      "cons": [
+        "價格相對偏高",
+        "無獨立數字鍵，文書處理較不便"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "corsair-galleon-100",
+      "categoryId": "keyboards",
+      "brand": "CORSAIR 海盜船",
+      "model": "GALLEON 100",
+      "name": "CORSAIR 海盜船 GALLEON 100 機械鍵盤 紫軸 SD多媒體控制 5吋LCD",
+      "tagline": "整合 5 吋 LCD 螢幕與 Stream Deck 界面的頂級電競機械鍵盤。",
+      "buyingTip": "適合實況主、重度多媒體玩家及追求極致功能擴充的使用者。",
+      "msrp_twd": 8211,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": null,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "內置 Stream Deck 界面與 5 吋 LCD 螢幕完全自訂",
+        "墊片安裝以及 6 層消音阻尼帶來優秀手感"
+      ],
+      "cons": [
+        "體積較大且價格昂貴",
+        "僅支援有線連接"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "asus-rog-strix-morph-96",
+      "categoryId": "keyboards",
+      "brand": "ASUS ROG",
+      "model": "ROG STRIX MORPH 96",
+      "name": "ASUS ROG 華碩 ROG STRIX MORPH 96 影之刃零聯名款三模連線無線電競鍵盤",
+      "tagline": "影之刃零限定聯名設計，具備三模連線與熱插拔的 ROG 電競鍵盤。",
+      "buyingTip": "ROG 粉絲與追求獨特聯名外觀電競玩家的夢幻逸品。",
+      "msrp_twd": 5490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "獨家影之刃零限定版外觀設計",
+        "搭載 ROG NX V2 機械軸並支援熱插拔"
+      ],
+      "cons": [
+        "聯名限量款價格較高",
+        "96 配列需要短暫適應期"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "ducky-ok-he-98",
+      "categoryId": "keyboards",
+      "brand": "Ducky 創傑",
+      "model": "OK-HE 98",
+      "name": "Ducky 創傑 OK-HE 98 機械式鍵盤 海木磁軸",
+      "tagline": "搭載海木磁軸與 8K 輪詢率的急速觸發電競鍵盤。",
+      "buyingTip": "FPS 射擊遊戲玩家追求 Rapid Trigger 快速觸發功能的絕佳選擇。",
+      "msrp_twd": 3690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "磁軸 (Rapid Trigger)",
+        "wireless_tri_mode": false,
+        "hot_swappable": null,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "具備 Rapid Trigger 即時重置功能",
+        "Gasket 結構搭配五層消音配置，敲擊手感扎實"
+      ],
+      "cons": [
+        "磁軸特性不適合偏好段落感的使用者",
+        "無無線連線功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "nuphy-halo96-v2-io",
+      "categoryId": "keyboards",
+      "brand": "Nuphy",
+      "model": "Halo96 V2 IO",
+      "name": "Nuphy Halo96 V2 IO 三模機械鍵盤 RGB Mac適用",
+      "tagline": "兼具高顏值 RGB 燈效與 Mac 原生相容性的三模機械鍵盤。",
+      "buyingTip": "適合使用 Mac 系統且重視鍵盤外觀與敲擊手感的質感辦公族。",
+      "msrp_twd": 4290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "原生支援 Mac 鍵位切換",
+        "三模無線連接搭配炫麗 RGB 燈效"
+      ],
+      "cons": [
+        "水貨或代理商管道價格可能波動",
+        "重量稍重較不便攜帶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "razer-huntsman-v3-pro-low-profile-tkl",
+      "categoryId": "keyboards",
+      "brand": "Razer 雷蛇",
+      "model": "Huntsman V3 Pro Low-profile TKL",
+      "name": "RAZER 雷蛇 Huntsman V3 Pro Low-profile TKL 8K 機械式鍵盤",
+      "tagline": "搭載類比式光軸與可調觸發距離的旗艦級競速矮軸鍵盤",
+      "buyingTip": "適合追求極致反應速度與競技表現的玩家，採用英文鍵帽需留意。",
+      "msrp_twd": 8290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "磁軸 (Rapid Trigger)",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "0.1至4.0公釐可調整觸發距離",
+        "具備8K輪詢率與專用控制旋鈕"
+      ],
+      "cons": [
+        "僅有線連接且無無線功能",
+        "價格帶偏高且為英文鍵帽"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g-pro-v2",
+      "categoryId": "keyboards",
+      "brand": "Logitech G 羅技",
+      "model": "G PRO V2",
+      "name": "Logitech G 羅技 G PRO 職業級競技機械式電競鍵盤(青軸V2)",
+      "tagline": "無數字鍵精簡設計，專為頂尖電競選手打造的職業級競技鍵盤",
+      "buyingTip": "青軸敲擊感明確清脆，適合重視桌面空間與經典段落感的玩家。",
+      "msrp_twd": 3690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "TKL無數字鍵設計擴大滑鼠操作空間",
+        "羅技G系列知名職業級耐用穩定"
+      ],
+      "cons": [
+        "僅有線連接不支援無線",
+        "青軸敲擊聲較大不適合辦公環境"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "corsair-vanguard-air99",
+      "categoryId": "keyboards",
+      "brand": "CORSAIR 海盜船",
+      "model": "Vanguard Air99",
+      "name": "CORSAIR 海盜船 VANGUARD AIR99 先鋒者 無線電競鍵盤",
+      "tagline": "結合Gasket結構與5層消音設計的頂規無線矮軸鍵盤",
+      "buyingTip": "喜愛矮軸手感並追求極致靜音與自定義動畫顯示的玩家首選。",
+      "msrp_twd": 7990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "矮軸機械",
+        "wireless_tri_mode": true,
+        "hot_swappable": false,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "Gasket結構搭配5層消音手感舒適",
+        "支援8k輪詢率與自定義圖像動畫"
+      ],
+      "cons": [
+        "售價偏高",
+        "全尺寸體積較大佔用桌面"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-falchion-rx-low-profile",
+      "categoryId": "keyboards",
+      "brand": "ASUS ROG",
+      "model": "Falchion RX Low-Profile",
+      "name": "ASUS ROG 華碩 Falchion RX 65%矮軸機械式鍵盤",
+      "tagline": "SpeedNova 無線技術加持的 65% 精巧 ROG 旗艦矮軸鍵盤",
+      "buyingTip": "適合追求極簡桌面、Mac/Windows 雙修且需要高效無線連接的使用者。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "60% / 65% 精簡",
+        "switch_type": "矮軸機械",
+        "wireless_tri_mode": true,
+        "hot_swappable": false,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "預潤RX軸體敲擊穩定無晃動",
+        "支援三模連線與原生MacOS切換"
+      ],
+      "cons": [
+        "65%配列缺少部分獨立功能鍵",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ducky-ok-m-75",
+      "categoryId": "keyboards",
+      "brand": "Ducky 創傑",
+      "model": "OK-M-75",
+      "name": "Ducky 創傑 OK-M-75 機械式鍵盤",
+      "tagline": "具備三模連線與熱插拔軸體的高CP值 75% 機械鍵盤",
+      "buyingTip": "適合想要隨心更換軸體手感、喜愛 75% 緊湊配列與多模連線的入門玩家。",
+      "msrp_twd": 2090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": null
+      },
+      "pros": [
+        "支援三模連線無縫切換",
+        "支援熱插拔軸座方便客製手感"
+      ],
+      "cons": [
+        "RGB光效相對低調內斂",
+        "品牌驅動軟體學習曲線稍陡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-mx-keys-mini",
+      "categoryId": "keyboards",
+      "brand": "Logitech 羅技",
+      "model": "MX Keys Mini",
+      "name": "Logitech 羅技 MX Keys Mini 智能無線鍵盤",
+      "tagline": "微凹鍵帽與智能照明的頂級辦公剪刀腳精簡鍵盤",
+      "buyingTip": "追求極致靜音、經常攜帶外出或辦公桌空間有限的白領與創作者首選。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/keyboards/mx-keys-mini/gallery/cht/mx-keys-mini-top-graphite-cht.png",
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "60% / 65% 精簡",
+        "switch_type": "薄膜／剪刀腳",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "微凹鍵帽打感舒適且具備智能背光",
+        "精簡尺寸節省空間且多裝置切換流暢"
+      ],
+      "cons": [
+        "不支援軸體熱插拔與機械軸手感",
+        "價格以薄膜鍵盤來說偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/mx-keys-mini"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "quality-wireless-keyboard",
+      "categoryId": "keyboards",
+      "brand": "Quality 聚家",
+      "model": "Wireless Keyboard",
+      "name": "【Quality 聚家】注音鍵盤 繁體無線鍵盤 無線鍵盤帶鼠標 注音無線鍵鼠套裝",
+      "tagline": "高CP值的注音無線鍵鼠組合，辦公文書好幫手",
+      "buyingTip": "適合日常文書處理與預算有限的入門使用者。",
+      "msrp_twd": 1570,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "薄膜／剪刀腳",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "2.4G 隨插即用免驅動",
+        "輕薄靜音設計打字不吵雜"
+      ],
+      "cons": [
+        "薄膜手感較無回饋感",
+        "無背光設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-g316-x-98",
+      "categoryId": "keyboards",
+      "brand": "Logitech G 羅技",
+      "model": "G316 X 98",
+      "name": "Logitech 羅技 G316 X 98 8K 有線機械電競鍵盤 線性軸",
+      "tagline": "極速 8kHz 回報速率的高效能電競機械鍵盤",
+      "buyingTip": "適合追求極低延遲與高效能的硬派遊戲玩家。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "75% / 80% TKL",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "具備點矩陣 LED 顯示器",
+        "8 kHz 超高回報速率"
+      ],
+      "cons": [
+        "僅支援有線連接",
+        "無無線模式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "corsair-vanguard",
+      "categoryId": "keyboards",
+      "brand": "CORSAIR 海盜船",
+      "model": "Vanguard",
+      "name": "CORSAIR 海盜船 VANGUARD 先鋒者 無線電競鍵盤",
+      "tagline": "頂規無線電競機械鍵盤，搭載 LCD 螢幕與多層消音結構",
+      "buyingTip": "預算充足且追求全方位旗艦功能的電競玩家首選。",
+      "msrp_twd": 5490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": true,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "4層消音結構提供優秀打字音",
+        "具備6顆專屬G鍵與LCD螢幕"
+      ],
+      "cons": [
+        "價格較高昂",
+        "體積偏重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-k3-rgb",
+      "categoryId": "keyboards",
+      "brand": "ASUS 華碩",
+      "model": "K3 RGB",
+      "name": "ASUS 華碩 K3 RGB 機械式鍵盤",
+      "tagline": "耐用可靠的 RGB 機械式電競鍵盤",
+      "buyingTip": "適合尋找穩定耐用、具備巨集錄製功能的入門玩家。",
+      "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "傳統機械軸",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "軸體壽命達 5000 萬次",
+        "支援 100% 防鬼鍵與 NKRO"
+      ],
+      "cons": [
+        "僅有線連接",
+        "無無線藍牙功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ducky-ok-he-65",
+      "categoryId": "keyboards",
+      "brand": "Ducky 創傑",
+      "model": "OK-HE 65",
+      "name": "Ducky 創傑 OK-HE 65 機械式鍵盤 海木磁軸",
+      "tagline": "具備 Rapid Trigger 磁軸技術的 65% 精簡電競鍵盤",
+      "buyingTip": "FPS 玩家追求急停與快速觸發反應的利器。",
+      "msrp_twd": 2590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "60% / 65% 精簡",
+        "switch_type": "磁軸 (Rapid Trigger)",
+        "wireless_tri_mode": false,
+        "hot_swappable": true,
+        "mac_layout_support": false
+      },
+      "pros": [
+        "海木磁軸支援快速觸發與可調行程",
+        "Gasket 結構搭配五層降噪"
+      ],
+      "cons": [
+        "65% 配列缺少獨立功能鍵",
+        "僅支援有線模式"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nuphy-air65-v3",
+      "categoryId": "keyboards",
+      "brand": "Nuphy",
+      "model": "Air65 V3",
+      "name": "Nuphy Air65 V3 矮軸 三模機械鍵盤 Mac適用 熱插拔",
+      "tagline": "極致纖薄的 Mac 風格三模無線矮軸機械鍵盤",
+      "buyingTip": "非常適合 Mac 使用者與追求可攜帶性的行動辦公族。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "60% / 65% 精簡",
+        "switch_type": "矮軸機械",
+        "wireless_tri_mode": true,
+        "hot_swappable": true,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "支援無線三模與熱插拔矮軸",
+        "完美相容 Mac 鍵位並支援 QMK 改鍵"
+      ],
+      "cons": [
+        "矮軸鍵程較短需適應",
+        "價格稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "logitech-mx-keys-s",
+      "categoryId": "keyboards",
+      "brand": "Logitech 羅技",
+      "model": "MX Keys S",
+      "name": "Logitech 羅技 MX Keys S 無線智能鍵盤 珍珠白",
+      "tagline": "高階辦公首選，具備智慧照明與舒適敲擊感的無線鍵盤",
+      "buyingTip": "辦公室文書工作者、多工處理與長時間打字者的最佳投資。",
+      "msrp_twd": 2990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/keyboards/mx-keys-s/product-gallery/graphite/mx-keys-s-keyboard-top-view-graphite-cht.png",
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "layout": "100% 全尺寸",
+        "switch_type": "薄膜／剪刀腳",
+        "wireless_tri_mode": false,
+        "hot_swappable": false,
+        "mac_layout_support": true
+      },
+      "pros": [
+        "智慧背光照明與 USB-C 快速充電",
+        "球面凹型按鍵貼合指腹，打字手感極佳"
+      ],
+      "cons": [
+        "不支援軸體更換",
+        "無 2.4G 藍牙以外的有線傳輸選項（僅充電用）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": "https://www.logitech.com/zh-tw/shop/p/mx-keys-s"
       },
       "sources": [
         "台灣電商公開規格",

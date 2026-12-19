@@ -1,6 +1,6 @@
 {
   "categoryId": "washing-machines",
-  "lastUpdated": "2026-12-20T03:54:43+08:00",
+  "lastUpdated": "2026-12-20T07:05:22+08:00",
   "products": [
     {
       "id": "lg-wd-s15tbd",
@@ -1581,17 +1581,17 @@
       "id": "toshiba-twd-t35bp160mwta-mg",
       "categoryId": "washing-machines",
       "brand": "Toshiba 東芝",
-      "model": "TWD-T35BP160MWTA-MG",
-      "name": "TOSHIBA 東芝 15公斤變頻洗脫烘滾筒黑色洗衣機",
-      "tagline": "大容量洗脫烘一體，時尚尊爵黑外觀，滿足大家庭日常洗衣需求。",
-      "buyingTip": "大容量設計，適合衣物較多的家庭，購買前請先確認擺放空間尺寸。",
-      "msrp_twd": 29867,
+      "model": "TWD-T35BP160MWTA(MG)",
+      "name": "TOSHIBA 東芝 15kg變頻洗脫烘滾筒洗衣機",
+      "tagline": "15kg大容量洗脫烘，結合 Ag+ 銀離子除菌與衣物留香科技，呵護全家衣物。",
+      "buyingTip": "適合需要大容量洗脫烘且重視除菌與香氛體驗的中大型家庭。",
+      "msrp_twd": 29900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -1603,12 +1603,12 @@
         "wifi_app_control": null
       },
       "pros": [
-        "15公斤大容量洗滌",
-        "洗脫烘一體節省曬衣空間"
+        "具備 AROMA+ 衣物留香科技",
+        "搭載 Ag+ 銀離子高效除菌功能"
       ],
       "cons": [
-        "機身尺寸較大需預留安裝空間",
-        "部分進階智慧功能未詳列"
+        "烘衣容量規格未明確標示",
+        "未具備洗劑自動投入功能"
       ],
       "links": {
         "shopee": null,
@@ -1618,8 +1618,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2256,11 +2255,11 @@
       "id": "toshiba-twd-t33b135uwta-ws",
       "categoryId": "washing-machines",
       "brand": "Toshiba 東芝",
-      "model": "TWD-T33B135UWTA-WS",
-      "name": "TOSHIBA 東芝 12.5公斤變頻洗脫烘滾筒洗衣機 TWD-T33B135UWTA-WS",
-      "tagline": "12.5公斤洗脫烘容量，滿足小家庭全方位日常洗衣與烘乾需求。",
-      "buyingTip": "支援洗脫烘一體，適合陽台空間有限或不想額外添購乾衣機的使用者。",
-      "msrp_twd": 20802,
+      "model": "TWD-T33B135UWTA(WS)",
+      "name": "TOSHIBA 東芝 12.5kg變頻洗脫烘滾筒洗衣機",
+      "tagline": "12.5kg洗脫烘，支援 APP 智慧遠端操控與沖浪洗淨 2.0，科技便利再升級。",
+      "buyingTip": "支援遠端操控，適合忙碌上班族隨時掌握洗衣進度。",
+      "msrp_twd": 20900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
@@ -2275,15 +2274,15 @@
         "dry_kg": null,
         "heat_pump_drying": false,
         "auto_dosing": false,
-        "wifi_app_control": false
+        "wifi_app_control": true
       },
       "pros": [
-        "具備洗脫烘功能，節省曬衣空間與時間",
-        "價格親民，具備高效洗脫烘的實惠選擇"
+        "支援 APP 智慧遠端操控",
+        "升級沖浪洗淨 2.0 與留香科技"
       ],
       "cons": [
-        "烘衣容量與規格細節未完全標示需進一步確認",
-        "不支援智慧聯網遠端控制功能"
+        "烘衣容量規格未明確標示",
+        "容量較小不適合特大型寢具清洗"
       ],
       "links": {
         "shopee": null,
@@ -2293,8 +2292,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {

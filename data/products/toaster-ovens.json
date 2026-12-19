@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-20T03:53:56+08:00",
+  "lastUpdated": "2026-12-20T07:04:30+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -2372,6 +2372,94 @@
       },
       "sources": [
         "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "item-jk-714",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "JK-714",
+      "name": "JINKON 晶工牌 14L鏡面直立式溫控電烤箱",
+      "tagline": "直立式美型設計，多段溫度選擇輕鬆上手",
+      "buyingTip": "直立式造型省空間，適合小家庭及租屋族烘烤日常料理。",
+      "msrp_twd": 1980,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 14,
+        "steam_function": false,
+        "max_temp_c": 230
+      },
+      "pros": [
+        "直立式設計不佔廚房檯面空間",
+        "70至230度多段溫度選擇，操作直覺"
+      ],
+      "cons": [
+        "容量14L較小，無法放入大型全雞",
+        "非高階蒸氣或瞬熱技術，預熱需時"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "jinkon-jk-16l",
+      "categoryId": "toaster-ovens",
+      "brand": "JINKON 晶工牌",
+      "model": "JK-16L",
+      "name": "JINKON 晶工牌 16L多功能蒸氣氣炸烤箱",
+      "tagline": "頂部注水蒸氣機能，打造外酥內嫩完美口感",
+      "buyingTip": "具備蒸氣與氣炸雙重功能，16L容量適合小家庭使用。",
+      "msrp_twd": 2680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 16,
+        "steam_function": true,
+        "max_temp_c": null
+      },
+      "pros": [
+        "頂部可注水蒸氣功能，料理口感更升級",
+        "結合蒸氣、氣炸與烤箱多功能於一身"
+      ],
+      "cons": [
+        "最高設定溫度原廠未明確標示",
+        "體積雖小但桌面擺放仍需預留散熱空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

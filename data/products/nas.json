@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-20T03:54:57+08:00",
+  "lastUpdated": "2026-12-20T07:06:00+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -2874,6 +2874,51 @@
       "cons": [
         "價格較高，適合進階專業用戶",
         "體積與運作音量相對較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds1823xs",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS1823xs+",
+      "name": "Synology 群暉 DS1823xs+ 8-Bay 企業級網路儲存伺服器",
+      "tagline": "高效能 8-bay 桌上型 NAS，專為企業備份與虛擬化應用打造",
+      "buyingTip": "適合需要強大效能與擴充能力的中大型企業或工作室。",
+      "msrp_twd": 113288,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "drive_bays": 8,
+        "lan_speed_gbps": 10,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "具備 8 個硬碟槽，支援極大儲存容量",
+        "內建高效能 10GbE 網路連接能力"
+      ],
+      "cons": [
+        "機身較大且運轉時有一定噪音",
+        "價格定位偏向企業級，門檻較高"
       ],
       "links": {
         "shopee": null,

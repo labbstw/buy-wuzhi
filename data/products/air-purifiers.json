@@ -1,6 +1,6 @@
 {
   "categoryId": "air-purifiers",
-  "lastUpdated": "2026-12-19T13:18:10+08:00",
+  "lastUpdated": "2026-12-20T07:11:02+08:00",
   "products": [
     {
       "id": "lg-as651dss0",
@@ -215,16 +215,16 @@
       "categoryId": "air-purifiers",
       "brand": "Dyson 戴森",
       "model": "BP04",
-      "name": "Dyson 戴森 Purifier Big+Quiet 強效極靜甲醛偵測空氣清淨機",
-      "tagline": "戴森最寧靜且效能最強勁的大空間空氣清淨機",
-      "buyingTip": "適合追求極致靜音、大空間以及甲醛偵測需求的高階消費者。",
+      "name": "Dyson 戴森 Purifier Big+Quiet 強效極靜甲醛偵測空氣清淨機 普魯士藍及金色BP04",
+      "tagline": "Dyson最寧靜且效能最強勁的空氣清淨機，全機密封過濾系統",
+      "buyingTip": "適合大坪數空間或對靜音與甲醛分解有極高要求的頂級家庭。",
       "msrp_twd": 27900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -242,12 +242,12 @@
         "warranty_years": 2
       },
       "pros": [
-        "全機密封過濾系統，有效捕捉污染物",
-        "大空間運轉安靜且風量強勁"
+        "全機密封 HEPA 13 級過濾系統，有效捕捉並鎖住污染物",
+        "強效極靜設計，大風量運轉依然保持低噪音"
       ],
       "cons": [
-        "價格昂貴",
-        "機身尺寸偏大"
+        "機身售價高昂，佔用空間較大",
+        "官方耗材更換成本相對較高"
       ],
       "links": {
         "shopee": null,
@@ -2300,15 +2300,15 @@
       "brand": "Blueair",
       "model": "SP3i",
       "name": "Blueair Blue Signature空氣清淨機SP3i-晨曙灰M",
-      "tagline": "360度環繞氣流與7層高效濾淨，大空間淨化首選。",
-      "buyingTip": "適合15-26坪大坪數客廳或開放式空間使用。",
+      "tagline": "乾淨空氣零死角，360º環繞氣流技術與7層高效濾淨",
+      "buyingTip": "大坪數空間首選，具備智慧氣環技術即時掌握空氣品質。",
       "msrp_twd": 14990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -2316,22 +2316,22 @@
         "cadr_m3h": null,
         "applicable_ping": 20,
         "hepa_filter": true,
-        "hepa_grade": "True HEPA",
+        "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": false,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
+        "noise_db_min": 20,
         "weight_kg": null,
         "warranty_years": 2
       },
       "pros": [
-        "360度環繞氣流技術，零死角淨化",
-        "7層高效濾淨搭配智能氣環技術"
+        "360度環繞氣流技術",
+        "適用大坪數，淨化效率高"
       ],
       "cons": [
-        "機身尺寸與重量較大",
-        "售價與耗材成本相對較高"
+        "機身售價較高",
+        "體積相對龐大"
       ],
       "links": {
         "shopee": null,
@@ -2707,16 +2707,16 @@
       "categoryId": "air-purifiers",
       "brand": "Dyson 戴森",
       "model": "TP11",
-      "name": "Dyson 戴森 Purifier Cool 二合一涼風智能空氣清淨機",
-      "tagline": "清淨涼風二合一，即時感測並在LCD上顯示空氣品質",
-      "buyingTip": "結合風扇與清淨機功能，適合四季使用且不佔空間。",
+      "name": "Dyson 戴森 Purifier Cool 二合一涼風智能空氣清淨機 TP11 黑色",
+      "tagline": "結合涼風與空氣清淨，智慧感應即時診斷汙染物",
+      "buyingTip": "適合夏季需要循環涼風且重視外型設計與智慧監控的使用者。",
       "msrp_twd": 12900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-19",
@@ -2724,7 +2724,7 @@
         "cadr_m3h": null,
         "applicable_ping": null,
         "hepa_filter": true,
-        "hepa_grade": "H13 HEPA",
+        "hepa_grade": "True HEPA",
         "activated_carbon": true,
         "pet_mode": false,
         "wifi_app_control": true,
@@ -2734,12 +2734,12 @@
         "warranty_years": 2
       },
       "pros": [
-        "具備清淨與涼風扇雙重功能",
-        "LCD螢幕即時顯示PM2.5與PM10檢測結果"
+        "清淨與涼風二合一功能，節省空間",
+        "具備LCD螢幕與多重感應器即時顯示空氣品質"
       ],
       "cons": [
-        "無暖風功能",
-        "高速運轉時風切聲較明顯"
+        "原廠未直接標示CADR與適用坪數數值",
+        "高風速運轉時音量較明顯"
       ],
       "links": {
         "shopee": null,
@@ -2809,16 +2809,16 @@
       "categoryId": "air-purifiers",
       "brand": "Blueair",
       "model": "T10i",
-      "name": "Blueair ComfortPure 智能三合一涼暖空氣清淨機",
-      "tagline": "強效淨化結合即開即暖，智慧調節守護9坪舒適空間",
-      "buyingTip": "整合清淨、涼風、暖風三合一功能，適合四季溫控需求。",
+      "name": "Blueair ComfortPure智能三合一涼暖空氣清淨機 T10i",
+      "tagline": "強效淨化與高效輸出，即開即暖智慧調節無聲守護",
+      "buyingTip": "結合空氣清淨與冷暖風功能，適合空間有限且希望一機多用的消費者。",
       "msrp_twd": 20990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
@@ -2836,12 +2836,12 @@
         "warranty_years": 2
       },
       "pros": [
-        "三合一功能支援涼暖與清淨",
-        "智慧調節運轉靜音守護"
+        "結合清淨、涼風、暖風三合一功能",
+        "支援智慧調節與App遠端控制"
       ],
       "cons": [
-        "官方售價較高",
-        "適用坪數有限"
+        "價格帶偏高",
+        "適用坪數相對有限（最大9坪）"
       ],
       "links": {
         "shopee": null,
@@ -2851,8 +2851,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h",
+        "品牌官方規格"
       ]
     },
     {
@@ -2860,39 +2860,39 @@
       "categoryId": "air-purifiers",
       "brand": "Honeywell 霍尼韋爾",
       "model": "X560",
-      "name": "Honeywell X560 航太級UVC殺菌空氣清淨機",
-      "tagline": "航太級UVC殺菌搭配HiSiv專利濾網，高效對應12-24坪大空間",
-      "buyingTip": "針對大坪數與病菌過敏原高度重視的家庭設計。",
+      "name": "Honeywell X560航太級UVC殺菌空氣清淨機 (適用12-24坪)",
+      "tagline": "太空機規格，搭載 UVC 燈光速滅菌與 HiSiv 分解甲醛專利。",
+      "buyingTip": "適合大坪數客廳或重視醫療級殺菌效果的家庭。",
       "msrp_twd": 19911,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": 24,
+        "applicable_ping": 18,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
         "pet_mode": false,
-        "wifi_app_control": true,
+        "wifi_app_control": false,
         "pm25_display": true,
         "noise_db_min": null,
         "weight_kg": null,
-        "warranty_years": 2
+        "warranty_years": 1
       },
       "pros": [
-        "UVC燈光速滅菌與專利分解甲醛濾網",
-        "大坪數適用（最大24坪）"
+        "紫外線 UVC 燈光速滅菌，有效對抗多種病菌",
+        "HiSiv 專利濾網可有效分解甲醛"
       ],
       "cons": [
-        "機身單價與耗材成本較高",
-        "體積較大需預留擺放空間"
+        "機身較大較重",
+        "未搭載 Wi-Fi 遠端 App 控制"
       ],
       "links": {
         "shopee": null,
@@ -3013,39 +3013,39 @@
       "categoryId": "air-purifiers",
       "brand": "Dyson 戴森",
       "model": "HP11",
-      "name": "Dyson 戴森 Purifier Hot+Cool 三合一涼暖智能空氣清淨機 HP11 白色",
-      "tagline": "清淨、暖風、涼風三合一，智能感應及LCD顯示，360度零死角進氣。",
-      "buyingTip": "四季皆宜的多功能機種，適合重視空間利用與冷暖房效果的使用者。",
+      "name": "Dyson 戴森 Purifier Hot+Cool 三合一涼暖智能空氣清淨機 HP11",
+      "tagline": "涼風、暖風與空氣清淨三機一體，智慧感應全方位守護",
+      "buyingTip": "四季皆宜的多功能家電，適合空間有限但需要冷暖風功能的家庭。",
       "msrp_twd": 16900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": null,
+        "applicable_ping": 8,
         "hepa_filter": true,
-        "hepa_grade": "True HEPA",
+        "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
-        "pet_mode": null,
+        "pet_mode": false,
         "wifi_app_control": true,
         "pm25_display": true,
-        "noise_db_min": null,
-        "weight_kg": null,
+        "noise_db_min": 30,
+        "weight_kg": 5.71,
         "warranty_years": 2
       },
       "pros": [
-        "結合清淨機、涼風扇與暖風扇功能",
-        "搭載LCD螢幕即時顯示空氣品質"
+        "集清淨、涼風、暖風於一身",
+        "LCD 螢幕即時顯示空氣品質"
       ],
       "cons": [
-        "價格定位偏高",
-        "暖風全開時耗電量較大"
+        "運轉音量在高效模式下較大",
+        "價格定位偏高"
       ],
       "links": {
         "shopee": null,
@@ -3473,21 +3473,21 @@
       "brand": "Honeywell 霍尼韋爾",
       "model": "X620",
       "name": "Honeywell X620航太級UVC殺菌空氣清淨機",
-      "tagline": "航太級UVC殺菌與專利濾網，強力應對多種病菌",
-      "buyingTip": "適合16至32坪大空間，具備強效殺菌與分解甲醛能力。",
+      "tagline": "航太級UVC殺菌與HiSiv專利濾網，強效分解甲醛與病菌",
+      "buyingTip": "針對大坪數與醫療級除菌需求設計，過濾病菌與異味能力卓越。",
       "msrp_twd": 28111,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
         "cadr_m3h": null,
-        "applicable_ping": 24,
+        "applicable_ping": 32,
         "hepa_filter": true,
         "hepa_grade": "H13 HEPA",
         "activated_carbon": true,
@@ -3499,12 +3499,12 @@
         "warranty_years": 2
       },
       "pros": [
-        "紫外線UVC燈光速滅菌",
-        "HiSiv專利濾網分解甲醛"
+        "適用最大32坪大空間，商用或大宅皆宜",
+        "具備UVC紫外線殺菌與專利分解甲醛技術"
       ],
       "cons": [
-        "機價與耗材成本較高",
-        "運轉時體積與重量較大"
+        "機身價格偏高",
+        "體積較大佔用空間"
       ],
       "links": {
         "shopee": null,
@@ -3727,9 +3727,9 @@
       "categoryId": "air-purifiers",
       "brand": "Dyson 戴森",
       "model": "TP12",
-      "name": "Dyson Purifier Cool De-NOx 甲醛NOx偵測涼風空氣清淨機",
-      "tagline": "雙效合一涼風清淨機，全新富鉀碳濾網可強力分解甲醛與二氧化氮",
-      "buyingTip": "適合重視居家質感、需要涼風扇結合清淨功能的都會家庭。",
+      "name": "Dyson Purifier Cool De-NOx 甲醛NOx偵測涼風空氣清淨機 TP12 鎳金色",
+      "tagline": "清淨涼風二合一，獨家富鉀碳濾網層可濾除二氧化氮與甲醛。",
+      "buyingTip": "適合重視美學、需要涼風功能且有清除甲醛/NOx需求的家庭。",
       "msrp_twd": 20900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3754,12 +3754,781 @@
         "warranty_years": 2
       },
       "pros": [
-        "清淨機與涼風扇二合一，節省收納空間",
-        "專利富鉀碳濾網可有效過濾二氧化氮與甲醛"
+        "結合清淨機與無葉涼風扇功能，節省擺放空間",
+        "具備固態甲醛感應器與全新富鉀碳濾網層"
       ],
       "cons": [
-        "官方售價偏高",
-        "未標示傳統坪數與 CADR 規格"
+        "官方定價較高",
+        "未標示具體 CADR 數值與適用坪數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ac3220-80",
+      "categoryId": "air-purifiers",
+      "brand": "Philips 飛利浦",
+      "model": "AC3220/80",
+      "name": "PHILIPS 飛利浦 除甲醛抗敏奈米級空氣清淨機 AC3220/80",
+      "tagline": "體積精巧效能強悍，除甲醛抗敏超靜音奈米級清淨機",
+      "buyingTip": "適合注重美型與高效除甲醛的家庭，運轉安靜且適用大坪數空間。",
+      "msrp_twd": 18990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": 520,
+        "applicable_ping": 19,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "CADR值高達520，適用19坪大空間",
+        "支援手機APP智能操作與PM2.5數值顯示"
+      ],
+      "cons": [
+        "機身售價較高",
+        "詳細運轉音量規格未完全公開"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sharp-fu-s40t-t",
+      "categoryId": "air-purifiers",
+      "brand": "Sharp 夏普",
+      "model": "FU-S40T-T",
+      "name": "SHARP 夏普 迷你方Purefit雙向速淨空氣清淨機 FU-S40T-T棕",
+      "tagline": "獨家自動除菌離子7000，雙向速淨迷你方型設計",
+      "buyingTip": "適合9坪以下中小空間，搭載夏普招牌自動除菌離子技術。",
+      "msrp_twd": 6990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 9,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": false,
+        "pm25_display": false,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "搭載自動除菌離子7000技術",
+        "造型精緻美觀，適合臥房或小客廳"
+      ],
+      "cons": [
+        "不支援Wi-Fi遠端App控制",
+        "無即時PM2.5數值顯示螢幕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ac0819-80",
+      "categoryId": "air-purifiers",
+      "brand": "Philips 飛利浦",
+      "model": "AC0819/80",
+      "name": "PHILIPS 飛利浦 奈米級濾淨空氣清淨機 AC0819/80",
+      "tagline": "極簡美型高效率，過濾微小至PM0.003汙染物達99.5%",
+      "buyingTip": "適合小坪數房間或臥室使用，體積小巧不佔空間。",
+      "msrp_twd": 5990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": 190,
+        "applicable_ping": 6,
+        "hepa_filter": true,
+        "hepa_grade": "True HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": false,
+        "pm25_display": false,
+        "noise_db_min": 35,
+        "weight_kg": 2.4,
+        "warranty_years": 2
+      },
+      "pros": [
+        "體積小巧，擺放不佔空間",
+        "360度空氣循環高效淨化"
+      ],
+      "cons": [
+        "無 Wi-Fi 遠端控制功能",
+        "適用坪數較小"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-as201pbk0",
+      "categoryId": "air-purifiers",
+      "brand": "LG 樂金",
+      "model": "AS201PBK0",
+      "name": "LG 樂金 Furniture新淨几空氣清淨機 AS201PBK0",
+      "tagline": "美學家具與空氣清淨機的完美結合，兼具無線充電功能",
+      "buyingTip": "適合注重居家美學與多功能合一的現代家庭。",
+      "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 6,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": 21,
+        "weight_kg": 7.1,
+        "warranty_years": 2
+      },
+      "pros": [
+        "桌几造型設計，兼具家具功能",
+        "睡眠模式極安靜僅 21dB"
+      ],
+      "cons": [
+        "CADR 值相對一般直立式清淨機保守",
+        "重量較重不便隨意移動"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sharp-fu-r110t-w",
+      "categoryId": "air-purifiers",
+      "brand": "Sharp 夏普",
+      "model": "FU-R110T-W",
+      "name": "SHARP 夏普 超淨領域Max 高效除甲醛空氣清淨機 FU-R110T-W",
+      "tagline": "超大30坪使用面積，雙濾網10年過濾效能搭配高CADR值",
+      "buyingTip": "商辦空間或超大坪數客廳的最佳防護選擇。",
+      "msrp_twd": 17900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": 700,
+        "applicable_ping": 30,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": false,
+        "pm25_display": true,
+        "noise_db_min": 25,
+        "weight_kg": 11.0,
+        "warranty_years": 1
+      },
+      "pros": [
+        "超高 CADR 值 700m³/h",
+        "濾網壽命長達 10 年"
+      ],
+      "cons": [
+        "機身體積與重量皆偏大",
+        "缺少 App 遠端操控支援"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "honeywell-hpa5350wtwv1",
+      "categoryId": "air-purifiers",
+      "brand": "Honeywell 霍尼韋爾",
+      "model": "HPA5350WTWV1",
+      "name": "Honeywell 淨味空氣清淨機 HPA5350WTWV1 (適用14-28坪 小淨)",
+      "tagline": "高效濾淨大坪數首選，自動監測空氣品質並調整運轉模式",
+      "buyingTip": "適合大坪數客廳或開放式空間，追求高效過濾流感病毒與異味者選購。",
+      "msrp_twd": 10990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 28,
+        "hepa_filter": true,
+        "hepa_grade": "True HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": false,
+        "pm25_display": false,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "適用14至28坪大坪數空間",
+        "有效過濾A型流感達99.99%"
+      ],
+      "cons": [
+        "未具備App遠端控制功能",
+        "體積較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h",
+        "品牌官方規格"
+      ]
+    },
+    {
+      "id": "philips-ac2936",
+      "categoryId": "air-purifiers",
+      "brand": "Philips 飛利浦",
+      "model": "AC2936",
+      "name": "PHILIPS 飛利浦 奈米級空氣清淨機-360度高效過濾 (AC2936)",
+      "tagline": "360度空氣循環高效淨化，過濾極小汙染物達99.997%",
+      "buyingTip": "適合注重細微懸浮微粒與360度全方位淨化的家庭使用者。",
+      "msrp_twd": 7999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": 360,
+        "applicable_ping": 17,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "具備360度環形進氣與高效CADR 360",
+        "可過濾小至PM0.003汙染物"
+      ],
+      "cons": [
+        "原廠定價略高於一般入門機型",
+        "耗材更換成本需納入考量"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h",
+        "品牌官方規格"
+      ]
+    },
+    {
+      "id": "honeywell-hpa5250wtwv1",
+      "categoryId": "air-purifiers",
+      "brand": "Honeywell 霍尼韋爾",
+      "model": "HPA5250WTWV1",
+      "name": "Honeywell 淨味空氣清淨機 HPA5250WTWV1 (適用10-20坪 小淨)",
+      "tagline": "高效濾淨x異味淨化一機搞定，有效過濾A型流感達99.99%",
+      "buyingTip": "適合10至20坪的中大型客廳，兼具強效除臭與流感病毒防護。",
+      "msrp_twd": 6999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 15,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": false,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "適用 10-20 坪中大型空間，性價比極高",
+        "具備自動監測空氣品質並調整運轉模式功能"
+      ],
+      "cons": [
+        "無智慧型手機 App 遠端控制功能",
+        "高速運轉時風切聲較明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "coway-ap-2023k",
+      "categoryId": "air-purifiers",
+      "brand": "Coway",
+      "model": "AP-2023K",
+      "name": "Coway 15-25坪 Noble 4D美學空氣清淨機 AP-2023K",
+      "tagline": "4D清淨四面進風淨化無死角，App連接實時監控空氣品質",
+      "buyingTip": "適合大坪數開放空間，外型美觀且具備全方位四面進風效能。",
+      "msrp_twd": 29800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 20,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "4D 四面進風設計，大坪數淨化無死角",
+        "極具質感的百搭居家美學設計"
+      ],
+      "cons": [
+        "機身單價較高",
+        "體積偏大需要足夠擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sharp-fp-s90t-w",
+      "categoryId": "air-purifiers",
+      "brand": "Sharp 夏普",
+      "model": "FP-S90T-W",
+      "name": "SHARP 夏普 淨大方 Purefit AIoT空氣美學機空氣清淨機 FP-S90T-W(奶油白)",
+      "tagline": "體積縮減淨化力提升，美型與高效兼具的 AIoT 空氣美學機",
+      "buyingTip": "適合27坪內大空間客廳，具備 AIoT 遠端操控與高效除塵。",
+      "msrp_twd": 16900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 27,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "適用坪數達27坪，大空間淨化能力強",
+        "體積較前代縮減30%，節省擺放空間",
+        "支援 AIoT 智慧遠端控制"
+      ],
+      "cons": [
+        "機身重量與詳細CADR未完全標示",
+        "定價稍高，需考量預算"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ac3033-86",
+      "categoryId": "air-purifiers",
+      "brand": "Philips 飛利浦",
+      "model": "AC3033/86",
+      "name": "PHILIPS 飛利浦 升級版-奈米級空氣清淨機-360度高效過濾 (AC3033/86)",
+      "tagline": "360度立體循環高效淨化，過濾微粒極致安心",
+      "buyingTip": "重視極細懸浮微粒與360度無死角循環的家庭首選。",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": 460,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "True HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "360度空氣循環高效淨化",
+        "可過濾小至 PM0.003 汙染物達 99.997%",
+        "CADR 值達 460 m³/h"
+      ],
+      "cons": [
+        "原廠建議適用坪數未明確標示",
+        "耗材替換成本較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "blueair-3450i-3250i",
+      "categoryId": "air-purifiers",
+      "brand": "Blueair",
+      "model": "3450i+3250i",
+      "name": "Blueair BlueMax智能wifi空氣清淨機 29坪+12坪獨家組(3450i+3250i)",
+      "tagline": "北歐美學輕巧靜音，雙機組合滿足全屋淨化需求",
+      "buyingTip": "適合有多房需求、重視北歐設計與靜音表現的家庭。",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 29,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "獨家雙機組一次搞定大空間與小房間",
+        "配備 HEPASilent 技術與微粒活性碳複合濾網",
+        "支援智慧聯網遠端操控"
+      ],
+      "cons": [
+        "組合包形式購買需注意擺放空間分配",
+        "單機詳細規格數據較分散"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lg-fs151pcj0",
+      "categoryId": "air-purifiers",
+      "brand": "LG 樂金",
+      "model": "FS151PCJ0",
+      "name": "LG 樂金 PuriCare AeroTower Hit 風革機三合一涼暖系列清淨機(經典版)",
+      "tagline": "結合涼暖風與空氣清淨，極致靜音的美學風革機",
+      "buyingTip": "適合希望兼具循環扇、暖風機與空氣清淨功能的現代小宅。",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": null,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "三合一功能：涼風、暖風、空氣清淨",
+        "極致靜音設計，打造舒適居家環境",
+        "時尚奶茶棕外觀，融入質感裝潢"
+      ],
+      "cons": [
+        "定價較純清淨機高",
+        "適用坪數未明確標示於簡介中"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "3m-chimspd-01ucrc-1",
+      "categoryId": "air-purifiers",
+      "brand": "3M",
+      "model": "CHIMSPD-01UCRC-1",
+      "name": "3M 空氣清淨機超濾淨型進階版 6坪 (CHIMSPD-01UCRC-1)",
+      "tagline": "專利靜電濾淨技術，高效過敏原與異味清除。",
+      "buyingTip": "適合小套房或房間使用的小巧高CP值選擇。",
+      "msrp_twd": 3690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": null,
+        "applicable_ping": 6,
+        "hepa_filter": true,
+        "hepa_grade": "True HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": false,
+        "pm25_display": false,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 1
+      },
+      "pros": [
+        "3M 專利靜電濾淨技術，過濾過敏原表現出色",
+        "價格親民，小坪數空間好入手"
+      ],
+      "cons": [
+        "不支援智慧 App 遠端控制",
+        "無即時 PM2.5 數值顯示螢幕"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-ac0950-80",
+      "categoryId": "air-purifiers",
+      "brand": "Philips 飛利浦",
+      "model": "AC0950/80",
+      "name": "PHILIPS 飛利浦 奈米級空氣清淨機 (AC0950/80)",
+      "tagline": "體積縮小搭配超靜音設計，CADR 250 輕鬆對應 9 坪空間。",
+      "buyingTip": "適合臥室或租屋族追求靜音與智慧操作的使用者。",
+      "msrp_twd": 8990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "cadr_m3h": 250,
+        "applicable_ping": 9,
+        "hepa_filter": true,
+        "hepa_grade": "H13 HEPA",
+        "activated_carbon": true,
+        "pet_mode": false,
+        "wifi_app_control": true,
+        "pm25_display": true,
+        "noise_db_min": null,
+        "weight_kg": null,
+        "warranty_years": 2
+      },
+      "pros": [
+        "體積小巧不佔空間且運轉安靜",
+        "支援手機 App 智能操作與即時空氣顯示"
+      ],
+      "cons": [
+        "適用坪數有限，僅適合中小空間",
+        "無特別的寵物毛髮強化模式"
       ],
       "links": {
         "shopee": null,

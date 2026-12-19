@@ -1,6 +1,6 @@
 {
   "categoryId": "graphics-cards",
-  "lastUpdated": "2026-12-19T13:11:45+08:00",
+  "lastUpdated": "2026-12-20T07:10:00+08:00",
   "products": [
     {
       "id": "asus-dual-rtx4070-super",
@@ -2390,34 +2390,34 @@
       "id": "vastarmor-rx7650gre-8g",
       "categoryId": "graphics-cards",
       "brand": "VASTARMOR 瀚鎧",
-      "model": "RX7650GRE 8G 合金黑",
+      "model": "RX7650GRE 8G",
       "name": "AMD 超微 VASTARMOR 瀚鎧 RX7650GRE 8G 合金 黑 顯示卡",
-      "tagline": "高性價比合金黑設計，主流電競入門好選擇",
-      "buyingTip": "預算有限且主攻 1080p 解析度遊戲的玩家可優先考慮。",
+      "tagline": "合金黑質感外觀，主流效能平價之選",
+      "buyingTip": "預算有限的 1080p 遊戲玩家的好入手選項。",
       "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
         "gpu_vendor": "AMD",
         "vram_gb": 8,
-        "recommended_psu_w": null,
+        "recommended_psu_w": 500,
         "card_length_mm": null,
         "warranty_years": 3
       },
       "pros": [
-        "價格親民，入門門檻低",
-        "支援 PCIe Gen5 規格"
+        "性價比高，入手門檻親民",
+        "合金背板強化結構與散熱"
       ],
       "cons": [
-        "8GB 記憶體容量適合輕中度遊戲需求",
-        "光線追蹤效能表現普通"
+        "品牌知名度在台灣相對較低",
+        "8GB 記憶體容量面對未來遊戲可能較吃緊"
       ],
       "links": {
         "shopee": null,
@@ -3318,6 +3318,1176 @@
       "cons": [
         "體積較大對小型機殼不友善",
         "8GB VRAM 容量限制4K極高效能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-5060-8g-gaming-trio-oc-white",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5060 8G GAMING TRIO OC WHITE",
+      "name": "MSI 微星 RTX 5060 8G GAMING TRIO OC WHITE 顯示卡",
+      "tagline": "白色系三風扇散熱，兼具外觀與效能的主流好選擇",
+      "buyingTip": "白色主機組裝的極佳搭配，8GB VRAM適合主流1080p遊戲。",
+      "msrp_twd": 18590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "絕美純白外觀與金屬背板設計",
+        "三風扇散熱系統運作安靜高效"
+      ],
+      "cons": [
+        "VRAM為8GB容量在高解析度下受限",
+        "售價相對同級產品略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zotac-rtx-5070-solid-oc-12g",
+      "categoryId": "graphics-cards",
+      "brand": "ZOTAC 索泰",
+      "model": "RTX 5070 SOLID OC-12G",
+      "name": "ZOTAC 索泰 RTX 5070 SOLID OC-12G 顯示卡",
+      "tagline": "新一代 GDDR7 高速顯存，解鎖 2K 遊戲流暢體驗",
+      "buyingTip": "搭載 BladeLink 風扇技術，散熱表現與穩定度兼備。",
+      "msrp_twd": 33990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 12,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "採用 GDDR7 世代高速記憶體",
+        "SOLID 系列結構強固耐用"
+      ],
+      "cons": [
+        "卡身尺寸可能較大需注意機殼空間",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asrock-arc-pro-b70-creator-32g",
+      "categoryId": "graphics-cards",
+      "brand": "ASRock 華擎",
+      "model": "ARC PRO B70 Creator 32G",
+      "name": "ASRock 華擎 ARC PRO B70 Creator 32G 顯示卡",
+      "tagline": "32GB 超大容量顯存，專為內容創作者打造的專業繪圖卡",
+      "buyingTip": "支援 PCIe 5.0，適合重度 3D 渲染與 AI 運算工作者。",
+      "msrp_twd": 69990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "Intel",
+        "vram_gb": 32,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "擁有高達 32GB GDDR6 巨大容量",
+        "支援最新 PCIe 5.0 傳輸介面"
+      ],
+      "cons": [
+        "定位專業創作者，一般遊戲用途 CP 值較低",
+        "售價高昂"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-5060-ti-16g-ventus-2x-oc-plus",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+      "name": "MSI 微星 GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS 顯示卡",
+      "tagline": "雙風扇精巧設計，16GB 大顯存應對多工與 AI 需求",
+      "buyingTip": "雙風扇尺寸相容性佳，16GB VRAM 在同級中更具未來擴充性。",
+      "msrp_twd": 29990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 16,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "16GB 大容量 GDDR7 顯存",
+        "雙風扇尺寸對中小型機殼更友善"
+      ],
+      "cons": [
+        "雙風扇極限散熱表現略遜於三風扇",
+        "價格略高於標準版本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-gaming-trio-geforce-rtx-5060-ti-16g-oc-white",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "GAMING TRIO GeForce RTX 5060 Ti 16G OC WHITE",
+      "name": "MSI 微星 GAMING TRIO GeForce RTX 5060 Ti 16G OC WHITE 顯示卡",
+      "tagline": "旗艦級白色三風扇散熱，16GB 效能全開",
+      "buyingTip": "追求高效能、大容量與純白美學玩家的首選高階顯卡。",
+      "msrp_twd": 30990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 16,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "頂級三風扇散熱效能與白色外觀",
+        "16GB GDDR7 顯存提供強大運算與遊戲力"
+      ],
+      "cons": [
+        "體積較大需留意機殼長度與厚度",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "zotac-rtx-5060-ti-8gb-twin-edge",
+      "categoryId": "graphics-cards",
+      "brand": "ZOTAC 索泰",
+      "model": "RTX 5060 TI 8GB Twin Edge",
+      "name": "ZOTAC 索泰 RTX 5060 TI 8GB Twin Edge 顯示卡",
+      "tagline": "雙風扇精巧散熱設計，滿足主流遊戲效能需求。",
+      "buyingTip": "8GB VRAM 適合 1080p 至 2K 解析度遊戲，選購前請確認機殼內部空間。",
+      "msrp_twd": 18890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "搭載金屬強化背板，提升結構剛性",
+        "具備 BladeLink 雙風扇與智慧停轉技術"
+      ],
+      "cons": [
+        "VRAM 容量為 8GB，高畫質大作需注意記憶體佔用",
+        "長度與供電規格等詳細數據需依官方公佈為主"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-dual-rtx-5070-12gb-oc",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "Dual RTX 5070 12GB OC",
+      "name": "ASUS 華碩 Dual RTX 5070 12GB OC 顯示卡",
+      "tagline": "12GB GDDR7 高速記憶體，雙風扇優化散熱流場。",
+      "buyingTip": "具備 6144 CUDA 核心與強悍光追表現，2K 遊戲玩家的優質之選。",
+      "msrp_twd": 32490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 12,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用新一代 GDDR7 顯示記憶體與 OC 超頻模式",
+        "雙風扇優化風流設計，兼顧效能與散熱效率"
+      ],
+      "cons": [
+        "屬於套組拆售或單卡高階定位，價格略高",
+        "詳細瓦數與尺寸需參考官網完整規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sparkle-intel-arc-pro-b70-blower-32gb",
+      "categoryId": "graphics-cards",
+      "brand": "SPARKLE 斯博科",
+      "model": "Intel Arc Pro B70 Blower 32GB",
+      "name": "SPARKLE Intel Arc Pro B70 Blower 32GB GDDR6 顯示卡",
+      "tagline": "32GB 超大容量 VRAM，專為 AI 工作負載與專業運算打造。",
+      "buyingTip": "渦輪單卡 2-Slot 設計，適合工作站與多卡部署環境。",
+      "msrp_twd": 70990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "Intel",
+        "vram_gb": 32,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "高達 32GB GDDR6 顯示記憶體，極適合 AI 模型訓練與推論",
+        "渦輪散熱與 2-Slot 纖薄設計，便於伺服器或工作站密閉空間安裝"
+      ],
+      "cons": [
+        "TBP 達 330W，對散熱與機殼氣流要求極高",
+        "售價高昂，主要面向專業工作者與 AI 開發者"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-radeon-rx-9070-gre-gaming-oc-12g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "Radeon RX 9070 GRE GAMING OC 12G",
+      "name": "GIGABYTE 技嘉 Radeon RX 9070 GRE GAMING OC 12G 顯示卡",
+      "tagline": "RDNA 4 架構加持，12GB 大容量與 RGB 燈光同步外型兼備。",
+      "buyingTip": "AMD 新世代繪圖核心，追求高 CP 值遊戲體驗的好選擇。",
+      "msrp_twd": 25990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "AMD",
+        "vram_gb": 12,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用最新 AMD RDNA 4 架構與 12GB GDDR6 記憶體",
+        "具備金屬背板與 RGB Lighting 燈光同步效果"
+      ],
+      "cons": [
+        "實際功耗與建議火牛瓦數需依系統配備評估",
+        "體積較大，裝機前須注意機殼長度限制"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-dual-rtx3050-o6g",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "DUAL RTX3050 O6G",
+      "name": "ASUS 華碩 DUAL RTX3050 O6G GDDR6 顯示卡",
+      "tagline": "20.1cm 精巧短卡設計，不鏽鋼擋板與 2-slot 裝機友善。",
+      "buyingTip": "入門級電競與升級老舊電腦的實惠選擇，享 3 年保固。",
+      "msrp_twd": 10390,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 6,
+        "recommended_psu_w": null,
+        "card_length_mm": 201,
+        "warranty_years": 3
+      },
+      "pros": [
+        "卡長僅 20.1 公分，相容性極佳，適合小型機殼",
+        "提供 3 年原廠保固與不鏽鋼 I/O 擋板"
+      ],
+      "cons": [
+        "效能定位入門，僅適合輕度遊戲或網咖文書升級",
+        "6GB VRAM 應對未來 3A 大作較為吃力"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-5080-16g-ventus-oc",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5080 16G VENTUS OC",
+      "name": "微星 RTX 5080 16G VENTUS OC 顯示卡",
+      "tagline": "16GB GDDR7 頂級效能，高階玩家的效能神兵。",
+      "buyingTip": "具備高達 30 Gbps 頻寬，適合 4K 高更新率遊戲與極致光追。",
+      "msrp_twd": 77590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 16,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "NVIDIA GeForce RTX 5080 旗艦繪圖核心，效能極度強悍",
+        "16GB GDDR7 記憶體，傳輸速度高達 30 Gbps"
+      ],
+      "cons": [
+        "價格高昂，需搭配高階電源供應器",
+        "多為組合包販售，需確認周邊配件需求"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-prime-rtx5070ti-16g",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "PRIME-RTX5070TI-16G",
+      "name": "ASUS 華碩 PRIME-RTX5070TI-16G 顯示卡",
+      "tagline": "三風扇強效散熱，16GB GDDR7 次旗艦強悍戰力。",
+      "buyingTip": "高階三風扇散熱配置，適合追求穩定高幀率的玩家。",
+      "msrp_twd": 66990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 16,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "三風扇散熱模組，有效壓制高性能核心廢熱",
+        "16GB GDDR7 大容量高速記憶體"
+      ],
+      "cons": [
+        "常與高階路由器或 850W 電源搭售，單卡取得成本較高",
+        "體積較大，需注意機殼與主機板相容性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-5060-ti-8g-shadow-2x-oc-plus",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5060 Ti 8G SHADOW 2X OC PLUS",
+      "name": "MSI 微星 RTX 5060 Ti 8G SHADOW 2X OC PLUS 顯示卡",
+      "tagline": "STORMFORCE 雙風扇強化背板，兼具穩定性與超頻效能。",
+      "buyingTip": "主流級距的效能升級選擇，支援 MSI Center 輕鬆管理。",
+      "msrp_twd": 19900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "配備強固背板與 STORMFORCE 風扇設計",
+        "支援 MSI Center 軟體進行即時監控與調校"
+      ],
+      "cons": [
+        "8GB VRAM 在執行極高畫質遊戲時需留意設定",
+        "詳細瓦數與尺寸需依實品與官方標示為準"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-5060-8g-ventus-3x-oc",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5060 8G VENTUS 3X OC",
+      "name": "MSI 微星 RTX 5060 8G VENTUS 3X OC 顯示卡",
+      "tagline": "三風扇強力散熱，新一代 GDDR7 效能出眾",
+      "buyingTip": "適合主流 1080p 與 2K 遊戲玩家，購買前請確認機殼長度是否足夠。",
+      "msrp_twd": 17990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": 550,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "採用全新 GDDR7 顯示記憶體",
+        "三風扇散熱設計，溫度表現優異"
+      ],
+      "cons": [
+        "8GB VRAM 在極高效能光追大作下可能有限制",
+        "卡身較長，小機殼需留意相容性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-dual-radeon-rx-9060-xt-16gb",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "Dual Radeon RX 9060 XT 16GB",
+      "name": "ASUS 華碩 Dual Radeon RX 9060 XT 16GB GDDR6 顯示卡",
+      "tagline": "16GB 大容量記憶體，2.5 插槽小機殼友善",
+      "buyingTip": "追求高容量 VRAM 與中階高性價比玩家的絕佳選擇。",
+      "msrp_twd": 21000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "AMD",
+        "vram_gb": 16,
+        "recommended_psu_w": 650,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具備 16GB GDDR6 大容量 VRAM",
+        "2.5 插槽雙風扇設計，相容多數主流機殼"
+      ],
+      "cons": [
+        "高負載下雙風扇轉速可能較高",
+        "AMD 光線追蹤表現略遜於同級競品"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-3050-gaming-x-6g",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 3050 GAMING X 6G",
+      "name": "MSI 微星 RTX 3050 GAMING X 6G 顯示卡",
+      "tagline": "免外接電源或低功耗入門，辦公與輕電競適用",
+      "buyingTip": "適合預算極低、主要遊玩輕度線上遊戲或升級老電腦的使用者。",
+      "msrp_twd": 10290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 6,
+        "recommended_psu_w": 400,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "散熱表現安靜穩定",
+        "對老舊電源供應器相容性高"
+      ],
+      "cons": [
+        "效能定位入門，無法應付 3A 大作高畫質",
+        "6GB VRAM 規格偏舊"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-rtx-5060-ti-8g-ventus-2x-oc-plus",
+      "categoryId": "graphics-cards",
+      "brand": "MSI 微星",
+      "model": "RTX 5060 Ti 8G VENTUS 2X OC PLUS",
+      "name": "MSI 微星 RTX 5060 Ti 8G VENTUS 2X OC PLUS顯示卡",
+      "tagline": "效能強勁的 50 系列甜點卡，雙風扇俐落設計",
+      "buyingTip": "追求高更新率 1080p 或 2K 遊戲體驗的玩家首選之一。",
+      "msrp_twd": 20500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": 600,
+        "card_length_mm": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "核心時脈預先超頻，效能表現突出",
+        "支援最新 GDDR7 傳輸速率"
+      ],
+      "cons": [
+        "8GB 記憶體容量對 Ti 等級稍嫌保守",
+        "雙風扇在高負債下轉速可能較明顯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sapphire-pulse-rx-9060-xt-gaming-oc-16gb",
+      "categoryId": "graphics-cards",
+      "brand": "SAPPHIRE 藍寶石",
+      "model": "PULSE RX 9060 XT GAMING OC 16GB",
+      "name": "SAPPHIRE 藍寶石 PULSE 脈動 RX 9060 XT GAMING OC 16GB 顯示卡",
+      "tagline": "主流玩家的效能首選，搭載 16GB 大容量記憶體與優秀散熱設計。",
+      "buyingTip": "適合 2K 遊戲玩家，具備 AMD 降噪與智慧技術支援。",
+      "msrp_twd": 25990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "AMD",
+        "vram_gb": 16,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "配備 16GB 大容量 VRAM",
+        "內建 AMD 智慧技術與降噪功能"
+      ],
+      "cons": [
+        "售價可能受市場供需波動",
+        "機身尺寸與電源需求需視機殼空間評估"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "powercolor-rx9070gre-12g-a-reaper",
+      "categoryId": "graphics-cards",
+      "brand": "PowerColor 撼訊",
+      "model": "RX9070GRE 12G-A Reaper",
+      "name": "撼訊 RX9070GRE 12G-A Reaper 遊蕩者 顯示卡",
+      "tagline": "支援 PCIe Gen5 的中高階生力軍，提供流暢遊戲體驗。",
+      "buyingTip": "追求高性價比且需要 PCIe Gen5 頻寬的玩家可考慮。",
+      "msrp_twd": 24590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "AMD",
+        "vram_gb": 12,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援 PCIe Gen5 高速傳輸",
+        "12GB GDDR6 記憶體配置"
+      ],
+      "cons": [
+        "192-bit 位寬在極端高解析度下可能受限",
+        "具體卡長與散熱表現需參照實機"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-dual-geforce-rtx-3060-v2-oc-12gb",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "Dual GeForce RTX 3060 V2 OC 12GB",
+      "name": "ASUS 華碩 Dual GeForce RTX 3060 V2 OC 12GB GDDR6 顯示卡",
+      "tagline": "經典甜點級顯卡，軸向式雙風扇與 12GB 大容量的穩定之選。",
+      "buyingTip": "適合預算有限且主要遊玩 1080p 遊戲或進行入門創作的使用者。",
+      "msrp_twd": 15990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 12,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "12GB 記憶體對應入門創作者與遊戲具高性價比",
+        "軸向式雙風扇散熱表現穩定"
+      ],
+      "cons": [
+        "屬於前代架構晶片",
+        "不支援最新世代光線追蹤與 DLSS 技術"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "inno3d-geforce-rtx-5060ti-8gb-gddr7-twin-x2",
+      "categoryId": "graphics-cards",
+      "brand": "INNO3D 映眾",
+      "model": "GeForce RTX 5060TI 8GB GDDR7 TWIN X2",
+      "name": "INNO3D 映眾 GeForce RTX 5060TI 8GB GDDR7 TWIN X2 顯示卡",
+      "tagline": "新一代 GDDR7 記憶體加持，為遊戲與創作者帶來顛覆性效能。",
+      "buyingTip": "追求次世代技術與高效能小巧雙風扇設計的玩家推薦。",
+      "msrp_twd": 19488,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "搭載次世代 GDDR7 記憶體",
+        "TWIN X2 雙風扇散熱設計適合多數機殼"
+      ],
+      "cons": [
+        "8GB VRAM 容量在部分 3A 大作高畫質下可能較吃緊",
+        "實際供電與長度限制需留意"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-rx-9060-xt-gaming-oc-16g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "RX 9060 XT GAMING OC 16G",
+      "name": "GIGABYTE 技嘉 RX 9060 XT GAMING OC 16G 顯示卡",
+      "tagline": "搭載 16GB 大容量 VRAM，提供流暢的 AMD 遊戲與創作體驗。",
+      "buyingTip": "適合 2K 解析度遊戲玩家，留意機殼內部空間是否足夠。",
+      "msrp_twd": 26990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "AMD",
+        "vram_gb": 16,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "16GB GDDR6 大容量 VRAM",
+        "GAMING OC 超頻散熱設計"
+      ],
+      "cons": [
+        "價格偏高",
+        "需注意機殼長度相容性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-rtx-5060-ti-gaming-oc-8g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "RTX 5060 Ti GAMING OC 8G",
+      "name": "GIGABYTE 技嘉 RTX 5060 Ti GAMING OC 8G 顯示卡",
+      "tagline": "新一代 NVIDIA Blackwell 架構，支援最新 GDDR7 高速記憶體。",
+      "buyingTip": "主流 1080p 與 2K 遊戲的好選擇，具備強悍光追與 AI 效能。",
+      "msrp_twd": 22090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用新世代 GDDR7 記憶體",
+        "GAMING OC 系列散熱表現優異"
+      ],
+      "cons": [
+        "8GB VRAM 在極高效能大作中可能較吃緊",
+        "售價相對同級略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-rtx-5060-ti-windforce-8g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "RTX 5060 Ti WINDFORCE 8G",
+      "name": "GIGABYTE 技嘉 RTX 5060 Ti WINDFORCE 8G 顯示卡",
+      "tagline": "風之力三風扇散熱系統，穩定釋放 NVIDIA RTX 5060 Ti 效能。",
+      "buyingTip": "追求高性價比與穩定散熱的實用首選。",
+      "msrp_twd": 21990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "風之力散熱技術維持低溫",
+        "搭載最新 GDDR7 記憶體"
+      ],
+      "cons": [
+        "8GB VRAM 容量有限",
+        "無過多炫砲燈效設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-t1-geforce-rtx-5060-ti-8gb",
+      "categoryId": "graphics-cards",
+      "brand": "ASUS 華碩",
+      "model": "T1 GeForce RTX 5060 Ti 8GB",
+      "name": "ASUS 華碩 T1 GeForce RTX 5060 Ti 8GB GDDR7 OC 超頻版 顯示卡",
+      "tagline": "獨家 T1 設計主題與專屬特典，展現強大 AI 與遊戲超頻效能。",
+      "buyingTip": "適合喜歡獨特外觀設計與華碩周邊生態系的玩家。",
+      "msrp_twd": 21990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "T1 專屬聯名設計與隨附特典",
+        "強悍的 AI 算力支援"
+      ],
+      "cons": [
+        "8GB VRAM",
+        "限量主題可能較難購得"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-rtx-5060-ti-aero-oc-8g",
+      "categoryId": "graphics-cards",
+      "brand": "GIGABYTE 技嘉",
+      "model": "RTX 5060 Ti AERO OC 8G",
+      "name": "GIGABYTE 技嘉 RTX 5060 Ti AERO OC 8G 顯示卡",
+      "tagline": "純白美學設計，搭載新一代 GDDR7 顯示記憶體的效能顯卡",
+      "buyingTip": "適合白色主題裝機，8GB VRAM 適合主流 1080p 至 2K 遊戲玩家。",
+      "msrp_twd": 22590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "gpu_vendor": "NVIDIA",
+        "vram_gb": 8,
+        "recommended_psu_w": null,
+        "card_length_mm": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "吸睛的純白外觀，完美對應白色系主機",
+        "採用 GDDR7 記憶體，提供更高資料傳輸頻寬"
+      ],
+      "cons": [
+        "8GB VRAM 在運行極高效能需求大作時可能較吃緊",
+        "售價相對一般版本略高"
       ],
       "links": {
         "shopee": null,

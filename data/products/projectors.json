@@ -1,15 +1,15 @@
 {
   "categoryId": "projectors",
-  "lastUpdated": "2026-12-19T13:19:10+08:00",
+  "lastUpdated": "2026-12-20T07:11:57+08:00",
   "products": [
     {
       "id": "benq-gv50",
       "categoryId": "projectors",
       "brand": "BenQ 明基",
       "model": "GV50",
-      "name": "BenQ 明基 1080P Google TV 雷射智慧微型投影機 GV50",
-      "tagline": "360度無死角旋轉投影，內建正版 Netflix 與 Google TV。",
-      "buyingTip": "適合想要隨時投射天花板或靈活移動觀影空間的租屋族。",
+      "name": "BenQ 明基 GV50 1080P 雷射智慧微型投影機",
+      "tagline": "360 度旋轉底座搭配 2.1 聲道重低音，享受全方位沉浸影音。",
+      "buyingTip": "適合追求多角度投影與強大內建音效的質感生活玩家。",
       "msrp_twd": 24900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -28,12 +28,12 @@
         "portable_battery": false
       },
       "pros": [
-        "支援 360 度無死角轉動，輕鬆投射天花板",
-        "內建 Google TV 與正版 Netflix 授權"
+        "360 度水平旋轉底座與靈活傾角設計",
+        "內建 Google TV 與 2.1 聲道 18W 喇叭"
       ],
       "cons": [
-        "未標示確切 ANSI 亮度數值",
-        "價格相對一般便攜微型機稍高"
+        "價格相對較高",
+        "未內建大容量電池可完全戶外無線使用"
       ],
       "links": {
         "shopee": null,
@@ -2572,33 +2572,33 @@
       "categoryId": "projectors",
       "brand": "OVO",
       "model": "U10",
-      "name": "OVO 行動智慧投影機 U10｜Google TV 雙系統",
-      "tagline": "內建電池與雙TV系統，露營與家用兼顧的微型投影機",
-      "buyingTip": "推薦給喜歡戶外露營或需要房間客廳隨處移動觀看串流的使用者。",
+      "name": "OVO 行動智慧投影機 U10",
+      "tagline": "內建 Google TV 雙系統與長續航的露營家用微型投影機",
+      "buyingTip": "內建電池與豐富影音系統，非常適合露營與居家娛樂。",
       "msrp_twd": 15999,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-19",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
         "resolution": "1080p FHD",
-        "brightness_lumens": null,
+        "brightness_lumens": 1800,
         "auto_focus_keystone": true,
         "built_in_google_tv": true,
         "portable_battery": true
       },
       "pros": [
-        "內建電池支援 3 小時續航",
-        "獨家雙 TV 系統整合串流影視"
+        "內建 Google TV 雙系統",
+        "具備 3 小時電池續航力適合行動使用"
       ],
       "cons": [
-        "解析度為 1080p 非 4K",
-        "白天強光下亮度略顯不足"
+        "LED 流明亮度在大白天表現有限",
+        "音效表現中規中矩"
       ],
       "links": {
         "shopee": null,
@@ -2608,8 +2608,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2978,8 +2977,8 @@
       "brand": "Optoma 奧圖碼",
       "model": "PK32",
       "name": "Optoma 奧圖碼 4K UHD 4LED 投影機 Photon Life PK32",
-      "tagline": "長效4LED光源，兼具高畫質與耐用度的家庭投影機",
-      "buyingTip": "看重光源壽命與4K解析度細緻度的劇院愛好者首選。",
+      "tagline": "4K UHD 超高畫質與 RGB 4LED 光源，畫質細膩色彩豐富",
+      "buyingTip": "追求 4K 高畫質與色彩表現的影迷可以考慮。",
       "msrp_twd": 24900,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2993,17 +2992,17 @@
       "specs": {
         "resolution": "4K UHD",
         "brightness_lumens": 2000,
-        "auto_focus_keystone": false,
+        "auto_focus_keystone": true,
         "built_in_google_tv": false,
         "portable_battery": false
       },
       "pros": [
-        "真實 4K UHD 高解析度",
-        "RGB 4LED 光源壽命高達 30,000 小時"
+        "支援真實 4K UHD 解析度",
+        "RGB 4LED 光源壽命長達 30,000 小時"
       ],
       "cons": [
-        "未內建智慧聯網系統",
-        "不具備內建電池"
+        "未內建智慧電視系統",
+        "不支援內建電池便攜"
       ],
       "links": {
         "shopee": null,
@@ -3319,6 +3318,1130 @@
       "cons": [
         "官方售價極高，入手門檻非常大",
         "機身尺寸大且重量重，搬運不易"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-xl2320p",
+      "categoryId": "projectors",
+      "brand": "Acer 宏碁",
+      "model": "XL2320p",
+      "name": "ACER 宏碁 XL2320p WXGA 雷射投影機",
+      "tagline": "具備 4000 ANSI 流明與 IP6X 防塵的商務雷射投影機",
+      "buyingTip": "解析度為 WXGA，適合商業簡報與一般教學使用，非劇院高畫質首選。",
+      "msrp_twd": 20900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000 ANSI 高亮度表現",
+        "具備 IP6X 防塵等級與 360 度多角度投影"
+      ],
+      "cons": [
+        "原生解析度僅 WXGA",
+        "未內建智慧聯網系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "viewsonic-lsc600wu-st",
+      "categoryId": "projectors",
+      "brand": "ViewSonic 優派",
+      "model": "LSC600WU-ST",
+      "name": "ViewSonic 優派 6000 ANSI 流明 WUXGA 短焦雷射投影機 LSC600WU-ST",
+      "tagline": "高達 6000 流明亮度的專業短焦雷射投影機",
+      "buyingTip": "專為大型空間與商業展示設計，具備超長光源壽命。",
+      "msrp_twd": 129000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 6000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "6000 ANSI 超高流明",
+        "長達 30,000 小時光源壽命"
+      ],
+      "cons": [
+        "價格昂貴，主要面向專業商用市場",
+        "無內建智慧系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "optoma-w400lve",
+      "categoryId": "projectors",
+      "brand": "Optoma 奧圖碼",
+      "model": "W400LVE",
+      "name": "Optoma 奧圖碼 WXGA 多功能投影機 W400LVE",
+      "tagline": "高亮度 4000 流明的高耐用多功能投影機",
+      "buyingTip": "性價比高的基礎型投影機，適合辦公室簡報或教室使用。",
+      "msrp_twd": 13900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000 流明高亮度",
+        "價格親民好入手"
+      ],
+      "cons": [
+        "解析度僅 WXGA",
+        "傳統燈泡壽命有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "yaber-l1-pro",
+      "categoryId": "projectors",
+      "brand": "YABER 雅博",
+      "model": "月映L1 Pro",
+      "name": "YABER 雅博 月映L1 Pro 智慧投影機",
+      "tagline": "輕巧好攜帶的微型投影機，房間露營都能享受百吋大畫面",
+      "buyingTip": "適合喜歡戶外露營或房間內輕量觀影的消費者。",
+      "msrp_twd": 7580,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": null,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": true
+      },
+      "pros": [
+        "機身輕巧便攜，支援露營使用",
+        "具備自動校正功能，開機即可對齊"
+      ],
+      "cons": [
+        "亮度相對有限，需在較暗環境使用",
+        "內建電池續航力有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-eb-l790u",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EB-L790U",
+      "name": "EPSON 愛普生 EB-L790U WUXGA 解析度雷射高亮度投影機",
+      "tagline": "7300流明高亮度3LCD雷射工程投影機",
+      "buyingTip": "高階工程投影機種，適合大型展演空間及高亮度環境。",
+      "msrp_twd": 139000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 7300,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "7300流明超高彩色與白色亮度",
+        "3LCD 投影技術色彩真實"
+      ],
+      "cons": [
+        "價格極高，體積較大",
+        "無內建串流智慧系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "xgimi-aura",
+      "categoryId": "projectors",
+      "brand": "XGIMI 極米",
+      "model": "AURA",
+      "name": "XGIMI 極米 AURA 4K超短焦雷射智慧電視",
+      "tagline": "超短焦距大畫面與 Harman Kardon 劇院音響的頂級雷射電視",
+      "buyingTip": "離牆極近即可投出百吋大畫面，內建高級音響，適合客廳替代傳統電視。",
+      "msrp_twd": 69900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": null,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4K UHD 高畫質與超短焦投射技術",
+        "內建 4 顆 Harman Kardon 15W 音響"
+      ],
+      "cons": [
+        "機身較重且體積大",
+        "價格定位高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "acer-xl2521",
+      "categoryId": "projectors",
+      "brand": "Acer 宏碁",
+      "model": "XL2521",
+      "name": "ACER 宏碁 XL2521 1080p 雷射投影機",
+      "tagline": "4000 ANSI 高亮度雷射投影機，具備 IP6X 防塵與多角度投影能力。",
+      "buyingTip": "適合需要高亮度和防塵特性的明亮空間或商業環境。",
+      "msrp_twd": 27900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000 ANSI 流明高亮度，開燈也能看",
+        "IP6X 防塵等級，耐用度佳"
+      ],
+      "cons": [
+        "未內建智慧串流系統",
+        "體積較適合固定安裝"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sealz-t1",
+      "categoryId": "projectors",
+      "brand": "Sealz",
+      "model": "T1",
+      "name": "Sealz T1 手指投｜海豹智慧平板投影機",
+      "tagline": "結合平板直覺觸控與自動對焦校正，小套房專屬的微型劇院。",
+      "buyingTip": "適合小空間且重視操作直覺與內建串流的使用者。",
+      "msrp_twd": 8490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": null,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援自動對焦與梯形校正，擺放超輕鬆",
+        "內建智慧系統與豐富串流平台"
+      ],
+      "cons": [
+        "未標示具體流明數，強光下表現有限",
+        "未內建電池，需接電使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "yaber-l2-plus",
+      "categoryId": "projectors",
+      "brand": "YABER 雅博",
+      "model": "L2 Plus",
+      "name": "YABER 雅博 焦糖風暮光 L2 Plus 投影機",
+      "tagline": "搭載 JBL 劇院音效與 1000ANSI 高亮度，房間與露營的好選擇。",
+      "buyingTip": "兼具高亮度和優異音效，適合房間追劇與輕度露營玩家。",
+      "msrp_twd": 10900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 1000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "1000 ANSI 流明在同價位中亮度表現優異",
+        "內建 JBL 喇叭，音質表現水準之上"
+      ],
+      "cons": [
+        "未內建完整的 Google TV 系統",
+        "體積便攜性略遜於口袋型投影機"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "acer-qp30gtv",
+      "categoryId": "projectors",
+      "brand": "Acer 宏碁",
+      "model": "QP30GTV",
+      "name": "ACER Predator AOPEN QP30GTV 1080p 智慧投影機",
+      "tagline": "內建正版 Google TV 與長效燈泡，高 CP 值的微型娛樂夥伴。",
+      "buyingTip": "適合預算有限但希望直接擁有正版串流系統的小資族。",
+      "msrp_twd": 5999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 300,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "價格親民，CP 值極高",
+        "內建正版 Google TV 智慧系統"
+      ],
+      "cons": [
+        "亮度僅 300 ANSI，需在遮光環境使用",
+        "自動校正功能較陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "yaber-k3-pro",
+      "categoryId": "projectors",
+      "brand": "YABER 雅博",
+      "model": "K3 Pro",
+      "name": "YABER 雅博 旗艦投影機 K3 Pro",
+      "tagline": "2200ANSI 高亮度結合 JBL 喇叭與 Google TV 的旗艦劇院投影機",
+      "buyingTip": "適合追求高畫質與強勁音效、不想外接音響的家庭劇院買家。",
+      "msrp_twd": 24450,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 2200,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "搭載 JBL 喇叭，音效表現出色",
+        "支援自動對焦與智慧避障，安裝調整便利",
+        "內建正版 Google TV 智慧系統"
+      ],
+      "cons": [
+        "體積較大，不具備內建電池攜帶外出較不便",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "optoma-photon-go",
+      "categoryId": "projectors",
+      "brand": "Optoma 奧圖碼",
+      "model": "Photon Go",
+      "name": "Optoma 奧圖碼 Photon Go 智慧型便攜超短焦雷射投影機",
+      "tagline": "超短焦結合三雷射與內建電池，隨身攜帶打造大畫面",
+      "buyingTip": "適合露營族群或空間有限、需要超短焦與內建電池的使用者。",
+      "msrp_twd": 23900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 1200,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": true
+      },
+      "pros": [
+        "超短焦設計，極省空間且不易被光線遮擋",
+        "內建電池與正版 Google TV，便攜性極佳",
+        "採用雷射光源，色彩表現與壽命表現優異"
+      ],
+      "cons": [
+        "流明數以超短焦雷射來說相對有限",
+        "售價較一般便攜投影機高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "yaber-t2-gtv",
+      "categoryId": "projectors",
+      "brand": "YABER 雅博",
+      "model": "T2 GTV",
+      "name": "YABER 雅博 金沙 T2 GTV 隨身投影機",
+      "tagline": "內建電池與提把支架的輕巧隨身 Google TV 投影機",
+      "buyingTip": "適合露營聚會與戶外攜帶，對機身便攜性有高度要求的買家。",
+      "msrp_twd": 15900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 550,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": true
+      },
+      "pros": [
+        "內建電池可不插電播放達 2.5 小時",
+        "提把即是支架設計，擺放角度調整方便",
+        "搭載正版 Google TV 與自動對焦自動避障"
+      ],
+      "cons": [
+        "亮度 550 ANSI 較適合全黑或微光環境",
+        "音效表現受限於小巧機身"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "viewsonic-ls740hd",
+      "categoryId": "projectors",
+      "brand": "ViewSonic 優派",
+      "model": "LS740HD",
+      "name": "ViewSonic 優派 5000 ANSI 流明高亮度 1080P 雷射投影機 LS740HD",
+      "tagline": "5000 ANSI 高亮度雷射光源，提供大畫面清晰投影體驗",
+      "buyingTip": "適合大型空間、會議室或明亮環境使用的高亮度雷射投影機。",
+      "msrp_twd": 46900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 5000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "5000 ANSI 超高流明，開燈也能保持清晰",
+        "第三代雷射光源，壽命長達 30,000 小時"
+      ],
+      "cons": [
+        "體積較大且不支援內建電池",
+        "未內建智慧串流系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ovo-k2-a",
+      "categoryId": "projectors",
+      "brand": "OVO",
+      "model": "K2-A",
+      "name": "OVO 1080P 百吋無框電視Air 智慧投影機",
+      "tagline": "1080P 高解析度與 25ms 低延遲，享受沉浸式娛樂",
+      "buyingTip": "具備自動對焦與側投功能，適合租屋族與小家庭的智慧娛樂選擇。",
+      "msrp_twd": 9999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 2000,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援自動對焦與自動入幕",
+        "具備專屬遊戲模式與低延遲表現"
+      ],
+      "cons": [
+        "高亮度下風扇噪音可能較明顯",
+        "無內建電池需插電使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ovo-warpple-la8-se",
+      "categoryId": "projectors",
+      "brand": "OVO",
+      "model": "Warpple LA8 SE",
+      "name": "OVO Warpple LA8 SE 智慧投影機",
+      "tagline": "內建 Google TV 與 200°雲台，輕鬆打造家庭劇院。",
+      "buyingTip": "適合小資族群與租屋族，兼具智慧系統與高性價比。",
+      "msrp_twd": 9499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": null,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": false
+      },
+      "pros": [
+        "內建正版 Google TV 與串流影音",
+        "配備 200° 雲台與自動入幕避障功能",
+        "短焦設計，小空間也能享受百吋大螢幕"
+      ],
+      "cons": [
+        "高亮度表現有限，建議暗室觀看較佳",
+        "未內建電池，需插電使用"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "viewsonic-lsc601wu",
+      "categoryId": "projectors",
+      "brand": "ViewSonic 優派",
+      "model": "LSC601WU",
+      "name": "ViewSonic 優派 6000 ANSI 流明 WUXGA 雷射商業/教育投影機 LSC601WU",
+      "tagline": "6000高流明與第二代雷射光源，商用教育大空間首選",
+      "buyingTip": "解析度為WUXGA，適合辦公室簡報與大型教室使用。",
+      "msrp_twd": 78900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 6000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "高達 6000 ANSI 流明，亮場環境依然清晰",
+        "第二代雷射光源壽命長達 30,000 小時"
+      ],
+      "cons": [
+        "體積較大且不具備行動電池",
+        "未內建智慧聯網系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "optoma-pk52",
+      "categoryId": "projectors",
+      "brand": "Optoma 奧圖碼",
+      "model": "PK52",
+      "name": "Optoma 奧圖碼 4K UHD 雷射投影機 Photon Beam PK52 睛嘆號",
+      "tagline": "4K UHD高畫質與雷射光源，細緻流暢的劇院饗宴",
+      "buyingTip": "具備真 4K 解析度與高對比度，適合追求高畫質的家庭劇院玩家。",
+      "msrp_twd": 44900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3500,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援 4K UHD 高畫質與 3500 流明亮度",
+        "雷射光源壽命高達 30,000 小時"
+      ],
+      "cons": [
+        "無內建智慧系統與電池",
+        "外型較偏向傳統安裝投影機"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ovo-u5",
+      "categoryId": "projectors",
+      "brand": "OVO",
+      "model": "U5",
+      "name": "OVO 180吋無框電視 行動智慧投影機 (Google TV雙系統/1080P/1800流明/3hr續航/K歌無線麥克風)",
+      "tagline": "獨家內建Google TV雙系統與3小時續航，戶外娛樂神機",
+      "buyingTip": "內建電池與豐富娛樂功能，露營或租屋族追劇最佳選擇。",
+      "msrp_twd": 15999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 1800,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": true
+      },
+      "pros": [
+        "內建正版 Google TV 與豐富串流影音",
+        "具備 3 小時長續航與內建電池，支援戶外攜帶"
+      ],
+      "cons": [
+        "高亮度下風扇噪音可能稍明顯",
+        "投射大畫面時邊緣對焦需手動微調"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "viewsonic-ps502w",
+      "categoryId": "projectors",
+      "brand": "ViewSonic 優派",
+      "model": "PS502W",
+      "name": "ViewSonic 優派 PS502W WXGA 短焦 商用&教育用 投影機 4000流明",
+      "tagline": "0.52超短焦設計，小空間也能投影大畫面",
+      "buyingTip": "適合空間有限的教室或小型會議室使用。",
+      "msrp_twd": 23900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4000 ANSI 流明，明亮環境依然清晰",
+        "短焦投射比有效減少陰影干擾"
+      ],
+      "cons": [
+        "解析度僅 WXGA，細緻度有限",
+        "無智慧聯網與電池設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "optoma-zh421",
+      "categoryId": "projectors",
+      "brand": "Optoma 奧圖碼",
+      "model": "ZH421",
+      "name": "Optoma 奧圖碼 FHD 超精巧高亮度 1080p 雷射投影機 ZH421",
+      "tagline": "4600流明高亮度與FHD雷射畫質，輕巧高效兼具",
+      "buyingTip": "高亮度搭配雷射光源，適合商務簡報與日常娛樂。",
+      "msrp_twd": 36900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 4600,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "4600 流明高亮度，抗環境光能力強",
+        "雷射光源壽命長達 30,000 小時"
+      ],
+      "cons": [
+        "未內建智慧作業系統",
+        "不支援行動電池供電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ovo-u3",
+      "categoryId": "projectors",
+      "brand": "OVO",
+      "model": "U3",
+      "name": "OVO 小蘋果 HD 獨步版 行動劇院 便攜式 智慧投影機 U3",
+      "tagline": "輕巧便攜與豐富配件，隨身攜帶的個人行動劇院",
+      "buyingTip": "內含腳架與硬殼包，適合戶外露營或房間床頭使用。",
+      "msrp_twd": 8999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": null,
+        "brightness_lumens": null,
+        "auto_focus_keystone": true,
+        "built_in_google_tv": true,
+        "portable_battery": true
+      },
+      "pros": [
+        "體積小巧並附贈完整便攜配件",
+        "整合電視盒與電池，操作直覺"
+      ],
+      "cons": [
+        "亮度與解析度表現較基礎",
+        "強光環境下畫面較不清晰"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "epson-eh-tw7000",
+      "categoryId": "projectors",
+      "brand": "Epson 愛普生",
+      "model": "EH-TW7000",
+      "name": "EPSON 愛普生 4K PRO-UHD 家庭劇院投影機 EH-TW7000",
+      "tagline": "4K PRO-UHD高畫質與鏡頭位移，打造沈浸式家庭劇院",
+      "buyingTip": "具備光學鏡頭位移功能，安裝擺放彈性極高。",
+      "msrp_twd": 44900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2021,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "4K UHD",
+        "brightness_lumens": 3000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援 4K PRO-UHD 與 3000 流明高色彩亮度",
+        "支援鏡頭位移與 1.6 倍光學變焦"
+      ],
+      "cons": [
+        "機身尺寸較大，需固定安裝空間",
+        "未內建智慧串流系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "viewsonic-lsd400hd-st",
+      "categoryId": "projectors",
+      "brand": "ViewSonic 優派",
+      "model": "LSD400HD-ST",
+      "name": "ViewSonic 優派 4000 ANSI 流明 1080P 短焦雷射投影機 LSD400HD-ST",
+      "tagline": "超短焦1080P雷射投影，1.1公尺即可投射100吋大畫面",
+      "buyingTip": "短焦設計可避免人影遮擋，適合互動教學或小空間劇院。",
+      "msrp_twd": 39900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 4000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "0.5 超短焦投射比，空間運用極具彈性",
+        "4000 ANSI 流明與 1080P 高畫質"
+      ],
+      "cons": [
+        "無內建電池，無法戶外無線使用",
+        "不支援直接內建 Google TV"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "optoma-ht32",
+      "categoryId": "projectors",
+      "brand": "Optoma 奧圖碼",
+      "model": "HT32",
+      "name": "Optoma 奧圖碼 HT32 Full HD 3D倍密劇院投影機",
+      "tagline": "Full HD高畫質與3D倍密技術，經典家庭劇院投影機",
+      "buyingTip": "適合喜歡觀賞 3D 電影與傳統高畫質劇院的影音玩家。",
+      "msrp_twd": 41888,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-19",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2022,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-19",
+      "specs": {
+        "resolution": "1080p FHD",
+        "brightness_lumens": 2000,
+        "auto_focus_keystone": false,
+        "built_in_google_tv": false,
+        "portable_battery": false
+      },
+      "pros": [
+        "支援 3D 倍密技術與 Full HD 畫質",
+        "色彩表現溫潤，適合暗室觀影"
+      ],
+      "cons": [
+        "亮度僅 2000 流明，需在遮光環境使用",
+        "未搭載現代智慧聯網與行動電池"
       ],
       "links": {
         "shopee": null,
