@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-19T22:29:46+08:00",
+  "lastUpdated": "2026-12-20T13:11:13+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -2606,19 +2606,19 @@
       "categoryId": "cordless-vacuums",
       "brand": "DIKE",
       "model": "V2",
-      "name": "DIKE V2無線手持吸塵器 特仕版",
-      "tagline": "20Kpa強勁吸力搭配三合一集塵基站，一趟解決全室清潔",
-      "buyingTip": "附電動拖地頭與自動集塵相關功能，性價比高。",
+      "name": "DIKE V2 無線手持吸塵器 特仕版",
+      "tagline": "20Kpa強勁吸力，三合一集塵基站，一趟解決全屋清潔",
+      "buyingTip": "附帶三合一集塵基站與電動拖地頭，具備長效續航與自動集塵機能，CP值高。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "specs": {
         "weight_kg": null,
         "max_runtime_min": 50,
@@ -2627,12 +2627,13 @@
         "removable_battery": false
       },
       "pros": [
-        "20Kpa強勁吸力",
-        "配備三合一集塵基站與大容量抗菌塵袋"
+        "具備 20Kpa 強勁吸力，清潔效果顯著",
+        "搭載三合一集塵基站，60天倒一次塵袋免沾手",
+        "隨附電動拖地頭，吸塵拖地一次搞定"
       ],
       "cons": [
-        "品牌家電維修據點相對一線品牌少",
-        "實際滿載運作時間會因吸頭而異"
+        "手持全配重量規格未明確標示",
+        "電池設計為內建式，無法輕易自行替換"
       ],
       "links": {
         "shopee": null,
@@ -2642,7 +2643,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "PChome 24h 商品規格",
+        "DIKE 品牌公開資訊"
       ]
     },
     {
@@ -3490,6 +3492,230 @@
       "cons": [
         "未配置自動集塵基座",
         "重量規格未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efp61715",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFP61715",
+      "name": "Electrolux 伊萊克斯 極適家居600無線濕拖吸塵器 矽砂白",
+      "tagline": "高效集塵與濕拖合一，輕巧美型滿足日常全方位清潔需求。",
+      "buyingTip": "適合有輕度濕拖需求、重視居家美學與輕量手感的家庭。",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "集塵率表現極佳，有效吸除細微灰塵",
+        "具備一鍵秒清集塵盒設計，倒塵不沾手"
+      ],
+      "cons": [
+        "官方規格未明確標示最長續航分鐘數",
+        "重量配置因人而異"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efs71425wh",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFS71425WH",
+      "name": "Electrolux 伊萊克斯 極適家居700直立濕拖吸塵器(珍珠白)",
+      "tagline": "極適家居系列免手洗淨汙分流直立濕拖吸塵器",
+      "buyingTip": "兼具吸塵與濕拖功能，LED免沾手吸頭方便暗處清潔。",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "免手洗淨汙分流系統",
+        "LED免沾手濕拖吸頭"
+      ],
+      "cons": [
+        "續航力與重量規格未詳細公開",
+        "集塵與水箱容量有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "electrolux-efs32512eb",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFS32512EB",
+      "name": "Electrolux 伊萊克斯 超級完美管家 2.0復刻版 無線吸塵器",
+      "tagline": "獨家毛髮截斷科技，可自主站立隨用隨放，LED燈吸頭靈活順手",
+      "buyingTip": "適合小坪數家庭與寵物毛髮清理，具備實用站立設計與毛髮截斷功能。",
+      "msrp_twd": 4990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "支援自主站立隨用隨放，收納超便利",
+        "具備獨家毛髮截斷科技，減少滾刷糾結",
+        "搭載 LED 燈吸頭，暗處灰塵一覽無遺"
+      ],
+      "cons": [
+        "詳細手持重量與續航力官方未明確公開",
+        "不支援自動集塵基座與可替換電池設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h 商品頁面",
+        "伊萊克斯品牌官方規格"
+      ]
+    },
+    {
+      "id": "tiddi-zerotouch-s2",
+      "categoryId": "cordless-vacuums",
+      "brand": "TiDdi",
+      "model": "ZeroTouch S2",
+      "name": "TiDdi AI感測、自動集塵吸塵器(ZeroTouch S2)",
+      "tagline": "極輕量主機搭配自動集塵基座，智慧感測地面髒污輕鬆打掃",
+      "buyingTip": "主機重量僅0.78公斤，適合日常頻繁清潔與手部無負擔的使用者。",
+      "msrp_twd": 4330,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": 0.78,
+        "max_runtime_min": null,
+        "auto_empty_station": true,
+        "green_laser_dust": null,
+        "removable_battery": null
+      },
+      "pros": [
+        "主機僅 0.78 公斤，手持非常輕巧省力",
+        "配備 3L 大容量集塵袋與自動集塵基站，免手動倒垃圾"
+      ],
+      "cons": [
+        "續航力與詳細規格資訊較少",
+        "品牌知名度與售後據點相對有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "dike-hcf140gy",
+      "categoryId": "cordless-vacuums",
+      "brand": "DIKE",
+      "model": "HCF140GY",
+      "name": "DIKE 官方直營 淨速吸All In One V2高續航無線手持吸塵器 自動集塵 -吸塵/拖地",
+      "tagline": "自動集塵與長效續航，一趟解決全屋清潔",
+      "buyingTip": "內建自動集塵功能與五重過濾，適合在意清潔便利性與過敏原的家庭。",
+      "msrp_twd": 6112,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 60,
+        "auto_empty_station": true,
+        "green_laser_dust": false,
+        "removable_battery": null
+      },
+      "pros": [
+        "具備自動集塵基座，清理垃圾不髒手",
+        "最高可達 60 分鐘長效續航"
+      ],
+      "cons": [
+        "重量規格未明確標示",
+        "可替換電池資訊不明"
       ],
       "links": {
         "shopee": null,

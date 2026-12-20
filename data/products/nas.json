@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-20T07:06:00+08:00",
+  "lastUpdated": "2026-12-20T13:06:45+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -2919,6 +2919,51 @@
       "cons": [
         "機身較大且運轉時有一定噪音",
         "價格定位偏向企業級，門檻較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds1825",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS1825+",
+      "name": "Synology 群暉 DS1825+ 8Bay NAS網路儲存伺服器",
+      "tagline": "適合企業的高效能 8Bay 網路儲存解決方案",
+      "buyingTip": "搭載 AMD Ryzen 處理器，適合中小企業擴充大量資料與虛擬化應用。",
+      "msrp_twd": 47150,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "drive_bays": 8,
+        "lan_speed_gbps": 1,
+        "m2_nvme_slots": null,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具備 8 個硬碟槽，擴充彈性極佳",
+        "採用 AMD Ryzen V1500B 高效能處理器"
+      ],
+      "cons": [
+        "預設網路孔速率為 1Gbps，若需高速需另購網卡",
+        "價格較高，主要面向企業或進階玩家"
       ],
       "links": {
         "shopee": null,

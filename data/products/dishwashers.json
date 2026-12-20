@@ -1,6 +1,6 @@
 {
   "categoryId": "dishwashers",
-  "lastUpdated": "2026-12-19T22:23:02+08:00",
+  "lastUpdated": "2026-12-20T13:07:54+08:00",
   "products": [
     {
       "id": "bosch-sms6zaw00x",
@@ -3331,6 +3331,94 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sakura-e7571",
+      "categoryId": "dishwashers",
+      "brand": "SAKURA 櫻花",
+      "model": "E7571",
+      "name": "SAKURA 櫻花 10人份45CM獨/嵌式自動開門洗碗機 E7571",
+      "tagline": "45公分獨嵌兩用，自動開門熱風乾燥，專為中式碗盤設計",
+      "buyingTip": "適合廚房空間有限但需要自動開門與熱風烘乾功能的家庭。",
+      "msrp_twd": 25650,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 10,
+        "drying_tech": "獨立熱風烘乾",
+        "auto_door_open": true
+      },
+      "pros": [
+        "45公分窄身設計，適合台灣常見的中小型廚房",
+        "具備洗畢自動開門與熱風烘乾，大幅提升乾燥效果",
+        "三層中式碗盤籃架，更符合國人使用習慣"
+      ],
+      "cons": [
+        "10人份容量對於大家庭或聚餐後的鍋具可能稍顯不足",
+        "部分偏遠地區或山區安裝可能需額外洽詢"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sakura-16",
+      "categoryId": "dishwashers",
+      "brand": "SAKURA 櫻花",
+      "model": "16人份",
+      "name": "SAKURA 櫻花 16人份獨立式嵌入櫃體兩用洗碗機",
+      "tagline": "大容量設計，滿足大家庭日常洗滌需求，獨立嵌入兩用更彈性。",
+      "buyingTip": "購買前請務必確認廚具櫃體尺寸或預留安裝空間是否足夠。",
+      "msrp_twd": 39500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "install_type": "獨立式 (60cm/45cm)",
+        "place_settings": 16,
+        "drying_tech": null,
+        "auto_door_open": null
+      },
+      "pros": [
+        "16人份超大容量，鍋碗瓢盆一次搞定",
+        "支援獨立式與嵌入櫃體兩用安裝"
+      ],
+      "cons": [
+        "機身尺寸較大，需評估廚房空間",
+        "詳細烘乾技術規格未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]
