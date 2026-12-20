@@ -44,26 +44,47 @@ export function AffiliateButtons({
         const cfg = AFFILIATE_CONFIG[platform];
         const { url, isDirectLink } = resolveAffiliateUrl(product, platform);
         const colorClasses = PLATFORM_BUTTON_CLASSES[platform];
+        const referralUrl = cfg.referralUrl;
+
+        const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+          trackAffiliateClick({
+            categoryId: product.categoryId,
+            productId: product.id,
+            brand: product.brand,
+            model: product.model,
+            platform,
+            sourcePage,
+          });
+
+          // 先透過推廣連結開啟新分頁寫入聯盟追蹤，短暫停留後同一分頁自動跳轉至該商品查價頁
+          if (referralUrl) {
+            const popup = window.open(referralUrl, "_blank");
+            if (popup) {
+              e.preventDefault();
+              window.setTimeout(() => {
+                try {
+                  if (!popup.closed) {
+                    popup.location.href = url;
+                  }
+                } catch {
+                  // 若瀏覽器限制後續跳轉，仍保有推廣連結頁面可直接使用
+                }
+              }, 1600);
+            }
+          }
+        };
+
         return (
           <a
             key={platform}
-            href={url}
+            href={referralUrl || url}
             target="_blank"
             rel={
               platform === "official"
                 ? "noopener noreferrer"
                 : "sponsored noopener noreferrer"
             }
-            onClick={() =>
-              trackAffiliateClick({
-                categoryId: product.categoryId,
-                productId: product.id,
-                brand: product.brand,
-                model: product.model,
-                platform,
-                sourcePage,
-              })
-            }
+            onClick={handleClick}
             className={`group flex flex-col items-center justify-center rounded-xl px-3.5 py-3 text-center shadow-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${colorClasses}`}
           >
             <span className="inline-flex items-center gap-1.5 text-sm font-bold text-white">

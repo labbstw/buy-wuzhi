@@ -7,6 +7,8 @@ export interface AffiliatePlatformConfig {
   label: string;
   ctaText: string;
   accentClass: string;
+  /** 聯盟行銷推廣跳板連結（點擊後先通過推廣連結寫入追蹤，再自動進入商品查價頁） */
+  referralUrl?: string;
   /** 聯盟行銷追蹤參數（日後填入實際 ID 即可全站自動帶入） */
   trackingParams: Record<string, string>;
   /** 當商品尚未填入專屬導購連結時，自動組合型號搜尋網址 */
@@ -22,6 +24,7 @@ export const AFFILIATE_CONFIG: Record<
     label: "蝦皮購物",
     ctaText: "前往蝦皮查價",
     accentClass: "bg-[#ee4d2d] hover:bg-[#d73d1f] text-white",
+    referralUrl: "https://s.shopee.tw/60U5ZMx5RB",
     trackingParams: {
       utm_source: "buywuzhi",
       utm_medium: "affiliate",
@@ -34,6 +37,7 @@ export const AFFILIATE_CONFIG: Record<
     label: "momo 購物網",
     ctaText: "前往 momo",
     accentClass: "bg-[#d6006e] hover:bg-[#b5005d] text-white",
+    referralUrl: "https://s.momoshop.com.tw/s/QWbbbJx5",
     trackingParams: {
       utm_source: "buywuzhi",
       utm_medium: "affiliate",
@@ -58,6 +62,7 @@ export const AFFILIATE_CONFIG: Record<
     label: "酷澎 Coupang",
     ctaText: "前往酷澎查價",
     accentClass: "bg-[#0074e9] hover:bg-[#005bb8] text-white",
+    referralUrl: "https://coupa.ng/cr4sxC",
     trackingParams: {
       utm_source: "buywuzhi",
       utm_medium: "affiliate",
