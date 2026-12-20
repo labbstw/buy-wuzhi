@@ -1,6 +1,6 @@
 {
   "categoryId": "coffee-machines",
-  "lastUpdated": "2026-12-21T04:10:37+08:00",
+  "lastUpdated": "2026-12-21T07:41:10+08:00",
   "products": [
     {
       "id": "philips-ep3246",
@@ -2465,15 +2465,15 @@
       "brand": "ILLY",
       "model": "Y3.3",
       "name": "ILLY 意利膠囊咖啡機 Y3.3 升級版",
-      "tagline": "義大利大師 Piero Lissoni 操刀，迷你美型膠囊咖啡機",
-      "buyingTip": "適合追求極簡美學與快速享用義式濃縮、美式咖啡的單身或小家庭。",
+      "tagline": "義大利大師設計迷你美型，在家輕鬆享受極致咖啡",
+      "buyingTip": "適合喜愛簡約設計、追求快速且不佔空間的咖啡愛好者。",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2021,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-20",
@@ -2485,12 +2485,12 @@
         "water_tank_l": null
       },
       "pros": [
-        "義大利知名設計師 Piero Lissoni 操刀，外型簡約時尚",
-        "雙水量設計，可輕鬆製作濃縮咖啡與美式咖啡"
+        "義大利知名設計大師 Piero Lissoni 操刀，外型簡約時尚",
+        "雙水量設計，可輕鬆製作濃縮咖啡或美式咖啡"
       ],
       "cons": [
-        "水箱容量未標示，可能較適合個人或少量飲用",
-        "僅相容專用膠囊，耗材選擇受限"
+        "需使用特定規格的咖啡膠囊",
+        "無內建奶泡系統，製作拿鐵需另外處理"
       ],
       "links": {
         "shopee": null,
@@ -2500,8 +2500,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h 原始商品資訊",
-        "品牌公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2510,8 +2510,8 @@
       "brand": "Jura 優瑞",
       "model": "WE8",
       "name": "Jura WE8 全自動咖啡機",
-      "tagline": "瑞士精工打造，提供媲美咖啡師品質的頂級全自動咖啡體驗",
-      "buyingTip": "適合辦公室或對咖啡品質有極高要求的家庭選購。",
+      "tagline": "媲美咖啡師品質的全自動咖啡機，支援一鍵清洗與客製化調整",
+      "buyingTip": "高單價商用或重度咖啡家庭首選，具備完整自動清洗機能。",
       "msrp_twd": 84000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2530,12 +2530,13 @@
         "water_tank_l": null
       },
       "pros": [
-        "可客製化調整多種咖啡參數",
-        "具備一鍵清洗與除垢功能，維護簡便"
+        "媲美專業咖啡師的沖煮品質",
+        "具備一鍵清洗與除垢功能，維護簡便",
+        "支援多樣化客製化參數調整"
       ],
       "cons": [
-        "價格高昂",
-        "需定期使用專用清潔錠維護"
+        "價格昂貴，體積較大",
+        "耗電與空間需求較高"
       ],
       "links": {
         "shopee": null,
@@ -2545,8 +2546,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h台灣電商公開規格"
       ]
     },
     {
@@ -3134,8 +3134,8 @@
       "brand": "Osner",
       "model": "Dmo",
       "name": "Osner 韓國歐紳 Dmo半自動義式雙膠囊咖啡機",
-      "tagline": "美式、義式、各大膠囊隨心享用，復古美學奶白造型",
-      "buyingTip": "適合小資族與喜歡多種膠囊與咖啡粉相容彈性的使用者。",
+      "tagline": "美式義式大小膠囊隨心享用，20Bar高壓萃取復古美型",
+      "buyingTip": "支援多種膠囊與粉劑，適合想嘗試不同沖煮型態的小資族。",
       "msrp_twd": 4080,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3147,19 +3147,20 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-20",
       "specs": {
-        "machine_type": "半自動義式",
+        "machine_type": "膠囊咖啡機",
         "pressure_bar": 20,
         "built_in_grinder": false,
         "auto_milk_frother": false,
         "water_tank_l": null
       },
       "pros": [
-        "頂級義大利水泵 20Bar 高壓萃取",
-        "同時相容咖啡粉以及 Nespresso、Dolce Gusto 膠囊"
+        "支援 Nespresso 與 Dolce Gusto 雙膠囊及咖啡粉",
+        "20Bar 頂級義大利水泵萃取",
+        "奶白色復古造型，外型美觀"
       ],
       "cons": [
-        "磨豆需另外搭配獨立磨豆機",
-        "手動操作程序較多"
+        "無內建磨豆機，需另外準備磨豆設備",
+        "無一鍵自動奶泡系統"
       ],
       "links": {
         "shopee": null,
@@ -3169,8 +3170,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h台灣電商公開規格"
       ]
     },
     {
@@ -3358,8 +3358,8 @@
       "brand": "Jura 優瑞",
       "model": "E8 Ⅳ",
       "name": "Jura 家用系列 E8 Ⅳ全自動咖啡機",
-      "tagline": "頂級全自動體驗，搭載17項特色飲品與脈衝式萃取技術",
-      "buyingTip": "價格較高，適合預算充裕且追求多樣化咖啡飲品的玩家。",
+      "tagline": "頂級全自動萃取，擁有多達17項特色飲品選項",
+      "buyingTip": "高階全自動機種，具備脈衝式萃取技術，適合預算充裕且重視咖啡品質的玩家。",
       "msrp_twd": 72500,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3375,15 +3375,15 @@
         "pressure_bar": 15,
         "built_in_grinder": true,
         "auto_milk_frother": true,
-        "water_tank_l": null
+        "water_tank_l": 1.9
       },
       "pros": [
-        "支援高達17項特色飲品選項",
+        "提供17項豐富飲品選項",
         "脈衝式咖啡萃取技術提升風味"
       ],
       "cons": [
-        "機身價格昂貴",
-        "體積較大需要足夠擺放空間"
+        "機身價格昂貴，需較大擺放空間",
+        "日常維護與管線清潔繁複"
       ],
       "links": {
         "shopee": null,
@@ -3534,9 +3534,9 @@
       "categoryId": "coffee-machines",
       "brand": "ILLY",
       "model": "Easy",
-      "name": "ILLY Easy 咖啡機 適用 E.S.E. Pods 咖啡易理包",
-      "tagline": "20 Bar 高壓萃取，環保可堆肥易理包設計",
-      "buyingTip": "推薦給重視環保、喜歡易理包便利性又要求高壓萃取品質的咖啡愛好者。",
+      "name": "ILLY Easy 咖啡機 適用E.S.E. Pods咖啡易理包",
+      "tagline": "20 Bar高壓萃取，環保便利的易理包咖啡機",
+      "buyingTip": "支援 E.S.E. 咖啡易理包，兼具傳統濃縮口感與膠囊咖啡的便利環保特性。",
       "msrp_twd": 8888,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3548,19 +3548,19 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-20",
       "specs": {
-        "machine_type": "半自動義式",
+        "machine_type": "膠囊咖啡機",
         "pressure_bar": 20,
         "built_in_grinder": false,
         "auto_milk_frother": false,
         "water_tank_l": null
       },
       "pros": [
-        "20 Bar 高壓萃取，完美呈現咖啡風味",
-        "採用可堆肥濾紙咖啡包，方便環保兼顧"
+        "20 Bar高壓萃取完美濃縮",
+        "可堆肥濾紙咖啡包方便環保"
       ],
       "cons": [
-        "需使用特定的 E.S.E. 咖啡易理包規格",
-        "機身袖珍，連續製作杯數有限"
+        "耗材需選用特定易理包規格",
+        "無內建自動奶泡系統"
       ],
       "links": {
         "shopee": null,
@@ -3570,8 +3570,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h 原始商品資訊",
-        "品牌公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -3624,9 +3624,9 @@
       "categoryId": "coffee-machines",
       "brand": "ILLY",
       "model": "X7.1",
-      "name": "ILLY X7.1 膠囊咖啡機",
-      "tagline": "義大利經典復古設計，搭載蒸氣奶泡棒，一機完美呈現香醇卡布奇諾。",
-      "buyingTip": "使用專屬 Iperespresso 膠囊，適合喜愛復古美學與手動打奶泡樂趣的使用者。",
+      "name": "ILLY 官方直營 X7.1 膠囊咖啡機",
+      "tagline": "復古義式造型搭配蒸氣奶泡棒，重現經典卡布奇諾",
+      "buyingTip": "推薦給喜歡動手打奶泡、追求傳統義式咖啡口感的使用者。",
       "msrp_twd": 12000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3639,18 +3639,18 @@
       "last_updated": "2026-12-20",
       "specs": {
         "machine_type": "膠囊咖啡機",
-        "pressure_bar": 15,
+        "pressure_bar": null,
         "built_in_grinder": false,
         "auto_milk_frother": false,
         "water_tank_l": null
       },
       "pros": [
-        "Trazzi 操刀義大利復古外型，擺放極具質感",
-        "配備蒸氣奶泡棒，可自製綿密卡布奇諾奶泡"
+        "Trazzi 設計復古造型，質感出眾",
+        "附帶蒸氣奶泡棒，可製作卡布奇諾與拿鐵"
       ],
       "cons": [
-        "須搭配特定系統的專用膠囊使用",
-        "不具備內建磨豆機與自動奶泡系統"
+        "機身相對佔空間",
+        "操作與清潔奶泡棒需要一定技巧"
       ],
       "links": {
         "shopee": null,
@@ -3752,6 +3752,96 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gaggia-anima-prestitge",
+      "categoryId": "coffee-machines",
+      "brand": "GAGGIA",
+      "model": "ANIMA PRESTITGE",
+      "name": "GAGGIA 卓耀型 ANIMA PRESTITGE義式全自動咖啡機",
+      "tagline": "不鏽鋼面板搭配極靜音低溫研磨，全自動高溫奶泡系統",
+      "buyingTip": "義大利經典品牌，適合追求濃郁義式風味與自動奶泡的玩家。",
+      "msrp_twd": 44800,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": true,
+        "auto_milk_frother": true,
+        "water_tank_l": null
+      },
+      "pros": [
+        "LED 圖像介面直覺易用",
+        "極靜音低溫研磨器與瞬熱渦輪",
+        "內建自動奶壺清洗功能"
+      ],
+      "cons": [
+        "機身重量與體積偏大",
+        "售價較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "panasonic-nc-a800",
+      "categoryId": "coffee-machines",
+      "brand": "Panasonic 國際牌",
+      "model": "NC-A800",
+      "name": "Panasonic 國際牌 8人份全自動可研磨美式咖啡機",
+      "tagline": "不銹鋼錐磨刀頭搭配豆粉兩用，具備冰熱咖啡雙模式",
+      "buyingTip": "適合喜愛美式咖啡、多人分享且重視清潔便利性的家庭。",
+      "msrp_twd": 6490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "machine_type": "全自動義式",
+        "pressure_bar": null,
+        "built_in_grinder": true,
+        "auto_milk_frother": false,
+        "water_tank_l": null
+      },
+      "pros": [
+        "搭載不銹鋼錐磨刀頭，三段粗細可調",
+        "自動判別杯數測量水量並支援直落粉結構",
+        "水箱與刀頭均可拆洗，維護方便"
+      ],
+      "cons": [
+        "主要針對美式咖啡沖煮，無法製作義式濃縮",
+        "體積較一般膠囊機龐大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h台灣電商公開規格"
       ]
     }
   ]

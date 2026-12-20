@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-21T04:07:27+08:00",
+  "lastUpdated": "2026-12-21T07:35:58+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -884,10 +884,10 @@
     {
       "id": "jinkon-14l",
       "categoryId": "toaster-ovens",
-      "brand": "JINKON 晶工牌",
-      "model": "14L",
+      "brand": "晶工牌",
+      "model": "14L鏡面直立式溫控電烤箱",
       "name": "JINKON 晶工牌 14L鏡面直立式溫控電烤箱",
-      "tagline": "直立式美型省空間，多段溫控輕鬆上手",
+      "tagline": "直立式美型省空間，多段溫控滿足日常烘烤需求。",
       "buyingTip": "直立式設計適合桌面空間有限的小家庭與租屋族。",
       "msrp_twd": 1980,
       "streetPriceMin": null,
@@ -906,12 +906,13 @@
         "max_temp_c": 230
       },
       "pros": [
-        "鏡面直立式設計節省擺放空間",
-        "底部可抽取式集屑盤清理方便"
+        "直立式設計有效節省廚房檯面空間",
+        "70~230度多段溫度選擇，料理靈活性高",
+        "底部可抽取式集屑盤，清理十分方便"
       ],
       "cons": [
-        "直立式空間高度配置需注意食材尺寸",
-        "無蒸氣與高級控溫技術"
+        "容量14L較適合單身或小家庭使用",
+        "不具備蒸氣補水或石墨瞬熱等高階技術"
       ],
       "links": {
         "shopee": null,
@@ -1368,11 +1369,11 @@
     {
       "id": "jinkon-16l",
       "categoryId": "toaster-ovens",
-      "brand": "晶工牌",
+      "brand": "JINKON 晶工牌",
       "model": "16L",
       "name": "JINKON 晶工牌 16L多功能蒸氣氣炸烤箱 電烤箱",
-      "tagline": "頂部注水蒸氣功能與發熱管均勻加熱，打造外酥內嫩口感。",
-      "buyingTip": "適合小家庭與喜愛烘焙、氣炸多功能合一的消費者。",
+      "tagline": "頂部注水蒸氣與氣炸雙效合一，打造外酥內嫩好口感。",
+      "buyingTip": "適合小家庭與追求多功能料理的烘焙新手。",
       "msrp_twd": 2680,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1385,17 +1386,17 @@
       "last_updated": "2026-12-20",
       "specs": {
         "heating_tech": "傳統上下獨立溫控",
-        "capacity_l": 16.0,
+        "capacity_l": 16,
         "steam_function": true,
         "max_temp_c": null
       },
       "pros": [
-        "頂部可注水具備蒸氣功能，烘烤肉品外酥內嫩",
-        "液脹式溫控，溫度穩定完美掌控"
+        "具備頂部注水蒸氣功能，能保持食材水分",
+        "16L容量適中，兼具氣炸與烤箱多功能"
       ],
       "cons": [
-        "容量16L較適合小家庭或單身族",
-        "最高溫度需依實機說明書為主，無明確數位控溫"
+        "未明確標示最高設定溫度",
+        "傳統發熱管加熱需注意擺放位置以防受熱不均"
       ],
       "links": {
         "shopee": null,
@@ -1405,7 +1406,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
