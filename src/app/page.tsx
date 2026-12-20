@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight, Gift, Sparkles } from "lucide-react";
 import { getAllProducts, getCategoriesCatalog } from "@/lib/data";
+import { GIFT_GUIDES } from "@/lib/gift-guides";
 import { SEO_GUIDES } from "@/lib/seo";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { GlobalSearch } from "@/components/GlobalSearch";
@@ -182,6 +183,45 @@ export default function HomePage() {
               );
             }
           )}
+        </div>
+      </section>
+
+      {/* 節慶送禮與尾牙採購專題（高搜尋意圖長尾 SEO 入口） */}
+      <section className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
+        <div className="flex items-center gap-2">
+          <Gift className="h-5 w-5 text-brand-600" />
+          <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+            2026 節慶送禮、尾牙採購與生活情境專題
+          </h2>
+        </div>
+        <p className="mt-1 text-sm text-slate-500">
+          還在煩惱聖誕交換禮物、公司尾牙獎品或過年送長輩買什麼？直接依真實預算帶挑選最不踩雷的 3C 與質感家電清單。
+        </p>
+
+        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {GIFT_GUIDES.map((g) => (
+            <Link
+              key={g.slug}
+              href={`/gift/${g.slug}/`}
+              className="surface-interactive group flex flex-col justify-between p-5"
+            >
+              <div>
+                <span className="inline-block rounded-md bg-brand-50 px-2 py-0.5 text-[11px] font-bold text-brand-700">
+                  {g.badge}
+                </span>
+                <h3 className="mt-2.5 text-base font-extrabold leading-snug text-slate-900 group-hover:text-brand-700">
+                  {g.h1}
+                </h3>
+                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600">
+                  {g.description}
+                </p>
+              </div>
+              <div className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600">
+                查看預算分級推薦清單
+                <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+              </div>
+            </Link>
+          ))}
         </div>
       </section>
 

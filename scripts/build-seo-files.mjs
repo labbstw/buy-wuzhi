@@ -12,6 +12,15 @@ const SITE_URL = (
 const MIN_PRODUCTS_FOR_INDEX = 15;
 const MAX_INDEXED_VS_PAIRS = 6;
 
+const GIFT_ROUTES = [
+  "/gift/christmas-gifts-2026/",
+  "/gift/year-end-party-prizes/",
+  "/gift/chinese-new-year-gifts/",
+  "/gift/housewarming-appliances/",
+  "/gift/renter-essentials/",
+  "/gift/wfh-desk-upgrade/",
+];
+
 const GUIDE_ROUTES = [
   "/guide/dehumidifiers/quiet-grade-1/",
   "/guide/dehumidifiers/clothes-drying/",
@@ -98,6 +107,15 @@ function main() {
       lastmod: today,
       changefreq: "monthly",
       priority: "0.5",
+    });
+  }
+
+  for (const g of GIFT_ROUTES) {
+    urls.push({
+      loc: `${SITE_URL}${g}`,
+      lastmod: today,
+      changefreq: "weekly",
+      priority: "0.9",
     });
   }
 
@@ -196,7 +214,7 @@ function main() {
   fs.writeFileSync(path.join(PUBLIC_DIR, "robots.txt"), robotsTxt, "utf-8");
 
   console.log(
-    `[seo-files] Generated public/sitemap.xml (${urls.length} URLs: ${indexedCatCount} categories >= ${MIN_PRODUCTS_FOR_INDEX} items, ${indexedProductCount} products, ${indexedVsCount} vs pages, ${GUIDE_ROUTES.length} guides, ${TRUST_ROUTES.length} trust pages) and public/robots.txt`
+    `[seo-files] Generated public/sitemap.xml (${urls.length} URLs: ${indexedCatCount} categories >= ${MIN_PRODUCTS_FOR_INDEX} items, ${indexedProductCount} products, ${indexedVsCount} vs pages, ${GIFT_ROUTES.length} gift guides, ${GUIDE_ROUTES.length} guides, ${TRUST_ROUTES.length} trust pages) and public/robots.txt`
   );
 }
 
