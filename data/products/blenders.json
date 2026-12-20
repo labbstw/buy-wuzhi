@@ -1,6 +1,6 @@
 {
   "categoryId": "blenders",
-  "lastUpdated": "2026-12-20T22:37:55+08:00",
+  "lastUpdated": "2026-12-21T04:08:53+08:00",
   "products": [
     {
       "id": "vitamix-e320",
@@ -272,32 +272,32 @@
       "categoryId": "blenders",
       "brand": "Vitamix 維他美仕",
       "model": "TQO",
-      "name": "Vitamix 維他美仕 數位程式隔音罩三匹馬力全方位鈍利雙杯調理機 TQO",
-      "tagline": "三匹馬力商用級全方位調理機，具備數位程式與隔音罩設計。",
-      "buyingTip": "適合追求極致商用效能或高階生機飲食需求的專業玩家。",
+      "name": "Vitamix 維他美仕 數位程式隔音罩三匹馬力全方位鈍利雙杯調理機TQO",
+      "tagline": "商用級強效三匹馬力與數位程式控制，結合隔音罩設計提供全方位極致攪拌體驗。",
+      "buyingTip": "具備強大商用效能與隔音罩配置，適合營業場所或追求極致靜音與高效能的頂級家庭使用者。",
       "msrp_twd": 55800,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-20",
       "specs": {
         "power_w": 2238,
-        "jar_capacity_l": 2,
+        "jar_capacity_l": null,
         "auto_heating": false,
-        "warranty_years": 7
+        "warranty_years": null
       },
       "pros": [
-        "三匹馬力強勁輸出，輕鬆應付各類堅硬食材",
-        "內建多組預設程式與隔音罩，降低運作噪音"
+        "內建多種程式按鈕與手動微調速度，滿足多樣化調理需求",
+        "配備隔音罩與開罩停機安全機制，降低運作噪音並兼顧安全"
       ],
       "cons": [
-        "售價高昂，體積較大需較多擺放空間",
-        "無內建加熱煮湯功能"
+        "機身價格昂貴，體積較大需較多擺放空間",
+        "原廠規格未明確標示具體容杯容量與保固年限"
       ],
       "links": {
         "shopee": null,
@@ -760,8 +760,8 @@
       "brand": "Blendtec",
       "model": "885",
       "name": "Blendtec 高效能食物調理機 超靜音885-尊爵黑",
-      "tagline": "搭載專利隔音罩與強悍馬力，商用級靜音與高效率調理首選",
-      "buyingTip": "適合追求極致靜音效果與商業或高階家庭使用者。",
+      "tagline": "獨家一體成型隔音罩與強悍3.8匹馬力，提供商用等級的極致靜音與高效率攪拌體驗。",
+      "buyingTip": "適合對運轉音量要求極高的商業營業場所或高階玩家選購。",
       "msrp_twd": 55600,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -779,12 +779,12 @@
         "warranty_years": null
       },
       "pros": [
-        "獨家一體成型隔音罩，大幅降低運轉噪音",
-        "具備42種預設模式與6種快捷鍵，操作直覺高效"
+        "配備獨家一體成型隔音罩，有效降低攪拌噪音",
+        "擁有高達 42 種預設模式與 6 種快捷鍵，操作直覺便利"
       ],
       "cons": [
-        "機身售價高昂，佔用空間較大",
-        "未標示具體瓦數與容杯容量細節"
+        "官方售價非常高昂，屬於旗艦頂級定位",
+        "體積較大且帶有隔音罩，需要較多檯面擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -794,7 +794,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2471,12 +2472,12 @@
     {
       "id": "joyoung-l18m-y6g",
       "categoryId": "blenders",
-      "brand": "Joyoung 九陽",
+      "brand": "九陽",
       "model": "L18M-Y6G",
-      "name": "九陽 多功能變頻輕音冷熱調理機 Y6G",
-      "tagline": "冷熱雙效變頻輕音破壁，結合自動清洗功能打造極致便利體驗。",
-      "buyingTip": "適合重視運轉音量、喜愛自動清洗功能且有冷熱飲需求的家庭。",
-      "msrp_twd": 13490,
+      "name": "九陽 多功能變頻輕音冷熱調理機",
+      "tagline": "多功能變頻冷熱調理，結合自動清洗功能，享受細膩破壁體驗。",
+      "buyingTip": "注意此為組合包拆除週邊後的淨機型參考定位，購買時確認是否含贈品。",
+      "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-20",
@@ -2487,18 +2488,18 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-20",
       "specs": {
-        "power_w": 1000,
-        "jar_capacity_l": 1.75,
+        "power_w": null,
+        "jar_capacity_l": null,
         "auto_heating": true,
         "warranty_years": 1
       },
       "pros": [
-        "具備冷熱飲多功能，涵蓋豆漿與濃湯製作",
-        "支援自動清洗設計，使用後清理更輕鬆"
+        "具備冷熱飲多功能設計",
+        "支援飲品完成自動清洗功能"
       ],
       "cons": [
-        "機身重量與體積較大，需預留擺放空間",
-        "官方售價偏高，預算需稍加考量"
+        "體積與重量較大需預留擺放空間",
+        "官方規格詳細瓦數與容量未明確標示"
       ],
       "links": {
         "shopee": null,

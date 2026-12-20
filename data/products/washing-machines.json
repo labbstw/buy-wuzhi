@@ -1,6 +1,6 @@
 {
   "categoryId": "washing-machines",
-  "lastUpdated": "2026-12-20T22:36:50+08:00",
+  "lastUpdated": "2026-12-21T04:08:02+08:00",
   "products": [
     {
       "id": "lg-wd-s15tbd",
@@ -1581,11 +1581,11 @@
       "id": "toshiba-twd-t35bp160mwta-mg",
       "categoryId": "washing-machines",
       "brand": "Toshiba 東芝",
-      "model": "TWD-T35BP160MWTA-MG",
-      "name": "TOSHIBA 東芝 15公斤變頻洗脫烘滾筒黑色洗衣機 TWD-T35BP160MWTA-MG",
-      "tagline": "大容量 15kg 洗脫烘一體，曜岩黑美型外觀完美融入現代居家裝潢。",
-      "buyingTip": "適合大家庭或有大量床單被套洗烘需求的使用者。",
-      "msrp_twd": 29867,
+      "model": "TWD-T35BP160MWTA(MG)",
+      "name": "TOSHIBA 東芝 15kg變頻洗脫烘滾筒洗衣機 TWD-T35BP160MWTA(MG)",
+      "tagline": "15公斤大容量洗脫烘，結合銀離子除菌與香氣科技",
+      "buyingTip": "適合有大容量洗烘需求且重視衣物除菌與留香效果的家庭。",
+      "msrp_twd": 29900,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-20",
@@ -1603,12 +1603,12 @@
         "wifi_app_control": null
       },
       "pros": [
-        "15公斤大容量洗滌，大型寢具輕鬆搞定",
-        "洗脫烘合一，質感黑色外型時尚高雅"
+        "配備 AROMA+ 衣物留香科技",
+        "Ag+ 銀離子高效除菌，守護健康"
       ],
       "cons": [
-        "機身尺寸較大，購買前務必確認擺放空間與搬運門寬",
-        "價格相對中階款式稍高"
+        "烘衣容量未明確標示",
+        "體積較大需注意擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -1618,8 +1618,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h"
       ]
     },
     {
@@ -2700,6 +2699,226 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "whirlpool-8twfw8620hw",
+      "categoryId": "washing-machines",
+      "brand": "Whirlpool 惠而浦",
+      "model": "8TWFW8620HW",
+      "name": "Whirlpool 惠而浦 美製17公斤蒸氣滾筒洗衣機 8TWFW8620HW",
+      "tagline": "美國原裝進口大容量，配備 Load & Go 洗劑精算科技",
+      "buyingTip": "美系大容量滾筒，注意僅有洗衣無內建烘乾功能（需搭配同系列乾衣機）。",
+      "msrp_twd": 39500,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "wash_kg": 17.0,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "美國原裝進口 17 公斤超大容量",
+        "Load & Go 洗劑精算科技自動投入"
+      ],
+      "cons": [
+        "為單洗衣機，無烘衣功能",
+        "美系機型體積與進出門寬需精確丈量"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h"
+      ]
+    },
+    {
+      "id": "bosch-wgb256b0tc",
+      "categoryId": "washing-machines",
+      "brand": "Bosch 博世",
+      "model": "WGB256B0TC",
+      "name": "BOSCH 博世 10公斤活氧滾筒洗衣機 WGB256B0TC",
+      "tagline": "微乾洗與活氧除菌技術，溫柔呵護高檔衣物",
+      "buyingTip": "需注意此為 220V 電压規格，適合追求頂級洗淨與衣物保養的使用者。",
+      "msrp_twd": 54900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "wash_kg": 10.0,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": null,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "獨特微乾洗與 4D 深層洗淨",
+        "馬達提供 10 年保固，高效靜音"
+      ],
+      "cons": [
+        "價格帶偏高",
+        "需要 220V 專用電壓"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h"
+      ]
+    },
+    {
+      "id": "samsung-wf21b9600kv",
+      "categoryId": "washing-machines",
+      "brand": "Samsung 三星",
+      "model": "WF21B9600KV",
+      "name": "Samsung 三星 蒸洗脫 21KG 滾筒洗衣機 WF21B9600KV 曜石黑",
+      "tagline": "AI 智慧洗衣結合泡泡淨，超大 21 公斤容量高效洗淨",
+      "buyingTip": "適合大家庭及洗滌大量衣物、被單的需求。",
+      "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "wash_kg": 21.0,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": null,
+        "wifi_app_control": true
+      },
+      "pros": [
+        "21kg 超大洗衣容量",
+        "泡泡淨技術搭配 AI 智慧洗衣"
+      ],
+      "cons": [
+        "僅有蒸洗脫功能，無內建烘乾",
+        "曜石黑外觀需注意指紋殘留"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h"
+      ]
+    },
+    {
+      "id": "bosch-wga15200tc",
+      "categoryId": "washing-machines",
+      "brand": "Bosch 博世",
+      "model": "WGA15200TC",
+      "name": "BOSCH 博世 10公斤去漬抗敏滾筒洗衣機 WGA15200TC",
+      "tagline": "四種強力汙漬清洗與 15 分鐘快洗，高效抗敏護衣",
+      "buyingTip": "具備實用快洗與去漬功能，同樣需注意 220V 電壓規格。",
+      "msrp_twd": 34900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "wash_kg": 10.0,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": null,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "內建四種強力汙漬清洗行程",
+        "15分鐘快洗便利省時"
+      ],
+      "cons": [
+        "容量 10kg 對大家庭稍小",
+        "需 220V 電壓支援"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h"
+      ]
+    },
+    {
+      "id": "whirlpool-fweb10501bw",
+      "categoryId": "washing-machines",
+      "brand": "Whirlpool 惠而浦",
+      "model": "FWEB10501BW",
+      "name": "Whirlpool 惠而浦 10.5公斤Essential Clean變頻滾筒洗衣機 FWEB10501BW",
+      "tagline": "第六感智能操控與 99.9% 除菌，高性價比入門滾筒",
+      "buyingTip": "預算有限且想體驗滾筒洗衣機的小家庭或租屋族好選擇。",
+      "msrp_twd": 9900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "wash_kg": 10.5,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": false,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "售價親民，CP 值高",
+        "SaniCare 99.9% 高效除菌"
+      ],
+      "cons": [
+        "無烘乾功能",
+        "功能配置相對陽春"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "PChome 24h"
       ]
     }
   ]

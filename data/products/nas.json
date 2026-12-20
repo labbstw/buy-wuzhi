@@ -1,6 +1,6 @@
 {
   "categoryId": "nas",
-  "lastUpdated": "2026-12-20T13:06:45+08:00",
+  "lastUpdated": "2026-12-21T04:08:34+08:00",
   "products": [
     {
       "id": "synology-ds923-plus",
@@ -2964,6 +2964,51 @@
       "cons": [
         "預設網路孔速率為 1Gbps，若需高速需另購網卡",
         "價格較高，主要面向企業或進階玩家"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "synology-ds1825neo",
+      "categoryId": "nas",
+      "brand": "Synology 群暉",
+      "model": "DS1825neo+",
+      "name": "Synology 群暉 DS1825neo+ 8Bay 網路儲存伺服器",
+      "tagline": "大容量 8Bay 網路儲存伺服器，滿足企業備份與高效能需求。",
+      "buyingTip": "適合中大型企業或工作室，提供充足的硬碟擴充空間。",
+      "msrp_twd": 107188,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "drive_bays": 8,
+        "lan_speed_gbps": 2.5,
+        "m2_nvme_slots": 2,
+        "ram_expandable": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "8Bay 大容量硬碟槽支援",
+        "高效能運算與備份能力"
+      ],
+      "cons": [
+        "價格較高",
+        "運轉時需注意散熱與空間"
       ],
       "links": {
         "shopee": null,

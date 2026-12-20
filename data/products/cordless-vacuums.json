@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-20T13:11:13+08:00",
+  "lastUpdated": "2026-12-21T04:11:32+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -2606,9 +2606,9 @@
       "categoryId": "cordless-vacuums",
       "brand": "DIKE",
       "model": "V2",
-      "name": "DIKE V2 無線手持吸塵器 特仕版",
-      "tagline": "20Kpa強勁吸力，三合一集塵基站，一趟解決全屋清潔",
-      "buyingTip": "附帶三合一集塵基站與電動拖地頭，具備長效續航與自動集塵機能，CP值高。",
+      "name": "DIKE V2無線手持吸塵器 特仕版",
+      "tagline": "20Kpa強勁吸力搭配三合一集塵基站，一趟解決全室清潔。",
+      "buyingTip": "附贈電動拖地頭，具備集塵、收納與無線吸塵多功能。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2624,16 +2624,15 @@
         "max_runtime_min": 50,
         "auto_empty_station": true,
         "green_laser_dust": false,
-        "removable_battery": false
+        "removable_battery": null
       },
       "pros": [
-        "具備 20Kpa 強勁吸力，清潔效果顯著",
-        "搭載三合一集塵基站，60天倒一次塵袋免沾手",
-        "隨附電動拖地頭，吸塵拖地一次搞定"
+        "具備三合一集塵基站，60天倒一次塵袋輕鬆維護",
+        "20Kpa強勁吸力與長效續航，標配電動拖地頭"
       ],
       "cons": [
-        "手持全配重量規格未明確標示",
-        "電池設計為內建式，無法輕易自行替換"
+        "手持本體詳細重量未明確標示",
+        "部分配件體積可能較佔空間"
       ],
       "links": {
         "shopee": null,
@@ -2643,8 +2642,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h 商品規格",
-        "DIKE 品牌公開資訊"
+        "PChome 24h商品規格"
       ]
     },
     {
@@ -3723,6 +3721,231 @@
         "pchome": null,
         "coupang": null,
         "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-efw81713",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFW81713",
+      "name": "Electrolux 伊萊克斯 極適家居800 三合一熱烘吸拖洗地機 冷峽灰",
+      "tagline": "一機三合一掃吸濕拖，AI智慧感測自動調節吸力與出水量。",
+      "buyingTip": "適合家中有乾濕混合髒污與需要熱烘乾吸頭的使用者。",
+      "msrp_twd": 12900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "支援掃吸濕拖三合一，應對各種髒污",
+        "具備 AI 感測系統，可智慧調節吸力"
+      ],
+      "cons": [
+        "手持全配重量規格未明確標示",
+        "續航時間資訊較為缺乏"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "roborock-f25-ace",
+      "categoryId": "cordless-vacuums",
+      "brand": "Roborock 石頭科技",
+      "model": "F25 ACE",
+      "name": "Roborock 石頭科技 F25 ACE 零纏繞高溫洗烘洗地機",
+      "tagline": "雙重鯊齒零纏繞搭配 AI 全向助力輪，180°平躺吸拖不降檔。",
+      "buyingTip": "主打零纏繞與靈活平躺能力，清潔低矮家具下方更加輕鬆。",
+      "msrp_twd": 10388,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/01.png?v=1767689933",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "雙重鯊齒設計有效防止毛髮纏繞",
+        "支援 180° 平躺吸拖，死角清潔更容易"
+      ],
+      "cons": [
+        "詳細重量與續航數據官方未完全公開",
+        "價格隨促銷檔期變動"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": "https://us.roborock.com/products/roborock-f25-ace-pro"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tineco-i6-stretch-pro",
+      "categoryId": "cordless-vacuums",
+      "brand": "Tineco 添可",
+      "model": "I6 STRETCH PRO",
+      "name": "Tineco 添可 I6 STRETCH PRO 洗地機",
+      "tagline": "具備同級最大 22kPa 吸力與 60 分鐘續航，支援 5 分鐘急速閃烘。",
+      "buyingTip": "追求長續航與強大吸力的洗地機使用者之好選擇。",
+      "msrp_twd": 6999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": 60,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "擁有 60 分鐘長效續航表現",
+        "支援快速烘乾功能，減少異味產生"
+      ],
+      "cons": [
+        "機身實際重量規格未標示",
+        "電池為內建設計無法輕易自行替換"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "roborock-f25-lite-combo",
+      "categoryId": "cordless-vacuums",
+      "brand": "Roborock 石頭科技",
+      "model": "F25 Lite Combo",
+      "name": "Roborock 石頭科技 F25 Lite Combo 多合一全能吸塵洗地機",
+      "tagline": "洗地機與吸塵器雙重 SGS/TUV 認證零纏繞，支援 95°C 高溫洗烘。",
+      "buyingTip": "適合需要洗地與吸塵多功能合一的現代家庭。",
+      "msrp_twd": 13112,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "多合一設計兼顧吸塵與洗地需求",
+        "具備 95°C 高溫洗烘功能，清潔更徹底"
+      ],
+      "cons": [
+        "手持重量與電池規格資訊不詳",
+        "單價相對入門款稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "roborock-f25-rt",
+      "categoryId": "cordless-vacuums",
+      "brand": "Roborock 石頭科技",
+      "model": "F25 RT",
+      "name": "Roborock 石頭科技 F25 RT 極淨平躺洗地機",
+      "tagline": "操作體感重量僅 580g，具備 20000Pa 巔峰吸力與雙重鯊齒零纏繞。",
+      "buyingTip": "注重輕量操作體感與高性價比洗地機的消費者首選。",
+      "msrp_twd": 6211,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": "https://cdn.shopify.com/s/files/1/0082/3666/2902/files/4-1_c42e76c2-feda-48c5-81b9-7ba84cec81c7.jpg?v=1785232412",
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "操作體感輕巧，減輕手部負擔",
+        "20000Pa 大吸力搭配每分鐘 450 次高頻洗地"
+      ],
+      "cons": [
+        "全配總重量數據未具體說明",
+        "不支援自動集塵基座"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": "https://24h.pchome.com.tw/",
+        "coupang": null,
+        "official": "https://us.roborock.com/products/roborock-f25-gt-gen-2"
       },
       "sources": [
         "台灣電商公開規格",
