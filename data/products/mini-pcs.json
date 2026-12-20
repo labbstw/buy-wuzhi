@@ -1,6 +1,6 @@
 {
   "categoryId": "mini-pcs",
-  "lastUpdated": "2026-12-19T13:20:16+08:00",
+  "lastUpdated": "2026-12-20T22:42:18+08:00",
   "products": [
     {
       "id": "apple-mac-mini-m4",
@@ -2700,34 +2700,34 @@
       "id": "gigabyte-gb-bru5-225h",
       "categoryId": "mini-pcs",
       "brand": "GIGABYTE 技嘉",
-      "model": "GB-BRU5 225H",
-      "name": "GIGABYTE 技嘉 BRIX GB-BRU5 225H 準系統迷你電腦",
-      "tagline": "搭載 Intel Arc 顯示卡的彈性擴充準系統",
-      "buyingTip": "純準系統需自行選購記憶體與硬碟，購買前請注意。",
-      "msrp_twd": 18900,
+      "model": "GB-BRU5-225H",
+      "name": "GIGABYTE 技嘉 BRIX GB-BRU5-225H 迷你電腦 (8G/500G)",
+      "tagline": "經濟實惠的 Ultra 5 迷你電腦，滿足基本運算。",
+      "buyingTip": "8GB 記憶體若執行重度程式建議後續自行升級。",
+      "msrp_twd": 23399,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "specs": {
-        "os": "準系統 (不含OS)",
-        "ram_gb": null,
-        "ssd_gb": null,
-        "thunderbolt_usb4": null,
-        "lan_2_5g_plus": null
+        "os": null,
+        "ram_gb": 8,
+        "ssd_gb": 500,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
       },
       "pros": [
-        "配備 Intel Core Ultra 5 225H 與 Arc 顯示晶片",
-        "準系統規格高度自由彈性"
+        "價格較同系列更具吸引力",
+        "體積小巧且連接埠豐富"
       ],
       "cons": [
-        "不含 RAM、SSD 與作業系統",
-        "需額外花費組裝與灌系統"
+        "8GB 記憶體容量較小",
+        "未附帶作業系統"
       ],
       "links": {
         "shopee": null,
@@ -3673,6 +3673,1086 @@
       "cons": [
         "不含作業系統授權",
         "價格稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-14",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 14代迷你電腦",
+      "name": "ASUS 華碩 NUC 14代迷你電腦 (C3-100U/8G/256G SSD/FD)",
+      "tagline": "一手掌握的精巧身形，搭載全新 AI 加速引擎",
+      "buyingTip": "適合文書處理與日常輕量應用，若需高效能作業建議自行升級記憶體。",
+      "msrp_twd": 22900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 8,
+        "ssd_gb": 256,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "機身小巧不佔空間，一手即可掌握",
+        "具備 AI 加速引擎，提升日常辦公效率"
+      ],
+      "cons": [
+        "出廠不含作業系統需自行安裝",
+        "內建 8G 記憶體容量偏小，建議日後擴充"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-rnuc16jnk9x489c9",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "RNUC16JNK9X489C9",
+      "name": "ASUS 華碩 ROG NUC 16系列-Ultra 9處理器-32G記憶體/1TB SSD/RTX5070-12G顯卡/Win11家用版",
+      "tagline": "頂級效能電競迷你主機，結合 RTX5070 獨立顯卡與強悍散熱",
+      "buyingTip": "適合追求極致效能與 3A 遊戲體驗的玩家，體積小但效能直逼桌上型主機。",
+      "msrp_twd": 109000,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "搭載 Intel Ultra 9 與 RTX5070 顯示卡，效能頂尖",
+        "支援三風扇與雙均溫板散熱，運作穩定"
+      ],
+      "cons": [
+        "售價高昂，入手門檻較高",
+        "體積大於一般超迷你主機"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asrock-deskmini-x300-2-5g-sp11",
+      "categoryId": "mini-pcs",
+      "brand": "ASRock 華擎",
+      "model": "DeskMini X300/2.5G-SP11",
+      "name": "ASRock 華擎 DeskMini X300/2.5G-SP11(R5-3400G/16G/128G+2TB/WIFI+BT)特仕版",
+      "tagline": "高性價比客製化特仕版迷你電腦，儲存容量大滿足",
+      "buyingTip": "適合預算有限但需要大容量儲存空間與基礎多工的使用者。",
+      "msrp_twd": 19590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 16,
+        "ssd_gb": 2128,
+        "thunderbolt_usb4": false,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "已由工程人員升級安裝 16G 記憶體與双硬碟配置",
+        "內建 Wi-Fi 與藍牙模組，連線便利"
+      ],
+      "cons": [
+        "處理器世代較舊",
+        "出廠為客製拆封機，非原廠未拆封狀態"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-15-pro-plus-ain7-074w",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 15 PRO PLUS AIN7-074W",
+      "name": "ASUS 華碩 (DIY) ASUS NUC 15 PRO PLUS【AIN7-074W】AI迷你電腦(U7-255H/32G D5/512G/WIN11)",
+      "tagline": "高效能 AI 迷你電腦，兼具大容量記憶體與強悍處理器",
+      "buyingTip": "適合需要強大辦公與 AI 運算效能，且希望開機即可直接使用的專業商務族群。",
+      "msrp_twd": 49379,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "內建 32GB DDR5 高速記憶體，多工處理流暢",
+        "預載 Windows 11 專業生產力環境"
+      ],
+      "cons": [
+        "價格偏高",
+        "512G SSD 容量對大型檔案或遊戲來說稍顯不足"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "gigabyte-gb-bru5-225h-lyn225h8g1t",
+      "categoryId": "mini-pcs",
+      "brand": "GIGABYTE 技嘉",
+      "model": "GB-BRU5-225H LYN225H8G1T",
+      "name": "GIGABYTE 技嘉 (DIY)LYN225H8G1T BRIX GB-BRU5-225H 迷你電腦(225H/8G/1TBG SSD)",
+      "tagline": "搭配 Ultra 5 處理器的實用客製規格迷你主機",
+      "buyingTip": "適合需要開機即可輕度運作，又享有平衡效能與儲存容量的消費者。",
+      "msrp_twd": 25199,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 8,
+        "ssd_gb": 1000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "內建 1TB SSD 儲存空間，檔案存放充裕",
+        "配備新一代 Ultra 5 處理器，效能表現優異"
+      ],
+      "cons": [
+        "僅配置 8GB 記憶體，建議後續再行升級",
+        "未包含作業系統授權"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asrock-deskmeet-x600",
+      "categoryId": "mini-pcs",
+      "brand": "ASRock 華擎",
+      "model": "DeskMeet X600",
+      "name": "ASRock 華擎 DeskMeet X600 AMD準系統",
+      "tagline": "支援 AMD 處理器的精巧桌上型準系統，擴充彈性高。",
+      "buyingTip": "此為準系統，需自行選購處理器、記憶體、硬碟與作業系統。",
+      "msrp_twd": 7290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": null,
+        "ssd_gb": null,
+        "thunderbolt_usb4": false,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "高度DIY擴充自由度",
+        "體積小巧不佔空間"
+      ],
+      "cons": [
+        "不包含CPU、RAM與OS，需另外購買",
+        "組裝需要一定的電腦硬體知識"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-16-pro-ain5-110w",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 16 PRO AIN5-110W",
+      "name": "ASUS 華碩 NUC 16 PRO AIN5-110W AI迷你電腦",
+      "tagline": "搭載最新 AI 處理器的強效迷你電腦，內建 Windows 11。",
+      "buyingTip": "適合需要強大效能與 AI 運算能力的商務與日常辦公使用。",
+      "msrp_twd": 44579,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "內建 32GB 高速 DDR5 記憶體",
+        "支援 AI 運算處理器"
+      ],
+      "cons": [
+        "價格相對較高",
+        "擴充性受限於迷你機身"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-16-pro-u5-325",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 16 Pro U5 325",
+      "name": "ASUS 華碩 NUC 16 Pro U5 325 AI 迷你電腦 準系統",
+      "tagline": "全新 Intel 3系列 AI CPU 迷你準系統，靈活配置。",
+      "buyingTip": "不含 Windows 作業系統，需另外準備授權安裝。",
+      "msrp_twd": 20199,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": null,
+        "ssd_gb": null,
+        "thunderbolt_usb4": true,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "搭載最新 Intel AI 處理器",
+        "體積精巧且效能強大"
+      ],
+      "cons": [
+        "無內建作業系統",
+        "需自行選購記憶體與硬碟"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-u13bw",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "瑤光U13BW",
+      "name": "ASUS 華碩 瑤光U13BW NUC迷你電腦",
+      "tagline": "入門級文書迷你電腦，內建 Win11 與實用規格。",
+      "buyingTip": "適合輕度辦公、文書處理與網頁瀏覽使用。",
+      "msrp_twd": 21090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": false,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "內建 Windows 11 作業系統",
+        "16G RAM 應付日常文書游刃有餘"
+      ],
+      "cons": [
+        "處理器效能定位入門",
+        "不適合高效能遊戲或影音剪輯"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-15-pro-ain3-039",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 15 PRO AIN3-039",
+      "name": "ASUS 華碩 NUC 15 PRO 迷你電腦 (C3-100U/32G/1TB)",
+      "tagline": "搭載 C3-100U 六核心與 32GB 記憶體，提供穩定高效能。",
+      "buyingTip": "適合需要大容量記憶體與穩定文書運算的商務辦公環境。",
+      "msrp_twd": 33499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 32,
+        "ssd_gb": 1000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "內建 32GB 高速 DDR5 記憶體",
+        "配備 1TB M.2 PCIe SSD 儲存空間"
+      ],
+      "cons": [
+        "未預載作業系統",
+        "擴充介面資訊較少"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-15-pro-ain3-029",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 15 PRO AIN3-029",
+      "name": "ASUS 華碩 NUC 15 PRO 迷你電腦 (C3-100U/8G/2TB)",
+      "tagline": "配備 2TB 大容量 SSD，兼顧效能與儲存需求的迷你主機。",
+      "buyingTip": "若需存放大量資料但記憶體需求不高者可考慮，後續可自行升級 RAM。",
+      "msrp_twd": 25999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 8,
+        "ssd_gb": 2000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "超大 2TB 儲存容量",
+        "體積小巧不佔桌面空間"
+      ],
+      "cons": [
+        "初始記憶體僅 8GB",
+        "無預載作業系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-16-pro-ain5-097",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 16 PRO AIN5-097",
+      "name": "ASUS 華碩 NUC 16 PRO AI 迷你電腦 (U5-325/8G/512G)",
+      "tagline": "新一代 AI 迷你電腦，搭載八核心處理器提供流暢運算。",
+      "buyingTip": "適合想要體驗 AI 協同運算與精巧機身的使用者。",
+      "msrp_twd": 27499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 8,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "搭載全新八核心處理器",
+        "具備 AI 加速運算能力"
+      ],
+      "cons": [
+        "8GB 記憶體偏小，建議自行擴充",
+        "未含作業系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-15-pro-ain5-059",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 15 PRO AIN5-059",
+      "name": "ASUS 華碩 NUC 15 PRO AI 迷你電腦 (U5-225H/32G/2TB)",
+      "tagline": "頂級規格配置，十核處理器搭配 32G 與 2TB 大容量。",
+      "buyingTip": "效能強悍且儲存空間充足，適合高負載的多工處理。",
+      "msrp_twd": 44799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 32,
+        "ssd_gb": 2000,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "十核心處理器效能強大",
+        "32G 記憶體與 2TB SSD 攻頂配置"
+      ],
+      "cons": [
+        "價格相對較高",
+        "無預載作業系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-14",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 14",
+      "name": "ASUS 華碩 NUC 14代迷你電腦 (U5-225H/8G/256G)",
+      "tagline": "配備 Intel Arc 顯示晶片與 AI 引擎的文書娛樂小鋼炮。",
+      "buyingTip": "適合日常文書、多媒體娛樂及輕度 AI 應用需求。",
+      "msrp_twd": 23900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 8,
+        "ssd_gb": 256,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "內建 Intel Arc Graphics 顯示晶片",
+        "具備全新 AI 加速引擎"
+      ],
+      "cons": [
+        "256G SSD 容量較小",
+        "8G 記憶體建議日後升級"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-15-pro-plus-ain7-067",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 15 PRO PLUS AIN7-067",
+      "name": "ASUS NUC 15 PRO PLUS AI迷你電腦 (U7-255H/16G/512G/FD)",
+      "tagline": "搭載 Intel Ultra 7 處理器的高效能 AI 迷你電腦",
+      "buyingTip": "此款為無作業系統版本（FD），購買後需自行安裝 OS。",
+      "msrp_twd": 35799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "搭載最新 Intel Core Ultra 7 處理器",
+        "體積小巧省空間，效能強悍"
+      ],
+      "cons": [
+        "未預載作業系統需另外處理",
+        "記憶體與儲存空間配置較基本"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-15-pro",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 15 Pro+",
+      "name": "華碩 ASUS NUC 15 Pro+ AI 迷你電腦 白 U9-285H/32GB/1TB/Win11",
+      "tagline": "旗艦級 AI 效能迷你電腦，結合 Wi-Fi 7 與極致運算",
+      "buyingTip": "適合需要高效能 AI 運算與多工處理的專業使用者。",
+      "msrp_twd": 70220,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 1024,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "內建高效能 Intel Ultra 9 AI 處理器",
+        "配備 32GB 記憶體與 1TB 大容量 SSD"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "體積因散熱需求可能稍大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-n97",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC N97",
+      "name": "ASUS 華碩 NUC 系列 Intel N97 迷你文書電腦",
+      "tagline": "支援三台 4K 顯示器的文書小鋼炮",
+      "buyingTip": "適合日常文書處理、數位看板或輕度多媒體播放。",
+      "msrp_twd": 33900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": true
+      },
+      "pros": [
+        "支援三台 4K 顯示器輸出",
+        "內建 2.5G 高速有線網路與 Wi-Fi 6E"
+      ],
+      "cons": [
+        "N97 處理器效能偏向文書輕量級",
+        "無法應付高負載 3D 遊戲或渲染"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-15-pro-ain5-057",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 15 PRO AIN5-057",
+      "name": "ASUS NUC 15 PRO AI迷你電腦 (U5-225H/32G/1TB/FD)",
+      "tagline": "兼具平衡效能與大容量記憶體的 AI 迷你主機",
+      "buyingTip": "無作業系統版本，配置 32GB 記憶體與 1TB SSD，性價比高。",
+      "msrp_twd": 39799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 32,
+        "ssd_gb": 1024,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "配置 32GB 記憶體，多工處理更順暢",
+        "搭載 Intel Core Ultra 5 處理器"
+      ],
+      "cons": [
+        "需自行安裝作業系統",
+        "無內建獨立顯示卡"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-nuc-15-pro-ain5-053",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "NUC 15 PRO AIN5-053",
+      "name": "ASUS NUC 15 PRO AI迷你電腦 (U5-225H/16G/2TB/FD)",
+      "tagline": "大容量儲存空間導向的 Intel Ultra 5 迷你電腦",
+      "buyingTip": "適合需要大量檔案儲存空間但不需要極致運算的使用者。",
+      "msrp_twd": 35799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "準系統 (不含OS)",
+        "ram_gb": 16,
+        "ssd_gb": 1024,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "提供充裕的儲存空間",
+        "體積精巧且擴充性佳"
+      ],
+      "cons": [
+        "未搭載作業系統",
+        "記憶體僅 16GB，若有重度多工需求需自行升級"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-15-pro-ain5-049",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 15 PRO【AIN5-049】",
+      "name": "ASUS 華碩 ASUS NUC 15 PRO【AIN5-049】AI迷你電腦",
+      "tagline": "搭載 Intel Ultra 5 處理器的精巧高效能 AI 迷你電腦。",
+      "buyingTip": "適合需要桌機穩定性與 AI 運算能力的商務與日常辦公環境。",
+      "msrp_twd": 28299,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "體積精巧不佔空間",
+        "配備高效能 Intel Core Ultra 5 處理器"
+      ],
+      "cons": [
+        "不含作業系統可能需自行安裝",
+        "擴充性受限於迷你機身"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-16-pro-ain5-113",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 16 PRO【AIN5-113】",
+      "name": "ASUS 華碩 ASUS NUC 16 PRO【AIN5-113】AI迷你電腦",
+      "tagline": "大容量 2TB 搭配 32GB 記憶體，極致流暢的 AI 迷你主機。",
+      "buyingTip": "適合有大量檔案儲存與多工處理需求的高階使用者。",
+      "msrp_twd": 47499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 2048,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "內建 32GB 記憶體與 2TB 高速 SSD",
+        "處理效能強悍，支援 AI 應用"
+      ],
+      "cons": [
+        "價格相對較高",
+        "不含作業系統授權"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-15-pro-ain3-041",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 15 PRO【AIN3-041】",
+      "name": "ASUS 華碩 ASUS NUC 15 PRO【AIN3-041】迷你電腦",
+      "tagline": "六核心處理器搭配 32G 記憶體與 2TB 大容量的超值選擇。",
+      "buyingTip": "適合預算有限但需要大容量與多工記憶體的辦公族群。",
+      "msrp_twd": 38499,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 2048,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "配備 32GB 記憶體與 2TB SSD",
+        "性價比高，擴充性佳"
+      ],
+      "cons": [
+        "處理器規格為 C3-100U，效能定位入門",
+        "未附帶作業系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-16-pro-ain5-101",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 16 PRO【AIN5-101】",
+      "name": "ASUS 華碩 ASUS NUC 16 PRO【AIN5-101】AI迷你電腦",
+      "tagline": "搭載八核心處理器與 2TB 儲存空間，效能容量兼備。",
+      "buyingTip": "記憶體僅 8GB，建議購入後自行升級以發揮最大效能。",
+      "msrp_twd": 34999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 8,
+        "ssd_gb": 2048,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "八核心處理器運算流暢",
+        "標配 2TB 大容量硬碟"
+      ],
+      "cons": [
+        "僅 8GB 記憶體稍顯不足",
+        "未包含作業系統"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "asus-asus-nuc-16-pro-ain5-109",
+      "categoryId": "mini-pcs",
+      "brand": "ASUS 華碩",
+      "model": "ASUS NUC 16 PRO【AIN5-109】",
+      "name": "ASUS 華碩 ASUS NUC 16 PRO【AIN5-109】AI迷你電腦",
+      "tagline": "八核心處理器與 32GB 記憶體的均衡高效能迷你主機。",
+      "buyingTip": "適合需要高記憶體配置但硬碟需求一般的專業工作者。",
+      "msrp_twd": 39999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Windows 11",
+        "ram_gb": 32,
+        "ssd_gb": 512,
+        "thunderbolt_usb4": null,
+        "lan_2_5g_plus": null
+      },
+      "pros": [
+        "內建 32GB 記憶體，多工處理強大",
+        "機身小巧且具備八核心運算實力"
+      ],
+      "cons": [
+        "512GB 儲存空間較小",
+        "不含作業系統"
       ],
       "links": {
         "shopee": null,

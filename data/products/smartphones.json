@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-19T10:26:02+08:00",
+  "lastUpdated": "2026-12-20T22:32:49+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -1138,6 +1138,58 @@
       "cons": [
         "螢幕更新率細節未完全公布",
         "價格相對較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oppo-reno16-f-5g",
+      "categoryId": "smartphones",
+      "brand": "OPPO",
+      "model": "Reno16 F 5G",
+      "name": "OPPO Reno16 F 5G (8G/128G)",
+      "tagline": "7000mAh超強續航與全方位高畫素相機組合的5G智慧手機",
+      "buyingTip": "適合重視超長續航力與日常拍照需求的消費者。",
+      "msrp_twd": 11490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "os": "Android",
+        "chipset": null,
+        "ram_gb": 8,
+        "storage_gb": 128,
+        "screen_size_inch": 6.57,
+        "refresh_rate_hz": null,
+        "telephoto_lens": false,
+        "battery_mah": 7000,
+        "fast_charge_w": null,
+        "wireless_charging": false,
+        "ip_rating": null,
+        "weight_g": null
+      },
+      "pros": [
+        "配備 7000mAh 超大容量電池，續航表現極佳",
+        "搭載 AI 實體按鍵與 AI 閃記功能，操作更智慧"
+      ],
+      "cons": [
+        "未提供具體的處理器晶片與快充瓦數細節",
+        "儲存容量僅 128GB，若有大容量需求需考慮雲端備份"
       ],
       "links": {
         "shopee": null,

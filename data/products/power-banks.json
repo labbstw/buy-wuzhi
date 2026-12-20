@@ -1,6 +1,6 @@
 {
   "categoryId": "power-banks",
-  "lastUpdated": "2026-12-19T10:44:44+08:00",
+  "lastUpdated": "2026-12-20T22:40:15+08:00",
   "products": [
     {
       "id": "anker-737-powercore-24k",
@@ -1941,35 +1941,35 @@
       "id": "philips",
       "categoryId": "power-banks",
       "brand": "Philips 飛利浦",
-      "model": "手錶磁吸多合一行動電源",
-      "name": "PHILIPS 飛利浦 手錶磁吸多合一行動電源 三色可選",
-      "tagline": "僅 112g 羽量級小巧便攜，可同時為手機、Apple Watch 與耳機充電",
-      "buyingTip": "適合 Apple Watch 用戶的極致輕量多合一隨身備用電源。",
-      "msrp_twd": 671,
+      "model": "黑金剛三合一",
+      "name": "PHILIPS 飛利浦 黑金剛磁吸三合一磁吸行動電源",
+      "tagline": "支援MagSafe磁吸，可同時為手機、耳機與Apple Watch充電",
+      "buyingTip": "適合擁有完整Apple生態系的使用者，出門不必攜帶多條充電線。",
+      "msrp_twd": 1181,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "specs": {
-        "capacity_mah": null,
+        "capacity_mah": 5000,
         "max_output_w": null,
         "qi2_magsafe": true,
-        "built_in_cable": true,
+        "built_in_cable": false,
         "built_in_plug": false,
-        "weight_g": 112
+        "weight_g": null
       },
       "pros": [
-        "羽量級 112g 機身，攜帶無負擔",
-        "支援多裝置同時充電（含 Apple Watch 磁吸）"
+        "三合一設計可同時充三種裝置",
+        "兼容MagSafe磁吸無線充電"
       ],
       "cons": [
-        "電池能量較小（17.88Wh）",
-        "未標示確切電池容量與輸出瓦數"
+        "容量5000mAh偏小，適合日常輕量外出",
+        "無線充電效率較有線稍低"
       ],
       "links": {
         "shopee": null,
@@ -1987,34 +1987,35 @@
       "id": "moztech",
       "categoryId": "power-banks",
       "brand": "MOZTECH 墨子",
-      "model": "太空艙口袋行動電源",
-      "name": "MOZTECH 墨子 太空艙 輕巧多功能口袋行動電源(LIGHTNING)",
-      "tagline": "雙設備同時充電，內建自帶頭與智慧配電晶片。",
-      "buyingTip": "適合 Lightning 介面蘋果手機用戶的隨身應急充電良伴。",
+      "model": "太空艙",
+      "name": "MOZTECH 墨子 太空艙 輕巧多功能口袋行動電源",
+      "tagline": "輕巧口袋設計自帶充電接頭，隨身攜帶極致便利。",
+      "buyingTip": "適合日常輕便外出、不想攜帶冗長充電線的使用者。",
       "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "specs": {
         "capacity_mah": null,
         "max_output_w": null,
         "qi2_magsafe": false,
-        "built_in_cable": false,
-        "built_in_plug": true,
+        "built_in_cable": true,
+        "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "自帶插頭與連接頭免帶線",
-        "獨家 M1 晶片智慧配電"
+        "自帶充電接頭，免帶線出門更輕鬆",
+        "具備智慧快充顯示與節能配電晶片"
       ],
       "cons": [
-        "電池容量與確切重量未標示"
+        "電池容量有限，較不適合長時間重度使用",
+        "特定接頭版本（如Lightning）替換手機時需注意相容性"
       ],
       "links": {
         "shopee": null,
@@ -2126,33 +2127,33 @@
       "brand": "idmix",
       "model": "Q10L",
       "name": "idmix 自帶USB-C線 磁吸無線充行動電源Q10L",
-      "tagline": "超薄 1.43cm 絕不發燙，兼具自帶線與 15W MagSafe 無線充",
-      "buyingTip": "追求極致輕薄並需要自帶線與磁吸充電的使用者必備。",
+      "tagline": "極薄 1.43cm 結合 MagSafe 磁吸與自帶線的質感好物。",
+      "buyingTip": "追求輕薄身形且需要磁吸無線與有線雙重便利者的絕佳選擇。",
       "msrp_twd": 1880,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "specs": {
         "capacity_mah": 10000,
-        "max_output_w": 15,
+        "max_output_w": null,
         "qi2_magsafe": true,
         "built_in_cable": true,
         "built_in_plug": false,
         "weight_g": null
       },
       "pros": [
-        "超薄 1.43cm 體積輕巧好握",
-        "內建 USB-C 實用自帶線與 15W 磁吸快充"
+        "支援 15W MagSafe 磁吸無線充電",
+        "兼具 1.43cm 超薄設計與自帶 USB-C 線便利性"
       ],
       "cons": [
-        "36Wh 規格對應容量在極限輸出時需注意發熱",
-        "售價略高於一般白牌行動電源"
+        "未標示單孔最高輸出瓦數",
+        "10000mAh 容量體積控制下重量仍有一定手感"
       ],
       "links": {
         "shopee": null,
@@ -2918,19 +2919,19 @@
       "categoryId": "power-banks",
       "brand": "idmix",
       "model": "CH08",
-      "name": "idmix ch08 GaN 氮化鎵20000mAh 65W大功率行動電源",
-      "tagline": "結合 GaN 氮化鎵技術與 65W 大功率可充筆電的20000mAh行動電源",
-      "buyingTip": "具備牆充模式與 65W 輸出，適合需要幫輕薄筆電充電的外出族群",
-      "msrp_twd": 1990,
+      "name": "idmix MR CHARGER GaN PD 65W 多功能行動電源",
+      "tagline": "結合GaN氮化鎵技術與牆充模式，提供高達65W大功率輸出",
+      "buyingTip": "適合需要同時作為充電器與行動電源使用的商務人士，支援多種快充協議。",
+      "msrp_twd": 2380,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "specs": {
         "capacity_mah": 20000,
         "max_output_w": 65,
@@ -2940,12 +2941,12 @@
         "weight_g": null
       },
       "pros": [
-        "Type-C 支援 65W PD 快充，可充筆電",
-        "具備牆充模式提升使用便利性"
+        "支援最高65W PD輸出，可充筆記型電腦",
+        "具備牆充模式，兼具充電頭功能"
       ],
       "cons": [
-        "20000mAh 容量體積與重量相對較大",
-        "無自帶充電線"
+        "體積與重量相對一般行動電源稍大",
+        "未自帶充電線需另外準備"
       ],
       "links": {
         "shopee": null,
@@ -2955,7 +2956,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -3286,19 +3288,19 @@
       "categoryId": "power-banks",
       "brand": "Choetech",
       "model": "B670",
-      "name": "Choetech 27000mAh 數位顯示 140W PD快充行動電源 B670",
-      "tagline": "擁有 27000mAh 超大容量與 140W 極速 PD 快充的電力怪獸",
-      "buyingTip": "支援 140W 高功率輸出且符合上機規範，適合高階筆電與多設備出差族",
+      "name": "Choetech 27000mAh 數位顯示 140W PD快充行動電源",
+      "tagline": "27000mAh超大容量與140W狂野輸出，滿足筆電高功率快充需求。",
+      "buyingTip": "符合 97.2Wh 可登機標準，適合商務差旅或筆電充電使用。",
       "msrp_twd": 2990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-20",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "specs": {
         "capacity_mah": 27000,
         "max_output_w": 140,
@@ -3308,12 +3310,12 @@
         "weight_g": null
       },
       "pros": [
-        "具備 27000mAh(97.2Wh) 超大容量可合法登機",
-        "單孔高達 140W PD 快充輸出，可充高效能筆電"
+        "具備 140W 高功率 PD 快充，支援高效能筆電",
+        "具備智慧顯示螢幕，電量與狀態一目了然"
       ],
       "cons": [
-        "體積與重量必然較為笨重",
-        "價格相對較高"
+        "容量大相對體積與重量也會較重",
+        "未內建充電線或AC插頭"
       ],
       "links": {
         "shopee": null,
@@ -3323,7 +3325,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -3634,6 +3637,1067 @@
       "cons": [
         "20W 功率無法滿足高階筆電快充需求",
         "價格含聯名IP授權較一般款式稍貴"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp9520c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP9520C",
+      "name": "PHILIPS 飛利浦 三合一磁吸行動電源-黑金剛",
+      "tagline": "手錶、耳機、手機同時充，造型圓潤輕巧不遮擋鏡頭。",
+      "buyingTip": "適合 Apple 生態系使用者，支援手錶與手機同時無線磁吸充電。",
+      "msrp_twd": 1490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": null,
+        "max_output_w": null,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "支援 Apple Watch、耳機與手機三合一充電",
+        "圓潤輕巧外型，拍照不遮擋手機鏡頭"
+      ],
+      "cons": [
+        "未標示具體電池容量與重量規格",
+        "價格相較一般行動電源稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "belkin-bpd022",
+      "categoryId": "power-banks",
+      "brand": "BELKIN 貝爾金",
+      "model": "BPD022",
+      "name": "BELKIN UltraCharge Slim Qi2 25W 纖薄磁吸無線行動電源 10000mAh",
+      "tagline": "最新 Qi2 標準 25W 無線高速快充，纖薄質感兼具極致效能。",
+      "buyingTip": "支援最新的 Qi2 磁吸技術，適合追求頂規無線充電速度的 iPhone 用戶。",
+      "msrp_twd": 3090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 30,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "支援 Qi2 25W 高速無線充電",
+        "單埠有線輸出高達 30W，充手機或小筆電皆宜"
+      ],
+      "cons": [
+        "官方售價較高",
+        "未內建充電線或AC插頭"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "belkin-bpb039",
+      "categoryId": "power-banks",
+      "brand": "BELKIN 貝爾金",
+      "model": "BPB039",
+      "name": "BELKIN Ultra Charge Pro 筆記型電腦快充行動電源 25K",
+      "tagline": "單孔最大140W輸出並自帶USB-C線，25K大容量可登機",
+      "buyingTip": "適合高階筆電使用者與經常搭機的商務族群，支援極高瓦數輸出。",
+      "msrp_twd": 3890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 25000,
+        "max_output_w": 140,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "單孔最高140W輸出，滿足高效能筆電需求",
+        "內建數顯設計與自帶線，使用直覺便利"
+      ],
+      "cons": [
+        "價格偏高",
+        "大容量機身重量較重"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2136",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2136",
+      "name": "PHILIPS 飛利浦 DLP2136 暖手寶行動電源二合一",
+      "tagline": "結合暖手寶與行動電源功能，提供兩段式溫度調整",
+      "buyingTip": "適合寒冷季節外出攜帶，兼顧應急充電與保暖雙重需求。",
+      "msrp_twd": 990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": null,
+        "max_output_w": null,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "一機兩用，兼具暖手與充電功能",
+        "兩段式溫度調整滿足不同需求"
+      ],
+      "cons": [
+        "電池容量未特別標示大型規格，主要定位於應急與暖手",
+        "快充瓦數表現有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-65w",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "65W多合一行動電源",
+      "name": "PHILIPS 飛利浦 GaN氮化鎵 65W急速快充多合一行動電源",
+      "tagline": "搭載氮化鎵技術與AC插頭，具備65W急速快充與自帶線",
+      "buyingTip": "出國旅遊或商務出差的萬用選擇，附贈多國轉接頭且可充筆電。",
+      "msrp_twd": 3109,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": null,
+        "max_output_w": 65,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": true,
+        "weight_g": null
+      },
+      "pros": [
+        "具備AC插頭與自帶線，整合度極高",
+        "附贈歐規、英規、澳規等國際通用插頭"
+      ],
+      "cons": [
+        "體積因整合多功能而稍顯笨重",
+        "售價相對一般行動電源高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-lightning",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "口袋行動電源Lightning",
+      "name": "PHILIPS 飛利浦 口袋行動電源 Lightning款",
+      "tagline": "隨插即用免帶線，加長式充電母座不卡手機殼",
+      "buyingTip": "適合iPhone（Lightning規格）使用者日常輕便出行使用。",
+      "msrp_twd": 531,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": null,
+        "max_output_w": null,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "直插式設計免帶線，小巧便攜",
+        "加長充電母座設計，友善多數手機殼"
+      ],
+      "cons": [
+        "容量較小，僅適合應急補電",
+        "僅支援特定接口規格（Lightning）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2568c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2568C",
+      "name": "PHILIPS 飛利浦 5000mAh 22.5W PD/QC3.0快充透明款直插自帶線口袋行動電源",
+      "tagline": "透明外殼工藝與自帶線設計，隨插即用兼具時尚美學的口袋行充。",
+      "buyingTip": "注意選擇對應的手機接頭版本（Type-C 或 Lightning），透明外殼兼具質感與便攜。",
+      "msrp_twd": 891,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": true,
+        "weight_g": null
+      },
+      "pros": [
+        "透明美學外觀，設計感十足",
+        "直插自帶線與腳架功能，出門免帶線"
+      ],
+      "cons": [
+        "容量為 5000mAh，適合輕量應急",
+        "重量與體積因直插設計可能擋到部分厚重保護殼"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2550c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2550C",
+      "name": "PHILIPS 飛利浦 5000mAh 四色可選 口袋行動電源 (Type-C)",
+      "tagline": "加長式充電母座不卡手機殼，隨插隨用輕巧便攜。",
+      "buyingTip": "適合追求極致輕便、不想攜帶充電線的日常通勤族。",
+      "msrp_twd": 531,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": null,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": true,
+        "weight_g": null
+      },
+      "pros": [
+        "加長母座設計，不易卡手機保護殼",
+        "體積小巧，四色可選外型討喜"
+      ],
+      "cons": [
+        "電池容量僅 5000mAh，無法完整充滿大電量手機",
+        "不支援無線磁吸充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2561q",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2561Q",
+      "name": "PHILIPS 飛利浦 5000mAh立架式超薄磁吸三合一磁吸快充行動電源",
+      "tagline": "結合磁吸無線充電、360度旋轉指環支架與自帶線的三合一設計。",
+      "buyingTip": "支援 MagSafe 磁吸，適合 iPhone 用戶追劇、日常直立充電使用。",
+      "msrp_twd": 1251,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": null,
+        "qi2_magsafe": true,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "MagSafe 磁吸無線充電與 360 度指環支架",
+        "超薄設計攜帶方便，三合一功能齊全"
+      ],
+      "cons": [
+        "容量僅 5000mAh，電量補充有限",
+        "價格較一般直插行動電源稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp5715cm",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP5715CM",
+      "name": "PHILIPS 飛利浦 粉紫漸變透明款 36Wh 數顯吊飾 PD快充行動電源",
+      "tagline": "浪漫粉紫漸變全透明外殼，具備數顯螢幕與 PD 快充的潮流行動電源。",
+      "buyingTip": "擁有 36Wh（約 10000mAh 級距）容量並可上飛機，兼具美感與實用性。",
+      "msrp_twd": 756,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "粉紫漸變透明工業風外觀，顏值極高",
+        "具備電量數顯與 22.5W PD 雙向快充"
+      ],
+      "cons": [
+        "無自帶線設計，需另外準備充電線",
+        "透明外殼可能較易沾染指紋或刮傷"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2716q",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2716Q",
+      "name": "PHILIPS 飛利浦 10000mAh 立架式磁吸無線快充行動電源",
+      "tagline": "通過 Qi 認證與 MagSafe 相容，提供最高 20W 雙向快充與立架功能。",
+      "buyingTip": "適合需要 10000mAh 容量且喜愛無線磁吸支架便利性的使用者。",
+      "msrp_twd": 1990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 20,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "10000mAh 實用容量搭配磁吸無線充電",
+        "內建立架方便邊充邊看影片"
+      ],
+      "cons": [
+        "重量較 5000mAh 款式重",
+        "價格相對偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp4355c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP4355C",
+      "name": "PHILIPS 飛利浦 GoodCube Pro 35W多合一半固態行動電源10000mAh",
+      "tagline": "半固態電芯安全升級，結合自帶線與折疊插頭的全能行動電源",
+      "buyingTip": "支援35W雙向快充並自帶線與AC插頭，商務與旅行極度便利。",
+      "msrp_twd": 2490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 35,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": true,
+        "weight_g": null
+      },
+      "pros": [
+        "採用半固態電芯，安全性提升",
+        "自帶充電線與折疊AC插頭，出門免帶線",
+        "可同時為多款設備進行充電"
+      ],
+      "cons": [
+        "機身重量與體積可能較一般10000mAh稍大",
+        "售價相對一般行動電源高一些"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2556q",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2556Q",
+      "name": "PHILIPS 飛利浦 黑金剛三合一磁吸行動電源 DLP2556Q",
+      "tagline": "手機、耳機、Apple Watch 同時高速充的三合一磁吸充電方案",
+      "buyingTip": "擁有 5000mAh 小巧容量與多裝置同時充電能力，適合 Apple 生態系使用者隨身攜帶。",
+      "msrp_twd": 1251,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 5000,
+        "max_output_w": null,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "可同時為手機、耳機、Apple Watch 充電",
+        "兼容 MagSafe 磁吸，體積小巧便攜"
+      ],
+      "cons": [
+        "電池容量僅 5000mAh，備用電量較少",
+        "未標示重量與最高輸出瓦數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp4352c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP4352C",
+      "name": "PHILIPS 飛利浦 22.5W 10000mAh伸縮線多合一行動電源",
+      "tagline": "三維整合設計，磁吸支架與自帶線一次滿足",
+      "buyingTip": "內建多合一充電線與AC插頭，支援22.5W快充。",
+      "msrp_twd": 1791,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": true,
+        "built_in_cable": true,
+        "built_in_plug": true,
+        "weight_g": null
+      },
+      "pros": [
+        "結合磁吸、支架與自帶線功能",
+        "內建AC插頭充電方便",
+        "多裝置相容性高"
+      ],
+      "cons": [
+        "多功能整合下機身厚度較厚",
+        "標稱容量在多孔輸出時會分流"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2725sb",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2725SB",
+      "name": "PHILIPS 飛利浦 伸縮線半固態20000mAh行動電源",
+      "tagline": "20000mAh超大電量搭配半固態電芯與70cm伸縮線",
+      "buyingTip": "適合長途旅行或多裝置重度使用者，大容量且自帶伸縮線。",
+      "msrp_twd": 2090,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 20000,
+        "max_output_w": null,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "高品質半固態電芯，安全性佳",
+        "20000mAh超大電量",
+        "自收納70公分伸縮線設計"
+      ],
+      "cons": [
+        "大容量相對重量較重",
+        "體積較大不便口袋攜帶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp5715c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP5715C",
+      "name": "PHILIPS 飛利浦 透明款10000mAh行動電源 DLP5715C",
+      "tagline": "透明工業美學設計，支援 PD 雙向快充與 22.5W 超級快充",
+      "buyingTip": "外觀具備高顏值透明機身，適合追求獨特設計與實用快充的使用者。",
+      "msrp_twd": 756,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "全透明外殼搭配精密元件，展現獨特工業美學",
+        "支援 PD 雙向快充與 22.5W 超級快充，充電有效率"
+      ],
+      "cons": [
+        "未內建充電線，需額外攜帶線材",
+        "重量規格未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp9221s",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP9221S",
+      "name": "PHILIPS 飛利浦 磁吸自帶線半固態行動電源10000mAh DLP9221S",
+      "tagline": "結合半固態電芯與自帶線設計，磁吸隨行更便利",
+      "buyingTip": "內建 Type-C 充電線並支援磁吸，適合不想帶一堆線出門的手機族。",
+      "msrp_twd": 1587,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": null,
+        "qi2_magsafe": true,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "高品質半固態電芯，安全性佳",
+        "自帶 Type-C 線與磁吸功能，出門收納不易丟"
+      ],
+      "cons": [
+        "單孔最高輸出瓦數原廠未明確標示",
+        "價格相對一般 10000mAh 行動電源稍高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp5718",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP5718",
+      "name": "PHILIPS 飛利浦 自帶線半固態行動電源10000mAh DLP5718",
+      "tagline": "180g 輕量化設計搭配自帶雙線，兼顧安全與便攜",
+      "buyingTip": "具備 BSMI 與 CCC 雙重認證且重量輕巧，日常通勤或登機皆宜。",
+      "msrp_twd": 1272,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": null,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": 180
+      },
+      "pros": [
+        "180g 輕量化設計，隨身攜帶無負擔",
+        "自帶雙線隨身收納不易丟，具 BSMI 與 CCC 雙重認證"
+      ],
+      "cons": [
+        "不支援無線磁吸充電",
+        "單孔最高輸出功率未詳細標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2719q",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2719Q",
+      "name": "PHILIPS 飛利浦 QI2.0 無線磁吸充電10000mAh行動電源 DLP2719Q",
+      "tagline": "正式 Qi2.0 認證無線磁吸，有線無線自由切換",
+      "buyingTip": "支援最新 Qi2 磁吸快充標準，非常適合支援 MagSafe 或 Qi2 的新世代智慧型手機。",
+      "msrp_twd": 1611,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 10000,
+        "max_output_w": null,
+        "qi2_magsafe": true,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "具備正式 Qi2.0 認證，安全有保障",
+        "支援無線磁吸充電與有線快充，符合航空規範可上飛機"
+      ],
+      "cons": [
+        "重量與具體單孔最大瓦數未完整公開",
+        "無自帶線設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp8091",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP8091",
+      "name": "PHILIPS 飛利浦 300W 可攜式儲能行動電源 DLP8091",
+      "tagline": "537Wh大容量磷酸鐵鋰電池，戶外露營與應急電力最佳夥伴",
+      "buyingTip": "支援高達300W輸出，適合小型露營家電與行動裝置充電",
+      "msrp_twd": 16900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 145000,
+        "max_output_w": 300,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "採用安全性高的磷酸鐵鋰電池",
+        "配備BMS智慧自檢測系統"
+      ],
+      "cons": [
+        "體積與重量較大不便隨身攜帶",
+        "價格相對一般行動電源高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp8091s",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP8091S",
+      "name": "PHILIPS 飛利浦 300W攜帶式儲能行動電源 DLP8091S",
+      "tagline": "537.6Wh高容量與PD 100W輸出，支援UPS不斷電與停電應急",
+      "buyingTip": "具備PD 100W與DC 200W輸出，多設備相容且充電高效率",
+      "msrp_twd": 13900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 145000,
+        "max_output_w": 100,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "支援PD 100W快充輸出",
+        "具備UPS不斷電應急功能"
+      ],
+      "cons": [
+        "戶外攜帶仍具一定重量",
+        "充電時間視輸入源而定"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp8093c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP8093C",
+      "name": "PHILIPS 飛利浦 600W 儲能行動電源 DLP8093C",
+      "tagline": "156000mAh大容量與純正弦波輸出，輕鬆驅動小功率家電",
+      "buyingTip": "搭載全新升級BMS系統與純正弦波交流電，保護電器延長壽命",
+      "msrp_twd": 14900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 156000,
+        "max_output_w": 600,
+        "qi2_magsafe": false,
+        "built_in_cable": false,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "提供高達600W穩定輸出功率",
+        "純正弦波輸出可安心使用精密電器"
+      ],
+      "cons": [
+        "體積大僅適合車載或露營定點使用",
+        "單價較高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "philips-dlp2721c",
+      "categoryId": "power-banks",
+      "brand": "Philips 飛利浦",
+      "model": "DLP2721C",
+      "name": "PHILIPS 飛利浦 行動電源20000mAh 22.5W自帶Type-C伸縮線 DLP2721C",
+      "tagline": "20000mAh大容量與自帶70cm伸縮線，出門免帶線超方便",
+      "buyingTip": "內建伸縮收納線與LED數字電量顯示，適合日常通勤與短途旅行",
+      "msrp_twd": 1881,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-20",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-20",
+      "specs": {
+        "capacity_mah": 20000,
+        "max_output_w": 22.5,
+        "qi2_magsafe": false,
+        "built_in_cable": true,
+        "built_in_plug": false,
+        "weight_g": null
+      },
+      "pros": [
+        "自帶Type-C伸縮線收納方便",
+        "具備LED數字電量顯示螢幕"
+      ],
+      "cons": [
+        "容量較大相對重量也會較重",
+        "自帶線若損壞較難自行更換"
       ],
       "links": {
         "shopee": null,
