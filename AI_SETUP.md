@@ -1,4 +1,4 @@
-# BUY物誌 AI 智慧選設定指南（AI_SETUP）
+# BUY物網 AI 智慧選設定指南（AI_SETUP）
 
 本專案的「AI 智慧選」採用 **Cloudflare Pages Functions**（`functions/api/ai-recommend.ts`）作為安全後端代理，**前端程式碼完全不包含任何 API 金鑰**，且所有推薦結果皆強制與站內真實商品目錄（`public/ai-catalog.json`）進行 ID 白名單比對，確保零幻覺。
 

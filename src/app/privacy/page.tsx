@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "隱私權政策與聯盟行銷聲明",
   description:
-    "BUY物誌隱私權保護政策、Cookie／LocalStorage 使用說明與電商聯盟行銷（Affiliate）揭露聲明。",
+    "BUY物網隱私權保護政策、Cookie／LocalStorage 使用說明與電商聯盟行銷（Affiliate）揭露聲明。",
   alternates: { canonical: "/privacy/" },
 };
 
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
             1. 聯盟行銷（Affiliate Disclosure）揭露
           </h2>
           <p className="mt-2">
-            BUY物誌頁面中的電商通路按鈕（包含蝦皮購物、momo 購物網、PChome 24h、酷澎 Coupang 等）可能包含聯盟行銷追蹤參數。當您點擊連結並於該平台完成購物時，本站可能會獲得少量推廣分潤，用以維持網站運作與資料維護，<strong>這完全不會增加您的購買金額或影響任何優惠權益</strong>。所有規格排序與比較結果均由數據客觀產生，不受分潤比例影響。
+            BUY物網頁面中的電商通路按鈕（包含蝦皮購物、momo 購物網、PChome 24h、酷澎 Coupang 等）可能包含聯盟行銷追蹤參數。當您點擊連結並於該平台完成購物時，本站可能會獲得少量推廣分潤，用以維持網站運作與資料維護，<strong>這完全不會增加您的購買金額或影響任何優惠權益</strong>。所有規格排序與比較結果均由數據客觀產生，不受分潤比例影響。
           </p>
         </section>
 

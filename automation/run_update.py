@@ -1,4 +1,4 @@
-"""BUY物誌 automated spec database updater.
+"""BUY物網 automated spec database updater.
 
 Retention Policy:
   - Products released within the last 5 years are fully tracked and kept (`active`).
@@ -583,7 +583,7 @@ def process_category(
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="BUY物誌 automated spec updater")
+    parser = argparse.ArgumentParser(description="BUY物網 automated spec updater")
     parser.add_argument(
         "--category",
         default="all",
@@ -688,7 +688,7 @@ def main() -> int:
             )
         )
 
-    print("\n=== BUY物誌 更新摘要報告 ===")
+    print("\n=== BUY物網 更新摘要報告 ===")
     print(json.dumps(reports, ensure_ascii=False, indent=2))
     return 0
 

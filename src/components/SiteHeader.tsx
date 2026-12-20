@@ -54,8 +54,8 @@ export function SiteHeader({ categories }: { categories: NavCategoryItem[] }) {
               <SlidersHorizontal className="h-5 w-5" />
             </span>
             <div className="leading-tight">
-              <span className="block text-base font-extrabold tracking-tight text-slate-900">
-                BUY物誌
+              <span className="block text-base font-black tracking-tight text-slate-900">
+                <span className="text-brand-600">BUY</span>物網
               </span>
               <span className="hidden text-[11px] font-medium text-slate-500 sm:block">
                 台灣 3C 家電深度規格資料庫

@@ -381,7 +381,7 @@ export function AiRecommender({
       .join("\n");
 
     const text = [
-      `【BUY物誌 AI 智慧選推薦清單】`,
+      `【BUY物網 AI 智慧選推薦清單】`,
       result.summary,
       totalLine,
       "",

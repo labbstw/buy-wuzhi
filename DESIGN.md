@@ -1,6 +1,6 @@
-# BUY物誌（buywho.pages.dev）設計系統規範（DESIGN.md）
+# BUY物網（buywho.pages.dev）設計系統規範（DESIGN.md）
 
-> 參考 `awesome-design-md` 9 段式設計系統架構，融合 **Apple**（商品留白與純淨畫框）、**Stripe**（精準細邊框與多層微陰影）與 **Notion**（高密度規格表格閱讀節奏），定義 BUY物誌的「專業 3C 與家電深度規格橫評」視覺語言。
+> 參考 `awesome-design-md` 9 段式設計系統架構，融合 **Apple**（商品留白與純淨畫框）、**Stripe**（精準細邊框與多層微陰影）與 **Notion**（高密度規格表格閱讀節奏），定義 BUY物網的「專業 3C 與家電深度規格橫評」視覺語言。
 
 ---
 

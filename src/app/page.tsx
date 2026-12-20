@@ -56,25 +56,23 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 pb-9 pt-5 sm:px-6 sm:pb-11 sm:pt-7 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="font-extrabold tracking-tight text-slate-900">
-              <span className="inline-flex items-center justify-center gap-2.5 text-4xl font-black tracking-tight sm:text-5xl">
-                <span className="inline-flex items-center rounded-xl bg-slate-900 px-3.5 py-1 tracking-wider text-white shadow-[4px_4px_0_0_#2563eb]">
+              <span className="inline-flex items-baseline justify-center gap-0.5 text-4xl font-black tracking-tight sm:text-5xl">
+                <span className="bg-gradient-to-r from-brand-600 to-brand-500 bg-clip-text text-transparent">
                   BUY
                 </span>
-                <span className="relative inline-block px-0.5 text-slate-900">
-                  <span className="relative z-10">物誌</span>
-                  <span
-                    aria-hidden="true"
-                    className="absolute inset-x-0 bottom-1 -z-0 h-3 rounded-sm bg-brand-200/90"
-                  />
-                </span>
+                <span className="text-slate-900">物網</span>
+                <span
+                  aria-hidden="true"
+                  className="ml-0.5 inline-block h-2 w-2 rounded-full bg-brand-600"
+                />
               </span>
-              <span className="mt-3.5 block text-2xl font-extrabold text-slate-900 sm:text-4xl sm:leading-[1.2]">
+              <span className="mt-3 block text-2xl font-extrabold text-slate-900 sm:text-4xl sm:leading-[1.2]">
                 幫您用精準規格，挑對每一台 3C 家電
               </span>
             </h1>
 
             <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
-              BUY物誌將台灣市售 3C 與家電規格結構化整理，支援多維度精準篩選、並排差異比較，並彙整社群真實優缺點與避雷重點。
+              BUY物網將台灣市售 3C 與家電規格結構化整理，支援多維度精準篩選、並排差異比較，並彙整社群真實優缺點與避雷重點。
             </p>
           </div>
 

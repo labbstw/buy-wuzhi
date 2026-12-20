@@ -6,7 +6,7 @@ import { getAllProducts, getCategoriesCatalog } from "@/lib/data";
 export const metadata: Metadata = {
   title: "關於我們 — 台灣 3C 與家電深度規格資料庫",
   description:
-    "了解 BUY物誌的創立初衷、資料更新頻率與透明客觀的 3C 家電規格整理原則。",
+    "了解 BUY物網的創立初衷、資料更新頻率與透明客觀的 3C 家電規格整理原則。",
   alternates: { canonical: "/about/" },
 };
 
@@ -25,10 +25,10 @@ export default function AboutPage() {
       </div>
 
       <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-900">
-        關於 BUY物誌
+        關於 BUY物網
       </h1>
       <p className="mt-4 text-base leading-relaxed text-slate-600">
-        BUY物誌是一個專為台灣消費者打造的 <strong>3C 與家電深度規格選購資料庫</strong>。我們致力於解決電商平台規格標示混亂、單位不統一、難以橫向對比的痛點，讓每一位消費者都能用客觀參數快速挑對真正符合需求的好產品。
+        BUY物網是一個專為台灣消費者打造的 <strong>3C 與家電深度規格選購資料庫</strong>。我們致力於解決電商平台規格標示混亂、單位不統一、難以橫向對比的痛點，讓每一位消費者都能用客觀參數快速挑對真正符合需求的好產品。
       </p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2">

@@ -16,7 +16,7 @@ export function SiteFooter({ categories }: { categories: NavCategoryItem[] }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-4">
           <div>
-            <p className="text-base font-extrabold text-slate-900">BUY物誌</p>
+            <p className="text-base font-extrabold text-slate-900">BUY物網</p>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
               專為台灣消費者打造的 3C 與家電深度規格資料庫。以結構化 Schema 整理各品牌官方參數與社群評價彙整，幫助你在下單前一次看懂差異。
             </p>
@@ -53,7 +53,7 @@ export function SiteFooter({ categories }: { categories: NavCategoryItem[] }) {
             <ul className="mt-3 space-y-2 text-xs text-slate-600">
               <li>
                 <Link href="/about/" className="transition hover:text-brand-600">
-                  關於 BUY物誌
+                  關於 BUY物網
                 </Link>
               </li>
               <li>
@@ -92,7 +92,7 @@ export function SiteFooter({ categories }: { categories: NavCategoryItem[] }) {
         </div>
 
         <div className="mt-10 border-t border-slate-200 pt-6 text-xs text-slate-600">
-          © {new Date().getFullYear()} BUY物誌 · Static Schema-Driven 3C Spec Database
+          © {new Date().getFullYear()} BUY物網 · Static Schema-Driven 3C Spec Database
         </div>
       </div>
     </footer>

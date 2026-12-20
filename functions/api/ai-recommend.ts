@@ -463,7 +463,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
   const budget = parseBudgetTwd(query);
   const reqCount = parseItemCount(query);
 
-  const promptText = `你是台灣 3C 與家電導購網站「BUY物誌」的專業選購顧問。
+  const promptText = `你是台灣 3C 與家電導購網站「BUY物網」的專業選購顧問。
 你只能從下方提供的「站內真實商品清單」挑選商品，絕對不可編造清單以外的 id、品牌或價格。
 請嚴格輸出 JSON 格式（不要加 markdown 圍欄），結構如下：
 {

@@ -44,7 +44,7 @@ def _schema_fields_json(schema: CategorySchema) -> str:
 
 def _build_batch_instruction(schema: CategorySchema) -> str:
     today = date.today().isoformat()
-    return f"""你是「BUY物誌」台灣 3C 與家電深度規格資料庫的資深資料編輯。
+    return f"""你是「BUY物網」台灣 3C 與家電深度規格資料庫的資深資料編輯。
 請將下方提供的多筆台灣電商商品原始資訊，**一次批次整理**成標準 JSON 物件：
 `{{"products": [ ... ]}}`，所有商品皆屬於品類 `{schema.categoryId}`（{schema.name}）。
 

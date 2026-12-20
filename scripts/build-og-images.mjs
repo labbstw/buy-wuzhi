@@ -51,7 +51,7 @@ function buildHomeSvg(catCount, prodCount) {
   <circle cx="160" cy="540" r="190" fill="#0ea5e9" fill-opacity="0.16"/>
   <rect x="72" y="68" width="230" height="46" rx="23" fill="#2563eb"/>
   <text x="187" y="99" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700" font-family="sans-serif">BUYWHO · 3C SPECS</text>
-  <text x="72" y="235" fill="#ffffff" font-size="72" font-weight="800" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">BUY物誌</text>
+  <text x="72" y="235" fill="#ffffff" font-size="72" font-weight="800" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">BUY物網</text>
   <text x="72" y="315" fill="#bfdbfe" font-size="36" font-weight="600" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">台灣 3C 與家電深度規格選購資料庫</text>
   <rect x="72" y="385" width="320" height="120" rx="20" fill="#ffffff" fill-opacity="0.1" stroke="#60a5fa" stroke-opacity="0.35"/>
   <text x="104" y="438" fill="#93c5fd" font-size="22" font-weight="600" font-family="sans-serif">CATEGORIES</text>
@@ -68,7 +68,7 @@ function buildCategorySvg(catName, catId, count) {
   <rect width="1200" height="630" fill="#f8fafc"/>
   <rect width="1200" height="16" fill="#2563eb"/>
   <rect x="72" y="72" width="210" height="44" rx="22" fill="#dbeafe"/>
-  <text x="177" y="102" text-anchor="middle" fill="#1d4ed8" font-size="20" font-weight="700" font-family="sans-serif">BUY物誌 · ${esc(catId.toUpperCase())}</text>
+  <text x="177" y="102" text-anchor="middle" fill="#1d4ed8" font-size="20" font-weight="700" font-family="sans-serif">BUY物網 · ${esc(catId.toUpperCase())}</text>
   <text x="72" y="235" fill="#0f172a" font-size="68" font-weight="800" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">${esc(catName)}深度規格庫</text>
   <text x="72" y="315" fill="#475569" font-size="32" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif">已收錄 ${count} 款台灣市售型號 · 支援多條件篩選與並排比較</text>
   <rect x="72" y="390" width="1056" height="150" rx="24" fill="#0f172a"/>
@@ -114,7 +114,7 @@ function buildProductSvg(product, schema) {
   <text x="102" y="278" fill="#ffffff" font-size="34" font-weight="800" font-family="sans-serif">${esc(priceStr)}</text>
   <text x="440" y="276" fill="#475569" font-size="24" font-family="Microsoft JhengHei, sans-serif">官方參考定價 · 完整規格與避雷整理</text>
   ${pillBoxes}
-  <text x="72" y="576" fill="#64748b" font-size="22" font-weight="600" font-family="sans-serif">BUY物誌 · buywho.pages.dev</text>
+  <text x="72" y="576" fill="#64748b" font-size="22" font-weight="600" font-family="sans-serif">BUY物網 · buywho.pages.dev</text>
 </svg>`;
 }
 
@@ -127,7 +127,7 @@ function buildVsSvg(a, b, catName) {
   <rect x="638" y="120" width="510" height="390" rx="28" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
   <circle cx="600" cy="315" r="46" fill="#2563eb"/>
   <text x="600" y="330" text-anchor="middle" fill="#ffffff" font-size="34" font-weight="800" font-family="sans-serif">VS</text>
-  <text x="600" y="76" text-anchor="middle" fill="#93c5fd" font-size="26" font-weight="700" font-family="Microsoft JhengHei, sans-serif">BUY物誌 · ${esc(catName)}雙機規格對決</text>
+  <text x="600" y="76" text-anchor="middle" fill="#93c5fd" font-size="26" font-weight="700" font-family="Microsoft JhengHei, sans-serif">BUY物網 · ${esc(catName)}雙機規格對決</text>
   <text x="92" y="210" fill="#60a5fa" font-size="26" font-weight="700" font-family="Microsoft JhengHei, sans-serif">${esc(a.brand)}</text>
   <text x="92" y="285" fill="#ffffff" font-size="42" font-weight="800" font-family="sans-serif">${esc(a.model.slice(0, 16))}</text>
   <text x="92" y="370" fill="#34d399" font-size="34" font-weight="800" font-family="sans-serif">${esc(pa)}</text>

@@ -1,4 +1,4 @@
-"""Strict Pydantic v2 models for BUY物誌 product datasets and category schemas."""
+"""Strict Pydantic v2 models for BUY物網 product datasets and category schemas."""
 
 from __future__ import annotations
 

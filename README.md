@@ -1,6 +1,6 @@
-# BUY物誌｜台灣 3C 與家電深度規格選購資料庫
+# BUY物網｜台灣 3C 與家電深度規格選購資料庫
 
-**BUY物誌** 是一套專為台灣消費者打造的「Schema 驅動（Schema-Driven）」3C 與家電深度規格選購網站，採用 **全靜態（SSG）＋零主機費** 架構，並內建 **GitHub Actions ＋ Gemini API 雲端全自動更新管線**。
+**BUY物網** 是一套專為台灣消費者打造的「Schema 驅動（Schema-Driven）」3C 與家電深度規格選購網站，採用 **全靜態（SSG）＋零主機費** 架構，並內建 **GitHub Actions ＋ Gemini API 雲端全自動更新管線**。
 
 ---
 
@@ -92,7 +92,7 @@ LLM_MODEL=gpt-4o-mini
    - Name: `GEMINI_API_KEY`
    - Secret: 貼上你從 [Google AI Studio](https://aistudio.google.com/) 取得的 API Key。
 4. 前往 **Settings → Actions → General → Workflow permissions**，確認已勾選 **Read and write permissions**（允許 Actions 自動 commit 回 `main`）。
-5. 排程已預設於 **每週二、週五台灣時間 04:00** 自動執行；你也可以隨時至 **Actions → BUY物誌 Auto-Update Spec Database → Run workflow** 手動測試（支援勾選 `dry_run`）。
+5. 排程已預設於 **每週二、週五台灣時間 04:00** 自動執行；你也可以隨時至 **Actions → BUY物網 Auto-Update Spec Database → Run workflow** 手動測試（支援勾選 `dry_run`）。
 
 ---
 
