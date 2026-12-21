@@ -1,6 +1,6 @@
 {
   "categoryId": "washing-machines",
-  "lastUpdated": "2026-12-21T07:37:53+08:00",
+  "lastUpdated": "2026-12-21T13:43:28+08:00",
   "products": [
     {
       "id": "lg-wd-s15tbd",
@@ -1581,34 +1581,34 @@
       "id": "toshiba-twd-t35bp160mwta-mg",
       "categoryId": "washing-machines",
       "brand": "Toshiba 東芝",
-      "model": "TWD-T35BP160MWTA-MG",
-      "name": "TOSHIBA 東芝 15公斤變頻洗脫烘滾筒黑色洗衣機",
-      "tagline": "大容量洗脫烘一體，時尚黑色外觀兼具高效潔淨力",
-      "buyingTip": "適合有烘衣需求但陽台空間有限的中大型家庭選購",
-      "msrp_twd": 29867,
+      "model": "TWD-T35BP160MWTA(MG)",
+      "name": "TOSHIBA 東芝 15kg變頻洗脫烘滾筒洗衣機 TWD-T35BP160MWTA(MG)",
+      "tagline": "具備銀離子除菌與衣物留香科技，大容量洗脫烘一次搞定。",
+      "buyingTip": "適合大家庭或有烘衣需求的空間，注意擺放尺寸與電壓需求。",
+      "msrp_twd": 29900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-21",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-21",
       "specs": {
-        "wash_kg": 15.0,
+        "wash_kg": 15,
         "dry_kg": null,
         "heat_pump_drying": false,
-        "auto_dosing": null,
-        "wifi_app_control": null
+        "auto_dosing": false,
+        "wifi_app_control": false
       },
       "pros": [
-        "15公斤大容量，洗脫烘一次搞定",
-        "質感黑機身，外型沉穩美觀"
+        "15公斤大容量，滿足家庭日常洗滌",
+        "配備 Ag+ 銀離子高效除菌與留香科技"
       ],
       "cons": [
-        "機身尺寸較大需預留安裝空間",
-        "烘衣容量上限未明確標示"
+        "未具備 App 遠端控制功能",
+        "烘衣容量詳細規格需自行參閱說明"
       ],
       "links": {
         "shopee": null,
@@ -1618,7 +1618,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h"
+        "台灣電商公開規格"
       ]
     },
     {
