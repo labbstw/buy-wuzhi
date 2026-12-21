@@ -51,8 +51,13 @@ function extractSsdSeries(product) {
   }
   if (/sn850x|wds\d+t2x0e/.test(text)) return "sn850x";
   if (/kc3000|skc3000/.test(text)) return "kc3000";
+  if (/nv3|snv3s/.test(text)) return "nv3";
   if (/t500|ct\d+t500/.test(text)) return "t500";
-  if (/creator\s*phone\s*ssd/.test(text)) return "creator-phone-ssd";
+  if (/exceria\s*g3/.test(text)) return "exceria-g3";
+  if (/creator\s*phone\s*ssd|\be62m\b/.test(text)) return "creator-phone-ssd";
+  if (/creator\s*pro/.test(text)) return "creator-pro";
+  if (/\be83\b/.test(text)) return "sandisk-e83";
+  if (/\be81\b/.test(text)) return "sandisk-e81";
   return null;
 }
 
@@ -189,12 +194,23 @@ function main() {
       cleaned.push(p);
     }
 
-    // Extra SSD series+capacity dedupe & price-inversion guard
+    // Extra SSD series+capacity dedupe, PCIe 5.0 physics guard & price-inversion guard
     let finalProducts = cleaned;
     if (ds.catId === "ssds") {
       const bySeriesCap = new Map();
       const dedupedSsds = [];
       for (const p of cleaned) {
+        // Physics guard: > 8000 MB/s exceeds PCIe 4.0 x4 theoretical limit -> must be PCIe 5.0
+        const readSpeed = p.specs?.read_speed_mbps || 0;
+        const writeSpeed = p.specs?.writeSpeedMBs || 0;
+        if (
+          (readSpeed > 8000 || writeSpeed > 8000) &&
+          p.specs?.form_factor === "M.2 NVMe PCIe 4.0"
+        ) {
+          p.specs.form_factor = "M.2 NVMe PCIe 5.0";
+          ds.dirty = true;
+        }
+
         const series = extractSsdSeries(p);
         const capTb = p.specs?.capacity_tb;
         if (series && typeof capTb === "number") {

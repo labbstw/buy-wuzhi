@@ -84,10 +84,19 @@ export function computeProductInsights(
     }
   }
 
-  // 2. 依 Schema 挑選具方向性的核心數值指標計算排名
+  // 2. 依 Schema 挑選具方向性的核心數值指標計算排名（精準區分並列、級距型規格與優於比例）
+  const DISCRETE_TIER_FIELDS = new Set([
+    "energy_efficiency_grade",
+    "capacity_tb",
+    "warranty_years",
+    "compressor_warranty_years",
+    "bays",
+    "ports_count",
+  ]);
+
   const rankedFields = schema.fields
     .filter((f) => f.type === "number" && f.betterDirection)
-    .slice(0, 4);
+    .slice(0, 5);
 
   for (const field of rankedFields) {
     const val = product.specs[field.id];
@@ -99,21 +108,77 @@ export function computeProductInsights(
       .filter((v): v is number => typeof v === "number" && !Number.isNaN(v));
     if (validVals.length < 4) continue;
 
-    const betterCount =
+    const strictlyBetter =
       field.betterDirection === "higher"
         ? validVals.filter((v) => v > val).length
         : validVals.filter((v) => v < val).length;
-    const rank = betterCount + 1;
-    const topPct = Math.max(1, Math.round((rank / validVals.length) * 100));
+    const strictlyWorse =
+      field.betterDirection === "higher"
+        ? validVals.filter((v) => v < val).length
+        : validVals.filter((v) => v > val).length;
+    const tiedCount = validVals.filter((v) => v === val).length;
+    const rank = strictlyBetter + 1;
+    const outperformPct = Math.round((strictlyWorse / validVals.length) * 100);
+    const valText = formatSpecValue(val, field);
+    const lowCoverageNote =
+      validVals.length < peers.length * 0.4
+        ? `（全品類 ${peers.length} 款中僅 ${validVals.length} 款有官方標示）`
+        : "";
 
-    if (topPct <= 35) {
-      insights.push({
-        label: field.label,
-        highlight: `前 ${topPct}% 表現`,
-        summary: `${field.label}達 ${formatSpecValue(val, field)}，在 ${
-          validVals.length
-        } 款有標示該規格的同品類機型中名列第 ${rank} 名（前 ${topPct}%）。`,
-      });
+    // 能源效率分級屬於級距指標，不應標示「前 1%」
+    if (field.id === "energy_efficiency_grade") {
+      if (val === 1) {
+        insights.push({
+          label: field.label,
+          highlight: "1 級最高節能",
+          summary: `能源效率分級達 1 級（最高節能等級），在 ${validVals.length} 款有標示該規格的同品類機型中共有 ${tiedCount} 款達同級水準。`,
+        });
+      }
+      if (insights.length >= 4) break;
+      continue;
+    }
+
+    // 離散級距規格（如 SSD 容量 4TB、保固年限等）並列最高時改用級距描述
+    if (DISCRETE_TIER_FIELDS.has(field.id)) {
+      if (strictlyBetter === 0) {
+        insights.push({
+          label: field.label,
+          highlight: tiedCount > 1 ? "站內最高級距" : "同品類第 1 名",
+          summary:
+            tiedCount > 1
+              ? `${field.label}達 ${valText}，為站內 ${validVals.length} 款有標示機型中的最高級距（共 ${tiedCount} 款並列，優於 ${outperformPct}% 機型）${lowCoverageNote}。`
+              : `${field.label}達 ${valText}，在 ${validVals.length} 款有標示機型中名列第 1 名${lowCoverageNote}。`,
+        });
+      } else if (outperformPct >= 65) {
+        insights.push({
+          label: field.label,
+          highlight: `優於 ${outperformPct}% 機型`,
+          summary: `${field.label}達 ${valText}，在 ${validVals.length} 款有標示機型中並列第 ${rank} 名（共 ${tiedCount} 款同級，優於 ${outperformPct}% 機型）${lowCoverageNote}。`,
+        });
+      }
+      if (insights.length >= 4) break;
+      continue;
+    }
+
+    // 一般連續數值規格：以「嚴格小於它」計算「優於 X% 機型」，並明示並列台數
+    if (strictlyBetter === 0 || outperformPct >= 65) {
+      if (tiedCount > 1) {
+        insights.push({
+          label: field.label,
+          highlight:
+            strictlyBetter === 0
+              ? `並列最高（${tiedCount} 款）`
+              : `優於 ${outperformPct}% 機型`,
+          summary: `${field.label}達 ${valText}，在 ${validVals.length} 款有標示該規格的同品類機型中並列第 ${rank} 名（共 ${tiedCount} 款並列，優於 ${outperformPct}% 機型）${lowCoverageNote}。`,
+        });
+      } else {
+        insights.push({
+          label: field.label,
+          highlight:
+            rank === 1 ? "同品類第 1 名" : `優於 ${outperformPct}% 機型`,
+          summary: `${field.label}達 ${valText}，在 ${validVals.length} 款有標示該規格的同品類機型中名列第 ${rank} 名（優於 ${outperformPct}% 機型）${lowCoverageNote}。`,
+        });
+      }
     }
     if (insights.length >= 4) break;
   }

@@ -465,7 +465,7 @@
         "form_factor": "外接 USB-C SSD",
         "capacity_tb": 2,
         "read_speed_mbps": 1000,
-        "writeSpeedMBs": 1000,
+        "writeSpeedMBs": 950,
         "tbw": null,
         "nandType": "TLC",
         "controller": null,
@@ -479,55 +479,6 @@
       "cons": [
         "速度受限於 USB 介面，無法與內接 PCIe 相比",
         "單價較一般外接硬碟高"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "sandisk-e62m-2tb",
-      "categoryId": "ssds",
-      "brand": "SanDisk 閃迪",
-      "model": "E62M 2TB",
-      "name": "SanDisk E62M 2TB PHONE SSD MagSafe 外接式 SSD",
-      "tagline": "專為手機創作者設計的 MagSafe 磁吸外接式 SSD",
-      "buyingTip": "支援 MagSafe 磁吸，適合 iPhone 影片直接外錄與行動辦公。",
-      "msrp_twd": 11688,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
-      "specs": {
-        "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 2,
-        "read_speed_mbps": null,
-        "writeSpeedMBs": null,
-        "tbw": null,
-        "nandType": null,
-        "controller": null,
-        "has_dram": null,
-        "warranty_years": null
-      },
-      "pros": [
-        "MagSafe 磁吸設計方便固定於手機背面",
-        "大容量 2TB 滿足高畫質影片外錄需求"
-      ],
-      "cons": [
-        "售價相對一般外接硬碟高",
-        "官方詳細讀寫速度未明確公開"
       ],
       "links": {
         "shopee": null,
@@ -1175,41 +1126,41 @@
       ]
     },
     {
-      "id": "sandisk-e83",
+      "id": "sandisk-e83-2tb",
       "categoryId": "ssds",
       "brand": "SanDisk 閃迪",
-      "model": "E83",
-      "name": "SanDisk E83 2TB Extreme PRO 行動固態硬碟",
-      "tagline": "極致專業速度與強悍防護外接固態硬碟，滿足專業影音創作者需求",
-      "buyingTip": "支援極速傳輸，適合經常攜帶大量影音檔案外出工作的高階使用者。",
+      "model": "E83 2TB",
+      "name": "SanDisk E83 Extreme PRO 2TB 行動固態硬碟",
+      "tagline": "頂級效能、超大容量，專為極限工作流程打造。",
+      "buyingTip": "追求頂尖傳輸效能與大容量的最佳選擇。",
       "msrp_twd": 17799,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
+      "priceUpdatedAt": "2026-12-12",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-12",
       "specs": {
         "form_factor": "外接 USB-C SSD",
         "capacity_tb": 2,
-        "read_speed_mbps": null,
-        "writeSpeedMBs": null,
+        "read_speed_mbps": 2000,
+        "writeSpeedMBs": 2000,
         "tbw": null,
         "nandType": null,
         "controller": null,
         "has_dram": null,
-        "warranty_years": null
+        "warranty_years": 5
       },
       "pros": [
-        "超大 2TB 儲存容量，輕鬆存放 4K 影片與龐大專案",
-        "SanDisk Extreme PRO 系列具備頂級耐用與防護表現"
+        "2000MB/s 極速讀寫",
+        "2TB 充足大容量"
       ],
       "cons": [
-        "官方參考定價較高",
-        "具體讀寫速度與顆粒規格原廠未直接於簡介完整揭露"
+        "價格昂貴",
+        "對主機接口規格要求高"
       ],
       "links": {
         "shopee": null,
@@ -1518,104 +1469,6 @@
       ]
     },
     {
-      "id": "sandisk-creator-pro-2tb",
-      "categoryId": "ssds",
-      "brand": "SanDisk 閃迪",
-      "model": "Creator Pro 2TB",
-      "name": "SanDisk CREATOR PRO SSD 行動固態硬碟 2TB",
-      "tagline": "專業級創作者行動固態硬碟，2TB 大容量穩定高速",
-      "buyingTip": "適合需要高穩定性與大容量的影像剪輯工作者。",
-      "msrp_twd": 11888,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
-      "specs": {
-        "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 2,
-        "read_speed_mbps": null,
-        "writeSpeedMBs": null,
-        "tbw": null,
-        "nandType": null,
-        "controller": null,
-        "has_dram": null,
-        "warranty_years": null
-      },
-      "pros": [
-        "Pro 級定位，耐用度與效能表現出色",
-        "2TB 空間充足"
-      ],
-      "cons": [
-        "詳細讀寫數據需參考官方進階規格",
-        "價格較一般隨身硬碟高"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "sandisk-creator-pro-1tb",
-      "categoryId": "ssds",
-      "brand": "SanDisk 閃迪",
-      "model": "Creator Pro 1TB",
-      "name": "SanDisk CREATOR PRO SSD 行動固態硬碟 1TB",
-      "tagline": "專業創作者隨身首選，1TB 高效能行動固態硬碟",
-      "buyingTip": "兼具防護與效能，適合外景拍攝攜帶。",
-      "msrp_twd": 7088,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
-      "specs": {
-        "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 1,
-        "read_speed_mbps": null,
-        "writeSpeedMBs": null,
-        "tbw": null,
-        "nandType": null,
-        "controller": null,
-        "has_dram": null,
-        "warranty_years": null
-      },
-      "pros": [
-        "輕巧便攜，具備專業防護水準",
-        "1TB 讀寫流暢"
-      ],
-      "cons": [
-        "容量對大型 4K 影片專案稍小",
-        "確切速度規格未公開"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
       "id": "sandisk-t40-8tb",
       "categoryId": "ssds",
       "brand": "SanDisk 閃迪",
@@ -1763,55 +1616,6 @@
       ]
     },
     {
-      "id": "sandisk-e83-2tb",
-      "categoryId": "ssds",
-      "brand": "SanDisk 閃迪",
-      "model": "E83 2TB",
-      "name": "SanDisk E83 Extreme PRO 2TB 行動固態硬碟",
-      "tagline": "頂級效能、超大容量，專為極限工作流程打造。",
-      "buyingTip": "追求頂尖傳輸效能與大容量的最佳選擇。",
-      "msrp_twd": 17799,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2023,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
-      "specs": {
-        "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 2,
-        "read_speed_mbps": 2000,
-        "writeSpeedMBs": 2000,
-        "tbw": null,
-        "nandType": null,
-        "controller": null,
-        "has_dram": null,
-        "warranty_years": 5
-      },
-      "pros": [
-        "2000MB/s 極速讀寫",
-        "2TB 充足大容量"
-      ],
-      "cons": [
-        "價格昂貴",
-        "對主機接口規格要求高"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
       "id": "sandisk-e30",
       "categoryId": "ssds",
       "brand": "SanDisk 閃迪",
@@ -1901,55 +1705,6 @@
         "shopee": null,
         "momo": null,
         "pchome": "https://24h.pchome.com.tw/",
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "sandisk-e81",
-      "categoryId": "ssds",
-      "brand": "SanDisk 閃迪",
-      "model": "E81",
-      "name": "SanDisk E81 1TB 行動固態硬碟",
-      "tagline": "高速便攜的外接行動固態硬碟，滿足日常與工作的高效傳輸需求",
-      "buyingTip": "1TB 容量兼顧速度與性價比，是日常備份與剪輯的好幫手。",
-      "msrp_twd": 5698,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-13",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-13",
-      "specs": {
-        "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 1,
-        "read_speed_mbps": null,
-        "writeSpeedMBs": null,
-        "tbw": null,
-        "nandType": null,
-        "controller": null,
-        "has_dram": null,
-        "warranty_years": null
-      },
-      "pros": [
-        "讀寫效能表現出色",
-        "輕巧好攜帶且防震耐摔"
-      ],
-      "cons": [
-        "容量為 1TB 對於大型檔案創作可能較快用盡",
-        "詳細技術規格如主控與快取未公開"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
         "coupang": null,
         "official": null
       },
@@ -2351,55 +2106,6 @@
       ]
     },
     {
-      "id": "sandisk-e62m",
-      "categoryId": "ssds",
-      "brand": "SanDisk 閃迪",
-      "model": "E62M",
-      "name": "SanDisk 晟碟 E62M 1TB PHONE SSD MagSafe外接式SSD",
-      "tagline": "MagSafe 磁吸設計，行動創作者的 iPhone 最佳拍檔",
-      "buyingTip": "支援 MagSafe 磁吸與 4K ProRes 錄影，適合行動裝置擴充。",
-      "msrp_twd": 7088,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
-      "specs": {
-        "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 1,
-        "read_speed_mbps": 1000,
-        "writeSpeedMBs": null,
-        "tbw": null,
-        "nandType": null,
-        "controller": null,
-        "has_dram": false,
-        "warranty_years": 5
-      },
-      "pros": [
-        "具備 MagSafe 磁吸功能，方便手機使用",
-        "IP65 防水防塵與 3 公尺防摔保護"
-      ],
-      "cons": [
-        "容量僅有 1TB",
-        "價格比一般外接 SSD 稍高"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
       "id": "samsung-990-evo-plus",
       "categoryId": "ssds",
       "brand": "Samsung 三星",
@@ -2676,7 +2382,7 @@
       },
       "pros": [
         "連續讀寫速度突破 7000MB/s 門檻",
-        "隨機寫入高達 1300K IOPS，執行多工流暢"
+        "執行多工流暢"
       ],
       "cons": [
         "無獨立 DRAM 快取",
@@ -2977,56 +2683,6 @@
       "cons": [
         "價格較高",
         "需特定連接埠才能釋放極速"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "sandisk-sdssde81c-2t00",
-      "categoryId": "ssds",
-      "brand": "SanDisk 閃迪",
-      "model": "SDSSDE81C-2T00",
-      "name": "SanDisk 晟碟 2TB E81C Creator Pro 行動固態硬碟",
-      "tagline": "高速NVMe效能搭配IP65防水防塵，專為創作者打造",
-      "buyingTip": "適合需要隨身攜帶大量影音素材、追求極致傳輸效率的專業創作者。",
-      "msrp_twd": 11500,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2021,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
-      "specs": {
-        "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 2,
-        "read_speed_mbps": null,
-        "writeSpeedMBs": null,
-        "tbw": null,
-        "nandType": null,
-        "controller": null,
-        "has_dram": null,
-        "warranty_years": 5
-      },
-      "pros": [
-        "具備 IP65 防水防塵能力",
-        "提供五年有限保固，使用安心",
-        "高速 NVMe 效能便於剪輯高畫質影片"
-      ],
-      "cons": [
-        "價格定位相對高昂",
-        "具體讀寫速率需視實際連接介面而定"
       ],
       "links": {
         "shopee": null,
@@ -3548,7 +3204,7 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
-        "form_factor": "M.2 NVMe PCIe 4.0",
+        "form_factor": "M.2 NVMe PCIe 5.0",
         "capacity_tb": 2,
         "read_speed_mbps": 14900,
         "writeSpeedMBs": 13400,
@@ -3695,7 +3351,7 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-19",
       "specs": {
-        "form_factor": "M.2 NVMe PCIe 4.0",
+        "form_factor": "M.2 NVMe PCIe 5.0",
         "capacity_tb": 1,
         "read_speed_mbps": 10000,
         "writeSpeedMBs": 8900,
@@ -4070,55 +3726,6 @@
       ]
     },
     {
-      "id": "kingston-snv3s-2000g",
-      "categoryId": "ssds",
-      "brand": "Kingston 金士頓",
-      "model": "SNV3S 2000G",
-      "name": "Kingston 金士頓 NV3 2TB Gen4 PCIe SSD 固態硬碟",
-      "tagline": "大容量高性價比的 Gen4 入門首選",
-      "buyingTip": "隨附 Acronis 備份軟體，方便進行系統轉移與資料備份。",
-      "msrp_twd": 8999,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
-      "specs": {
-        "form_factor": "M.2 NVMe PCIe 4.0",
-        "capacity_tb": 2,
-        "read_speed_mbps": null,
-        "writeSpeedMBs": null,
-        "tbw": null,
-        "nandType": "QLC",
-        "controller": null,
-        "has_dram": false,
-        "warranty_years": null
-      },
-      "pros": [
-        "2TB 大容量，輕鬆擴充遊戲與資料儲存空間",
-        "支援 Kingston SSD Manager 隨時掌握健康狀態"
-      ],
-      "cons": [
-        "未標註確切保固年限與速度極限，選購需確認",
-        "無獨立快取記憶體"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
       "id": "micron-crucial-x9-4tb",
       "categoryId": "ssds",
       "brand": "Micron 美光",
@@ -4154,55 +3761,6 @@
       "cons": [
         "非最新 PCIe 5.0 高速規格",
         "價格相對較高"
-      ],
-      "links": {
-        "shopee": null,
-        "momo": null,
-        "pchome": null,
-        "coupang": null,
-        "official": null
-      },
-      "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
-      ]
-    },
-    {
-      "id": "kioxia-exceria-g3",
-      "categoryId": "ssds",
-      "brand": "KIOXIA 鎧俠",
-      "model": "EXCERIA G3",
-      "name": "KIOXIA 鎧俠 EXCERIA G3 NVMe M.2 1TB SSD",
-      "tagline": "新一代高速 M.2 PCIe NVMe 固態硬碟，兼具效能與大容量",
-      "buyingTip": "追求高速傳輸與大容量儲存的系統碟優質選擇。",
-      "msrp_twd": 8190,
-      "streetPriceMin": null,
-      "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
-      "image": null,
-      "imageAlt": null,
-      "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
-      "specs": {
-        "form_factor": "M.2 NVMe PCIe 4.0",
-        "capacity_tb": 1,
-        "read_speed_mbps": 10000,
-        "writeSpeedMBs": 8900,
-        "tbw": null,
-        "nandType": "QLC",
-        "controller": null,
-        "has_dram": null,
-        "warranty_years": 5
-      },
-      "pros": [
-        "讀寫速度極快，大幅縮短檔案載入時間",
-        "提供五年原廠保固，售後有保障"
-      ],
-      "cons": [
-        "採用 QLC 顆粒，極限寫入壽命較短",
-        "售價相對競品偏高"
       ],
       "links": {
         "shopee": null,
