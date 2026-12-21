@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-21T04:11:32+08:00",
+  "lastUpdated": "2026-12-22T02:13:22+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -2606,19 +2606,19 @@
       "categoryId": "cordless-vacuums",
       "brand": "DIKE",
       "model": "V2",
-      "name": "DIKE V2無線手持吸塵器 特仕版",
-      "tagline": "20Kpa強勁吸力搭配三合一集塵基站，一趟解決全室清潔。",
-      "buyingTip": "附贈電動拖地頭，具備集塵、收納與無線吸塵多功能。",
+      "name": "DIKE V2無線手持吸塵器-特仕版",
+      "tagline": "20Kpa強勁吸力搭配三合一集塵基站，清潔收納一氣呵成",
+      "buyingTip": "適合追求自動集塵與便利收納，且預算在萬元內的消費者。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-21",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-21",
       "specs": {
         "weight_kg": null,
         "max_runtime_min": 50,
@@ -2627,12 +2627,12 @@
         "removable_battery": null
       },
       "pros": [
-        "具備三合一集塵基站，60天倒一次塵袋輕鬆維護",
-        "20Kpa強勁吸力與長效續航，標配電動拖地頭"
+        "具備20Kpa強勁吸力",
+        "三合一集塵基站支援自動集塵與收納"
       ],
       "cons": [
-        "手持本體詳細重量未明確標示",
-        "部分配件體積可能較佔空間"
+        "詳細手持重量規格未公開",
+        "部分進階過濾細節需參考實機"
       ],
       "links": {
         "shopee": null,
@@ -2642,7 +2642,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h商品規格"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -3946,6 +3946,51 @@
         "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": "https://us.roborock.com/products/roborock-f25-gt-gen-2"
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "bosch-gas-18v-10-l",
+      "categoryId": "cordless-vacuums",
+      "brand": "Bosch 博世",
+      "model": "GAS 18V-10 L",
+      "name": "BOSCH 博世 18V 鋰電乾溼兩用吸塵器 GAS 18V-10 L",
+      "tagline": "旋轉氣流技術與18V共享電池系統，攜帶輕便乾濕兩用。",
+      "buyingTip": "適合已有BOSCH 18V電池系統的專業或居家使用者，電池通常需另購。",
+      "msrp_twd": 5775,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-21",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-21",
+      "specs": {
+        "weight_kg": 4.7,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": true
+      },
+      "pros": [
+        "支援 18V 共享電池系統",
+        "乾溼兩用旋轉氣流技術"
+      ],
+      "cons": [
+        "單機重量較重",
+        "裸機通常不含電池與充電器"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
       },
       "sources": [
         "台灣電商公開規格",

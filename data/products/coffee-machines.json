@@ -1,6 +1,6 @@
 {
   "categoryId": "coffee-machines",
-  "lastUpdated": "2026-12-21T13:46:11+08:00",
+  "lastUpdated": "2026-12-22T02:12:44+08:00",
   "products": [
     {
       "id": "philips-ep3246",
@@ -2464,10 +2464,10 @@
       "categoryId": "coffee-machines",
       "brand": "ILLY",
       "model": "Y3.3",
-      "name": "ILLY 意利膠囊咖啡機 升級版",
-      "tagline": "極簡美學與義式濃縮完美結合的經典膠囊咖啡機",
-      "buyingTip": "適合追求極簡外型與快速製作香醇咖啡的居家小資族。",
-      "msrp_twd": 7490,
+      "name": "ILLY Y3.3 膠囊咖啡機",
+      "tagline": "義大利設計大師操刀，30秒快速沖煮的極簡美型膠囊咖啡機。",
+      "buyingTip": "適合追求極簡美學、喜愛快速方便且不想繁複清理咖啡渣的居家族群。",
+      "msrp_twd": 6690,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-21",
@@ -2479,17 +2479,17 @@
       "last_updated": "2026-12-21",
       "specs": {
         "machine_type": "膠囊咖啡機",
-        "pressure_bar": null,
+        "pressure_bar": 19,
         "built_in_grinder": false,
         "auto_milk_frother": false,
-        "water_tank_l": null
+        "water_tank_l": 0.75
       },
       "pros": [
-        "機身小巧時尚，不佔桌面空間",
-        "操作直覺簡易，輕鬆享受義式咖啡"
+        "迷你美型設計，節省空間",
+        "雙水量設計可輕鬆製作濃縮或美式"
       ],
       "cons": [
-        "需使用專屬規格膠囊",
+        "需使用特定規格的咖啡膠囊",
         "無內建奶泡系統"
       ],
       "links": {
@@ -2510,8 +2510,8 @@
       "brand": "Jura 優瑞",
       "model": "WE8",
       "name": "Jura WE8 全自動咖啡機",
-      "tagline": "媲美咖啡師品質，可客製化調整，支援一鍵清洗與除垢功能。",
-      "buyingTip": "適合辦公室或高需求家庭，具備大容量與專業級全自動操作。",
+      "tagline": "媲美咖啡師品質的辦公與家用全自動咖啡機，一鍵享受多元飲品。",
+      "buyingTip": "適合對咖啡品質要求高、重視自動清洗與便利性的商辦或家庭。",
       "msrp_twd": 84000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2524,18 +2524,18 @@
       "last_updated": "2026-12-21",
       "specs": {
         "machine_type": "全自動義式",
-        "pressure_bar": null,
+        "pressure_bar": 15,
         "built_in_grinder": true,
         "auto_milk_frother": true,
-        "water_tank_l": null
+        "water_tank_l": 3.0
       },
       "pros": [
-        "一鍵自動清洗與除垢，維護輕鬆",
-        "支援多種咖啡客製化調整，滿足不同口味"
+        "支援多種咖啡客製化調整",
+        "具備一鍵清洗與除垢功能"
       ],
       "cons": [
-        "機身價格較高，適合商用或重度咖啡愛好者",
-        "詳細壓力與水箱規格需要查閱完整說明書"
+        "機身售價與維護成本較高",
+        "體積較大需預留擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -3357,16 +3357,16 @@
       "categoryId": "coffee-machines",
       "brand": "Jura 優瑞",
       "model": "E8 Ⅳ",
-      "name": "Jura 家用系列 E8 Ⅳ 全自動咖啡機",
-      "tagline": "頂級脈衝萃取技術，解鎖17項特色精品咖啡飲品",
-      "buyingTip": "適合預算充足、重視咖啡風味層次與全自動便利性的家庭或辦公室。",
+      "name": "Jura 家用系列 E8 Ⅳ全自動咖啡機",
+      "tagline": "搭載脈衝式萃取技術與17項飲品選項的高階全自動咖啡機。",
+      "buyingTip": "適合追求豐富咖啡風味變化、預算充足的高端咖啡愛好者。",
       "msrp_twd": 72500,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-21",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-21",
@@ -3378,12 +3378,12 @@
         "water_tank_l": 1.9
       },
       "pros": [
-        "支援 17 項特色飲品選項，滿足多元口味",
-        "搭載脈衝式咖啡萃取技術（P.E.P.），確保黃金萃取時間"
+        "提供高達17項特色飲品選項",
+        "P.E.P.脈衝式咖啡萃取技術確保風味"
       ],
       "cons": [
-        "機身價格昂貴，佔用較大檯面空間",
-        "日常維護與管線清洗需要定期確實執行"
+        "單價較高",
+        "定期清潔維護不可省"
       ],
       "links": {
         "shopee": null,

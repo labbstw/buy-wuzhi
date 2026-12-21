@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-21T13:39:27+08:00",
+  "lastUpdated": "2026-12-22T01:58:45+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1632,8 +1632,8 @@
       "brand": "Lenovo 聯想",
       "model": "Tab",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航力與杜比全景聲，滿足日常影音娛樂需求",
-      "buyingTip": "適合預算有限且著重基礎追劇、線上課程的消費者",
+      "tagline": "高解析串流與杜比全景聲的入門影音平板",
+      "buyingTip": "預算有限且主要用於日常追劇與基本網頁瀏覽的好選擇。",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1648,7 +1648,7 @@
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 60,
+        "refresh_rate_hz": null,
         "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
@@ -1656,12 +1656,12 @@
         "battery_mah": null
       },
       "pros": [
-        "支援 1080P 高解析串流播放",
-        "具備杜比全景聲提升音效體驗"
+        "價格親民，CP 值高",
+        "支援杜比全景聲，影音娛樂效果佳"
       ],
       "cons": [
-        "硬體規格較為入門，不適合高效能手遊",
-        "更新率僅 60Hz"
+        "儲存容量較為基礎",
+        "不具備高效能運算能力，不適合重度遊戲"
       ],
       "links": {
         "shopee": null,
@@ -2492,6 +2492,55 @@
       "cons": [
         "未隨盒附贈觸控筆需另外選購",
         "更新率官方規格描述存在分歧"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oppo-pad-5",
+      "categoryId": "tablets",
+      "brand": "OPPO",
+      "model": "Pad 5 柔光版",
+      "name": "OPPO Pad 5 柔光版 (8+256) 星光黑",
+      "tagline": "12.1吋護眼柔光螢幕與 AI 智慧讀寫大電量平板",
+      "buyingTip": "適合重視螢幕護眼與長時間閱讀追劇的使用者。",
+      "msrp_twd": 14490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-21",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-21",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 12.1,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": false,
+        "chipset": null,
+        "storage_gb": 256,
+        "weight_g": null,
+        "battery_mah": 10050
+      },
+      "pros": [
+        "12.1吋大螢幕並具備護眼柔光設計",
+        "搭載 10050mAh 大容量電池，續航力優異"
+      ],
+      "cons": [
+        "不支援隨盒附贈觸控筆",
+        "重量與尺寸相對較大，攜帶需注意"
       ],
       "links": {
         "shopee": null,
