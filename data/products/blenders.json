@@ -1,6 +1,6 @@
 {
   "categoryId": "blenders",
-  "lastUpdated": "2026-12-22T19:41:37+08:00",
+  "lastUpdated": "2026-12-23T03:30:05+08:00",
   "products": [
     {
       "id": "vitamix-e320",
@@ -272,9 +272,9 @@
       "categoryId": "blenders",
       "brand": "Vitamix 維他美仕",
       "model": "TQO",
-      "name": "Vitamix 維他美仕 數位程式隔音罩三匹馬力全方位鈍利雙杯調理機",
-      "tagline": "三匹超強馬力搭配隔音罩與豐富預設程式，商用級全方位調理體驗",
-      "buyingTip": "具備強大商用動力與隔音罩設計，適合對運轉音量與高強度打泥有極高要求的營業場所或家庭。",
+      "name": "Vitamix 維他美仕 數位程式隔音罩三匹馬力全方位鈍利雙杯調理機 TQO",
+      "tagline": "美國原裝進口三匹馬力商用級數位調理機，具備隔音罩與智慧程式。",
+      "buyingTip": "價格較高，適合追求商用級極致攪打效能與營業或重度使用者。",
       "msrp_twd": 55800,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -289,15 +289,16 @@
         "power_w": 2238,
         "jar_capacity_l": null,
         "auto_heating": false,
-        "warranty_years": 3
+        "warranty_years": null
       },
       "pros": [
-        "內建多組預設程式與手動微調速度，操作極具彈性",
-        "配備隔音罩設計，有效降低商用環境運轉噪音"
+        "三匹馬力強勁輸出，輕鬆應付各種堅硬食材",
+        "配備隔音罩設計，有效降低運轉噪音",
+        "內建多種預設程式與手動微調速度"
       ],
       "cons": [
-        "機身價格昂貴且體積較大",
-        "未內建加熱煮湯功能"
+        "售價非常高昂，非一般家庭入門首選",
+        "體積較大且重量重，需預留擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -934,32 +935,32 @@
       "categoryId": "blenders",
       "brand": "Blendtec",
       "model": "Stealth 885",
-      "name": "Blendtec 高效能食物調理機 超靜音885-尊爵黑",
-      "tagline": "結合超靜音隔音罩與42種豐富預設模式，提供安靜且高智慧的調理體驗。",
-      "buyingTip": "適合營業場所或極度講究靜音與多模式自動化的使用者。",
+      "name": "Blendtec 高效能食物調理機 超靜音885",
+      "tagline": "3.8匹強勁馬力搭配獨家隔音罩，打造商用級極致靜音破壁體驗",
+      "buyingTip": "適合對噪音極度敏感、需要頻繁攪碎堅硬食材的高預算玩家或店家",
       "msrp_twd": 55600,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-22",
       "specs": {
-        "power_w": 2835,
+        "power_w": null,
         "jar_capacity_l": null,
         "auto_heating": false,
-        "warranty_years": 10
+        "warranty_years": null
       },
       "pros": [
-        "具備專屬靜音隔音罩設計",
-        "6種快捷鍵搭配42種模式，自動化程度極高"
+        "配備一體成型隔音罩，能顯著降低大馬力攪拌時的噪音",
+        "擁有 3.8 匹馬力與 42 種預設模式，處理硬質食材極為迅速"
       ],
       "cons": [
-        "入手門檻極高",
-        "機器佔用空間較大"
+        "單價偏高，屬於頂級高階設備",
+        "隔音罩機身體積較大，需要足夠的廚房擺放空間"
       ],
       "links": {
         "shopee": null,
@@ -1460,33 +1461,33 @@
       "id": "joyoung",
       "categoryId": "blenders",
       "brand": "Joyoung 九陽",
-      "model": "免清洗破壁調理機",
+      "model": "免清洗多功能破壁調理機",
       "name": "Joyoung 九陽 免清洗多功能破壁調理機",
-      "tagline": "具備8種冷熱飲功能與自動清洗技術，帶來細膩破壁效果。",
-      "buyingTip": "追求懶人免清洗、需冷熱飲兼顧的全功能家庭首選。",
+      "tagline": "飲品完成自動清洗，結合8種冷熱飲功能與雷諾刀頭細膩破壁",
+      "buyingTip": "適合重視清洗便利性、經常製作豆漿與各式冷熱飲品的家庭",
       "msrp_twd": 11900,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-22",
       "specs": {
         "power_w": null,
         "jar_capacity_l": null,
         "auto_heating": true,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "飲品完成後自動清洗極便利",
-        "支援8種冷熱飲功能與高轉速破壁"
+        "內建自動清洗功能，飲品製作完成後無需手動刷洗",
+        "支援 8 種冷熱飲模式，一機滿足多樣化日常飲品需求"
       ],
       "cons": [
-        "價格帶偏高",
-        "機器重量較重"
+        "產品簡介未明確標註馬達功率與容杯具體容量",
+        "價格相比基礎款破壁機偏高"
       ],
       "links": {
         "shopee": null,

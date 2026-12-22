@@ -1,6 +1,6 @@
 {
   "categoryId": "washing-machines",
-  "lastUpdated": "2026-12-22T10:20:41+08:00",
+  "lastUpdated": "2026-12-23T03:26:18+08:00",
   "products": [
     {
       "id": "lg-wd-s15tbd",
@@ -2920,6 +2920,96 @@
       },
       "sources": [
         "PChome 24h"
+      ]
+    },
+    {
+      "id": "toshiba-twd-t35bp160mwta",
+      "categoryId": "washing-machines",
+      "brand": "Toshiba 東芝",
+      "model": "TWD-T35BP160MWTA",
+      "name": "TOSHIBA 東芝 15kg 沖浪洗淨變頻滾筒洗衣機 TWD-T35BP160MWTA(MG)",
+      "tagline": "結合氫氧護色與沖浪洗淨技術，守護衣物色彩同時深度去汙。",
+      "buyingTip": "雖具備強效洗淨與護色功能，但並非洗脫烘一體機，購買前請留意是否需要額外搭配乾衣設備。",
+      "msrp_twd": 28900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "wash_kg": 15,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": null,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "15公斤大容量，適合大家庭日常衣物洗滌",
+        "搭載氫氧護色洗淨技術，減少衣物褪色變形"
+      ],
+      "cons": [
+        "僅有洗衣功能，無內建烘衣能力",
+        "體積較大需預留適當安裝空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "whirlpool-8twfw5620hw",
+      "categoryId": "washing-machines",
+      "brand": "Whirlpool 惠而浦",
+      "model": "8TWFW5620HW",
+      "name": "Whirlpool 惠而浦 美製17公斤滾筒洗衣機 8TWFW5620HW",
+      "tagline": "美製大容量滾筒，搭載洗劑精算與直驅變頻科技。",
+      "buyingTip": "容量高達17公斤，適合洗滌大型被單，但為單洗脫滾筒，無烘衣功能。",
+      "msrp_twd": 32900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "wash_kg": 17,
+        "dry_kg": null,
+        "heat_pump_drying": false,
+        "auto_dosing": true,
+        "wifi_app_control": null
+      },
+      "pros": [
+        "17公斤超大美製容量，輕鬆洗淨大件寢具",
+        "配備 Load & Go 洗劑精算科技，使用更便利"
+      ],
+      "cons": [
+        "美規機種機身較深，建議先測量陽台空間與門寬",
+        "不支援烘衣功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
