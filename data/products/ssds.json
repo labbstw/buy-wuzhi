@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-22T02:10:39+08:00",
+  "lastUpdated": "2026-12-22T10:28:56+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -640,37 +640,37 @@
       "categoryId": "ssds",
       "brand": "SanDisk 閃迪",
       "model": "E31",
-      "name": "SanDisk 晟碟 E31 1TB 行動固態硬碟 (公司貨)",
-      "tagline": "輕巧耐摔行動固態硬碟，提供高達1000MB/s傳輸速度",
-      "buyingTip": "容量1TB適合日常檔案與影音素材攜帶，具備防摔保護但非三防等級。",
-      "msrp_twd": 4999,
+      "name": "SanDisk 晟碟 E31 500GB 行動固態硬碟",
+      "tagline": "輕巧便攜與快速傳輸，隨身攜帶資料的好幫手",
+      "buyingTip": "適合容量需求不高、著重日常檔案隨身攜帶與防摔保護的使用者。",
+      "msrp_twd": 3488,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-21",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "specs": {
         "form_factor": "外接 USB-C SSD",
-        "capacity_tb": 1,
+        "capacity_tb": null,
         "read_speed_mbps": 1000,
         "writeSpeedMBs": null,
         "tbw": null,
         "nandType": null,
         "controller": null,
-        "has_dram": false,
+        "has_dram": null,
         "warranty_years": 3
       },
       "pros": [
-        "讀取速度高達 1000MB/s，檔案傳輸快速",
-        "具備高達2公尺防摔保護，攜帶更安心"
+        "讀取速度高達 1000MB/s",
+        "具備高達 2 公尺防摔保護"
       ],
       "cons": [
-        "僅三年有限保固，略短於部分內接 SSD",
-        "無附贈多樣配件"
+        "容量僅 500GB 較適合輕量需求",
+        "保固年限為 3 年略短於高階款"
       ],
       "links": {
         "shopee": null,
@@ -1081,37 +1081,37 @@
       "categoryId": "ssds",
       "brand": "SanDisk 閃迪",
       "model": "E70",
-      "name": "SanDisk 晟碟 E70 500GB Extreme 行動固態硬碟",
-      "tagline": "高速傳輸與三公尺防摔保護的強固型行動固態硬碟",
-      "buyingTip": "容量為 500GB，適合攜帶大型檔案與行動辦公使用。",
-      "msrp_twd": 5278,
+      "name": "SanDisk 晟碟 E70 1TB Extreme 行動固態硬碟",
+      "tagline": "極速傳輸與強固防護，專為戶外創作者打造的行動硬碟",
+      "buyingTip": "支援 USB 3.2 Gen 2x2，需主機接口支援才能發揮最高 2000MB/s 效能。",
+      "msrp_twd": 7428,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-22",
       "specs": {
         "form_factor": "外接 USB-C SSD",
-        "capacity_tb": null,
+        "capacity_tb": 1,
         "read_speed_mbps": 2000,
-        "writeSpeedMBs": 2000,
+        "writeSpeedMBs": null,
         "tbw": null,
         "nandType": null,
         "controller": null,
-        "has_dram": false,
+        "has_dram": null,
         "warranty_years": 5
       },
       "pros": [
         "讀取速度高達 2000MB/s",
-        "具備 IP65 防水防塵與 3 公尺防摔保護"
+        "具備 IP65 防水防塵及 3 公尺防摔保護"
       ],
       "cons": [
-        "容量僅 500GB",
-        "售價相對較高"
+        "需特定 USB 2x2 連接埠才能達到滿速",
+        "長時間高负载運作可能會有發热現象"
       ],
       "links": {
         "shopee": null,
@@ -3829,18 +3829,18 @@
       "brand": "Micron 美光",
       "model": "Crucial P310 4TB",
       "name": "Micron 美光 Crucial P310 4TB Gen4 NVMe PCIe M.2 SSD固態硬碟",
-      "tagline": "高速 Gen4 效能，大容量儲存的最佳選擇",
-      "buyingTip": "具備 4TB 超大容量與高達 7100 MB/s 讀取速度，適合大量遊戲與影音創作者。",
+      "tagline": "極速 Gen4 大容量，兼具高效能與創新控制器技術",
+      "buyingTip": "適合需要大容量儲存且追求高速 Gen4 讀寫效能的玩家與創作者。",
       "msrp_twd": 16599,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-21",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "specs": {
         "form_factor": "M.2 NVMe PCIe 4.0",
         "capacity_tb": 4,
@@ -3853,12 +3853,12 @@
         "warranty_years": null
       },
       "pros": [
-        "讀取速度高達 7100 MB/s",
-        "擁有 4TB 超大容量"
+        "高達 4TB 的大容量儲存空間",
+        "讀取速度達 7,100 MB/s，寫入達 6,000 MB/s"
       ],
       "cons": [
         "價格相對高昂",
-        "未明確標示 TBW 與保固年限"
+        "詳細規格如 TBW 與顆粒未完全標示"
       ],
       "links": {
         "shopee": null,
@@ -4153,6 +4153,251 @@
       "cons": [
         "需要主機端支援 USB 3.2 Gen2x2 才能達到最高傳輸速",
         "大檔案連續寫入時機身會有一定發熱感"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "wd-sn8100",
+      "categoryId": "ssds",
+      "brand": "WD 威騰",
+      "model": "SN8100",
+      "name": "WD 威騰 WD_BLACK黑標 SN8100 4TB Gen5 NVMe PCIe SSD固態硬碟",
+      "tagline": "極致旗艦效能，次世代 PCIe 5.0 高速傳輸體驗",
+      "buyingTip": "讀寫速度極快但發熱量高，建議搭配主機板或專用散熱片使用。",
+      "msrp_twd": 44010,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 5.0",
+        "capacity_tb": 4,
+        "read_speed_mbps": 14900,
+        "writeSpeedMBs": 14000,
+        "tbw": 2400,
+        "nandType": "TLC",
+        "controller": null,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "突破 14,000 MB/s 的頂級 PCIe 5.0 讀寫速度",
+        "高達 4TB 容量與 2400 TBW 的強悍耐寫壽命"
+      ],
+      "cons": [
+        "價格昂貴，適合高預算專業玩家",
+        "運作溫度較高，需留意散熱環境"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "wd-sn850p",
+      "categoryId": "ssds",
+      "brand": "WD 威騰",
+      "model": "SN850P",
+      "name": "WD 威騰 WD_BLACK 黑標 SN850P 1TB M.2 NVMe PCIe SSD固態硬碟 PS5 官方授權",
+      "tagline": "PS5 官方授權專用散熱片 SSD，遊戲載入順暢無阻",
+      "buyingTip": "原生附帶專用散熱片，完美符合 PS5 主機擴充槽尺寸規範。",
+      "msrp_twd": 9998,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": 7300,
+        "writeSpeedMBs": 6300,
+        "tbw": 600,
+        "nandType": "TLC",
+        "controller": null,
+        "has_dram": true,
+        "warranty_years": 5
+      },
+      "pros": [
+        "獲得 PlayStation 官方授權，隨插即用完全相容",
+        "內建專屬散熱片，有效維持高效能運作"
+      ],
+      "cons": [
+        "1TB 容量以現今大作遊戲來說較容易滿載",
+        "價格較一般無散熱片版本略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kioxia-exceria-basic",
+      "categoryId": "ssds",
+      "brand": "KIOXIA 鎧俠",
+      "model": "Exceria Basic",
+      "name": "KIOXIA 鎧俠 Exceria Basic M.2 2280 PCIe NVMe 1TB SSD 固態硬碟",
+      "tagline": "高 CP 值 PCIe 4.0 升級首選，支援 HMB 技術",
+      "buyingTip": "適合預算有限但想體驗 PCIe 4.0 高速傳輸的日常文書與遊戲玩家。",
+      "msrp_twd": 4288,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": 300,
+        "nandType": null,
+        "controller": null,
+        "has_dram": false,
+        "warranty_years": null
+      },
+      "pros": [
+        "PCIe 4.0 x4 高速傳輸",
+        "支援 HMB 主機記憶體緩衝技術"
+      ],
+      "cons": [
+        "無獨立 DRAM 快取",
+        "官方保固年限未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kioxia-exceria-plus-2tb",
+      "categoryId": "ssds",
+      "brand": "KIOXIA 鎧俠",
+      "model": "EXCERIA PLUS 2TB",
+      "name": "KIOXIA 鎧俠 EXCERIA PLUS 2TB U3.2 Type C外接式SSD",
+      "tagline": "具備防震外殼與軍規測試的外接行動固態硬碟，傳輸快速穩定。",
+      "buyingTip": "適合需要大容量且經常攜帶檔案出門、重視外接防震保護的行動工作者。",
+      "msrp_twd": 8511,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 2,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用 USB 3.2 Gen2 介面，傳輸流暢",
+        "具備耐用防震外殼並相容 MIL-STD 跌落測試"
+      ],
+      "cons": [
+        "未標示確定的最高讀寫數值",
+        "原廠保固年限未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e31-1tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E31 1TB",
+      "name": "SanDisk 晟碟 E31 1TB 行動固態硬碟",
+      "tagline": "高速讀取高達1000MB/s的輕巧行動固態硬碟，具備防摔保護。",
+      "buyingTip": "適合剪輯短片、攜帶AI編輯內容與各類大型檔案的創作者。",
+      "msrp_twd": 4999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 1000,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "讀取速度高達 1000MB/s，檔案傳輸高效率",
+        "具備高達 2 公尺防摔保護能力"
+      ],
+      "cons": [
+        "容量僅有 1TB 可選",
+        "寫入速度原廠未明確標示"
       ],
       "links": {
         "shopee": null,
