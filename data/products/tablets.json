@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-22T10:12:36+08:00",
+  "lastUpdated": "2026-12-22T19:36:38+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1435,23 +1435,23 @@
       "id": "samsung-galaxy-tab-s10fe",
       "categoryId": "tablets",
       "brand": "Samsung 三星",
-      "model": "Galaxy Tab S10FE+",
-      "name": "Samsung 三星 Galaxy Tab S10FE+ WiFi SM-X620 13.1吋平板電腦",
-      "tagline": "13.1吋大螢幕搭配八核心處理器與 S Pen",
-      "buyingTip": "適合需要大螢幕記事、繪圖與辦公，且希望隨附 S Pen 的三星生態系用戶。",
-      "msrp_twd": 19990,
+      "model": "Galaxy Tab S10FE",
+      "name": "Samsung 三星 Galaxy Tab S10FE 5G 10.9吋平板電腦 (8G/128GB)",
+      "tagline": "10.9吋大螢幕與旗艦級 S Pen，輕鬆滿足高效日常與隨身創作",
+      "buyingTip": "內附 S Pen 觸控筆，適合筆記與日常娛樂需求",
+      "msrp_twd": 17490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-22",
       "specs": {
         "os": "Android",
-        "screen_size_inch": 13.1,
+        "screen_size_inch": 10.9,
         "panel_type": "IPS / LCD",
         "refresh_rate_hz": null,
         "stylus_included": true,
@@ -1461,12 +1461,12 @@
         "battery_mah": null
       },
       "pros": [
-        "隨盒直接配備實用的 S Pen",
-        "13.1 吋超大螢幕，視界開闊"
+        "隨盒附贈 S Pen 觸控筆",
+        "支援 5G 連線，隨時隨地保持網路暢通"
       ],
       "cons": [
-        "儲存空間僅 128GB，可能需依賴記憶卡擴充",
-        "機身尺寸較大，攜帶性略低於小尺寸平板"
+        "更新率未明確支援高刷新率規格",
+        "儲存容量僅 128GB，大量下載需求可能需額外擴充"
       ],
       "links": {
         "shopee": null,
@@ -2071,36 +2071,36 @@
       "brand": "Lenovo 聯想",
       "model": "Tab 10.1",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "支援杜比全景聲與 1080P 高解析影音串流Entry平板",
-      "buyingTip": "適合追劇與日常基礎上網娛樂使用，價格親民。",
+      "tagline": "高解析大螢幕搭配杜比全景聲，影音娛樂輕鬆帶著走",
+      "buyingTip": "適合預算有限且主要用於追劇與基本應用的消費者",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-17",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-17",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-22",
       "specs": {
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 60,
-        "stylus_included": null,
+        "refresh_rate_hz": null,
+        "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
         "weight_g": null,
         "battery_mah": null
       },
       "pros": [
-        "支援 1080P 高解析串流與杜比全景聲音效",
-        "具備 128GB 大儲存空間且價格親民"
+        "價格親民，CP 值高",
+        "內建杜比全景聲，影音效果提升"
       ],
       "cons": [
-        "處理器效能偏向基礎入門等級",
-        "無高螢幕更新率技術"
+        "效能定位入門，不適合大型手遊",
+        "未附贈觸控筆"
       ],
       "links": {
         "shopee": null,
@@ -2110,8 +2110,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-20T22:32:49+08:00",
+  "lastUpdated": "2026-12-22T19:35:05+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -1190,6 +1190,58 @@
       "cons": [
         "未提供具體的處理器晶片與快充瓦數細節",
         "儲存容量僅 128GB，若有大容量需求需考慮雲端備份"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sony-xperia-10-viii",
+      "categoryId": "smartphones",
+      "brand": "Sony 索尼",
+      "model": "Xperia 10 VIII",
+      "name": "SONY 索尼 Xperia 10 VIII (8G/128G) 6.1吋智慧型手機",
+      "tagline": "獨特半透明霧面工藝，兼具輕巧手感與實用防水規格的日常輕旗艦。",
+      "buyingTip": "適合追求輕量機身、防水功能與基本三焦段拍攝需求的日常使用者。",
+      "msrp_twd": 18812,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os": "Android",
+        "chipset": null,
+        "ram_gb": 8,
+        "storage_gb": 128,
+        "screen_size_inch": 6.1,
+        "refresh_rate_hz": null,
+        "telephoto_lens": false,
+        "battery_mah": null,
+        "fast_charge_w": null,
+        "wireless_charging": false,
+        "ip_rating": "IP68",
+        "weight_g": null
+      },
+      "pros": [
+        "支援 IP65/IP68 高規格防塵防水",
+        "搭載超廣角與廣角鏡頭，切換焦段便利"
+      ],
+      "cons": [
+        "部分硬體詳細規格官方未完全公佈",
+        "價格相較同級競品略高"
       ],
       "links": {
         "shopee": null,

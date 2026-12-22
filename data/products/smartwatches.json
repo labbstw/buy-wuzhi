@@ -1,6 +1,6 @@
 {
   "categoryId": "smartwatches",
-  "lastUpdated": "2026-12-20T03:57:30+08:00",
+  "lastUpdated": "2026-12-22T19:47:25+08:00",
   "products": [
     {
       "id": "apple-watch-series-10",
@@ -3591,21 +3591,21 @@
       "brand": "Garmin 佳明",
       "model": "Fenix 8 Pro AMOLED 51mm",
       "name": "GARMIN Fenix 8 Pro AMOLED 全方位戶外進階GPS智慧腕錶 51mm",
-      "tagline": "首款支援衛星通訊的頂級戶外運動 GPS 腕錶",
-      "buyingTip": "適合極限運動員與戶外探險家，具備衛星通訊與軍規認證。",
+      "tagline": "搭載衛星通訊與軍規測試的頂級戶外進階GPS智慧腕錶",
+      "buyingTip": "適合戶外極限運動員、潛水愛好者及專業探險家",
       "msrp_twd": 34840,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-19",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-22",
       "specs": {
         "os_compat": "iOS / Android 雙系統",
-        "battery_days": 14,
+        "battery_days": null,
         "dual_band_gps": true,
         "ecg_spo2": true,
         "nfc_payment": true,
@@ -3613,12 +3613,12 @@
         "weight_g": null
       },
       "pros": [
-        "搭載 Garmin inReach 衛星通訊科技",
-        "內建 LED 手電筒與軍規防護標準"
+        "支援 inReach 衛星通訊科技",
+        "內建 LED 手電筒與休閒潛水支援"
       ],
       "cons": [
-        "官方定價高昂",
-        "錶徑較大對手腕細的使用者較重"
+        "價格昂貴，非一般入門首選",
+        "錶身較大較重"
       ],
       "links": {
         "shopee": null,
@@ -4236,6 +4236,620 @@
       "cons": [
         "47mm錶徑對於手腕較細的使用者可能偏大",
         "智慧生態系豐富度不及Apple或Google"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-fenix-8-amoled-43mm",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Fenix 8 AMOLED 43mm",
+      "name": "GARMIN Fenix 8 AMOLED 全方位戶外進階GPS智慧腕錶 43mm",
+      "tagline": "AMOLED亮麗螢幕，兼具軍規防護與休閒潛水的高階戶外腕錶",
+      "buyingTip": "適合熱愛戶外極限運動與潛水，且追求頂級螢幕表現的進階使用者。",
+      "msrp_twd": 30590,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 10,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "AMOLED螢幕高亮度且色彩鮮明",
+        "支援40m休閒潛水與百種運動模式",
+        "支援通話功能與Garmin Pay"
+      ],
+      "cons": [
+        "官方售價較為高昂",
+        "相較純智慧錶體積稍厚"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-active-3-premium",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Active 3 Premium",
+      "name": "Amazfit Active 3 Premium 45mm 智慧跑錶",
+      "tagline": "藍寶石玻璃搭配高亮度AMOLED，兼具專業跑步數據的長效智慧跑錶",
+      "buyingTip": "預算有限但重視跑步訓練指標與超長續航力的跑者首選。",
+      "msrp_twd": 4999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 12,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": null,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "3000尼特峰值亮度與藍寶石玻璃",
+        "內建豐富跑步訓練課程與功率數據",
+        "日常續航力可達12天"
+      ],
+      "cons": [
+        "第三方應用生態系較少",
+        "NFC行動支付支援有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-11-active",
+      "categoryId": "smartwatches",
+      "brand": "Xiaomi 小米",
+      "model": "手環 11 Active",
+      "name": "Xiaomi 小米 手環 11 Active",
+      "tagline": "超高CP值的入門健康追蹤手環，具備長達21天驚人續航",
+      "buyingTip": "適合預算極低、僅需要基礎睡眠、心率與日常健康追蹤的使用者。",
+      "msrp_twd": 699,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 21,
+        "dual_band_gps": false,
+        "ecg_spo2": null,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "價格極具競爭力",
+        "擁有長達21天的超長續航力",
+        "具備全天壓力與睡眠追蹤功能"
+      ],
+      "cons": [
+        "無內建GPS，需依靠手機",
+        "不支援進階心電圖或行動支付"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "huawei-watch-gt-7-46mm",
+      "categoryId": "smartwatches",
+      "brand": "HUAWEI 華為",
+      "model": "WATCH GT7 46mm",
+      "name": "HUAWEI 華為 WATCH GT7 46mm GPS 健康運動智慧手錶",
+      "tagline": "21天超長續航搭配戶外進階運動功能的智慧手錶",
+      "buyingTip": "適合重視長效續航力與戶外運動數據的使用者。",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 21,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "長達21天的超長續航表現",
+        "搭載EasyCross易扣錶帶設計",
+        "支援戶外進階運動與GPS定位"
+      ],
+      "cons": [
+        "錶身重量數據未明確公佈",
+        "應用程式生態可能不如 WearOS 或 watchOS 豐富"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "garmin-fenix-8-solar-51mm",
+      "categoryId": "smartwatches",
+      "brand": "Garmin 佳明",
+      "model": "Fenix 8 Solar 51mm",
+      "name": "GARMIN Fenix 8 Solar 全方位太陽能戶外進階GPS智慧腕錶 51mm",
+      "tagline": "太陽能充電技術再進化，通過軍規測試並支援休閒潛水與百種運動。",
+      "buyingTip": "頂級戶外玩家首選，兼具太陽能長效續航與強悍防護力。",
+      "msrp_twd": 33140,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": null,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "太陽能充電技術提供極佳續航潛力",
+        "通過 MIL-STD-810 軍規測試與支援 40m 休閒潛水"
+      ],
+      "cons": [
+        "價格高昂，適合專業或重度戶外運動者",
+        "錶身尺寸偏大，購買前需考量手腕粗細"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-cheetah-2-ultra-48mm",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Cheetah 2 Ultra 48mm",
+      "name": "Amazfit Cheetah 2 Ultra 48mm高階越野跑錶",
+      "tagline": "六項軍規認證與全彩等高線地圖，專為高階越野跑者打造。",
+      "buyingTip": "適合熱愛越野跑、需要離線地圖與長效導航的戶外運動愛好者。",
+      "msrp_twd": 18999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 30,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": null,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "5級鈦合金中框底殼搭配藍寶石鏡面，堅固耐用",
+        "支援全彩等高線地圖與越野跑專屬導航模式"
+      ],
+      "cons": [
+        "錶徑較大，日常配戴可能略顯厚重",
+        "智慧支付功能相對有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-watch8-bt-46mm",
+      "categoryId": "smartwatches",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Watch8 BT 46mm",
+      "name": "Samsung 三星 Galaxy Watch8 BT 46mm智慧手錶",
+      "tagline": "全新One UI 8 Watch結合對話式電子睡眠教練分析功能。",
+      "buyingTip": "Android 與三星手機用戶的最佳智慧手錶選擇之一。",
+      "msrp_twd": 12111,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2025,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "僅限 Android",
+        "battery_days": 2,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "IP68",
+        "weight_g": null
+      },
+      "pros": [
+        "強大的對話式電子睡眠教練與健康分析",
+        "搭載全新 One UI 8 Watch 操作流暢"
+      ],
+      "cons": [
+        "不支援 iOS 系統",
+        "典型續航天數較短，需頻繁充電"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "huawei-watch-gt-7-41mm",
+      "categoryId": "smartwatches",
+      "brand": "HUAWEI 華為",
+      "model": "WATCH GT 7 41MM",
+      "name": "HUAWEI 華為 WATCH GT 7 41MM 智慧手錶",
+      "tagline": "戶外進階運動與強大續航兼具的時尚智慧手錶",
+      "buyingTip": "適合重視手錶質感、運動數據以及長續航力的使用者。",
+      "msrp_twd": 12990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 14,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "提供 14 天超長續航力",
+        "具備戶外進階運動分析與身體狀態準備度"
+      ],
+      "cons": [
+        "價格相對較高",
+        "應用程式生態擴充性有限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "amazfit-balance-3",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Balance 3",
+      "name": "Amazfit Balance 3 混合訓練手錶 51mm 寒霜銀",
+      "tagline": "專為混合訓練打造的長效電力運動智慧手錶",
+      "buyingTip": "適合重視CP值與多元訓練計畫的運動族群",
+      "msrp_twd": 11999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 21,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": true,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "具備10ATM防水與六項軍規認證",
+        "最高達21天電池續航力"
+      ],
+      "cons": [
+        "錶徑較大，手腕較細者需試戴",
+        "生態圈整合度次於三大系統手錶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "huawei-watch-gt-7-pro-46mm",
+      "categoryId": "smartwatches",
+      "brand": "HUAWEI 華為",
+      "model": "WATCH GT 7 Pro 46MM",
+      "name": "HUAWEI 華為 WATCH GT 7 Pro 46MM 智慧手錶",
+      "tagline": "鈦合金與奈米微晶陶瓷打造，兼具質感與戶外進階運動性能。",
+      "buyingTip": "適合重視手錶質感與戶外運動記錄的進階使用者。",
+      "msrp_twd": 16990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": null,
+        "dual_band_gps": null,
+        "ecg_spo2": null,
+        "nfc_payment": null,
+        "water_rating": null,
+        "weight_g": null
+      },
+      "pros": [
+        "採用鈦合金與奈米微晶陶瓷材質",
+        "支援戶外進階運動模式"
+      ],
+      "cons": [
+        "詳細感測器與續航規格待官方完整公佈",
+        "價格定位偏高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "amazfit-balance-ultra",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Balance Ultra",
+      "name": "Amazfit Balance Ultra 混合訓練手錶 51mm",
+      "tagline": "專為極限訓練打造，結合軍規認證與長效續航。",
+      "buyingTip": "喜愛耐力運動、混合訓練及戶外探險者的好選擇。",
+      "msrp_twd": 18999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 30,
+        "dual_band_gps": null,
+        "ecg_spo2": null,
+        "nfc_payment": null,
+        "water_rating": "10ATM (100m)",
+        "weight_g": null
+      },
+      "pros": [
+        "具備最長 30 天強悍電池續航力",
+        "5級鈦合金材質與六項軍規認證"
+      ],
+      "cons": [
+        "51mm 大錶徑較不適合手腕較細的使用者",
+        "體積偏大日常配戴存在感較強"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "amazfit-cheetah-2-pro",
+      "categoryId": "smartwatches",
+      "brand": "Amazfit 華米",
+      "model": "Cheetah 2 Pro",
+      "name": "Amazfit Cheetah 2 Pro 48mm 高階跑錶",
+      "tagline": "專為專業跑者打造的頂級智慧運動手錶",
+      "buyingTip": "適合熱愛馬拉松與需要專業跑姿分析的進階跑者。",
+      "msrp_twd": 13999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 20,
+        "dual_band_gps": true,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "配備5級鈦合金底殼中框與藍寶石鏡面",
+        "具備專業跑步數據與跑姿分析功能",
+        "內建白光紅光雙色LED手電筒"
+      ],
+      "cons": [
+        "價格定位偏高",
+        "未支援NFC行動支付功能"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-11",
+      "categoryId": "smartwatches",
+      "brand": "Xiaomi 小米",
+      "model": "11",
+      "name": "Xiaomi 小米手環 11",
+      "tagline": "超薄時尚機身，全天候健康與睡眠監測智慧手環",
+      "buyingTip": "追求高CP值輕量穿戴與全天健康管理的入門首選。",
+      "msrp_twd": 1399,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "os_compat": "iOS / Android 雙系統",
+        "battery_days": 14,
+        "dual_band_gps": false,
+        "ecg_spo2": true,
+        "nfc_payment": false,
+        "water_rating": "5ATM (50m)",
+        "weight_g": null
+      },
+      "pros": [
+        "9.99mm 極薄機身配戴舒適",
+        "支援全天候健康與睡眠監測"
+      ],
+      "cons": [
+        "未內建獨立雙頻 GPS",
+        "不支援行動支付功能"
       ],
       "links": {
         "shopee": null,

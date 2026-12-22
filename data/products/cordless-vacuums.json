@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-22T02:13:22+08:00",
+  "lastUpdated": "2026-12-22T19:46:33+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -2067,34 +2067,34 @@
       "id": "fangge",
       "categoryId": "cordless-vacuums",
       "brand": "FANGGE 方格",
-      "model": "便攜式無線吸塵器",
-      "name": "FANGGE 方格 便攜式無線車載手持吹吸多功能吸塵器",
-      "tagline": "吸吹抽充多功能一體，支援可拆換電池的輕量隨身機種",
-      "buyingTip": "適合車內清理、鍵盤清理或露營充氣等局部機動清潔用途。",
+      "model": "便攜式強力吹塵機",
+      "name": "FANGGE 方格 無線手持吸吹充多功能吸塵器",
+      "tagline": "多功能吸吹充一體設計，支援可拆卸一鍵換電池與長效續航",
+      "buyingTip": "主打車載便攜與多功能吹抽氣，適合細縫清潔、車內維修與露營吹充氣使用",
       "msrp_twd": 4526,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-22",
       "specs": {
         "weight_kg": null,
         "max_runtime_min": null,
         "auto_empty_station": false,
-        "green_laser_dust": false,
+        "green_laser_dust": null,
         "removable_battery": true
       },
       "pros": [
-        "具備可拆卸一鍵換電池設計，電力延展性良好",
-        "集吸塵、吹塵、抽氣、充氣四種用途於一身"
+        "支援吸塵、吹塵、抽氣、充氣四合一多功能，應用情境豐富",
+        "採用可拆卸式電池設計，便利替換備用電池延長運轉"
       ],
       "cons": [
-        "非全尺寸地板吸塵器，不適合整戶居家大面積清潔",
-        "塵盒容量較小需頻繁清理"
+        "屬於小型車載便攜機種，不適合大面積地板清潔",
+        "無明確標示吸力 Pa 數值與精確機身重量數據"
       ],
       "links": {
         "shopee": null,
@@ -2605,34 +2605,34 @@
       "id": "dike-v2",
       "categoryId": "cordless-vacuums",
       "brand": "DIKE",
-      "model": "V2",
-      "name": "DIKE V2無線手持吸塵器-特仕版",
-      "tagline": "20Kpa強勁吸力搭配三合一集塵基站，清潔收納一氣呵成",
-      "buyingTip": "適合追求自動集塵與便利收納，且預算在萬元內的消費者。",
+      "model": "V2 特仕版",
+      "name": "DIKE V2 無線手持吸塵器 特仕版",
+      "tagline": "配備三合一自動集塵基座與 20kPa 強勁吸力，輕鬆吸塵集塵免沾手",
+      "buyingTip": "隨機附贈三合一集塵基站與電動拖地頭，適合對灰塵過敏且希望自動集塵維護的家庭",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-21",
+      "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-22",
       "specs": {
         "weight_kg": null,
         "max_runtime_min": 50,
         "auto_empty_station": true,
-        "green_laser_dust": false,
+        "green_laser_dust": null,
         "removable_battery": null
       },
       "pros": [
-        "具備20Kpa強勁吸力",
-        "三合一集塵基站支援自動集塵與收納"
+        "配備三合一自動集塵基座，大容量抗菌塵袋最長可60天清潔一次",
+        "提供最高 50 分鐘長效續航，滿足一般家用全屋清潔範疇"
       ],
       "cons": [
-        "詳細手持重量規格未公開",
-        "部分進階過濾細節需參考實機"
+        "手持主機本體與全配重量官網未明確標註",
+        "開啟強勁模式（20kPa）時續航時間會縮減至約20分鐘"
       ],
       "links": {
         "shopee": null,
@@ -2642,7 +2642,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -3995,6 +3996,50 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "makita-vc1310l",
+      "categoryId": "cordless-vacuums",
+      "brand": "Makita 牧田",
+      "model": "VC1310L",
+      "name": "Makita 牧田 VC1310L 落地式乾濕兩用吸塵器",
+      "tagline": "專業級落地式乾濕兩用吸塵器，滿足大空間與商用清潔需求",
+      "buyingTip": "此款為大型落地式插電吸塵器，若尋找無線手持輕量款請留意",
+      "msrp_twd": 12714,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-22",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-22",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "乾濕兩用功能強大",
+        "牧田品牌耐用度高"
+      ],
+      "cons": [
+        "體積較大不便攜帶",
+        "非無線手持設計"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

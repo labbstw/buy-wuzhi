@@ -1,6 +1,6 @@
 {
   "categoryId": "coffee-machines",
-  "lastUpdated": "2026-12-22T10:29:47+08:00",
+  "lastUpdated": "2026-12-22T19:45:13+08:00",
   "products": [
     {
       "id": "philips-ep3246",
@@ -2462,18 +2462,18 @@
     {
       "id": "illy-y3-3",
       "categoryId": "coffee-machines",
-      "brand": "ILLY",
+      "brand": "illy 意利",
       "model": "Y3.3",
-      "name": "ILLY 意利膠囊咖啡機 Y3.3 尊爵白/曜石黑",
-      "tagline": "義大利設計大師 Piero Lissoni 操刀的極簡美型膠囊咖啡機",
-      "buyingTip": "適合追求極簡外觀、快速享受義式濃縮或美式咖啡的單身或小家庭。",
+      "name": "illy 意利膠囊咖啡機 Y3.3",
+      "tagline": "義大利大師操刀設計，迷你機身輕鬆享受職人咖啡",
+      "buyingTip": "適合小空間且喜愛極簡美學與快速製作咖啡的租屋族或小家庭。",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-22",
@@ -2485,13 +2485,13 @@
         "water_tank_l": 0.75
       },
       "pros": [
-        "義大利大師設計，外型極簡時尚",
-        "雙水量設計，可輕鬆製作濃縮或美式咖啡",
-        "迷你機身不佔空間，操作直覺"
+        "義大利設計大師 Piero Lissoni 操刀，外型簡約時尚",
+        "雙水量設計，可輕鬆製作濃縮咖啡或美式咖啡",
+        "迷你機身不佔空間，操作簡單快速"
       ],
       "cons": [
-        "需使用特定規格膠囊",
-        "無內建自動奶泡系統"
+        "需使用專用咖啡膠囊，耗材成本較高",
+        "無內建蒸氣奶泡棒，無法直接製作拿鐵"
       ],
       "links": {
         "shopee": null,
@@ -2511,8 +2511,8 @@
       "brand": "Jura 優瑞",
       "model": "WE8",
       "name": "Jura WE8 全自動咖啡機",
-      "tagline": "媲美專業咖啡師品質，一鍵輕鬆客製化與自動清洗。",
-      "buyingTip": "適合辦公室或對咖啡品質要求極高的家庭使用。",
+      "tagline": "媲美咖啡師品質，可客製化調整，一鍵清洗除垢的商用與高階全自動咖啡機。",
+      "buyingTip": "適合辦公室或對咖啡品質有高要求的家庭使用，體積較大需預留擺放空間。",
       "msrp_twd": 84000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2531,12 +2531,12 @@
         "water_tank_l": null
       },
       "pros": [
-        "媲美咖啡師的高品質萃取",
-        "具備一鍵清洗與除垢功能，維護簡便"
+        "支援多種咖啡客製化調整",
+        "具備便利的一鍵清洗與除垢功能"
       ],
       "cons": [
-        "價格昂貴，體積較大",
-        "部分細節規格如水箱容量需參考實機"
+        "官方定價較高",
+        "體積與重量較大"
       ],
       "links": {
         "shopee": null,
@@ -3357,10 +3357,10 @@
       "id": "jura-e8",
       "categoryId": "coffee-machines",
       "brand": "Jura 優瑞",
-      "model": "E8 Ⅳ",
+      "model": "E8",
       "name": "Jura 家用系列 E8 Ⅳ全自動咖啡機",
-      "tagline": "17項特色飲品選項，脈衝式咖啡萃取技術，精準完美風味",
-      "buyingTip": "適合追求豐富咖啡風味與頂級全自動便利性的家庭或辦公室使用。",
+      "tagline": "內建17項特色飲品選項，搭載脈衝式咖啡萃取技術的高階家用全自動咖啡機。",
+      "buyingTip": "追求豐富飲品選擇與頂級萃取技術的咖啡愛好者的絕佳選擇。",
       "msrp_twd": 72500,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3379,12 +3379,12 @@
         "water_tank_l": null
       },
       "pros": [
-        "內建17項特色飲品選項",
-        "搭載脈衝式咖啡萃取技術（P.E.P.）確保最佳萃取時間"
+        "提供高達17項特色飲品選項",
+        "脈衝式咖啡萃取技術（P.E.P.）確保理想萃取時間"
       ],
       "cons": [
-        "售價較高，屬於高階機種",
-        "機身佔用空間較大"
+        "價格偏高",
+        "需要定期進行機器維護與清洗"
       ],
       "links": {
         "shopee": null,
@@ -3533,7 +3533,7 @@
     {
       "id": "illy-easy",
       "categoryId": "coffee-machines",
-      "brand": "ILLY",
+      "brand": "illy 意利",
       "model": "Easy",
       "name": "ILLY Easy 咖啡機",
       "tagline": "20 Bar高壓萃取，適用E.S.E. Pods環保咖啡易理包。",
@@ -3623,18 +3623,18 @@
     {
       "id": "illy-x7-1",
       "categoryId": "coffee-machines",
-      "brand": "ILLY",
+      "brand": "illy 意利",
       "model": "X7.1",
-      "name": "ILLY 官方直營 X7.1 膠囊咖啡機",
-      "tagline": "復古造型搭載蒸氣奶泡棒，完美重現經典卡布奇諾",
-      "buyingTip": "適合喜歡手打奶泡、追求義式復古風格的咖啡愛好者。",
+      "name": "illy 官方直營 X7.1 膠囊咖啡機",
+      "tagline": "復古造型結合蒸氣奶泡棒，在家也能手作經典卡布奇諾",
+      "buyingTip": "適合追求復古外型並想要自己打奶泡拉花的膠囊咖啡愛好者。",
       "msrp_twd": 12000,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-22",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2020,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-22",
@@ -3646,13 +3646,13 @@
         "water_tank_l": 1
       },
       "pros": [
-        "Trazzi 經典義大利復古造型設計",
-        "配備蒸氣奶泡棒，可手打綿密奶泡",
-        "獨家膠囊設計媲美傳統半自動咖啡機表現"
+        "Trazzi 設計經典義大利復古造型，質感滿分",
+        "配備蒸氣奶泡棒，可滿足拿鐵與卡布奇諾需求",
+        "操作直覺，媲美傳統半自動咖啡機風味"
       ],
       "cons": [
-        "體積較 Y3.3 稍大",
-        "手打奶泡需要一定的操作技巧"
+        "體積比一般純膠囊機稍大",
+        "蒸氣奶泡棒需要手動清潔維護"
       ],
       "links": {
         "shopee": null,
