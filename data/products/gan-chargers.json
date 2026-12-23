@@ -1,6 +1,6 @@
 {
   "categoryId": "gan-chargers",
-  "lastUpdated": "2026-12-23T08:42:12+08:00",
+  "lastUpdated": "2026-12-24T03:14:17+08:00",
   "products": [
     {
       "id": "innergie-c6-duo-63w",
@@ -281,12 +281,12 @@
     {
       "id": "allite-65w",
       "categoryId": "gan-chargers",
-      "brand": "Philips 飛利浦",
+      "brand": "Allite",
       "model": "65W",
-      "name": "PHILIPS 飛利浦 GaN氮化鎵PD 65W 充電器",
-      "tagline": "比傳統充電器更小巧，可摺疊式插頭方便收納",
-      "buyingTip": "適合尋找大品牌、體積小巧且支援筆電快充的商務人士。",
-      "msrp_twd": 926,
+      "name": "Allite 地表最強快充 65W氮化鎵快充",
+      "tagline": "雙孔快充一顆搞定所有裝置，手機充電快速",
+      "buyingTip": "熱銷集資產品，體積小巧且外型吸睛。",
+      "msrp_twd": 990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
@@ -299,18 +299,18 @@
       "specs": {
         "max_output_w": 65,
         "usb_c_ports": 2,
-        "usb_a_ports": 1,
-        "foldable_plug": true,
+        "usb_a_ports": null,
+        "foldable_plug": null,
         "weight_g": null,
         "warranty_years": null
       },
       "pros": [
-        "65W 大功率輸出，可充手機與筆電",
-        "體積小巧並配備可摺疊式插頭"
+        "手機快充1%-50%只要28分鐘",
+        "雙孔設計可同時充多裝置"
       ],
       "cons": [
-        "未標示確切重量與保固年限",
-        "高負載下表面溫度可能微熱"
+        "未明確標示折疊插腳與重量",
+        "熱銷色易缺貨"
       ],
       "links": {
         "shopee": null,
@@ -606,15 +606,15 @@
       "brand": "倍思 Baseus",
       "model": "GaN5S 20W",
       "name": "Baseus 倍思 Type-C 20W GaN5S 氮化鎵迷你充電豆腐頭",
-      "tagline": "第五代氮化鎵技術結合雙層隔熱冷卻，安全快充不發燙。",
-      "buyingTip": "適合追求極致小巧與安全性的 iPhone 基本款使用者。",
+      "tagline": "第五代氮化鎵技術結合雙層隔熱冷卻，小巧安全不發燙",
+      "buyingTip": "適合尋找高性價比、單孔日常輕量快充的 iPhone 使用者",
       "msrp_twd": 399,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-23",
@@ -622,17 +622,17 @@
         "max_output_w": 20,
         "usb_c_ports": 1,
         "usb_a_ports": 0,
-        "foldable_plug": false,
+        "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "第五代氮化鎵搭配雙層隔熱冷卻設計",
-        "體積迷你攜帶極其方便"
+        "第五代氮化鎵技術體積小巧",
+        "雙層隔熱冷卻設計降低充電溫度"
       ],
       "cons": [
-        "單孔輸出瓦數較低，不適合筆電",
-        "不支援摺疊插腳"
+        "僅單孔輸出無法同時充多個設備",
+        "功率僅 20W，不適用於筆電快充"
       ],
       "links": {
         "shopee": null,
@@ -642,8 +642,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -1247,34 +1246,35 @@
       "categoryId": "gan-chargers",
       "brand": "倍思 Baseus",
       "model": "CJ21",
-      "name": "Baseus 倍思 靈動充系列 雙快充伸縮線67W充電器",
-      "tagline": "內建雙伸縮 Type-C 充電線，67W 大功率快充",
-      "buyingTip": "內建伸縮線設計，大幅減少旅行攜帶線材的凌亂感。",
-      "msrp_twd": 12900,
+      "name": "Baseus 倍思 靈動充系列 雙快充伸縮線67W充電器CJ21",
+      "tagline": "內建雙伸縮Type-C線與可摺疊插頭，67W大功率出門一顆搞定",
+      "buyingTip": "內建線材設計非常適合追求極簡出差、旅遊的商務人士。",
+      "msrp_twd": 1290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-23",
       "specs": {
         "max_output_w": 67,
         "usb_c_ports": 2,
-        "usb_a_ports": null,
+        "usb_a_ports": 0,
         "foldable_plug": true,
         "weight_g": null,
         "warranty_years": null
       },
       "pros": [
-        "內建雙伸縮 Type-C 充電線，收納方便",
-        "可折疊式插頭設計，適合旅行"
+        "內建雙伸縮Type-C線，收納方便不凌亂",
+        "具備可摺疊式插頭設計，攜帶安全不刮傷背包",
+        "採用先進石墨烯材質，提供良好的導熱與散熱效果"
       ],
       "cons": [
-        "價格相對一般單孔充電器稍高",
-        "線材若損壞維修較麻煩"
+        "內建線材若損壞可能較難自行更換",
+        "未配置傳統 USB-A 孔位"
       ],
       "links": {
         "shopee": null,
@@ -1284,7 +1284,7 @@
         "official": null
       },
       "sources": [
-        "PChome 24h"
+        "PChome 24h商品規格"
       ]
     },
     {
@@ -1520,43 +1520,44 @@
       "brand": "Lenovo 聯想",
       "model": "125W",
       "name": "LENOVO 聯想 125W 氮化鎵 GaN 快充充電器",
-      "tagline": "125W大功率氮化鎵快充，平板手機筆電通用高效充電。",
-      "buyingTip": "支援高瓦數輸出，適合需要同時為多款高耗電筆電或行動裝置充電的使用者。",
+      "tagline": "125W超高功率氮化鎵快充，平板手機筆電通用",
+      "buyingTip": "提供一年保固與產品責任險，高效能需求者的好選擇。",
       "msrp_twd": 1580,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-23",
       "specs": {
         "max_output_w": 125,
-        "usb_c_ports": null,
+        "usb_c_ports": 1,
         "usb_a_ports": null,
         "foldable_plug": null,
         "weight_g": null,
         "warranty_years": 1
       },
       "pros": [
-        "具備125W高瓦數輸出能力",
-        "平板與手機等設備廣泛通用"
+        "125W極高功率輸出",
+        "原廠提供一年保固與產險"
       ],
       "cons": [
-        "詳細孔位配置未明確標示",
-        "保固期限僅有一年"
+        "體積相對較大",
+        "未詳細標示孔位配置數量"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -1565,8 +1566,8 @@
       "brand": "QLZHS",
       "model": "35W",
       "name": "QLZHS 氮化鎵GaN充電器 35W快充頭",
-      "tagline": "小巧機身不占空間，35W大功率支援多種設備快充。",
-      "buyingTip": "適合日常手機與輕量平板充電，性價比高但需注意無品牌原廠長效保固。",
+      "tagline": "35W大功率支援多系統跨裝置快充，多重智能溫控保護",
+      "buyingTip": "適合需要兼顧手機與平板、輕薄筆電輕量充電的平價選擇",
       "msrp_twd": 399,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1586,12 +1587,12 @@
         "warranty_years": null
       },
       "pros": [
-        "35W大功率可支援筆電與手機等多元裝置",
-        "體積小巧不占插座空間"
+        "支援 35W 大功率跨平台通用",
+        "具備多重智能溫控安全保護"
       ],
       "cons": [
-        "原廠詳細規格與保固資訊較少",
-        "未標配折疊插腳設計"
+        "品牌知名度相對較低",
+        "詳細插腳設計與重量未知"
       ],
       "links": {
         "shopee": null,
@@ -1601,8 +1602,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -1746,41 +1746,41 @@
     {
       "id": "yunmi-30w",
       "categoryId": "gan-chargers",
-      "brand": "YUNMI",
-      "model": "30W氮化鎵",
-      "name": "YUNMI 官方同款 30W 氮化鎵GaN充電器快充版",
-      "tagline": "小巧機身不占空間，支援8重安全保護極速充電",
-      "buyingTip": "適合預算有限且主要為iPhone或小型平板充電的使用者。",
-      "msrp_twd": 255,
+      "brand": "TOTU",
+      "model": "30W",
+      "name": "TOTU 30W 雙孔 PD快充 GaN氮化鎵充電器",
+      "tagline": "迷你小巧折疊插角，多協議兼容輕便好攜帶",
+      "buyingTip": "適合輕度使用者、日常手機與平板補電。",
+      "msrp_twd": 590,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-18",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-23",
       "specs": {
         "max_output_w": 30,
         "usb_c_ports": 1,
-        "usb_a_ports": null,
-        "foldable_plug": null,
+        "usb_a_ports": 1,
+        "foldable_plug": true,
         "weight_g": null,
         "warranty_years": null
       },
       "pros": [
-        "價格極具性價比",
-        "體積小巧便攜"
+        "具備折疊插角便於收納",
+        "支援PD與QC多協議兼容"
       ],
       "cons": [
-        "瓦數僅30W無法充筆電",
-        "詳細保固期限未說明"
+        "最大功率僅30W無法應付高效能筆電",
+        "未標示詳細保固年限"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },
@@ -2024,15 +2024,15 @@
       "brand": "BELKIN 貝爾金",
       "model": "BoostCharge 45W",
       "name": "BELKIN BoostCharge USB-C Charger 45W 小型充電器",
-      "tagline": "搭載 USB-C PD 3.1 PPS 技術，提供快速安全的行動充電。",
-      "buyingTip": "知名大廠出品，適合搭配支援 PPS 快充的智慧型手機與平板。",
+      "tagline": "搭載 PD 3.1 PPS 技術，緊湊尺寸完美適合旅行攜帶",
+      "buyingTip": "適合信賴國際大品牌、需要穩定安全快充的使用者",
       "msrp_twd": 990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-23",
@@ -2042,15 +2042,15 @@
         "usb_a_ports": 0,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 2
+        "warranty_years": null
       },
       "pros": [
-        "支援 PD 3.1 與 PPS 充電技術",
-        "外型緊湊且具備蜘蛛人限定風格"
+        "支援最新 PD 3.1 PPS 充電技術",
+        "體積小巧便於外出旅行攜帶"
       ],
       "cons": [
-        "僅單一 Type-C 孔輸出",
-        "售價相較一般 45W 充電頭稍高"
+        "僅單孔 Type-C 輸出",
+        "價格相較同級競品偏高"
       ],
       "links": {
         "shopee": null,
@@ -2060,8 +2060,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -2252,15 +2251,15 @@
       "brand": "Oweida 歐威達",
       "model": "67W",
       "name": "Oweida 歐威達 67W氮化鎵急速充電器",
-      "tagline": "三口皆可快充，結合六重智能防護與90度摺疊設計。",
-      "buyingTip": "適合需要同時幫多樣隨身裝置充電的商務與旅行族群。",
+      "tagline": "三口皆可快充搭載90度摺疊插腳，輕巧收納不占空間",
+      "buyingTip": "適合有多設備同時充電需求且注重攜帶便利性的使用者",
       "msrp_twd": 864,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-23",
@@ -2270,15 +2269,15 @@
         "usb_a_ports": null,
         "foldable_plug": true,
         "weight_g": null,
-        "warranty_years": 1
+        "warranty_years": null
       },
       "pros": [
-        "具備三個充電孔且皆支援快充",
-        "90度摺疊插腳方便收納攜帶"
+        "支援 PD3.0 與 QC3.0 快充協議",
+        "具備 90 度摺疊插腳方便收納"
       ],
       "cons": [
-        "同時多孔輸出時總瓦數需注意分配",
-        "重量與體積比單孔稍大"
+        "實際孔位配置細節說明較少",
+        "原廠保固年限需依通路或官網公告為準"
       ],
       "links": {
         "shopee": null,
@@ -2288,8 +2287,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -3487,15 +3485,15 @@
       "brand": "SUNORO",
       "model": "60W",
       "name": "SUNORO 60W GaN氮化鎵充電器 USB-A+Type-C雙孔快充頭",
-      "tagline": "配備數顯螢幕即時監控充電狀態，支援 60W 雙孔快充",
-      "buyingTip": "附帶數顯螢幕方便觀察充電瓦數，適合隨身攜帶",
+      "tagline": "具備數顯螢幕即時監控充電狀態，60W 雙孔氮化鎵快充",
+      "buyingTip": "喜歡隨時掌握充電功率與狀態的使用者可優先考慮。",
       "msrp_twd": 609,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-23",
@@ -3508,12 +3506,13 @@
         "warranty_years": null
       },
       "pros": [
-        "具備即時數顯螢幕",
-        "60W 瓦數輸出具備高性價比"
+        "配備數顯螢幕，可即時監控充電狀態與瓦數",
+        "採用 PC 防火材質，安全防護有保障",
+        "支援智慧分流自動保護設備不過充"
       ],
       "cons": [
-        "插腳是否可折疊未明確說明",
-        "保固服務較無詳細資訊"
+        "未明確標示是否支援折疊插腳",
+        "重量與保固資訊較不透明"
       ],
       "links": {
         "shopee": null,
@@ -3523,8 +3522,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "PChome 24h商品規格"
       ]
     },
     {
@@ -3764,18 +3762,18 @@
       "brand": "Oweida 歐威達",
       "model": "33W GaN",
       "name": "Oweida 歐威達 GaN PD+QC3.0 氮化鎵急速充電器 33W",
-      "tagline": "採用第三代氮化鎵技術，提供Type-C與USB-A雙輸出",
-      "buyingTip": "適合輕度手機與平板使用者，體積小巧好攜帶",
+      "tagline": "輕巧 33W 雙孔氮化鎵快充，兼具 Type-C 與 USB-A 雙介面",
+      "buyingTip": "適合雙機族或單手機搭配平板日常快充使用，體積小巧好攜帶。",
       "msrp_twd": 790,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-23",
       "specs": {
         "max_output_w": 33,
         "usb_c_ports": 1,
@@ -3785,12 +3783,12 @@
         "warranty_years": null
       },
       "pros": [
-        "兼具 Type-C 與 USB-A 雙孔輸出",
-        "採用氮化鎵技術體積相對輕巧"
+        "具備 Type-C 與 USB-A 雙輸出介面，相容新舊線材",
+        "採用第三代氮化鎵技術，發熱低且體積輕薄"
       ],
       "cons": [
-        "33W 功率較適合手機與小型平板，無法推動高效能筆電",
-        "未標註保固期與插腳是否可折疊"
+        "最高瓦數 33W 較不適合大功率筆電充電",
+        "未標示是否配備折疊式插腳設計"
       ],
       "links": {
         "shopee": null,
@@ -3807,36 +3805,37 @@
     {
       "id": "maktar-38w-gan",
       "categoryId": "gan-chargers",
-      "brand": "Maktar",
+      "brand": "WEPHONE",
       "model": "38W GaN",
-      "name": "Maktar 38W GaN 氮化鎵 充電器 口袋快充",
-      "tagline": "提供兩年原廠保固與智慧電流分配的口袋快充",
-      "buyingTip": "重視售後保固與品牌信賴感的使用者首選",
-      "msrp_twd": 601,
+      "name": "WEPHONE 38W 氮化鎵雙孔電源供應器",
+      "tagline": "38W 大功率搭配 PPS 智能節電，通過 BSMI 安全認證",
+      "buyingTip": "平價實惠的 38W 雙孔氮化鎵充電頭，極適合智慧型手機快充與日常使用。",
+      "msrp_twd": 490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-23",
       "specs": {
         "max_output_w": 38,
-        "usb_c_ports": 1,
-        "usb_a_ports": 1,
+        "usb_c_ports": null,
+        "usb_a_ports": null,
         "foldable_plug": null,
         "weight_g": null,
-        "warranty_years": 2
+        "warranty_years": null
       },
       "pros": [
-        "提供原廠 2 年安心保固",
-        "支援雙孔 PD+QC 快充並具備智慧電流分配"
+        "支援 PPS 智能調節電流，維護電池壽命與節能",
+        "通過台灣 BSMI 國家安全認證，使用安心",
+        "價格極具 CP 值"
       ],
       "cons": [
-        "33-38W 瓦數較適合手機及平板",
-        "未標註是否為可折疊插腳設計"
+        "38W 最高輸出僅適合手機和平板，推不動高效能筆電",
+        "未標示具體的 Type-C 及 USB-A 孔位分布細節"
       ],
       "links": {
         "shopee": null,
@@ -4220,15 +4219,15 @@
       "brand": "ADAM 亞果元素",
       "model": "U65",
       "name": "ADAM 亞果元素 U65 碳化矽 65W 輕巧三孔充電器",
-      "tagline": "採用先進碳化矽技術，65W大功率三孔輸出，滿足筆電與手機同時快充需求。",
-      "buyingTip": "支援多裝置同時充電且體積輕巧，適合經常攜帶筆電與手機外出的商務人士。",
+      "tagline": "採用 SiC 碳化矽技術，65W 三孔輸出輕巧兼具高效能",
+      "buyingTip": "需要同時幫筆電與多款行動裝置充電的質感首選。",
       "msrp_twd": 1299,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-23",
@@ -4241,12 +4240,13 @@
         "warranty_years": null
       },
       "pros": [
-        "具備2個Type-C與1個USB-A，三孔配置實用",
-        "採用SiC碳化矽技術，體積小且發熱低"
+        "搭載 2 個 USB-C 與 1 個 USB-A 三孔配置，支援多裝置同時充電",
+        "採用碳化矽技術降低發熱並維持小巧體積",
+        "支援智慧調整輸出電壓，高效滿足各類快充需求"
       ],
       "cons": [
-        "原廠未明確標示重量與摺疊插腳細節",
-        "保固年限需依通路或官網登入為準"
+        "體積因多孔設計無法做到極致超薄",
+        "原廠保固年限需依官網實際公告為準"
       ],
       "links": {
         "shopee": null,
@@ -4256,7 +4256,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "PChome 24h商品規格"
       ]
     },
     {
@@ -4384,6 +4384,282 @@
       "cons": [
         "定價相對同級產品稍高",
         "未提供詳細重量規格"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "innostyle-65w-3-port-gan",
+      "categoryId": "gan-chargers",
+      "brand": "Innostyle",
+      "model": "65W 3-Port GaN",
+      "name": "innostyle 65W 三孔 PD 快充 GaN 氮化鎵充電器",
+      "tagline": "三孔同時快充不排隊，通過 UL94 V-0 阻燃安規認證",
+      "buyingTip": "適合身兼筆電、手機與耳機多裝置充電需求的使用者。",
+      "msrp_twd": 950,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "max_output_w": 65,
+        "usb_c_ports": null,
+        "usb_a_ports": null,
+        "foldable_plug": null,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "三孔獨立分配功率，可同時為多台裝置高效補電",
+        "外殼採用 UL94 V-0 最高等級阻燃材質，大幅提升使用安全性"
+      ],
+      "cons": [
+        "多孔同時輸出時每孔分流瓦數會降低",
+        "未標示詳細重量與保固年限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "aspor-65w-gan-pd",
+      "categoryId": "gan-chargers",
+      "brand": "ASPOR",
+      "model": "65W GaN PD",
+      "name": "ASPOR 65W 氮化鎵真 PD 獨立迴路快充充電器",
+      "tagline": "真 PD 獨立迴路設計，穩定輸出不跳流的 65W 充電器",
+      "buyingTip": "獨立迴路設計能在插拔第二台裝置時避免傳統充電頭暫時斷電的問題。",
+      "msrp_twd": 1490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "max_output_w": 65,
+        "usb_c_ports": null,
+        "usb_a_ports": null,
+        "foldable_plug": null,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用獨立迴路設計，多孔插拔時充電不受干擾瞬間中斷",
+        "65W 足額供電可滿足常規 Type-C 筆電充電需求"
+      ],
+      "cons": [
+        "定價相較同瓦數競品稍高",
+        "產品未完整列出詳細孔位配置與尺寸數據"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "ugreen-cd271",
+      "categoryId": "gan-chargers",
+      "brand": "UGREEN 綠聯",
+      "model": "CD271",
+      "name": "UGREEN 綠聯 200W 氮化鎵 GaN 6孔桌上型快充充電器",
+      "tagline": "200W 超大功率輸出，4C2A 六孔配置滿足全桌設備快充需求",
+      "buyingTip": "適合桌面擁有多台筆電、平板與手機的重度使用者固定放置使用",
+      "msrp_twd": 2512,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "max_output_w": 200,
+        "usb_c_ports": 4,
+        "usb_a_ports": 2,
+        "foldable_plug": null,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "強大 200W 總輸出功率，可同時為多台筆電全速充電",
+        "4 個 Type-C 與 2 個 USB-A 孔位，擴充性極佳"
+      ],
+      "cons": [
+        "桌上型設計需連接電源線，不適合追求極致輕便隨身攜帶者",
+        "體積與重量較一般單孔快充頭顯著增加"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "verbatim-5-45w-gan",
+      "categoryId": "gan-chargers",
+      "brand": "Verbatim 威寶",
+      "model": "5孔 45W GaN",
+      "name": "Verbatim 威寶 5孔 45W PD 3.0 / QC 3.0 GaN 快充萬國旅行充電器",
+      "tagline": "內建多國轉換插頭，出差旅遊多裝置供電神器",
+      "buyingTip": "適合跨國旅遊與商務出差使用，但 45W 總功率較適合手機、平板與輕薄裝置",
+      "msrp_twd": 1789,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "max_output_w": 45,
+        "usb_c_ports": 2,
+        "usb_a_ports": 3,
+        "foldable_plug": null,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "內建 US/EU/UK 多國插頭，環球旅行無需額外帶轉接頭",
+        "提供 2C3A 共 5 個充電輸出埠，兼顧新舊設備規格"
+      ],
+      "cons": [
+        "總輸出 45W 較低，無法為高功率筆電進行高速充電",
+        "萬國轉接機構設計使整體體積較為厚實"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "belkin-wch015",
+      "categoryId": "gan-chargers",
+      "brand": "BELKIN 貝爾金",
+      "model": "WCH015",
+      "name": "BELKIN BoostCharge Pro 4連接埠 USB-C GaN 氮化鎵充電器 200W (WCH015)",
+      "tagline": "高規格 4 連接埠全 USB-C 配置，極致 200W 總輸出功率",
+      "buyingTip": "專為全 Type-C 裝置生態系設計，適合蘋果多裝置用戶與高階筆電使用者",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "max_output_w": 200,
+        "usb_c_ports": 4,
+        "usb_a_ports": 0,
+        "foldable_plug": null,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "全 4 孔皆為 USB-C 介面，單孔高功率輸出表現優異",
+        "總功率達 200W，可輕鬆同時推動兩台高階筆記型電腦"
+      ],
+      "cons": [
+        "完全無 USB-A 充電埠，若有舊款線材需搭配轉接頭",
+        "定價較高，適合預算充足的高階用戶"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tron-pd65w",
+      "categoryId": "gan-chargers",
+      "brand": "TRON",
+      "model": "PD65W 自帶線",
+      "name": "TRON PD65W 氮化鎵自帶線急速充電器",
+      "tagline": "65W 主流功率搭配便利伸縮自帶線，外出收納更輕鬆",
+      "buyingTip": "整合自帶線優點為免帶線材，但需注意伸縮結構與線材長期耐用度",
+      "msrp_twd": 1290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "max_output_w": 65,
+        "usb_c_ports": null,
+        "usb_a_ports": null,
+        "foldable_plug": null,
+        "weight_g": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "65W 氮化鎵輸出，可滿足大部分輕薄筆電與手機快充需求",
+        "自帶線設計，出門無需另外準備與整理傳輸線"
+      ],
+      "cons": [
+        "若自帶線耗損折斷無法單獨更換線材",
+        "詳細插孔配置與分流數據需再確認規格細節"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-23T19:40:59+08:00",
+  "lastUpdated": "2026-12-24T03:10:43+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -444,41 +444,41 @@
       ]
     },
     {
-      "id": "sandisk-creator-phone-ssd-2tb",
+      "id": "sandisk-e62m",
       "categoryId": "ssds",
       "brand": "SanDisk 閃迪",
-      "model": "CREATOR PHONE SSD 2TB",
-      "name": "SanDisk 晟碟 CREATOR PHONE SSD MagSafe 磁吸外接式 SSD 2TB",
-      "tagline": "MagSafe 磁吸設計，專為手機創作而生的外接 SSD",
-      "buyingTip": "完美相容 MagSafe，支援 4K 60fps ProRes 錄影直接存取，手機拍攝創作利器。",
+      "model": "E62M",
+      "name": "SanDisk 晟碟 E62M 2TB PHONE SSD MagSafe 外接式 SSD",
+      "tagline": "專為行動裝置打造的磁吸外接 SSD，支援 4K 錄影",
+      "buyingTip": "適合 iPhone 搭配 MagSafe 進行高畫質影片外錄與備份",
       "msrp_twd": 11688,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-21",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-21",
+      "last_updated": "2026-12-23",
       "specs": {
         "form_factor": "外接 USB-C SSD",
         "capacity_tb": 2,
         "read_speed_mbps": 1000,
-        "writeSpeedMBs": 950,
+        "writeSpeedMBs": 1000,
         "tbw": null,
         "nandType": null,
         "controller": null,
         "has_dram": null,
-        "warranty_years": null
+        "warranty_years": 5
       },
       "pros": [
-        "MagSafe 磁吸設計方便手機固定",
-        "支援 Apple ProRes 4K 影片直接儲存"
+        "具備 MagSafe 磁吸設計，便於手機攜帶與外錄",
+        "具備 IP65 防水防塵與 3 公尺防摔保護"
       ],
       "cons": [
-        "外接速度受限於 USB 介面",
-        "價格偏高"
+        "價格偏高",
+        "介面速度受限於 USB 3.2 Gen 2"
       ],
       "links": {
         "shopee": null,
@@ -4594,6 +4594,153 @@
       "cons": [
         "價格相對高昂",
         "運作時發熱量較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "micron-t710",
+      "categoryId": "ssds",
+      "brand": "Micron 美光",
+      "model": "T710",
+      "name": "Micron 美光 T710 4TB Gen5 2280 M.2 SSD",
+      "tagline": "頂級 Gen5 極速效能，釋放 4TB 超大容量與破萬讀寫速度。",
+      "buyingTip": "需注意主機板與散熱器支援能力以發揮完整 Gen5 效能。",
+      "msrp_twd": 22200,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 5.0",
+        "capacity_tb": 4,
+        "read_speed_mbps": 14500,
+        "writeSpeedMBs": 13800,
+        "tbw": null,
+        "nandType": "TLC",
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "高達 14,500 MB/s 的驚人讀取速度",
+        "4TB 超大容量滿足高階專業需求"
+      ],
+      "cons": [
+        "運作溫度可能較高需良好散熱",
+        "售價相對昂貴"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-e10",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "E10",
+      "name": "SanDisk 晟碟 E10 Portable Drive 外接固態硬碟 1TB",
+      "tagline": "輕巧耐摔行動固態硬碟，隨身檔案傳輸好幫手",
+      "buyingTip": "支援 USB3.2 Gen2，具備 2 公尺防摔保護，適合攜帶外出工作。",
+      "msrp_twd": 3999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 600,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "具備防摔保護，外攜使用更安心",
+        "體積輕巧，隨插即用"
+      ],
+      "cons": [
+        "讀取速度 600 MB/s 屬於入門水準",
+        "僅提供 3 年有限保固"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-sdssde10-1t00",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "SDSSDE10-1T00",
+      "name": "SanDisk 晟碟 1TB E10 Type-C 行動固態硬碟",
+      "tagline": "輕巧便攜、讀取達 600MB/s 的行動固態硬碟",
+      "buyingTip": "適合日常檔案備份與攜帶，具備三年保固",
+      "msrp_twd": 4200,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 600,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 3
+      },
+      "pros": [
+        "體積輕巧便於攜帶",
+        "Type-C 介面通用性高"
+      ],
+      "cons": [
+        "讀寫速度在 SSD 中相對基本",
+        "保固期為三年"
       ],
       "links": {
         "shopee": null,
