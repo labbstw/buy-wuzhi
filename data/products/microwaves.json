@@ -1,6 +1,6 @@
 {
   "categoryId": "microwaves",
-  "lastUpdated": "2026-12-23T03:46:29+08:00",
+  "lastUpdated": "2026-12-23T08:37:13+08:00",
   "products": [
     {
       "id": "panasonic-nn-st65j",
@@ -3632,6 +3632,50 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "tatung-tot-2007a",
+      "categoryId": "microwaves",
+      "brand": "TATUNG 大同",
+      "model": "TOT-2007A",
+      "name": "TATUNG 大同 20公升電烤箱",
+      "tagline": "平價好入手的基礎型電烤箱，滿足日常烘焙與加熱需求。",
+      "buyingTip": "注意此款為電烤箱而非微波爐，購買前請確認實際烹調需求。",
+      "msrp_twd": 1330,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "oven_type": null,
+        "capacity_l": 20,
+        "inverter_microwave": null,
+        "flatbed_design": null,
+        "infrared_sensor": null
+      },
+      "pros": [
+        "20公升實用容量，體積小巧不佔空間",
+        "價格實惠，適合小資族與學生宿舍使用"
+      ],
+      "cons": [
+        "屬於電烤箱，不具備微波加熱功能",
+        "功能較為基礎，無高階溫控感測"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

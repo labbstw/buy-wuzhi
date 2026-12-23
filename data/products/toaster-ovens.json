@@ -1,6 +1,6 @@
 {
   "categoryId": "toaster-ovens",
-  "lastUpdated": "2026-12-23T03:24:28+08:00",
+  "lastUpdated": "2026-12-23T08:32:55+08:00",
   "products": [
     {
       "id": "balmuda-the-toaster-pro",
@@ -2459,6 +2459,93 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item-jk-16",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "JK-16",
+      "name": "晶工牌 16L多功能蒸氣氣炸烤箱 電烤箱",
+      "tagline": "頂部注水蒸氣機能，結合氣炸與烘烤多功能",
+      "buyingTip": "適合小家庭或租屋族，兼具蒸氣保濕與氣炸酥脆效果。",
+      "msrp_twd": 2680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 16,
+        "steam_function": true,
+        "max_temp_c": null
+      },
+      "pros": [
+        "具備頂部注水蒸氣功能，能保持食材內部軟嫩口感",
+        "16L適中容量，兼顧多功能與不佔空間優勢"
+      ],
+      "cons": [
+        "最高溫度與精準控溫規格相對陽春",
+        "非石墨瞬熱或高階電子控溫技術"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "item",
+      "categoryId": "toaster-ovens",
+      "brand": "晶工牌",
+      "model": "多功能蒸氣氣炸烤箱",
+      "name": "JINKON 晶工牌 16L多功能蒸氣氣炸烤箱",
+      "tagline": "頂部注水蒸氣機能，結合蒸烤氣炸打造嫩Q口感",
+      "buyingTip": "適合小家庭與追求多功能料理的烘焙新手。",
+      "msrp_twd": 2680,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "heating_tech": "傳統上下獨立溫控",
+        "capacity_l": 16.0,
+        "steam_function": true,
+        "max_temp_c": null
+      },
+      "pros": [
+        "頂部可注水具備蒸氣補水功能",
+        "爐內菱形鑽紋設計幫助熱能反射"
+      ],
+      "cons": [
+        "最高設定溫度原廠未明確標示",
+        "容量對於大家庭稍顯不足"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]

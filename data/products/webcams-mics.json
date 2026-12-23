@@ -1,6 +1,6 @@
 {
   "categoryId": "webcams-mics",
-  "lastUpdated": "2026-12-23T03:45:45+08:00",
+  "lastUpdated": "2026-12-23T08:36:14+08:00",
   "products": [
     {
       "id": "insta360-link-2",
@@ -714,19 +714,19 @@
       "categoryId": "webcams-mics",
       "brand": "Shure 舒爾",
       "model": "MV7+",
-      "name": "SHURE MV7+ Black 動圈麥克風",
-      "tagline": "USB-C 與 XLR 雙介面，專業語音隔離技術成就完美直播。",
-      "buyingTip": "支援雙介面輸出，適合想從 USB 升級至專業混音介面的創作者。",
+      "name": "SHURE MV7+ Black 雙介面動圈麥克風",
+      "tagline": "USB-C 與 XLR 雙輸出，語音隔離技術帶來極致聚焦人聲。",
+      "buyingTip": "適合實況主與podcaster，具備 LED 觸控面板與雙介面彈性。",
       "msrp_twd": 9990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "device_type": "USB/XLR 動圈式麥克風",
         "connection": "USB-C + XLR 雙介面",
@@ -734,12 +734,13 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "具備 USB-C 與 XLR 雙輸出，擴充性極佳",
+        "具備 USB-C 與 XLR 雙輸出介面",
+        "內建 LED 觸控面板可快速靜音與顯示音量",
         "語音隔離技術有效降低背景噪音"
       ],
       "cons": [
-        "價格相對較高，適合進階使用者",
-        "需搭配專屬軟體才能發揮完整燈效與設定"
+        "價格相對偏高",
+        "體積與重量較具份量"
       ],
       "links": {
         "shopee": null,
@@ -1725,20 +1726,20 @@
       "id": "blue-yeti",
       "categoryId": "webcams-mics",
       "brand": "Blue",
-      "model": "Yeti",
-      "name": "Blue 美國 Yeti 雪怪 USB麥克風",
-      "tagline": "經典四種收音模式，打造錄音室級別的優質人聲表現。",
-      "buyingTip": "體積較大且具一定重量，購買前請確認桌面空間與支架承重。",
+      "model": "YETI",
+      "name": "Blue 美國 YETI 雪怪 USB麥克風",
+      "tagline": "三收音頭電容式陣列，支援多種收音模式，滿足專業錄音與直播需求。",
+      "buyingTip": "具備四種收音模式，適合實況主、Podcaster 與線上會議使用。",
       "msrp_twd": 4990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2020,
+      "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "device_type": "USB 電容式麥克風",
         "connection": "USB-C",
@@ -1746,12 +1747,12 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "內建四種切換收音模式，應對各種錄音情境",
-        "具備 3.5mm 零延遲耳機監聽孔與音量控制"
+        "四種切換式收音模式（心型、全向、雙指向、立體聲）",
+        "內建 3.5mm 零延遲耳機監聽孔與增益控制"
       ],
       "cons": [
-        "本體重量偏重，桌面佔用空間較大",
-        "電容式音頭較敏感，容易收進環境噪音"
+        "體積較重且佔用桌面空間",
+        "不支援 XLR 類比連接"
       ],
       "links": {
         "shopee": null,
@@ -2034,19 +2035,19 @@
       "categoryId": "webcams-mics",
       "brand": "FIFINE",
       "model": "A6V",
-      "name": "FIFINE A6V USB心型指向電容式RGB麥克風-白色款",
-      "tagline": "心型指向精準捕捉人聲，內建RGB漸變色彩隨插即用",
-      "buyingTip": "適合實況主與線上會議使用者，具備基礎RGB燈效與隨插即用特性。",
+      "name": "FIFINE A6V USB心型指向電容式RGB麥克風 白色款",
+      "tagline": "純白簡約外型，心型指向與RGB燈效兼具的電容麥克風",
+      "buyingTip": "白色系桌搭配置首選，具備極佳的性價比。",
       "msrp_twd": 1800,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "device_type": "USB 電容式麥克風",
         "connection": "USB-C",
@@ -2054,13 +2055,13 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "心型指向精準捕捉前方人聲",
-        "USB Type-C 隨插即用免驅動",
-        "外型具備 RGB 七種漸變色彩"
+        "質感白色外觀適合簡約系桌面",
+        "心型指向收音清晰，隨插即用",
+        "價格親民，CP值高"
       ],
       "cons": [
-        "不支援 3.5mm 零延遲監聽",
-        "指向性較單一，不適合多方向收音"
+        "無提供零延遲耳機監聽孔",
+        "結構多為塑料材質"
       ],
       "links": {
         "shopee": null,
@@ -2345,32 +2346,31 @@
       "brand": "FIFINE",
       "model": "AM6",
       "name": "FIFINE AM6 電容式直播電競麥克風",
-      "tagline": "清晰人聲與炫彩燈效，打造熱血電競直播氛圍",
-      "buyingTip": "適合預算有限的遊戲實況主與新手直播主使用。",
+      "tagline": "智慧降噪與炫彩燈效，打造熱血電競直播氛圍。",
+      "buyingTip": "適合預算有限但追求外觀與基本降噪功能的遊戲實況主。",
       "msrp_twd": 1990,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "device_type": "USB 電容式麥克風",
         "connection": "USB-C",
         "ai_tracking_or_mute": true,
-        "zero_latency_monitor": true
+        "zero_latency_monitor": false
       },
       "pros": [
-        "收音清晰靈敏",
-        "具備酷炫 RGB 燈效",
-        "CP 值高，適合新手"
+        "內建智慧降噪功能，完美過濾環境雜音",
+        "具備炫彩燈效，提升電競直播視覺體驗"
       ],
       "cons": [
-        "電容式麥克風較易收進環境雜音",
-        "無進階指向性切換"
+        "無 3.5mm 零延遲監聽孔",
+        "收音模式較為單一"
       ],
       "links": {
         "shopee": null,
@@ -2390,18 +2390,18 @@
       "brand": "FIFINE",
       "model": "A6T",
       "name": "FIFINE A6T USB心型指向電容式RGB麥克風",
-      "tagline": "高CP值心型指向電容麥克風，內含豐富RGB漸變色彩。",
-      "buyingTip": "預算有限但想要實況燈效與良好收音的入門首選。",
+      "tagline": "心型指向精準捕捉人聲，內建RGB燈效與懸臂支架",
+      "buyingTip": "適合實況主與直播新手，隨插即用且內附支架十分方便。",
       "msrp_twd": 2580,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2023,
+      "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "device_type": "USB 電容式麥克風",
         "connection": "USB-C",
@@ -2409,12 +2409,13 @@
         "zero_latency_monitor": false
       },
       "pros": [
-        "心型指向有效隔離周邊環境雜音",
-        "七種漸變RGB色彩提升電競氛圍"
+        "心型指向精準捕捉前方人聲",
+        "USB Type-C隨插即用無須安裝驅動",
+        "附帶桌上型支架與防震架，性價比高"
       ],
       "cons": [
-        "缺少專業錄音介面支援",
-        "不具備直接硬體監聽功能"
+        "無3.5mm監聽耳機孔",
+        "RGB燈效無法完全自訂關閉較為單一"
       ],
       "links": {
         "shopee": null,
@@ -3050,19 +3051,19 @@
       "categoryId": "webcams-mics",
       "brand": "FIFINE",
       "model": "TAM8",
-      "name": "FIFINE TAM8 錄音室等級 USB/XLR 動圈式 RGB 麥克風懸臂組",
-      "tagline": "錄音室等級音質搭配雙介面與炫彩燈效，直播遊戲的極佳利器",
-      "buyingTip": "支援 USB 與 XLR 雙介面，擴充彈性高，附帶懸臂組裝方便。",
+      "name": "FIFINE TAM8 錄音室等級 USB/XLR 動圈式 RGB 麥克風",
+      "tagline": "結合 USB 與 XLR 雙介面與動圈單體，為實況主打造高性價比的專業級收音體驗。",
+      "buyingTip": "支援數位與類比雙介面，內建燈效與懸臂組，適合遊戲實況與Podcast新手。",
       "msrp_twd": 3480,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "device_type": "USB/XLR 動圈式麥克風",
         "connection": "USB-C + XLR 雙介面",
@@ -3070,13 +3071,13 @@
         "zero_latency_monitor": true
       },
       "pros": [
-        "具備 USB 與 XLR 雙介面，適用多種音效設備",
-        "心型指向精準捕捉人聲，降低環境雜音",
-        "內建三種 RGB 燈光效果，外觀極具電競感"
+        "同時具備 USB 與 XLR 輸出，擴充彈性高",
+        "內建多種 RGB 燈光效果，提升電競氛圍",
+        "心型指向精準捕捉人聲，降低環境噪音"
       ],
       "cons": [
         "動圈麥克風需要較近距離收音",
-        "體積較大佔用桌面空間"
+        "RGB 燈效若接 XLR 模式需額外供電"
       ],
       "links": {
         "shopee": null,
@@ -3388,6 +3389,50 @@
       "cons": [
         "價格偏高，適合專業進階使用者",
         "須外接專業音訊設備與 XLR 線材"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "audio-atr3700",
+      "categoryId": "webcams-mics",
+      "brand": "audio-technica 鐵三角",
+      "model": "ATR3700",
+      "name": "audio-technica 鐵三角 單聲道麥克風 ATR3700",
+      "tagline": "專為影片製作與直播打造的單聲道收音麥克風",
+      "buyingTip": "適合基礎影片拍攝與直播使用，具備整線結構減少雜訊",
+      "msrp_twd": 1400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "device_type": "USB 電容式麥克風",
+        "connection": "USB-C",
+        "ai_tracking_or_mute": false,
+        "zero_latency_monitor": false
+      },
+      "pros": [
+        "可整線結構減少雜訊干擾",
+        "可旋轉麥克風支架安定收音"
+      ],
+      "cons": [
+        "介面與功能較為基礎",
+        "無提供進階監聽孔"
       ],
       "links": {
         "shopee": null,

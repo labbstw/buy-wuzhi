@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-23T03:25:32+08:00",
+  "lastUpdated": "2026-12-23T08:33:45+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -502,34 +502,35 @@
       "id": "nikon-zf",
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
-      "model": "ZF",
-      "name": "Nikon 尼康 ZF BODY 單機身 黑色 公司貨",
-      "tagline": "延續 FM2 經典復古外型，搭載全片幅強悍效能的微單眼相機。",
-      "buyingTip": "復古控首選，握感可能需搭配手柄配件以提升舒適度。",
-      "msrp_twd": 51455,
+      "model": "Zf",
+      "name": "Nikon 尼康 Zf 單機身 銀色 (公司貨)",
+      "tagline": "復古外型與頂級全片幅效能的完美結合，兼具黑白底片專用風格與高畫質錄影。",
+      "buyingTip": "復古機械轉盤手感極佳，但握持感可能需搭配手柄配件以提升舒適度。",
+      "msrp_twd": 52500,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 245,
+        "megapixels": 24.5,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 710
       },
       "pros": [
-        "極具質感的 FM2 經典復古機身設計",
-        "強大的全片幅畫質與 4K 錄影能力"
+        "經典復古外觀與極具手感的機械轉盤",
+        "支援機身五軸防手震與 4K 60fps 錄影",
+        "新增專用黑白底片風格模式與多元色彩"
       ],
       "cons": [
-        "機身重量相對較重",
-        "單機身握持手感較平滑需適應"
+        "機身重量稍重，長時間手持負擔較大",
+        "無手柄設計直接握持時防滑性普通"
       ],
       "links": {
         "shopee": null,
@@ -908,19 +909,19 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "ZR",
-      "name": "Nikon 尼康 ZR KIT 附 Z 24-70mm F4 S 變焦鏡組",
-      "tagline": "Z Cinema 全片幅電影相機，結合 NIKON 與 RED 技術",
-      "buyingTip": "專為專業影音創作者打造的電影級全片幅相機。",
-      "msrp_twd": 80105,
+      "name": "Nikon 尼康 ZR 全片幅電影相機旅遊鏡組",
+      "tagline": "結合 RED 色彩方案的專業級全片幅電影與拍攝系統",
+      "buyingTip": "針對專業影音創作者與高階動態影像工作者打造",
+      "msrp_twd": 86284,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
         "megapixels": null,
@@ -929,12 +930,12 @@
         "weight_g": null
       },
       "pros": [
-        "支援新格式 R3D NE 內錄與 9 款 RED 色彩方案",
-        "具備 32-Bit Float 浮點音訊與 4 吋 DCI-P3 監看螢幕"
+        "支援 R3D NE 內錄與 9 款 RED 色彩方案",
+        "配備 32-Bit Float 浮點音訊與 DCI-P3 監看螢幕"
       ],
       "cons": [
-        "主要偏向專業影視用途",
-        "體積與重量配置以拍片為導向"
+        "價格高昂，不適合一般初學者",
+        "體積與重量配置偏向專業影視製作"
       ],
       "links": {
         "shopee": null,
@@ -2033,32 +2034,32 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-T5",
-      "name": "FUJIFILM 富士 X-T5 body 單機身",
-      "tagline": "4020萬畫素高解析度與五軸機身防震的旗艦APS-C微單",
-      "buyingTip": "追求高畫素與傳統轉盤操控體驗的攝影愛好者首選。",
-      "msrp_twd": 49980,
+      "name": "FUJIFILM 富士 X-T5 XF 16-50mm 公司貨",
+      "tagline": "4020萬畫素高畫質與強悍防震，復古隨身微單首選",
+      "buyingTip": "搭載三向翻折螢幕與機身防震，適合喜愛街拍與風景創作的攝影愛好者。",
+      "msrp_twd": 68500,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2022,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
         "megapixels": 40.2,
         "ibis_stabilization": true,
         "video_4k60": true,
-        "weight_g": 557
+        "weight_g": null
       },
       "pros": [
-        "搭載 4020 萬畫素 X-Trans CMOS 5 HR 感光元件",
-        "具備五軸機身防震(IBIS)系統"
+        "高達 4020 萬畫素，細節呈現極佳",
+        "具備最高 7.0 階五軸機身防手震"
       ],
       "cons": [
-        "平行輸入版本需注意保固維修問題",
+        "三向翻折螢幕較不適合多角度自拍",
         "高畫素對記憶卡與電腦效能要求較高"
       ],
       "links": {
@@ -2123,33 +2124,33 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-E5",
-      "name": "FUJIFILM 富士 X-E5 單機身 恆昶公司貨",
-      "tagline": "結合經典旁軸外觀與強大五軸防手震的精緻 APS-C 微單眼。",
-      "buyingTip": "兼具復古質感與升級防手震，街拍與日常記錄的理想選擇。",
-      "msrp_twd": 48100,
+      "name": "FUJIFILM 富士 X-E5 搭配 XF 23mm 鏡頭組 公司貨",
+      "tagline": "鋁合金經典機身與底片風格，結合現代科技的輕巧微單眼",
+      "buyingTip": "適合喜愛復古外型與底片色調的街拍與日常記錄使用者",
+      "msrp_twd": 54500,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 402,
+        "megapixels": 2610,
         "ibis_stabilization": true,
         "video_4k60": true,
-        "weight_g": 400
+        "weight_g": null
       },
       "pros": [
-        "配備強大五軸 IBIS 防手震",
-        "全新軟片模擬轉盤操作直覺"
+        "鋁合金機身外型極具質感且便攜",
+        "內建多種經典軟片模擬模式"
       ],
       "cons": [
-        "熱門搶手貨源相對較少",
-        "價格定位偏高"
+        "搭配特定鏡頭組價格較高",
+        "部分進階動態錄影規格受限於機身定位"
       ],
       "links": {
         "shopee": null,
@@ -2304,33 +2305,33 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-M5",
-      "name": "FUJIFILM 富士 X-M5 單機身 公司貨",
-      "tagline": "X系列輕便隨身無反，內建豐富軟片模擬",
-      "buyingTip": "適合Vlogger與輕裝出遊的入門創作者。",
-      "msrp_twd": 26990,
+      "name": "FUJIFILM 富士 X-M5 輕量化單眼相機",
+      "tagline": "X系列無反中最輕巧的選擇，強大影像與軟片模擬",
+      "buyingTip": "適合 Vlogger 拍攝與追求極致輕量隨身攜帶的玩家",
+      "msrp_twd": 29211,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 26.1,
+        "megapixels": 2610,
         "ibis_stabilization": false,
         "video_4k60": true,
         "weight_g": 355
       },
       "pros": [
-        "機身輕巧便攜，重量僅約 355 克",
-        "支援多達 20 種軟片模擬模式"
+        "重量僅 355g，隨身攜帶無負擔",
+        "具備 20 種豐富的軟片模擬模式"
       ],
       "cons": [
-        "未搭載機身防手震(IBIS)",
-        "無內建電子觀景窗"
+        "機身未內建五軸防手震",
+        "握持感因輕量化設計而較為單薄"
       ],
       "links": {
         "shopee": null,
