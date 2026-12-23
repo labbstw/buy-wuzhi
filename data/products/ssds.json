@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-23T03:48:26+08:00",
+  "lastUpdated": "2026-12-23T19:40:59+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -4545,6 +4545,55 @@
       "cons": [
         "價格相對一般行動硬碟高",
         "長時間高速傳輸可能會有發熱降速現象"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "micron-crucial-t710",
+      "categoryId": "ssds",
+      "brand": "Micron 美光",
+      "model": "Crucial T710",
+      "name": "Micron 美光 Crucial T710 1TB Gen5 2280 M.2 含原廠散熱片 SSD",
+      "tagline": "極致旗艦效能，新一代 PCIe 5.0 頂級速度體驗",
+      "buyingTip": "需主機板與 CPU 支援 PCIe 5.0 介面方能釋放全速，並建議預留足夠散熱空間。",
+      "msrp_twd": 8199,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 5.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "搭載 Gen5 超高效能傳輸介面",
+        "內附原廠高效能散熱片"
+      ],
+      "cons": [
+        "價格相對高昂",
+        "運作時發熱量較大"
       ],
       "links": {
         "shopee": null,

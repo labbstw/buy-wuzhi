@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-23T08:41:24+08:00",
+  "lastUpdated": "2026-12-23T19:39:58+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -2605,10 +2605,10 @@
       "id": "dike-v2",
       "categoryId": "cordless-vacuums",
       "brand": "DIKE",
-      "model": "V2",
-      "name": "DIKE V2無線手持吸塵器-特仕版",
-      "tagline": "三合一集塵基站與 20Kpa 強勁吸力，60天免倒垃圾輕鬆維護",
-      "buyingTip": "附贈電動拖地頭，具備吸塵與濕拖雙效功能。",
+      "model": "V2 特仕版",
+      "name": "DIKE V2無線手持吸塵器 特仕版",
+      "tagline": "20Kpa強勁吸力搭配三合一集塵基站，清潔收納一機搞定",
+      "buyingTip": "附贈電動拖地頭，適合有吸塵兼濕拖需求的家庭選購。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2627,12 +2627,13 @@
         "removable_battery": null
       },
       "pros": [
-        "配備自動集塵基站，60天倒一次垃圾",
-        "20Kpa 強勁吸力，日常清潔輕鬆搞定"
+        "配備三合一集塵基站，60天倒一次塵袋維護輕鬆",
+        "具備 20Kpa 強勁吸力與 50 分鐘長效續航",
+        "隨附電動拖地頭，吸塵拖地一次完成"
       ],
       "cons": [
-        "手持本體重量數據未明",
-        "品牌知名度相對一線大廠略低"
+        "品牌知名度在無線吸塵器領域相對一般",
+        "手持全配重量規格未明確標示"
       ],
       "links": {
         "shopee": null,
@@ -2642,8 +2643,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     },
     {
@@ -4040,6 +4040,98 @@
       },
       "sources": [
         "台灣電商公開規格"
+      ]
+    },
+    {
+      "id": "electrolux-efc52322",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "EFC52322",
+      "name": "Electrolux 伊萊克斯 500 系列 氣旋式集塵盒吸塵器",
+      "tagline": "強效清潔與便利集塵，輕鬆應對日常居家灰塵。",
+      "buyingTip": "適合預算有限且注重日常基礎清潔的租屋族或小家庭。",
+      "msrp_twd": 3490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "一鍵清空集塵盒設計便利",
+        "強勁吸力搭配全新吸頭",
+        "性價比高"
+      ],
+      "cons": [
+        "續航與重量等詳細規格未完全公開",
+        "無自動集塵或顯塵燈光"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "electrolux-hepa",
+      "categoryId": "cordless-vacuums",
+      "brand": "Electrolux 伊萊克斯",
+      "model": "HEPA 進化版",
+      "name": "Electrolux 伊萊克斯 完美管家HEPA 進化版無線吸塵器",
+      "tagline": "經典直立手持二合一設計，配備 HEPA 等級濾網與 LED 前置燈。",
+      "buyingTip": "適合小坪數日常隨手清潔，具備基礎過濾與照明功能。",
+      "msrp_twd": 4490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": false,
+        "removable_battery": false
+      },
+      "pros": [
+        "二合一手持與直立兩用，使用靈活",
+        "吸頭前置 LED 燈，暗處灰塵一目了然",
+        "搭載 HEPA 等級濾網，排氣過濾更安心"
+      ],
+      "cons": [
+        "詳細續航與重量數據原廠未明確標示",
+        "電池為內建式設計，無法自行替換"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

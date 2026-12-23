@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-23T08:31:49+08:00",
+  "lastUpdated": "2026-12-23T19:30:43+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1632,15 +1632,15 @@
       "brand": "Lenovo 聯想",
       "model": "Tab",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航力搭配杜比全景聲，滿足日常影音娛樂與學習需求。",
-      "buyingTip": "適合預算有限、主要用來追劇與網頁瀏覽的日常使用者。",
+      "tagline": "強勁續航力與杜比全景聲，滿足日常影音娛樂需求",
+      "buyingTip": "適合預算有限且著重於日常追劇與基本網頁瀏覽的使用者",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-23",
@@ -1656,12 +1656,12 @@
         "battery_mah": null
       },
       "pros": [
-        "具備杜比全景聲，影音效果佳",
-        "價格親民，高CP值入門選擇"
+        "支援 1080P 高解析串流播放",
+        "搭載杜比全景聲提升音效體驗"
       ],
       "cons": [
-        "未附贈觸控筆",
-        "核心規格未詳細公開，高效能遊戲較吃力"
+        "處理效能定位入門，不適合高負載遊戲",
+        "更新率僅支援 60Hz"
       ],
       "links": {
         "shopee": null,
@@ -1671,7 +1671,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2539,6 +2540,55 @@
       "cons": [
         "不支援隨盒附贈觸控筆",
         "重量與尺寸相對較大，攜帶需注意"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-a11-5g",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab A11+ 5G",
+      "name": "Samsung 三星 Galaxy Tab A11+ 5G X236 11吋平板電腦 (6G/128G)",
+      "tagline": "支援 5G 連線與 25W 快充，全家人都能輕鬆上手的實用平板",
+      "buyingTip": "適合需要隨時隨地行動上網以及長效續航的日常使用者",
+      "msrp_twd": 10690,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-23",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-23",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11.0,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 90,
+        "stylus_included": false,
+        "chipset": null,
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "支援 5G 行動網路隨時連線",
+        "支援 25W 超快速充電功能"
+      ],
+      "cons": [
+        "相機規格較為基礎",
+        "無隨盒附贈觸控筆"
       ],
       "links": {
         "shopee": null,

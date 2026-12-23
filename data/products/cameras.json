@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-23T08:33:45+08:00",
+  "lastUpdated": "2026-12-23T19:32:50+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -502,11 +502,11 @@
       "id": "nikon-zf",
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
-      "model": "Zf",
-      "name": "Nikon 尼康 Zf 單機身 銀色 (公司貨)",
-      "tagline": "復古外型與頂級全片幅效能的完美結合，兼具黑白底片專用風格與高畫質錄影。",
-      "buyingTip": "復古機械轉盤手感極佳，但握持感可能需搭配手柄配件以提升舒適度。",
-      "msrp_twd": 52500,
+      "model": "Z f",
+      "name": "Nikon 尼康 Z f BODY 單機身 (公司貨)",
+      "tagline": "延續 FM2 經典復古外型，結合強悍全片幅性能的質感微單",
+      "buyingTip": "復古機械轉盤手感極佳，搭配全片幅感光元件夜拍表現出色。",
+      "msrp_twd": 54320,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
@@ -524,13 +524,12 @@
         "weight_g": 710
       },
       "pros": [
-        "經典復古外觀與極具手感的機械轉盤",
-        "支援機身五軸防手震與 4K 60fps 錄影",
-        "新增專用黑白底片風格模式與多元色彩"
+        "經典復古造型與極佳的金屬工藝手感",
+        "強大的機身五軸防手震與全片幅高畫質"
       ],
       "cons": [
-        "機身重量稍重，長時間手持負擔較大",
-        "無手柄設計直接握持時防滑性普通"
+        "握持手感因平整造型較滑，建議加裝手柄",
+        "機身重量相對較重"
       ],
       "links": {
         "shopee": null,
@@ -954,33 +953,34 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z fc",
-      "name": "Nikon 尼康 Z fc + NIKKOR Z DX 16-50MM 鏡頭組 (公司貨)",
-      "tagline": "致敬經典 FM2 的輕巧 APS-C 復古微單眼，日常隨拍首選",
-      "buyingTip": "搭配 16-50mm 餅乾鏡非常輕便，適合街拍與新手入門。",
+      "name": "Nikon 尼康 Z fc + NIKKOR Z DX 16-50MM F3.5-6.3 VR 無反相機 (公司貨)",
+      "tagline": "設計靈感源於經典 FM2，結合復古外型與現代 APS-C 無反科技。",
+      "buyingTip": "復古控首選，兼具實用性能與文青外觀的隨身微單眼。",
       "msrp_twd": 31490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 209,
+        "megapixels": 20.9,
         "ibis_stabilization": false,
         "video_4k60": false,
         "weight_g": 445
       },
       "pros": [
-        "高顏值復古外型，多種質感皮革色彩可選",
-        "機身輕巧，攜帶無負擔"
+        "致敬經典 FM2 的絕美復古機械轉盤設計",
+        "搭配 16-50mm 輕巧鏡頭，組合成套攜帶方便",
+        "翻轉螢幕支援多角度自拍與Vlog創作"
       ],
       "cons": [
-        "無機身五軸防手震",
-        "暗部對焦能力相比全片幅略遜一籌"
+        "機身不具備五軸防手震（依賴鏡頭 VR 防手震）",
+        "握持手感較平滑，建議搭配手柄配件"
       ],
       "links": {
         "shopee": null,
@@ -2034,10 +2034,10 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-T5",
-      "name": "FUJIFILM 富士 X-T5 XF 16-50mm 公司貨",
-      "tagline": "4020萬畫素高畫質與強悍防震，復古隨身微單首選",
-      "buyingTip": "搭載三向翻折螢幕與機身防震，適合喜愛街拍與風景創作的攝影愛好者。",
-      "msrp_twd": 68500,
+      "name": "FUJIFILM 富士 X-T5 XF 16-50mm 變焦鏡組",
+      "tagline": "4020萬高畫素旗艦 APS-C 復古微單眼，高達7.0階五軸防手震",
+      "buyingTip": "適合對畫素與靜態攝影品質有極高要求的創作者，機身支援強悍防手震與全天候防滴防塵。",
+      "msrp_twd": 66800,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
@@ -2049,18 +2049,18 @@
       "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 40.2,
+        "megapixels": 4020,
         "ibis_stabilization": true,
         "video_4k60": true,
-        "weight_g": null
+        "weight_g": 557
       },
       "pros": [
-        "高達 4020 萬畫素，細節呈現極佳",
-        "具備最高 7.0 階五軸機身防手震"
+        "搭載 4020 萬畫素 X-Trans CMOS 5 HR 感光元件，細節極致銳利",
+        "強效 7.0 階機身五軸防手震與 1/180000 秒超高速電子快門"
       ],
       "cons": [
-        "三向翻折螢幕較不適合多角度自拍",
-        "高畫素對記憶卡與電腦效能要求較高"
+        "三向傾斜螢幕對於純 Vlog 翻轉自拍需求較不直覺",
+        "高畫素檔案對記憶卡寫入速度與電腦後製配備要求較高"
       ],
       "links": {
         "shopee": null,
@@ -2124,10 +2124,10 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-E5",
-      "name": "FUJIFILM 富士 X-E5 搭配 XF 23mm 鏡頭組 公司貨",
-      "tagline": "鋁合金經典機身與底片風格，結合現代科技的輕巧微單眼",
-      "buyingTip": "適合喜愛復古外型與底片色調的街拍與日常記錄使用者",
-      "msrp_twd": 54500,
+      "name": "FUJIFILM 富士 X-E5 單機身 (公司貨)",
+      "tagline": "一體成形鋁合金機身，內建豐富底片模擬的隨身街拍利器",
+      "buyingTip": "重視街拍美學與輕便性的攝影愛好者首選。",
+      "msrp_twd": 48100,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
@@ -2139,18 +2139,18 @@
       "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 2610,
+        "megapixels": 40.2,
         "ibis_stabilization": true,
         "video_4k60": true,
-        "weight_g": null
+        "weight_g": 445
       },
       "pros": [
-        "鋁合金機身外型極具質感且便攜",
-        "內建多種經典軟片模擬模式"
+        "高達 4020 萬畫素，細節捕捉能力強",
+        "內建多種經典底片模擬風格，直出色彩迷人"
       ],
       "cons": [
-        "搭配特定鏡頭組價格較高",
-        "部分進階動態錄影規格受限於機身定位"
+        "熱門機種供貨較少，入手價格偏高",
+        "搭配大型鏡頭時頭重腳輕"
       ],
       "links": {
         "shopee": null,
@@ -2305,10 +2305,10 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-M5",
-      "name": "FUJIFILM 富士 X-M5 輕量化單眼相機",
-      "tagline": "X系列無反中最輕巧的選擇，強大影像與軟片模擬",
-      "buyingTip": "適合 Vlogger 拍攝與追求極致輕量隨身攜帶的玩家",
-      "msrp_twd": 29211,
+      "name": "FUJIFILM 富士 X-M5 微單眼相機單機身組 (公司貨)",
+      "tagline": "無反數位相機中極致輕巧的型號，兼具優雅造型與細節逼真的色彩影像。",
+      "buyingTip": "適合追求輕便隨身攜帶、喜愛富士底片模擬色彩的vlog創作者與日常記錄者。",
+      "msrp_twd": 32980,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-23",
@@ -2320,18 +2320,19 @@
       "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 2610,
+        "megapixels": 26.1,
         "ibis_stabilization": false,
         "video_4k60": true,
-        "weight_g": 355
+        "weight_g": null
       },
       "pros": [
-        "重量僅 355g，隨身攜帶無負擔",
-        "具備 20 種豐富的軟片模擬模式"
+        "搭載 2610 萬畫素背照式感光元件，影像細節豐富",
+        "極致輕量化機身設計，攜帶無負擔",
+        "具備強大的影片拍攝與自動對焦功能"
       ],
       "cons": [
-        "機身未內建五軸防手震",
-        "握持感因輕量化設計而較為單薄"
+        "機身未內建五軸防手震 (IBIS)",
+        "單機身需視需求額外搭配鏡頭"
       ],
       "links": {
         "shopee": null,
@@ -2755,19 +2756,19 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-T6",
-      "name": "FUJIFILM 富士 X-T6 + 16-50mm KIT 鏡頭組 微單眼相機",
-      "tagline": "次世代第六代感光元件與處理器，自動對焦全新境界",
-      "buyingTip": "追求最新對焦科技與富士色彩玩家的進階選擇。",
-      "msrp_twd": 85900,
+      "name": "FUJIFILM 富士 X-T6 單機身 BODY 微單眼相機 (公司貨)",
+      "tagline": "搭載新世代感光元件與處理器，自動對焦效能與底片模擬再創巔峰。",
+      "buyingTip": "適合專業攝影師與進階攝影愛好者，追求極致畫質與豐富色彩表現的不二之選。",
+      "msrp_twd": 72800,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-23",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2026,
+      "releaseYear": 2025,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "specs": {
         "sensor_size": "APS-C",
         "megapixels": null,
@@ -2776,12 +2777,13 @@
         "weight_g": null
       },
       "pros": [
-        "搭載第六代感光元件和處理器",
-        "自動對焦效能大幅提升"
+        "第六代感光元件與處理器帶來強悍運算效能",
+        "新增多種獨家底片模擬風格，色彩表現力極佳",
+        "自動對焦效能大幅提升，捕捉動態主體更精準"
       ],
       "cons": [
-        "價格定位較高",
-        "套組體積隨鏡頭增加"
+        "官方定價較高，入手門檻相對沈重",
+        "高階機身重量與體積稍大"
       ],
       "links": {
         "shopee": null,
