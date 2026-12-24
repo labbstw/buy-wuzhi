@@ -1,6 +1,6 @@
 {
   "categoryId": "coffee-machines",
-  "lastUpdated": "2026-12-24T19:39:25+08:00",
+  "lastUpdated": "2026-12-25T02:50:47+08:00",
   "products": [
     {
       "id": "philips-ep3246",
@@ -2465,8 +2465,8 @@
       "brand": "illy 意利",
       "model": "Y3.3",
       "name": "ILLY 意利膠囊咖啡機 Y3.3 升級版",
-      "tagline": "義大利經典設計與小巧身形，輕鬆享受香醇咖啡",
-      "buyingTip": "適合空間有限、追求便利與極簡美學的咖啡愛好者",
+      "tagline": "義大利極簡美學，輕鬆享受高品質膠囊咖啡",
+      "buyingTip": "適合追求極簡操作與小體積空間的使用者，需使用專用膠囊。",
       "msrp_twd": 7490,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2479,18 +2479,18 @@
       "last_updated": "2026-12-24",
       "specs": {
         "machine_type": "膠囊咖啡機",
-        "pressure_bar": 19,
+        "pressure_bar": null,
         "built_in_grinder": false,
         "auto_milk_frother": false,
-        "water_tank_l": 0.75
+        "water_tank_l": null
       },
       "pros": [
-        "機身小巧精緻，不佔廚房或辦公桌空間",
-        "操作簡單直覺，一鍵快速沖煮"
+        "機身小巧不佔空間，外型極簡時尚",
+        "操作直覺簡單，清潔維護容易"
       ],
       "cons": [
-        "需使用專屬規格的 illy 咖啡膠囊",
-        "無內建奶泡系統，需手動處理奶製飲品"
+        "需依賴特定品牌膠囊",
+        "無內建蒸氣奶泡系統"
       ],
       "links": {
         "shopee": null,
@@ -2510,8 +2510,8 @@
       "brand": "Jura 優瑞",
       "model": "WE8",
       "name": "Jura WE8 全自動咖啡機",
-      "tagline": "媲美咖啡師品質的全自動咖啡機，一鍵清洗與客製化調整。",
-      "buyingTip": "適合辦公室或對咖啡品質要求極高的家庭使用，具備自動清洗與除垢功能。",
+      "tagline": "媲美咖啡師品質，可客製化調整，一鍵自動清洗除垢",
+      "buyingTip": "適合辦公室或商務、重度咖啡需求場所，體積較大需預留空間。",
       "msrp_twd": 84000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2524,18 +2524,19 @@
       "last_updated": "2026-12-24",
       "specs": {
         "machine_type": "全自動義式",
-        "pressure_bar": null,
+        "pressure_bar": 15,
         "built_in_grinder": true,
         "auto_milk_frother": true,
-        "water_tank_l": null
+        "water_tank_l": 3
       },
       "pros": [
-        "可客製化調整咖啡風味與濃度",
-        "具備一鍵清洗與除垢功能，維護便利"
+        "支援多種特調咖啡製作",
+        "具備一鍵清洗與除垢功能",
+        "大容量水箱與豆槽設計"
       ],
       "cons": [
-        "機身價格較高，體積也相對較大",
-        "部分細部規格未完整公開"
+        "機身龐大佔用空間",
+        "價格昂貴，適合商業或重度玩家"
       ],
       "links": {
         "shopee": null,
@@ -3131,11 +3132,11 @@
     {
       "id": "osner-dmo",
       "categoryId": "coffee-machines",
-      "brand": "Osner",
+      "brand": "Osner 韓國歐紳",
       "model": "Dmo",
       "name": "Osner 韓國歐紳 Dmo半自動義式雙膠囊咖啡機",
-      "tagline": "支援多種膠囊與義式咖啡，奶白色復古造型的半自動咖啡機。",
-      "buyingTip": "喜愛復古外觀且希望一台機器就能相容多種主流膠囊與美式、義式沖煮的買家首選。",
+      "tagline": "美式義式大小膠囊隨心享用，頂級20Bar高壓萃取",
+      "buyingTip": "支援多種膠囊與粉餅，性價比高且復古外型吸睛。",
       "msrp_twd": 4080,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3154,11 +3155,11 @@
         "water_tank_l": null
       },
       "pros": [
-        "頂級義大利水泵20Bar高壓萃取",
-        "支援美式、義式以及多品牌大小膠囊"
+        "相容多種主流膠囊與咖啡粉",
+        "20Bar義大利水泵高壓萃取"
       ],
       "cons": [
-        "半自動操作需要手動填裝與清潔粉碗",
+        "需手動填壓與清理咖啡渣",
         "無內建磨豆機"
       ],
       "links": {
@@ -3358,32 +3359,33 @@
       "brand": "Jura 優瑞",
       "model": "E8 Ⅳ",
       "name": "Jura 家用系列 E8 Ⅳ全自動咖啡機",
-      "tagline": "頂級全自動義式咖啡機，搭載脈衝式萃取技術與多元特色飲品",
-      "buyingTip": "適合預算充足且追求專業咖啡口感與多樣化飲品的頂級玩家。",
+      "tagline": "17項特色飲品選項，脈衝式咖啡萃取技術完美釋放風味",
+      "buyingTip": "家用全自動旗艦規格，對咖啡口感與奶泡綿密程度有極高要求者的首選。",
       "msrp_twd": 72500,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-24",
       "specs": {
         "machine_type": "全自動義式",
-        "pressure_bar": null,
+        "pressure_bar": 15,
         "built_in_grinder": true,
         "auto_milk_frother": true,
-        "water_tank_l": null
+        "water_tank_l": 1.9
       },
       "pros": [
-        "提供高達17項特色飲品選項",
-        "搭載脈衝式咖啡萃取技術（P.E.P.）確保最佳風味"
+        "搭載 P.E.P. 脈衝式萃取技術",
+        "內建高達 17 種特色飲品選擇",
+        "全自動奶泡與管線清洗機能"
       ],
       "cons": [
-        "機身價格昂貴",
-        "佔用較大流理台空間"
+        "單價偏高",
+        "機身重量較重"
       ],
       "links": {
         "shopee": null,
@@ -3534,9 +3536,9 @@
       "categoryId": "coffee-machines",
       "brand": "illy 意利",
       "model": "Easy",
-      "name": "ILLY Easy 咖啡機 適用E.S.E. Pods咖啡易理包",
-      "tagline": "20 Bar高壓萃取，袖珍小巧設計的環保易理包咖啡機。",
-      "buyingTip": "適合喜歡使用環保可堆肥濾紙咖啡包（E.S.E. Pods）且空間有限的使用者。",
+      "name": "ILLY Easy 咖啡機",
+      "tagline": "20 Bar高壓萃取，相容E.S.E.環保易理包",
+      "buyingTip": "支援環保易理包設計，兼顧便利與友善環境。",
       "msrp_twd": 8888,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3555,12 +3557,12 @@
         "water_tank_l": null
       },
       "pros": [
-        "20 Bar高壓萃取濃縮咖啡",
-        "機身袖珍小巧，採用可堆肥濾紙咖啡包方便環保"
+        "20 Bar高壓萃取完美濃縮",
+        "適用可堆肥濾紙咖啡包，環保便利"
       ],
       "cons": [
-        "僅適用特定E.S.E. Pods規格咖啡包",
-        "無內建磨豆機與自動奶泡系統"
+        "耗材主要依賴易理包規格",
+        "無自動奶泡功能"
       ],
       "links": {
         "shopee": null,
@@ -3624,9 +3626,9 @@
       "categoryId": "coffee-machines",
       "brand": "illy 意利",
       "model": "X7.1",
-      "name": "ILLY 官方直營 X7.1 膠囊咖啡機",
-      "tagline": "復古造型搭載蒸氣奶泡棒，打造專業級卡布奇諾",
-      "buyingTip": "喜歡拉花或享用綿密奶泡、同時偏好膠囊便利性的玩家首選",
+      "name": "ILLY X7.1 膠囊咖啡機",
+      "tagline": "復古義大利設計，搭載蒸氣奶泡棒的膠囊咖啡機",
+      "buyingTip": "適合喜歡動手拉花、製作卡布奇諾的膠囊咖啡愛好者。",
       "msrp_twd": 12000,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -3639,18 +3641,18 @@
       "last_updated": "2026-12-24",
       "specs": {
         "machine_type": "膠囊咖啡機",
-        "pressure_bar": 15,
+        "pressure_bar": null,
         "built_in_grinder": false,
         "auto_milk_frother": false,
-        "water_tank_l": 1.0
+        "water_tank_l": null
       },
       "pros": [
-        "Trazzi大師設計復古外型，極具質感",
+        "Trazzi設計義大利復古外型，極具質感",
         "配備蒸氣奶泡棒，可製作卡布奇諾與拿鐵"
       ],
       "cons": [
-        "體積較Y3.3稍大",
-        "蒸氣奶泡棒需要手動操作與清潔"
+        "機身佔用空間較一般小型膠囊機大",
+        "蒸氣棒需手動清潔維護"
       ],
       "links": {
         "shopee": null,

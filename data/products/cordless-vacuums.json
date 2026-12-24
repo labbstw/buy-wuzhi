@@ -1,6 +1,6 @@
 {
   "categoryId": "cordless-vacuums",
-  "lastUpdated": "2026-12-24T19:40:11+08:00",
+  "lastUpdated": "2026-12-25T02:53:16+08:00",
   "products": [
     {
       "id": "dyson-v12-detect-slim",
@@ -2605,17 +2605,17 @@
       "id": "dike-v2",
       "categoryId": "cordless-vacuums",
       "brand": "DIKE",
-      "model": "V2",
+      "model": "V2特仕版",
       "name": "DIKE V2無線手持吸塵器 特仕版",
-      "tagline": "20Kpa強勁吸力搭配三合一集塵基站，一趟解決全室清潔。",
-      "buyingTip": "附贈電動拖地頭，吸塵拖地同時搞定，高CP值的居家清潔選擇。",
+      "tagline": "擁有20Kpa強勁吸力與三合一集塵基站，60天倒一次塵袋好維護。",
+      "buyingTip": "附贈電動拖地頭並具備自動集塵基站，CP值相當高。",
       "msrp_twd": 7990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-24",
@@ -2623,17 +2623,16 @@
         "weight_kg": null,
         "max_runtime_min": 50,
         "auto_empty_station": true,
-        "green_laser_dust": false,
+        "green_laser_dust": null,
         "removable_battery": null
       },
       "pros": [
-        "具備20Kpa強勁吸力，輕鬆對付日常灰塵",
-        "配備三合一集塵基站，60天倒一次塵袋維護輕鬆",
-        "隨附電動拖地頭，具備吸拖合一功能"
+        "三合一集塵基站支援自動集塵與收納",
+        "最高50分鐘長效續航，並隨附電動拖地頭"
       ],
       "cons": [
-        "手持全配重量原廠未明確標示",
-        "品牌知名度與售後據點相較一線大廠略少"
+        "未標配綠光顯塵吸頭",
+        "詳細手持重量規格未公開"
       ],
       "links": {
         "shopee": null,
@@ -4402,6 +4401,50 @@
       "sources": [
         "台灣電商公開規格",
         "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "heran-hvc-22pvg70",
+      "categoryId": "cordless-vacuums",
+      "brand": "HERAN 禾聯",
+      "model": "HVC-22PVG70",
+      "name": "HERAN 禾聯 綠光顯塵無線吸塵器 HVC-22PVG70",
+      "tagline": "搭載護眼綠光顯塵與90度彎折硬管，輕鬆深入低矮死角清理。",
+      "buyingTip": "預算有限又想要綠光顯塵與電動除蟎刷的實惠選擇。",
+      "msrp_twd": 3990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "weight_kg": null,
+        "max_runtime_min": null,
+        "auto_empty_station": false,
+        "green_laser_dust": true,
+        "removable_battery": null
+      },
+      "pros": [
+        "具備護眼綠光顯塵功能，微塵無所遁形",
+        "90度彎折硬管設計，清理家具底部更省力"
+      ],
+      "cons": [
+        "官方續航與重量數據未完全公開",
+        "無自動集塵基座配置"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格"
       ]
     }
   ]
