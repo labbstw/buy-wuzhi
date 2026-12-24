@@ -1,6 +1,6 @@
 {
   "categoryId": "routers",
-  "lastUpdated": "2026-12-20T13:09:51+08:00",
+  "lastUpdated": "2026-12-24T08:27:36+08:00",
   "products": [
     {
       "id": "asus-rt-be88u",
@@ -861,20 +861,20 @@
       "id": "asus-rt-be58u-v2",
       "categoryId": "routers",
       "brand": "ASUS 華碩",
-      "model": "RT-BE58U V2",
-      "name": "ASUS 華碩 RT-BE58U V2 雙頻 WiFi 7 路由器",
-      "tagline": "新世代雙頻 Wi-Fi 7，AI 智慧打造無死角網路",
-      "buyingTip": "想要體驗最新 Wi-Fi 7 技術且預算有限的進階使用者推薦。",
-      "msrp_twd": 3999,
+      "model": "RT-BE58U-V2",
+      "name": "ASUS 華碩 RT-BE58U-V2 BE3600 AiMesh 雙頻WiFi 7 無線Gigabit路由器",
+      "tagline": "釋放多重連接模式 (MLO) 的力量 實現超流暢的連線體驗",
+      "buyingTip": "支援 Wi-Fi 7 與 MLO 技術的入門級高性價比選擇，適合升級新世代無線網路。",
+      "msrp_twd": 3699,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-24",
       "specs": {
         "wifi_standard": "Wi-Fi 7",
         "has_6ghz": false,
@@ -883,12 +883,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "導入最新 Wi-Fi 7 雙頻技術",
-        "支援 AiMesh 擴充性佳且具備 AI 智慧管理"
+        "支援 Wi-Fi 7 與 MLO 多重連接模式",
+        "支援 AiMesh 擴充彈性佳"
       ],
       "cons": [
-        "不支援 6GHz 頻段",
-        "單台價格較傳統 Wi-Fi 6 略高"
+        "雙頻規格未包含 6GHz 頻段",
+        "有線孔速率僅支援到 2.5G"
       ],
       "links": {
         "shopee": null,
@@ -1675,18 +1675,18 @@
       "brand": "D-Link 友訊",
       "model": "R95",
       "name": "D-Link 友訊 R95 BE9500 Wi-Fi 7 三頻無線路由器",
-      "tagline": "旗艦級三頻Wi-Fi 7路由器，支援MLO與強大Mesh連網效能。",
-      "buyingTip": "適合連線設備繁多、對頻寬有極高要求的智慧家庭。",
+      "tagline": "Wi-Fi 7 三頻效能 多重連接模式 (MLO) Mesh 連網",
+      "buyingTip": "具備三頻 Wi-Fi 7 與 Mesh 組網功能，適合需要大頻寬與多裝置連線的家庭。",
       "msrp_twd": 5999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-24",
       "specs": {
         "wifi_standard": "Wi-Fi 7",
         "has_6ghz": true,
@@ -1695,13 +1695,12 @@
         "warranty_years": 3
       },
       "pros": [
-        "具備三頻與6GHz頻段支援",
-        "支援多重連接模式 (MLO) 與Mesh網狀組網",
-        "高效能處理能力，適合多裝置同時連線"
+        "支援 Wi-Fi 7 三頻與 MLO 技術",
+        "具備高速有線連接埠"
       ],
       "cons": [
-        "價格定位相對較高",
-        "機身尺寸可能較佔空間"
+        "外型體積較大",
+        "高負載下發熱量較明顯"
       ],
       "links": {
         "shopee": null,
@@ -4079,34 +4078,33 @@
       "categoryId": "routers",
       "brand": "D-Link 友訊",
       "model": "M60",
-      "name": "D-Link M60 AQUILA PRO AI AX6000 Wi-Fi 6 Mesh 路由器",
-      "tagline": "AI 智慧覆蓋，大坪數無死角的 Wi-Fi 6 Mesh 路由器",
-      "buyingTip": "適合透天厝或大坪數空間，追求全屋無縫漫遊的使用者。",
+      "name": "D-Link 友訊 M60 單入組 AQUILA PRO AI AX6000 Wi-Fi 6 Mesh 無線路由器",
+      "tagline": "具備 AI 智慧功能與 WPA3 加密技術，360° 訊號無死角",
+      "buyingTip": "支援 Wi-Fi 6 與 Mesh 網狀組網，大坪數環境首選。",
       "msrp_twd": 3599,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-20",
+      "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2023,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-24",
       "specs": {
         "wifi_standard": "Wi-Fi 6",
         "has_6ghz": false,
         "max_lan_gbps": 1,
         "mesh_support": true,
-        "warranty_years": 3
+        "warranty_years": null
       },
       "pros": [
-        "具備 AI 智慧功能優化訊號",
-        "支援 WPA3 加密技術提升安全性",
-        "360 度訊號覆蓋無死角"
+        "具備 AI 智慧功能優化網路連線",
+        "支援 Mesh 網狀組網擴充方便"
       ],
       "cons": [
-        "單入組價格稍高",
-        "有線 LAN 埠最高速率為 1Gbps"
+        "僅單入組包裝，極大坪數需額外擴充",
+        "有線孔最高速率僅 1Gbps"
       ],
       "links": {
         "shopee": null,
@@ -4388,6 +4386,324 @@
       "sources": [
         "PChome 24h公開規格",
         "品牌官網"
+      ]
+    },
+    {
+      "id": "netgear-orbi-rbe970",
+      "categoryId": "routers",
+      "brand": "Netgear 網件",
+      "model": "Orbi RBE970",
+      "name": "Netgear 網件 Orbi RBE970 BE27000 四頻 WiFi 7 Mesh 延伸衛星 星盾白",
+      "tagline": "衛星單台92坪超強覆蓋 美國獨家專利四頻技術 WiFi訊號延伸不降速",
+      "buyingTip": "頂級四頻 Wi-Fi 7 規格與超大覆蓋範圍，適合大坪數與頂級透天厝網路建置。",
+      "msrp_twd": 24900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 10,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "採用 Wi-Fi 7 四頻技術，訊號延伸不降速",
+        "單台具備 92 坪超大覆蓋能力"
+      ],
+      "cons": [
+        "價格非常昂貴",
+        "體積較大需預留擺放空間"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "linksys-ln6001",
+      "categoryId": "routers",
+      "brand": "Linksys",
+      "model": "LN6001",
+      "name": "Linksys Velop WRT Pro 7 LN6001 BE11000 WiFi7 三頻2.5G無線網狀路由器",
+      "tagline": "真正的 WiFi7 三頻 11000Mbps 無線路由器 專為開發者打造原生Open WRT支援",
+      "buyingTip": "支援原生 OpenWrt 與高效能三頻 Wi-Fi 7，適合極客玩家與高階網管需求。",
+      "msrp_twd": 15990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": true,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": 3
+      },
+      "pros": [
+        "原生支援 OpenWrt 搭配 LuCI UI",
+        "搭載強大 1.5GHz 四核心處理器"
+      ],
+      "cons": [
+        "單機售價偏高",
+        "對一般純消費性使用者設定較為複雜"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-ax1500",
+      "categoryId": "routers",
+      "brand": "Xiaomi 小米",
+      "model": "AX1500",
+      "name": "Xiaomi 小米 路由器 AX1500",
+      "tagline": "自適應 Gigabit 乙太網路連接埠 5GHz Wi-Fi 6 最快可達 1500 Mbps",
+      "buyingTip": "千元以下即可入手 Wi-Fi 6 與 Mesh 功能，是小資族與套房族的首選。",
+      "msrp_twd": 799,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": 1
+      },
+      "pros": [
+        "價格極具競爭力，CP 值超高",
+        "支援小米 Mesh 網狀網路擴充"
+      ],
+      "cons": [
+        "最高有線速率僅 1Gbps",
+        "無線速率與涵蓋範圍較適合中小坪數"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "cudy-wr3000s",
+      "categoryId": "routers",
+      "brand": "Cudy",
+      "model": "WR3000S",
+      "name": "cudy WR3000S Gigabit Wi-Fi 6 AX3000 雙頻無線網狀路由器",
+      "tagline": "高性價比的 Wi-Fi 6 路由器，支援 Mesh 網狀組網與多埠 Gigabit 有線連接。",
+      "buyingTip": "適合小資族或租屋族升級 Wi-Fi 6 與建立 Mesh 網路的高 CP 值選擇。",
+      "msrp_twd": 1790,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援 Wi-Fi 6 AX3000 高速傳輸",
+        "具備 5 個 1Gbps 網路連接埠",
+        "支援 Cudy Mesh 輕鬆擴展覆蓋範圍"
+      ],
+      "cons": [
+        "未明確標示原廠保固年限",
+        "不支援 6GHz 頻段"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-ax3000",
+      "categoryId": "routers",
+      "brand": "Xiaomi 小米",
+      "model": "AX3000",
+      "name": "Xiaomi 小米 AX3000 Mesh 路由器一件裝",
+      "tagline": "全屋 Wi-Fi 6 無縫連接，小米網狀網路技術提供流暢智慧連線。",
+      "buyingTip": "適合小米生態系用戶，組建多房無縫漫遊網路的入門首選。",
+      "msrp_twd": 1349,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2023,
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "wifi_standard": "Wi-Fi 6",
+        "has_6ghz": false,
+        "max_lan_gbps": 1,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援 Wi-Fi 6 與小米 Mesh 技術",
+        "自適應 Gigabit 乙太網路連接埠",
+        "價格親民，外型簡約時尚"
+      ],
+      "cons": [
+        "單入裝覆蓋範圍有限，大坪數需多顆組裝",
+        "未標示確切保固年限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-roamii-be5000-lite",
+      "categoryId": "routers",
+      "brand": "MSI 微星",
+      "model": "Roamii BE5000 Lite",
+      "name": "MSI 微星 Roamii BE5000 Lite Mesh 路由器 WiFi 7 雙頻 2.5G 分享器",
+      "tagline": "最新 Wi-Fi 7 技術搭配 2.5G 有線孔，打造高速無縫的智慧聯網環境。",
+      "buyingTip": "適合追求最新 Wi-Fi 7 規格與高速有線傳輸的科技玩家。",
+      "msrp_twd": 3299,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "採用最新 Wi-Fi 7 雙頻技術，雙頻速率高達 5Gbps",
+        "支援 2.5G 高速有線連接埠",
+        "內建安全保護和家長控制功能"
+      ],
+      "cons": [
+        "單入裝若要大範圍覆蓋需購買多台",
+        "無 6GHz 頻段支援（雙頻機種）"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "xiaomi-be3600",
+      "categoryId": "routers",
+      "brand": "Xiaomi 小米",
+      "model": "BE3600",
+      "name": "Xiaomi 小米 BE3600 路由器",
+      "tagline": "Wi-Fi 7 刷新速度快如閃電，搭載 2.5G 乙太網路連接埠",
+      "buyingTip": "支援 Wi-Fi 7 與 MLO 雙頻聚合，適合追求高速傳輸的現代家庭。",
+      "msrp_twd": 1859,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "wifi_standard": "Wi-Fi 7",
+        "has_6ghz": false,
+        "max_lan_gbps": 2.5,
+        "mesh_support": true,
+        "warranty_years": null
+      },
+      "pros": [
+        "支援最新 Wi-Fi 7 與 MLO 雙頻聚合技術",
+        "配備 2.5G 乙太網路連接埠，提供高速有線傳輸"
+      ],
+      "cons": [
+        "不支援 6GHz 頻段",
+        "原廠保固資訊未明確標示"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]

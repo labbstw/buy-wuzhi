@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-24T03:03:03+08:00",
+  "lastUpdated": "2026-12-24T08:22:52+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1632,23 +1632,23 @@
       "brand": "Lenovo 聯想",
       "model": "Tab",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航力與杜比全景聲，滿足日常影音娛樂需求。",
-      "buyingTip": "適合預算有限且著重於追劇與基本網頁瀏覽的使用者。",
+      "tagline": "強勁續航力與杜比全景聲，滿足日常影音娛樂需求",
+      "buyingTip": "適合預算有限且著重追劇與基本日常應用的使用者",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-23",
+      "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "specs": {
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 60,
         "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
@@ -1656,12 +1656,12 @@
         "battery_mah": null
       },
       "pros": [
-        "支援 1080P 高解析串流播放",
-        "內建杜比全景聲提升音效體驗"
+        "1080P高解析串流支援",
+        "搭載杜比全景聲喇叭"
       ],
       "cons": [
-        "處理效能與高更新率較不適合大型手遊",
-        "詳細硬體規格資訊較少"
+        "規格配置偏向入門",
+        "不支援高更新率螢幕"
       ],
       "links": {
         "shopee": null,
@@ -1671,7 +1671,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
