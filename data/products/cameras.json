@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-24T08:23:58+08:00",
+  "lastUpdated": "2026-12-24T19:34:22+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -502,11 +502,11 @@
       "id": "nikon-zf",
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
-      "model": "Z f",
-      "name": "Nikon 尼康 Z f 全片幅無反微單眼相機 (Z 24-105mm 鏡組)",
-      "tagline": "延續 FM2 經典復古外型，結合強悍全片幅性能與五軸防手震。",
-      "buyingTip": "外貌協會與實力派兼具，適合喜愛經典機械轉盤手感的攝影師。",
-      "msrp_twd": 69952,
+      "model": "Zf",
+      "name": "Nikon 尼康 Zf BODY 單機身 銀色 全片幅無反微單眼相機",
+      "tagline": "延續 FM2 經典復古外型，搭載全片幅強悍效能與卓越防手震",
+      "buyingTip": "喜歡機械轉盤手感與復古文青風格，又需要全片幅高畫質的首選",
+      "msrp_twd": 54320,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-24",
@@ -518,18 +518,18 @@
       "last_updated": "2026-12-24",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 24.5,
+        "megapixels": 245,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 710
       },
       "pros": [
-        "復古機身設計極具質感與收藏價值",
-        "優秀的機身防手震與低光源對焦表現"
+        "經典 FM2 外觀設計，極具收藏與街拍文青質感",
+        "強悍的機身五軸防手震與翻轉螢幕"
       ],
       "cons": [
-        "握持手感因復古造型較平，建議搭配手柄",
-        "機身重量以無反相機來說稍重"
+        "機身握持感相對平坦，建議搭配手柄提升穩定度",
+        "重量以復古機身來說稍有份量"
       ],
       "links": {
         "shopee": null,
@@ -2033,10 +2033,10 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-T5",
-      "name": "FUJIFILM 富士 X-T5 XF 16-50mm 變焦鏡組 微單眼相機",
-      "tagline": "最高 7.0 階五軸防震與耐候機身，專業攝影的可靠夥伴。",
-      "buyingTip": "適合重視防手震、拍照需求大於動態錄影的硬派攝影愛好者。",
-      "msrp_twd": 66800,
+      "name": "FUJIFILM 富士 X-T5 XF16-80mm變焦鏡組",
+      "tagline": "主打 4020 萬高畫素與傳統復古操控手感的強悍寫真機款",
+      "buyingTip": "具備 4020 萬高畫素與五軸防手震，非常適合追求高畫質細節與經典操控感的攝影愛好者。",
+      "msrp_twd": 64980,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-24",
@@ -2048,18 +2048,18 @@
       "last_updated": "2026-12-24",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 40.2,
+        "megapixels": 4020,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 557
       },
       "pros": [
-        "極高水準的 7.0 階機身防手震",
-        "三向翻折螢幕，靜態構圖極為方便"
+        "4020 萬高畫素 X-Trans CMOS 5 HR 感光元件，靜態影像細節重現力極佳",
+        "內建機身五軸防手震 (IBIS) 系統，並具備三個獨立實體機械轉盤"
       ],
       "cons": [
-        "高畫素帶來檔案肥大問題",
-        "動態錄影規格相對X-T6等新機稍顯基本"
+        "平行輸入商品之售後保固條件需多加留意",
+        "機身側翻螢幕改回三向折角螢幕，自拍 Vlog 便利度略減"
       ],
       "links": {
         "shopee": null,
@@ -2304,10 +2304,10 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-M5",
-      "name": "FUJIFILM 富士 X-M5 微單眼相機 單機身 恆昶公司貨",
-      "tagline": "極致輕巧隨身 Vlog 微單眼，支援豐富軟片模擬",
-      "buyingTip": "適合喜愛日常記錄、Vlog 拍攝及追求輕便隨身攜帶的攝影愛好者。",
-      "msrp_twd": 26300,
+      "name": "FUJIFILM 富士 X-M5 XC15-45mm 鏡頭組 公司貨",
+      "tagline": "機身僅重 355g 的口袋型輕量隨身 Vlog 微單眼相機",
+      "buyingTip": "專為隨身攜帶與 Vlog 記錄設計，具備 AI 主體偵測自動對焦與多種軟片模擬色彩。",
+      "msrp_twd": 30200,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-24",
@@ -2319,18 +2319,18 @@
       "last_updated": "2026-12-24",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 26.1,
+        "megapixels": 2610,
         "ibis_stabilization": false,
         "video_4k60": true,
         "weight_g": 355
       },
       "pros": [
-        "機身極度輕巧僅約 355g，口袋隨身攜帶無負擔",
-        "內建高達 20 種經典軟片模擬與三麥克風 Vlog 模式"
+        "約 355g 極致輕巧機身，可輕鬆放入口袋隨身記錄生活",
+        "支援 6.2K 30p 與 4K 60p 錄影，內建 20 種軟片模擬模式與三麥克風收音"
       ],
       "cons": [
-        "機身未搭載內建五軸防手震 (IBIS)",
-        "單機身不含鏡頭，需另外選購鏡頭搭配"
+        "未配備機身五軸手震補償 (IBIS)",
+        "機身尺寸小巧，搭配大型鏡頭時手感較不均衡"
       ],
       "links": {
         "shopee": null,
@@ -2754,33 +2754,33 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-T6",
-      "name": "FUJIFILM 富士 X-T6 16-50mm KIT 鏡頭組 微單眼相機",
-      "tagline": "第六代感光元件與處理器，全面升級自動對焦與軟片模擬體驗。",
-      "buyingTip": "適合追求復古操作手感與頂級直出色彩的進階攝影玩家。",
-      "msrp_twd": 85900,
+      "name": "FUJIFILM 富士 X-T6 XF16-50mm 鏡頭組 公司貨",
+      "tagline": "搭載 4020 萬畫素與 8 級機身防手震的次世代旗艦 APS-C 微單眼",
+      "buyingTip": "具備強大防手震與 8K 錄影功能，非常適合對極緻畫質與動態錄影有極高要求的創作者。",
+      "msrp_twd": 85100,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
       "last_updated": "2026-12-24",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 40.2,
+        "megapixels": 4020,
         "ibis_stabilization": true,
         "video_4k60": true,
-        "weight_g": 557
+        "weight_g": null
       },
       "pros": [
-        "搭載第六代感光元件，畫質與細節表現極佳",
-        "內建全新軟片模擬，色彩風格更多元"
+        "搭載 4020 萬高畫素 X-Trans CMOS 6 HR 感光元件與 X-Processor 6 影像處理引擎",
+        "支援最高 8.0 級中央機身五軸防手震與 8K 30p 4:2:2 10bit 高規格錄影"
       ],
       "cons": [
-        "單價較高，入手門檻相對沉重",
-        "高畫素檔案對電腦後製規格要求較高"
+        "旗艦級組合定價相對較高",
+        "強大錄影規格需搭配高速度記憶卡以順暢寫入"
       ],
       "links": {
         "shopee": null,

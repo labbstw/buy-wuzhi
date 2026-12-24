@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-24T08:22:52+08:00",
+  "lastUpdated": "2026-12-24T19:31:45+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1632,8 +1632,8 @@
       "brand": "Lenovo 聯想",
       "model": "Tab",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航力與杜比全景聲，滿足日常影音娛樂需求",
-      "buyingTip": "適合預算有限且著重追劇與基本日常應用的使用者",
+      "tagline": "強勁續航力搭配1080P高解析與杜比全景聲，滿足日常影音娛樂需求",
+      "buyingTip": "適合預算有限、主要用於追劇與網頁瀏覽的日常使用者。",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1648,7 +1648,7 @@
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 60,
+        "refresh_rate_hz": null,
         "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
@@ -1656,17 +1656,17 @@
         "battery_mah": null
       },
       "pros": [
-        "1080P高解析串流支援",
-        "搭載杜比全景聲喇叭"
+        "支援 1080P 高解析度串流播放",
+        "配備杜比全景聲帶來更好的音效體驗"
       ],
       "cons": [
-        "規格配置偏向入門",
-        "不支援高更新率螢幕"
+        "處理器與螢幕更新率規格較為基礎",
+        "未隨附觸控筆與鍵盤配件"
       ],
       "links": {
         "shopee": null,
         "momo": null,
-        "pchome": null,
+        "pchome": "https://24h.pchome.com.tw/",
         "coupang": null,
         "official": null
       },

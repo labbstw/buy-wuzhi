@@ -1,6 +1,6 @@
 {
   "categoryId": "ssds",
-  "lastUpdated": "2026-12-24T03:10:43+08:00",
+  "lastUpdated": "2026-12-24T19:42:46+08:00",
   "products": [
     {
       "id": "wd-black-sn850x-2tb",
@@ -1325,24 +1325,24 @@
       "id": "sandisk-creator-desk-drive-4tb",
       "categoryId": "ssds",
       "brand": "SanDisk 閃迪",
-      "model": "Creator Desk Drive 4TB",
-      "name": "SanDisk CREATOR DESK DRIVE 桌上型 SSD 4TB",
-      "tagline": "大容量桌上型 SSD，滿足專業創作者的高速儲存需求",
-      "buyingTip": "4TB 容量適合存放大量專案檔案與長期備份。",
-      "msrp_twd": 13999,
+      "model": "CREATOR DESK DRIVE 4TB",
+      "name": "SanDisk 晟碟 CREATOR DESK DRIVE 桌上型 SSD 4TB",
+      "tagline": "專為創作者打造的高容量外接硬碟，極速備份隨插即用",
+      "buyingTip": "適合影音創作者與大容量備份需求，完美支援 Apple Time Machine",
+      "msrp_twd": 22299,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-12",
+      "priceUpdatedAt": "2026-12-24",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": null,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-24",
       "specs": {
         "form_factor": "外接 USB-C SSD",
         "capacity_tb": 4,
-        "read_speed_mbps": null,
+        "read_speed_mbps": 1000,
         "writeSpeedMBs": null,
         "tbw": null,
         "nandType": null,
@@ -1351,12 +1351,12 @@
         "warranty_years": null
       },
       "pros": [
-        "4TB 容量兼顧空間與預算",
-        "桌上型穩定度高"
+        "超大 4TB 儲存容量，輕鬆放滿大型專案",
+        "完美搭配 Apple Time Machine 備份功能"
       ],
       "cons": [
-        "需額外佔用桌面空間",
-        "具體傳輸速度未詳細標註"
+        "價格偏高，入手門檻較大",
+        "外接桌上型體積相較隨身碟稍微偏大"
       ],
       "links": {
         "shopee": null,
@@ -2895,7 +2895,7 @@
     {
       "id": "sp-xs70-2tb",
       "categoryId": "ssds",
-      "brand": "SP 廣穎",
+      "brand": "sp 廣穎",
       "model": "XS70 2TB",
       "name": "SP 廣穎 XS70 2TB NVMe Gen4x4 PCIe SSD 固態硬碟",
       "tagline": "高速讀寫並支援 PS5 擴充的 2TB 旗艦固態硬碟",
@@ -4741,6 +4741,398 @@
       "cons": [
         "讀寫速度在 SSD 中相對基本",
         "保固期為三年"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "micron-p510",
+      "categoryId": "ssds",
+      "brand": "Micron 美光",
+      "model": "P510",
+      "name": "Micron 美光 Crucial P510 1TB Gen5 2280 M.2 SSD",
+      "tagline": "次世代 PCIe 5.0 高速傳輸體驗",
+      "buyingTip": "支援最新的 PCIe 5.0 規格，需主機板支援才能發揮極致效能。",
+      "msrp_twd": 6290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 5.0",
+        "capacity_tb": 1,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": "TLC",
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "採用新一代 PCIe 5.0 介面",
+        "單面設計相容性佳，亦可對應 PS5"
+      ],
+      "cons": [
+        "需注意主機板散熱配置",
+        "僅提供 1TB 容量選擇"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-spatium-m452-500gb",
+      "categoryId": "ssds",
+      "brand": "MSI 微星",
+      "model": "SPATIUM M452 500GB",
+      "name": "MSI 微星 SPATIUM M452 500GB PCIe 4.0 NVMe M.2 SSD",
+      "tagline": "入門 PCIe 4.0 高速傳輸體驗，原廠五年有限保固",
+      "buyingTip": "適合做為系統碟或電競小容量擴充，讀取速度達 3600 MB/s",
+      "msrp_twd": 3290,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": "M.2 NVMe PCIe 4.0",
+        "capacity_tb": null,
+        "read_speed_mbps": 3600,
+        "writeSpeedMBs": 3100,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "支援 PCIe 4.0 傳輸規格",
+        "提供 5 年原廠保固服務"
+      ],
+      "cons": [
+        "500GB 容量較適合基礎文書與系統碟",
+        "未標示獨立 DRAM 快取"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "kingston-kc600-512gb",
+      "categoryId": "ssds",
+      "brand": "Kingston 金士頓",
+      "model": "KC600 512GB",
+      "name": "Kingston 金士頓 KC600 512G 2.5吋 SATA SSD",
+      "tagline": "採用 3D TLC 快閃記憶體，舊電腦升級最佳利器",
+      "buyingTip": "適用於僅有 SATA 介面的舊主機板或桌機擴充",
+      "msrp_twd": 5400,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": null,
+        "capacity_tb": null,
+        "read_speed_mbps": null,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": "TLC",
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "採用 3D TLC 顆粒，耐用度高",
+        "提供五年原廠保固"
+      ],
+      "cons": [
+        "SATA 介面速度受限於 6Gbps 瓶頸",
+        "未符合 M.2 NVMe 規格需求"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "adata-legend-710-512gb",
+      "categoryId": "ssds",
+      "brand": "ADATA 威剛",
+      "model": "LEGEND 710 512GB",
+      "name": "ADATA 威剛 LEGEND 710 512G PCIe3.0 M.2 2280 SSD固態硬碟",
+      "tagline": "附贈傳奇散熱金屬片，穩定流暢的實惠首選",
+      "buyingTip": "搭載 15% 降溫散熱片，適合預算有限且注重溫控的使用者",
+      "msrp_twd": 3149,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": null,
+        "capacity_tb": null,
+        "read_speed_mbps": 2400,
+        "writeSpeedMBs": 1800,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "附專屬散熱片，有效降低工作溫度",
+        "具備 LDPC 與 AES256-Bit 資料加密防護"
+      ],
+      "cons": [
+        "PCIe Gen3 傳輸速度不及 Gen4 主流規格",
+        "未明確標記保固年限資訊"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "wd-blue-sa510-500gb",
+      "categoryId": "ssds",
+      "brand": "WD 威騰",
+      "model": "Blue SA510 500GB",
+      "name": "WD 威騰 Blue藍標 SA510 500G 2.5吋 SATA SSD固態硬碟",
+      "tagline": "藍標品質防護升級，專為日常運算與專業寫作打造",
+      "buyingTip": "支援 WD Dashboard 工具可隨時監控健康狀態，保固長達 5 年",
+      "msrp_twd": 3218,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": null,
+        "capacity_tb": null,
+        "read_speed_mbps": 560,
+        "writeSpeedMBs": 510,
+        "tbw": 200,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": 5
+      },
+      "pros": [
+        "具備 200 TBW 良好耐寫度與 5 年保固",
+        "免費提供專屬健康監控軟體 WD Dashboard"
+      ],
+      "cons": [
+        "2.5 吋 SATA 介面寫入速度受限",
+        "容量 500GB 稍遜於目前主流 1TB 以上趨勢"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sp-p34a60-512gb",
+      "categoryId": "ssds",
+      "brand": "sp 廣穎",
+      "model": "P34A60 512GB",
+      "name": "sp 廣穎 P34A60 512GB NVMe Gen3x4 PCIe SSD 固態硬碟",
+      "tagline": "支援 HMB 共享技術，低功耗高 CP 值擴充碟",
+      "buyingTip": "雖然不具備獨立 DRAM，但支援 HMB 也能提供良好速度體驗",
+      "msrp_twd": 2999,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": null,
+        "capacity_tb": null,
+        "read_speed_mbps": 2200,
+        "writeSpeedMBs": 1600,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": false,
+        "warranty_years": 5
+      },
+      "pros": [
+        "原廠五年保固，售後無後顧之憂",
+        "支援 HMB 主機記憶體緩衝技術，提升傳輸效率"
+      ],
+      "cons": [
+        "為無獨立快取 (DRAM-less) 設計",
+        "Gen3x4 速度極限低於新一代平台"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "msi-spatium-s270-960gb",
+      "categoryId": "ssds",
+      "brand": "MSI 微星",
+      "model": "SPATIUM S270 960GB",
+      "name": "MSI 微星 SPATIUM S270 960GB SATA 2.5",
+      "tagline": "大容量 SATA 擴充好選擇，支援完整糾錯與資料防護",
+      "buyingTip": "適合老舊筆電或桌機升級 1TB 級別儲存空間",
+      "msrp_twd": 4890,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": null,
+        "capacity_tb": null,
+        "read_speed_mbps": 500,
+        "writeSpeedMBs": 450,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "具備全方位的資料安全性和糾錯功能",
+        "趨近 1TB 的大容量，性價比極佳"
+      ],
+      "cons": [
+        "2.5 吋 SATA 介面讀寫速度極限為 500MB/s",
+        "未標示具體 NAND 顆粒種類與保固年限"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "sandisk-snoopy-1tb",
+      "categoryId": "ssds",
+      "brand": "SanDisk 閃迪",
+      "model": "Snoopy 行動固態硬碟 1TB",
+      "name": "SanDisk 晟碟 Snoopy 行動固態硬碟限量版 1TB",
+      "tagline": "史努比聯名造型，兼具防摔防水的高顏值行動固態硬碟",
+      "buyingTip": "適合喜歡史努比風格且需要隨身攜帶資料的使用者。",
+      "msrp_twd": 8599,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-24",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-24",
+      "specs": {
+        "form_factor": "外接 USB-C SSD",
+        "capacity_tb": 1,
+        "read_speed_mbps": 1050,
+        "writeSpeedMBs": null,
+        "tbw": null,
+        "nandType": null,
+        "controller": null,
+        "has_dram": null,
+        "warranty_years": null
+      },
+      "pros": [
+        "史努比聯名限量外觀，極具收藏價值",
+        "具備三公尺防摔與 IP65 防水防塵保護"
+      ],
+      "cons": [
+        "價格相較一般行動硬碟較高",
+        "官方未明確標示寫入速度與詳細保固年限"
       ],
       "links": {
         "shopee": null,
