@@ -1,6 +1,6 @@
 {
   "categoryId": "robot-vacuums",
-  "lastUpdated": "2026-12-25T14:02:15+08:00",
+  "lastUpdated": "2026-12-25T23:45:14+08:00",
   "products": [
     {
       "id": "roborock-qrevo-master",
@@ -1587,8 +1587,8 @@
       "brand": "Narwal 雲鯨",
       "model": "Flow",
       "name": "narwal 雲鯨 Flow《自游履神》熱活水履帶 AI掃拖機器人",
-      "tagline": "搭載活水履帶與雙目AI避障，帶來高效清潔與動態熱水洗拖布體驗",
-      "buyingTip": "適合重視拖地潔淨度、需要活水洗地與高階避障的使用者",
+      "tagline": "搭載活水履帶與雙目AI避障，帶來高效深度的智慧清潔體驗",
+      "buyingTip": "適合重視拖地潔淨度、家中有大面積硬地板或地毯的家庭選購。",
       "msrp_twd": 24980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1602,8 +1602,8 @@
       "specs": {
         "suction_pa": null,
         "mop_auto_lift": true,
-        "edge_mop_arm": true,
-        "anti_tangle_brush": true,
+        "edge_mop_arm": false,
+        "anti_tangle_brush": false,
         "auto_empty_dust": true,
         "hot_water_mop_wash": true,
         "hot_air_drying": true,
@@ -1612,11 +1612,11 @@
       },
       "pros": [
         "具備動態熱水洗拖布與活水履帶清潔",
-        "真雙目AI全智能避障感知能力"
+        "真雙目AI全智能避障感知能力出色"
       ],
       "cons": [
-        "機身售價較高",
-        "體積與基站佔用空間需預先評估"
+        "機身與基站體積可能較大需預留空間",
+        "官方定價較高，入手門檻偏高"
       ],
       "links": {
         "shopee": null,
