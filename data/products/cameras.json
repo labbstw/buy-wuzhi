@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-26T13:54:36+08:00",
+  "lastUpdated": "2026-12-26T22:58:28+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -503,10 +503,10 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Zf",
-      "name": "Nikon 尼康 Zf 無反相機 黑色 單機身 (公司貨)",
-      "tagline": "搭載 EXPEED 7 處理引擎的經典復古全片幅無反相機",
-      "buyingTip": "追求經典黑魂外觀與高效能拍攝的攝影愛好者首選。",
-      "msrp_twd": 54880,
+      "name": "Nikon 尼康 Zf 無反相機 銀色 單機身 公司貨",
+      "tagline": "復古外型融合旗艦級 EXPEED 7 處理引擎，兼具經典美學與頂尖性能。",
+      "buyingTip": "喜歡機械轉盤操作與全片幅高畫質的攝影愛好者首選。",
+      "msrp_twd": 52500,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-26",
@@ -524,12 +524,12 @@
         "weight_g": 710
       },
       "pros": [
-        "EXPEED 7 帶來優異的自動對焦表現",
-        "支援 6K 超取樣 4K 60P 高畫質錄影"
+        "經典復古外觀與精緻金屬轉盤",
+        "強悍的 EXPEED 7 影像處理與對焦表現"
       ],
       "cons": [
-        "單機身價格偏高",
-        "長時間握持手部容易疲勞"
+        "握持手感相較現代無反相機略顯平坦，建議搭配手柄",
+        "機身重量稍重"
       ],
       "links": {
         "shopee": null,
@@ -2872,6 +2872,51 @@
       "cons": [
         "價格昂貴且搶手不易入手",
         "定焦鏡頭在構圖上較具侷限性"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "nikon-zr-kit",
+      "categoryId": "cameras",
+      "brand": "Nikon 尼康",
+      "model": "ZR KIT",
+      "name": "Nikon 尼康 ZR KIT 附 Z 24-200mm VR 旅遊鏡組 (公司貨)",
+      "tagline": "結合 RED 色彩科學的專業級全片幅電影與攝影相機",
+      "buyingTip": "適合有高階動態錄影與專業電影製作需求的創作者。",
+      "msrp_twd": 85835,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-26",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-26",
+      "specs": {
+        "sensor_size": "全片幅 (Full-Frame)",
+        "megapixels": null,
+        "ibis_stabilization": true,
+        "video_4k60": true,
+        "weight_g": null
+      },
+      "pros": [
+        "內建 RED 色彩方案與 R3D 內錄格式",
+        "支援 32-Bit Float 浮點音訊錄製"
+      ],
+      "cons": [
+        "價格昂貴，門檻較高",
+        "體積與重量針對動態拍攝設計，攜帶負擔較大"
       ],
       "links": {
         "shopee": null,

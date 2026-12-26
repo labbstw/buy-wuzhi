@@ -1,6 +1,6 @@
 {
   "categoryId": "e-readers",
-  "lastUpdated": "2026-12-26T13:52:29+08:00",
+  "lastUpdated": "2026-12-26T22:56:08+08:00",
   "products": [
     {
       "id": "kobo-libra-colour",
@@ -885,8 +885,8 @@
       "brand": "BOOX 文石",
       "model": "Go 7",
       "name": "文石 BOOX Go 7 7吋電子書閱讀器",
-      "tagline": "7吋高畫質Carta 1300電子紙顯示幕，搭載高通八核心處理器的輕巧閱讀器",
-      "buyingTip": "支援高畫質與實體翻頁鍵，適合日常通勤與喜愛實體按鍵操作的讀者。",
+      "tagline": "7吋高對比Carta 1300螢幕，搭載高通八核心與開放式Android系統",
+      "buyingTip": "具備實體翻頁鍵與300 PPI高解析度，閱讀漫畫與小說皆十分適合",
       "msrp_twd": 7980,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -898,7 +898,7 @@
       "lifecycleStatus": "active",
       "last_updated": "2026-12-26",
       "specs": {
-        "screen_size_inch": 7.0,
+        "screen_size_inch": 7,
         "color_eink": false,
         "open_android": true,
         "stylus_support": true,
@@ -906,12 +906,13 @@
         "weight_g": null
       },
       "pros": [
-        "採用最新 E Ink Carta 1300 電子紙，對比度佳",
+        "採用最新 E Ink Carta 1300 玻璃面板，對比度佳、300 PPI 畫質細膩",
+        "配備實體翻頁鍵，單手操作閱讀更順手",
         "搭載開放式 Android 系統，可自由安裝多種閱讀 App"
       ],
       "cons": [
-        "螢幕尺寸固定為 7 吋，不適合閱讀大型 PDF 圖表",
-        "無內建彩色電子紙顯示技術"
+        "重量規格未明確標示",
+        "螢幕為黑白顯示，不支援彩色電子紙"
       ],
       "links": {
         "shopee": null,
