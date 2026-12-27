@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-27T23:23:46+08:00",
+  "lastUpdated": "2026-12-28T04:43:02+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -503,10 +503,10 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Zf",
-      "name": "Nikon 尼康 Zf 單機身 銀色 (公司貨)",
-      "tagline": "復古經典外型與強悍全片幅性能的完美結合",
-      "buyingTip": "具備頂級全片幅畫質與手感，適合喜愛復古文青風與專業拍攝的攝影玩家。",
-      "msrp_twd": 52500,
+      "name": "Nikon 尼康 Zf 無反相機 銀色 單機身 公司貨",
+      "tagline": "復古經典外型結合強悍效能，搭載全片幅感光元件與先進防手震",
+      "buyingTip": "適合追求復古文青外觀與專業拍攝畫質的攝影愛好者。",
+      "msrp_twd": 57880,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-27",
@@ -524,12 +524,13 @@
         "weight_g": 710
       },
       "pros": [
-        "經典機械轉盤復古外型，質感極佳",
-        "強大的機身五軸防手震與 4K 60fps 錄影能力"
+        "復古機身設計，操作手感極佳",
+        "支援 4K 60fps 高畫質影片錄製",
+        "強大的機身五軸防手震表現"
       ],
       "cons": [
-        "機身握持感相對平滑，建議搭配手柄",
-        "體積與重量以無反相機來說稍重"
+        "機身重量相對較重",
+        "握持手感可能需額外搭配把手配件"
       ],
       "links": {
         "shopee": null,
@@ -2917,6 +2918,52 @@
       "cons": [
         "價格昂貴，門檻較高",
         "體積與重量針對動態拍攝設計，攜帶負擔較大"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "panasonic-dc-l10",
+      "categoryId": "cameras",
+      "brand": "Panasonic 國際牌",
+      "model": "DC-L10",
+      "name": "Panasonic 國際牌 LUMIX L10 銀色 高階類單眼相機 數位相機 DC-L10 (公司貨)",
+      "tagline": "搭載 Leica 鏡頭與 M4/3 輕巧片幅，兼具高畫質與便利操控",
+      "buyingTip": "適合喜愛街拍、旅遊且重視輕便機身與優異鏡頭表現的使用者。",
+      "msrp_twd": 55900,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-27",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-27",
+      "specs": {
+        "sensor_size": "M4/3",
+        "megapixels": null,
+        "ibis_stabilization": true,
+        "video_4k60": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 LEICA 高階變焦鏡頭",
+        "機身輕巧且操控直覺",
+        "支援多重長寬比與實用即時 LUT 功能"
+      ],
+      "cons": [
+        "M4/3 片幅在極端暗光環境表現受限",
+        "官方詳細規格與重量未完全公開"
       ],
       "links": {
         "shopee": null,

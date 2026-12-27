@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-27T23:22:57+08:00",
+  "lastUpdated": "2026-12-28T04:42:17+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -2072,23 +2072,23 @@
       "brand": "Lenovo 聯想",
       "model": "Tab 10.1",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "高解析大螢幕搭配杜比全景聲，影音娛樂輕鬆帶著走",
-      "buyingTip": "適合預算有限且主要用於追劇與基本應用的消費者",
+      "tagline": "強勁續航力與杜比全景聲，滿足日常影音娛樂需求。",
+      "buyingTip": "適合預算有限、主要用於追劇與網頁瀏覽的日常使用者。",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-22",
+      "priceUpdatedAt": "2026-12-27",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-27",
       "specs": {
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 60,
         "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
@@ -2096,12 +2096,12 @@
         "battery_mah": null
       },
       "pros": [
-        "價格親民，CP 值高",
-        "內建杜比全景聲，影音效果提升"
+        "10.1吋高解析螢幕支援清晰串流",
+        "搭載杜比全景聲提升音效體驗"
       ],
       "cons": [
-        "效能定位入門，不適合大型手遊",
-        "未附贈觸控筆"
+        "更新率僅60Hz",
+        "未隨附觸控筆"
       ],
       "links": {
         "shopee": null,
@@ -2558,24 +2558,24 @@
       "categoryId": "tablets",
       "brand": "Samsung 三星",
       "model": "Galaxy Tab A11+ 5G",
-      "name": "Samsung 三星 Galaxy Tab A11+ 5G SM-X236B 11吋平板電腦 (6G/128G)",
-      "tagline": "11吋明亮清晰螢幕搭配八核心處理器，滿足日常娛樂與連網需求。",
-      "buyingTip": "適合預算有限且需要5g行動上網功能的日常追劇使用者。",
+      "name": "Samsung 三星 Galaxy Tab A11+5G SM-X236B 11吋平板電腦 (6G/128G)",
+      "tagline": "流暢八核心處理器與11吋明亮大螢幕，支援5G連線。",
+      "buyingTip": "需要隨時隨地連線行動網路並重視大螢幕體驗的消費者首選。",
       "msrp_twd": 11490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-27",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2024,
+      "releaseYear": 2025,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-27",
       "specs": {
         "os": "Android",
-        "screen_size_inch": 11.0,
+        "screen_size_inch": 11,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 90,
         "stylus_included": false,
         "chipset": "八核心處理器",
         "storage_gb": 128,
@@ -2583,12 +2583,12 @@
         "battery_mah": null
       },
       "pros": [
-        "支援 5G 行動上網，隨時隨地連線",
-        "11 吋明亮清晰螢幕，觀看影片視野佳"
+        "支援 5G 行動網路通訊",
+        "11吋明亮清晰螢幕支援流暢畫面"
       ],
       "cons": [
-        "未隨附觸控筆",
-        "儲存空間僅 128GB，若安裝大量大型遊戲建議外接記憶卡"
+        "儲存容量僅有128GB選項",
+        "未隨附觸控筆"
       ],
       "links": {
         "shopee": null,
@@ -2598,8 +2598,7 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格",
-        "品牌官網與社群評價"
+        "台灣電商公開規格"
       ]
     }
   ]
