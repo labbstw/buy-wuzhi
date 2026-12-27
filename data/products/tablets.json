@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-27T13:44:43+08:00",
+  "lastUpdated": "2026-12-27T23:22:57+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1632,8 +1632,8 @@
       "brand": "Lenovo 聯想",
       "model": "Tab",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航力與杜比全景聲，滿足日常影音娛樂需求",
-      "buyingTip": "適合預算有限且著重追劇與基本文書閱讀的消費者",
+      "tagline": "具備強勁續航力與杜比全景聲，輕鬆享受高解析影片串流。",
+      "buyingTip": "適合用來追劇、網頁瀏覽的入門級高CP值平板。",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1648,7 +1648,7 @@
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 60,
         "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
@@ -1656,12 +1656,12 @@
         "battery_mah": null
       },
       "pros": [
-        "價格親民，CP 值高",
-        "支援杜比全景聲，影音效果佳"
+        "價格親民，入手門檻低",
+        "支援杜比全景聲，影音娛樂效果提升"
       ],
       "cons": [
-        "規格配置較為入門",
-        "不支援高更新率螢幕"
+        "效能定位入門，不適合高負載 3D 遊戲",
+        "未附贈觸控筆"
       ],
       "links": {
         "shopee": null,
@@ -1671,7 +1671,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2557,37 +2558,37 @@
       "categoryId": "tablets",
       "brand": "Samsung 三星",
       "model": "Galaxy Tab A11+ 5G",
-      "name": "Samsung 三星 Galaxy Tab A11+ 5G X236 11吋平板電腦 (6G/128G)",
-      "tagline": "支援 5G 連線與 25W 快充，全家人都能輕鬆上手的實用平板",
-      "buyingTip": "適合需要隨時隨地行動上網以及長效續航的日常使用者",
-      "msrp_twd": 10690,
+      "name": "Samsung 三星 Galaxy Tab A11+ 5G SM-X236B 11吋平板電腦 (6G/128G)",
+      "tagline": "11吋明亮清晰螢幕搭配八核心處理器，滿足日常娛樂與連網需求。",
+      "buyingTip": "適合預算有限且需要5g行動上網功能的日常追劇使用者。",
+      "msrp_twd": 11490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-23",
+      "priceUpdatedAt": "2026-12-27",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
-      "isEvergreen": false,
-      "lifecycleStatus": "active",
-      "last_updated": "2026-12-23",
+      "isEvergreen": true,
+      "lifecycleStatus": "evergreen",
+      "last_updated": "2026-12-27",
       "specs": {
         "os": "Android",
         "screen_size_inch": 11.0,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 90,
+        "refresh_rate_hz": null,
         "stylus_included": false,
-        "chipset": null,
+        "chipset": "八核心處理器",
         "storage_gb": 128,
         "weight_g": null,
         "battery_mah": null
       },
       "pros": [
-        "支援 5G 行動網路隨時連線",
-        "支援 25W 超快速充電功能"
+        "支援 5G 行動上網，隨時隨地連線",
+        "11 吋明亮清晰螢幕，觀看影片視野佳"
       ],
       "cons": [
-        "相機規格較為基礎",
-        "無隨盒附贈觸控筆"
+        "未隨附觸控筆",
+        "儲存空間僅 128GB，若安裝大量大型遊戲建議外接記憶卡"
       ],
       "links": {
         "shopee": null,
