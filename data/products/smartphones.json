@@ -1,6 +1,6 @@
 {
   "categoryId": "smartphones",
-  "lastUpdated": "2026-12-22T19:35:05+08:00",
+  "lastUpdated": "2026-12-30T06:14:23+08:00",
   "products": [
     {
       "id": "apple-iphone-16-pro",
@@ -1242,6 +1242,110 @@
       "cons": [
         "部分硬體詳細規格官方未完全公佈",
         "價格相較同級競品略高"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oppo-reno17-f-5g",
+      "categoryId": "smartphones",
+      "brand": "OPPO",
+      "model": "Reno17 F 5G",
+      "name": "OPPO Reno17 F 5G (8G/256G) 6.57吋智慧型手機",
+      "tagline": "兼具防護與充足空間的中階實用選擇，捕捉生活每一刻。",
+      "buyingTip": "若覺得 128GB 不夠用，256GB 版本提供更充裕的檔案儲存空間。",
+      "msrp_twd": 21990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-29",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-29",
+      "specs": {
+        "os": "Android",
+        "chipset": null,
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "screen_size_inch": 6.57,
+        "refresh_rate_hz": null,
+        "telephoto_lens": false,
+        "battery_mah": null,
+        "fast_charge_w": null,
+        "wireless_charging": false,
+        "ip_rating": "無認證",
+        "weight_g": null
+      },
+      "pros": [
+        "256GB 儲存空間日常使用更充裕",
+        "支援前後 5000 萬畫素相機與濕手觸控"
+      ],
+      "cons": [
+        "RAM 僅 8GB，多工極限表現一般",
+        "核心處理器型號資訊未明"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "oppo-reno17-5g",
+      "categoryId": "smartphones",
+      "brand": "OPPO",
+      "model": "Reno17 5G",
+      "name": "OPPO Reno17 5G (12G/256G) 6.56吋智慧型手機",
+      "tagline": "長效續航搭配高效多工表現，滿足全天候智慧生活。",
+      "buyingTip": "均衡的 12GB RAM 與 256GB 規格，搭配超大電量，是平衡預算與效能的好選擇。",
+      "msrp_twd": 26990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-29",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-29",
+      "specs": {
+        "os": "Android",
+        "chipset": null,
+        "ram_gb": 12,
+        "storage_gb": 256,
+        "screen_size_inch": 6.56,
+        "refresh_rate_hz": null,
+        "telephoto_lens": false,
+        "battery_mah": 8000,
+        "fast_charge_w": null,
+        "wireless_charging": false,
+        "ip_rating": null,
+        "weight_g": null
+      },
+      "pros": [
+        "搭載 12GB 記憶體，多工切換順暢",
+        "具備 8000mAh 特大電池提供強悍續航"
+      ],
+      "cons": [
+        "未搭載獨立長焦鏡頭",
+        "詳細快充功率規格未公開"
       ],
       "links": {
         "shopee": null,

@@ -1,6 +1,6 @@
 {
   "categoryId": "cameras",
-  "lastUpdated": "2026-12-29T20:40:47+08:00",
+  "lastUpdated": "2026-12-30T06:17:20+08:00",
   "products": [
     {
       "id": "sony-a7c-ii",
@@ -502,11 +502,11 @@
       "id": "nikon-zf",
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
-      "model": "Z f",
-      "name": "Nikon 尼康 Z f 單機身 銀色 (公司貨)",
-      "tagline": "延續 FM2 經典外型，搭載全片幅強悍效能的復古無反微單眼",
-      "buyingTip": "外型復古文青，兼具強大防手震與 4K 錄影能力，適合街拍與日常紀錄。",
-      "msrp_twd": 54320,
+      "model": "Zf",
+      "name": "Nikon 尼康 Zf KIT 附 Z 24-70mm F4 S 旅遊鏡組 黑色 (公司貨)",
+      "tagline": "復古機械外觀結合旗艦級全片幅性能的現代無反相機",
+      "buyingTip": "追求經典 FM2 外型與高畫質全片幅表現的攝影玩家首選。",
+      "msrp_twd": 70555,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-29",
@@ -518,18 +518,18 @@
       "last_updated": "2026-12-29",
       "specs": {
         "sensor_size": "全片幅 (Full-Frame)",
-        "megapixels": 245,
+        "megapixels": 24.5,
         "ibis_stabilization": true,
         "video_4k60": true,
         "weight_g": 710
       },
       "pros": [
-        "極具質感的 FM2 復古外觀與機械轉盤",
-        "強大的機身五軸防手震與 AI 對焦性能"
+        "致敬經典 FM2 的絕美復古機身設計與操控手感",
+        "強悍的機身五軸防手震與先進 AI 對焦系統"
       ],
       "cons": [
-        "握持手感因復古造型較平，建議搭配手柄",
-        "機身重量相對較重"
+        "機身握持感相對平坦，建議搭配手柄提升舒適度",
+        "搭配鏡頭後的整體重量較重"
       ],
       "links": {
         "shopee": null,
@@ -953,33 +953,34 @@
       "categoryId": "cameras",
       "brand": "Nikon 尼康",
       "model": "Z fc",
-      "name": "Nikon 尼康 Z fc + NIKKOR Z DX 16-50MM F3.5-6.3 VR 無反相機",
-      "tagline": "復古經典外型與現代 APS-C 無反科技的完美結合",
-      "buyingTip": "復古機械轉盤設計，適合喜愛街拍與文青風格的使用者",
-      "msrp_twd": 32160,
+      "name": "Nikon 尼康 Z fc + NIKKOR Z DX 16-50MM F3.5-6.3 VR 無反相機 公司貨 黑色",
+      "tagline": "致敬經典底片機的 APS-C 輕巧無反相機",
+      "buyingTip": "內含 16-50mm 輕便鏡頭，非常適合日常街拍與旅遊記錄。",
+      "msrp_twd": 31490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-28",
+      "priceUpdatedAt": "2026-12-29",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2021,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 20.9,
+        "megapixels": 209,
         "ibis_stabilization": false,
         "video_4k60": false,
         "weight_g": 445
       },
       "pros": [
-        "致敬經典 FM2 的絕美復古外型",
+        "致敬經典 FM2 的復古外型與質感",
+        "機身輕巧便攜，搭配餅乾鏡毫無負擔",
         "翻轉螢幕支援多角度自拍與Vlog創作"
       ],
       "cons": [
-        "機身本身無內建五軸防手震",
-        "握持手感較為平坦，建議搭配手柄"
+        "機身未搭載實體機身五軸防手震 (IBIS)",
+        "不支援 4K 60fps 高格率錄影"
       ],
       "links": {
         "shopee": null,
@@ -2304,10 +2305,10 @@
       "categoryId": "cameras",
       "brand": "Fujifilm 富士",
       "model": "X-M5",
-      "name": "FUJIFILM 富士 X-M5 單機身 恆昶公司貨",
-      "tagline": "X系列最輕巧無反，內建 20 種經典軟片模擬",
-      "buyingTip": "重量僅 355 克，極致輕巧且具備豐富色彩科學，是 Vlogger 與街拍族首選。",
-      "msrp_twd": 26300,
+      "name": "FUJIFILM 富士 X-M5 單機身 (公司貨)",
+      "tagline": "輕巧便攜的 APS-C 隨身無反，完美對應 Vlogger 影音創作",
+      "buyingTip": "適合預算有限又想體驗富士經典底片模擬與輕量化拍攝的創作者。",
+      "msrp_twd": 26990,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-29",
@@ -2319,18 +2320,18 @@
       "last_updated": "2026-12-29",
       "specs": {
         "sensor_size": "APS-C",
-        "megapixels": 261,
+        "megapixels": 26.1,
         "ibis_stabilization": false,
         "video_4k60": true,
         "weight_g": 355
       },
       "pros": [
-        "重量僅 355 克，極致輕便好攜帶",
-        "內建多達 20 種富士經典軟片模擬"
+        "機身輕巧便攜，長時間手持拍攝無負擔",
+        "內建豐富的富士底片模擬色彩，直出即有好質感"
       ],
       "cons": [
-        "無內建機身防手震 (IBIS)",
-        "無內建電子觀景窗 (EVF)"
+        "無內建機身防手震 (IBIS)，手持動態錄影較吃虧",
+        "無電子觀景窗 (EVF)，需完全依賴觸控螢幕"
       ],
       "links": {
         "shopee": null,

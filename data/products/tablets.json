@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-29T20:39:35+08:00",
+  "lastUpdated": "2026-12-30T06:16:06+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1632,23 +1632,23 @@
       "brand": "Lenovo 聯想",
       "model": "Tab",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航力與杜比全景聲，輕鬆享受影音娛樂",
-      "buyingTip": "適合日常追劇與基本文書瀏覽的入門平板",
+      "tagline": "強勁續航與杜比全景聲，滿足日常影音娛樂需求",
+      "buyingTip": "適合預算有限、主要用來追劇與網頁瀏覽的日常使用者。",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-28",
+      "priceUpdatedAt": "2026-12-29",
       "image": null,
       "imageAlt": null,
-      "releaseYear": null,
+      "releaseYear": 2023,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "specs": {
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 60,
         "stylus_included": false,
         "chipset": null,
         "storage_gb": 128,
@@ -1656,12 +1656,12 @@
         "battery_mah": null
       },
       "pros": [
-        "支援 1080P 高解析串流播放",
-        "內建杜比全景聲喇叭提供良好音效"
+        "價格親民，高CP值的日常娛樂選擇",
+        "搭載杜比全景聲，提升影音沉浸感"
       ],
       "cons": [
-        "處理器規格與效能較為基礎",
-        "不支援高更新率螢幕"
+        "規格配置較為基本，不適合高效能手遊",
+        "充電與電池詳細規格未明"
       ],
       "links": {
         "shopee": null,
@@ -2560,23 +2560,23 @@
       "brand": "Samsung 三星",
       "model": "Galaxy Tab A11+ 5G",
       "name": "Samsung 三星 Galaxy Tab A11+ 5G SM-X236B 11吋平板電腦 (6G/128G)",
-      "tagline": "明亮清晰的11吋大螢幕與八核心處理器，滿足日常影音與連線需求",
-      "buyingTip": "適合預算有限且需要5g隨時連線的學生與大眾日常使用",
+      "tagline": "11吋明亮清晰螢幕搭配5G連網，隨時隨地流暢體驗",
+      "buyingTip": "支援5G行動上網，適合需要隨時連線办公或學習的行動族群。",
       "msrp_twd": 11490,
       "streetPriceMin": null,
       "streetPriceMax": null,
       "priceUpdatedAt": "2026-12-29",
       "image": null,
       "imageAlt": null,
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
       "last_updated": "2026-12-29",
       "specs": {
         "os": "Android",
-        "screen_size_inch": 11,
+        "screen_size_inch": 11.0,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": null,
+        "refresh_rate_hz": 90,
         "stylus_included": false,
         "chipset": "八核心處理器",
         "storage_gb": 128,
@@ -2584,12 +2584,61 @@
         "battery_mah": null
       },
       "pros": [
-        "支援 5G 行動網路隨時連線",
-        "11吋明亮清晰螢幕畫面流暢"
+        "支援 5G 行動通訊，外出連線更便利",
+        "11吋流暢螢幕，適合多媒體與日常瀏覽"
       ],
       "cons": [
-        "未隨附觸控筆",
-        "儲存容量固定為 128GB 無法依此規格自選"
+        "相機畫素較低，僅適合基本拍攝",
+        "隨盒未附贈觸控筆"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-a11-wifi",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab A11+ WiFi",
+      "name": "Samsung 三星 Galaxy Tab A11+ WiFi SM-X230 11吋平板電腦 (6G/128G)",
+      "tagline": "大螢幕與八核心處理器，家庭娛樂的極佳夥伴",
+      "buyingTip": "居家 Wi-Fi 環境使用的經濟實惠大螢幕平板選擇。",
+      "msrp_twd": 9490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-29",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-29",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11.0,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": 90,
+        "stylus_included": false,
+        "chipset": "八核心處理器",
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "11吋清晰明亮大螢幕",
+        "性價比高，適合居家追劇"
+      ],
+      "cons": [
+        "僅支援 Wi-Fi，無行動網路版本",
+        "未附贈觸控筆"
       ],
       "links": {
         "shopee": null,
