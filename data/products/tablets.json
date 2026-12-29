@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-29T11:00:26+08:00",
+  "lastUpdated": "2026-12-29T20:39:35+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -2072,8 +2072,8 @@
       "brand": "Lenovo 聯想",
       "model": "Tab 10.1",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航與杜比全景聲，滿足日常娛樂與串流影音需求",
-      "buyingTip": "適合預算有限、主要用來追劇與網頁瀏覽的消費者。",
+      "tagline": "強勁續航力搭配杜比全景聲，輕鬆享受1080P高解析串流影音",
+      "buyingTip": "適合用來追劇、線上課程與輕度娛樂的高CP值選擇",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -2096,12 +2096,12 @@
         "battery_mah": null
       },
       "pros": [
-        "具備杜比全景聲環繞音效",
-        "1080P 高解析串流播放支援"
+        "具備強勁續航力",
+        "支援杜比全景聲與1080P高解析串流"
       ],
       "cons": [
-        "處理效能較為入門",
-        "不支援高更新率螢幕"
+        "硬體效能偏向輕度日常使用",
+        "未附贈觸控筆"
       ],
       "links": {
         "shopee": null,
@@ -2559,24 +2559,24 @@
       "categoryId": "tablets",
       "brand": "Samsung 三星",
       "model": "Galaxy Tab A11+ 5G",
-      "name": "Samsung 三星 Galaxy Tab A11+5G SM-X236B 11吋平板電腦 (6G/128G)",
-      "tagline": "流暢八核心處理器與11吋明亮大螢幕，支援5G連線。",
-      "buyingTip": "需要隨時隨地連線行動網路並重視大螢幕體驗的消費者首選。",
+      "name": "Samsung 三星 Galaxy Tab A11+ 5G SM-X236B 11吋平板電腦 (6G/128G)",
+      "tagline": "明亮清晰的11吋大螢幕與八核心處理器，滿足日常影音與連線需求",
+      "buyingTip": "適合預算有限且需要5g隨時連線的學生與大眾日常使用",
       "msrp_twd": 11490,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-27",
+      "priceUpdatedAt": "2026-12-29",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2025,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-29",
       "specs": {
         "os": "Android",
         "screen_size_inch": 11,
         "panel_type": "IPS / LCD",
-        "refresh_rate_hz": 90,
+        "refresh_rate_hz": null,
         "stylus_included": false,
         "chipset": "八核心處理器",
         "storage_gb": 128,
@@ -2584,12 +2584,12 @@
         "battery_mah": null
       },
       "pros": [
-        "支援 5G 行動網路通訊",
-        "11吋明亮清晰螢幕支援流暢畫面"
+        "支援 5G 行動網路隨時連線",
+        "11吋明亮清晰螢幕畫面流暢"
       ],
       "cons": [
-        "儲存容量僅有128GB選項",
-        "未隨附觸控筆"
+        "未隨附觸控筆",
+        "儲存容量固定為 128GB 無法依此規格自選"
       ],
       "links": {
         "shopee": null,
@@ -2599,7 +2599,8 @@
         "official": null
       },
       "sources": [
-        "台灣電商公開規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
