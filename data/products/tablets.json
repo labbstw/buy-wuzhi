@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2026-12-30T06:16:06+08:00",
+  "lastUpdated": "2026-12-30T14:23:45+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -2071,37 +2071,37 @@
       "categoryId": "tablets",
       "brand": "Lenovo 聯想",
       "model": "Tab 10.1",
-      "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航力搭配杜比全景聲，輕鬆享受1080P高解析串流影音",
-      "buyingTip": "適合用來追劇、線上課程與輕度娛樂的高CP值選擇",
+      "name": "LENOVO 聯想 Tab 10.1吋 WiFi 平板電腦 (4G/128G)",
+      "tagline": "10.1吋高解析影音平板，配備杜比全景聲與強勁續航",
+      "buyingTip": "適合預算有限、主要用於觀看 1080P 串流影片與追劇的入門使用者",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-29",
+      "priceUpdatedAt": "2026-12-30",
       "image": null,
       "imageAlt": null,
       "releaseYear": null,
       "isEvergreen": true,
       "lifecycleStatus": "evergreen",
-      "last_updated": "2026-12-29",
+      "last_updated": "2026-12-30",
       "specs": {
         "os": "Android",
         "screen_size_inch": 10.1,
         "panel_type": "IPS / LCD",
         "refresh_rate_hz": null,
-        "stylus_included": false,
+        "stylus_included": null,
         "chipset": null,
         "storage_gb": 128,
         "weight_g": null,
         "battery_mah": null
       },
       "pros": [
-        "具備強勁續航力",
-        "支援杜比全景聲與1080P高解析串流"
+        "支援 1080P 高解析度串流與杜比全景聲音效",
+        "價格實惠高 CP 值，滿足日常影音娛樂需求"
       ],
       "cons": [
-        "硬體效能偏向輕度日常使用",
-        "未附贈觸控筆"
+        "僅搭載 4GB 記憶體，多工作業可能較吃力",
+        "僅支援 Wi-Fi 連線，無行動通訊功能"
       ],
       "links": {
         "shopee": null,
@@ -2639,6 +2639,55 @@
       "cons": [
         "僅支援 Wi-Fi，無行動網路版本",
         "未附贈觸控筆"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "samsung-galaxy-tab-a11-5g-sm-x236b",
+      "categoryId": "tablets",
+      "brand": "Samsung 三星",
+      "model": "Galaxy Tab A11+ 5G SM-X236B",
+      "name": "Samsung 三星 Galaxy Tab A11+ 5G SM-X236B 11吋平板電腦 (6G/128G)",
+      "tagline": "11吋明亮清晰大螢幕，支援 5G 高速連網",
+      "buyingTip": "適合需要隨身行動上網、看劇與日常輕度娛樂使用的消費者",
+      "msrp_twd": 11490,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2026-12-30",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": null,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2026-12-30",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": null,
+        "chipset": "八核心處理器",
+        "storage_gb": 128,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "支援 5G 行動網路，隨時隨地連網方便",
+        "11 吋明亮清晰大螢幕，畫面視覺體驗流暢"
+      ],
+      "cons": [
+        "機身重量與電池容量規格未詳細列出",
+        "入門八核心效能較不適合重度 3D 遊戲"
       ],
       "links": {
         "shopee": null,
