@@ -1,6 +1,6 @@
 {
   "categoryId": "robot-vacuums",
-  "lastUpdated": "2026-12-31T14:18:49+08:00",
+  "lastUpdated": "2027-01-01T00:27:06+08:00",
   "products": [
     {
       "id": "roborock-qrevo-master",
@@ -1587,8 +1587,8 @@
       "brand": "Narwal 雲鯨",
       "model": "Flow",
       "name": "narwal 雲鯨 Flow《自游履神》熱活水履帶 AI掃拖機器人",
-      "tagline": "真雙目AI全智能避障感知，搭載活水履帶與動態熱水洗拖布。",
-      "buyingTip": "適合重視拖地潔淨度與動態熱水洗功能的家庭。",
+      "tagline": "真雙目 AI 全智能避障感知，搭載活水履帶與動態熱水洗拖布",
+      "buyingTip": "適合重視拖地潔淨度、有大面積硬地板與熱水洗淨需求的家庭。",
       "msrp_twd": 23906,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1611,12 +1611,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "搭載真雙目AI全智能避障感知",
-        "具備動態熱水洗拖布與活水履帶清潔"
+        "搭載活水履帶與動態熱水洗拖布，拖地去污力強",
+        "真雙目 AI 全智能避障感知，路徑規劃精準"
       ],
       "cons": [
-        "機身售價相對較高",
-        "確切吸力數值與機身高度原廠未詳細公佈"
+        "機身價格較高，體積與基站佔用空間大",
+        "未標示具體最大吸力數值與機身高度限制"
       ],
       "links": {
         "shopee": null,
@@ -2573,36 +2573,36 @@
       "brand": "Xiaomi 小米",
       "model": "S60+",
       "name": "Xiaomi 小米 掃拖機器人 S60+",
-      "tagline": "28,000Pa超強吸力搭配聲波震動拖地，超薄基座輕鬆融入居家空間",
-      "buyingTip": "適合追求高性價比、重度吸力需求且居家空間有限的小資家庭",
+      "tagline": "28,000Pa 超強吸力搭配聲波震動拖地，超薄基座長效免動手",
+      "buyingTip": "預算有限又追求高吸力與聲波震動清潔效果的小資族首選。",
       "msrp_twd": 6999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2026-12-30",
+      "priceUpdatedAt": "2026-12-31",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2026-12-30",
+      "last_updated": "2026-12-31",
       "specs": {
         "suction_pa": 28000,
-        "mop_auto_lift": null,
-        "edge_mop_arm": null,
-        "anti_tangle_brush": null,
+        "mop_auto_lift": true,
+        "edge_mop_arm": true,
+        "anti_tangle_brush": true,
         "auto_empty_dust": true,
-        "hot_water_mop_wash": null,
-        "hot_air_drying": null,
-        "ai_obstacle_avoidance": null,
+        "hot_water_mop_wash": false,
+        "hot_air_drying": true,
+        "ai_obstacle_avoidance": true,
         "body_height_mm": null
       },
       "pros": [
-        "28,000Pa 級距強勁吸力",
-        "超薄自動集塵座設計省空間"
+        "具備 28,000Pa 超強吸力，毛髮灰塵輕鬆清除",
+        "超薄自動集塵座最長可達 120 天免換塵袋"
       ],
       "cons": [
-        "部分進階規格外觀未完整標示",
-        "聲波震動拖地對頑固污漬效果有限"
+        "無熱水洗抹布功能",
+        "詳細機身尺寸與避障細節需配合實際環境測試"
       ],
       "links": {
         "shopee": null,
