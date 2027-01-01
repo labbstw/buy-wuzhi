@@ -1,6 +1,6 @@
 {
   "categoryId": "tablets",
-  "lastUpdated": "2027-01-01T09:26:39+08:00",
+  "lastUpdated": "2027-01-01T20:49:01+08:00",
   "products": [
     {
       "id": "apple-ipad-air-11-m2",
@@ -1632,8 +1632,8 @@
       "brand": "Lenovo 聯想",
       "model": "Tab",
       "name": "LENOVO 聯想 Tab 4G/128G WiFi 10.1吋平板電腦",
-      "tagline": "強勁續航與杜比全景聲，滿足日常影音娛樂需求的高CP值平板",
-      "buyingTip": "適合預算有限、主要用來追劇與網頁瀏覽的日常使用者。",
+      "tagline": "強勁續航與杜比全景聲，滿足日常影音娛樂需求",
+      "buyingTip": "適合預算有限、單純追劇與網頁瀏覽的入門消費者。",
       "msrp_twd": 6290,
       "streetPriceMin": null,
       "streetPriceMax": null,
@@ -1656,12 +1656,12 @@
         "battery_mah": null
       },
       "pros": [
-        "1080P高解析串流支援",
-        "內建杜比全景聲喇叭"
+        "價格親民好入手",
+        "支援杜比全景聲影音效果佳"
       ],
       "cons": [
-        "效能定位入門，不適合高效能手遊",
-        "未附贈觸控筆"
+        "規格配置較為基礎",
+        "無提供觸控筆"
       ],
       "links": {
         "shopee": null,
@@ -2688,6 +2688,104 @@
       "cons": [
         "機身重量與電池容量規格未詳細列出",
         "入門八核心效能較不適合重度 3D 遊戲"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lenovo-idea-tab-pro-gen-2-tb390fu",
+      "categoryId": "tablets",
+      "brand": "Lenovo 聯想",
+      "model": "Idea Tab Pro Gen 2 TB390FU",
+      "name": "LENOVO 聯想 Idea Tab Pro Gen 2 TB390FU 13吋平板電腦 WiFi",
+      "tagline": "13吋3.5K大螢幕與旗艦效能，內附鍵盤與觸控筆全方位組合",
+      "buyingTip": "適合需要大螢幕進行生產力辦公、學習與手寫繪圖的使用者。",
+      "msrp_twd": 22990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2027-01-01",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2027-01-01",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 13.0,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": true,
+        "chipset": "Snapdragon 8s Gen 4",
+        "storage_gb": 256,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "隨盒附贈二合一鍵盤包及 Tab Pen Plus",
+        "搭載 13 吋 3.5K 高畫質顯示器"
+      ],
+      "cons": [
+        "機身尺寸較大攜帶性相對受限",
+        "價格定位偏向中高階"
+      ],
+      "links": {
+        "shopee": null,
+        "momo": null,
+        "pchome": null,
+        "coupang": null,
+        "official": null
+      },
+      "sources": [
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
+      ]
+    },
+    {
+      "id": "lenovo-yoga-tab-tb710fu",
+      "categoryId": "tablets",
+      "brand": "Lenovo 聯想",
+      "model": "Yoga Tab TB710FU",
+      "name": "LENOVO 聯想 Yoga Tab TB710FU 11.1吋平板電腦 WiFi",
+      "tagline": "一體成型金屬機身結合四聲道立體聲，頂級影音與手寫體驗",
+      "buyingTip": "重視多媒體娛樂及精細手寫筆觸感的影音工作者首選。",
+      "msrp_twd": 15990,
+      "streetPriceMin": null,
+      "streetPriceMax": null,
+      "priceUpdatedAt": "2027-01-01",
+      "image": null,
+      "imageAlt": null,
+      "releaseYear": 2024,
+      "isEvergreen": false,
+      "lifecycleStatus": "active",
+      "last_updated": "2027-01-01",
+      "specs": {
+        "os": "Android",
+        "screen_size_inch": 11.1,
+        "panel_type": "IPS / LCD",
+        "refresh_rate_hz": null,
+        "stylus_included": true,
+        "chipset": null,
+        "storage_gb": 256,
+        "weight_g": null,
+        "battery_mah": null
+      },
+      "pros": [
+        "支援 IP53 級防水防塵與金屬機身",
+        "內附 Tab Pen Pro 具備 8192 階壓力感應"
+      ],
+      "cons": [
+        "無提供高更新率數據",
+        "重量可能因金屬結構稍重"
       ],
       "links": {
         "shopee": null,
