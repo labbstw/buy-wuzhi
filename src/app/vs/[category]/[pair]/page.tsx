@@ -68,7 +68,7 @@ export async function generateMetadata({
       allInCat.length >= MIN_PRODUCTS_FOR_INDEX
         ? `${SITE_URL}/og/vs-${category}-${pair}.png`
         : `${SITE_URL}/og/home.png`;
-    const title = `${a.brand.split(" ")[0]} ${a.model} vs ${b.brand.split(" ")[0]} ${b.model} 規格差異比較｜哪台值得買？（2026）`;
+    const title = `${a.brand.split(" ")[0]} ${a.model} vs ${b.brand.split(" ")[0]} ${b.model} 規格差異比較｜哪台值得買？（2027）`;
     const description = `深入比較 ${a.brand} ${a.model}（${formatCurrencyTwd(
       a.msrp_twd
     )}）與 ${b.brand} ${b.model}（${formatCurrencyTwd(

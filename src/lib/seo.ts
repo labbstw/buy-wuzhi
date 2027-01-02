@@ -243,8 +243,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "quiet-grade-1",
     categoryId: "dehumidifiers",
     badge: "臥室首選",
-    title: "2026 安靜一級能效除濕機推薦｜低噪音 36dB 以下＋貨物稅減免總整理",
-    h1: "2026 安靜一級能效除濕機推薦清單",
+    title: "2027 安靜一級能效除濕機推薦｜低噪音 36dB 以下＋貨物稅減免總整理",
+    h1: "2027 安靜一級能效除濕機推薦清單",
     description:
       "精選台灣市售最低運轉噪音 36dB 以下、符合一級能效與貨物稅退稅的安靜除濕機，完整比較分貝數、變頻壓縮機、水箱容量與社群評價避雷重點。",
     intro:
@@ -278,8 +278,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "clothes-drying",
     categoryId: "dehumidifiers",
     badge: "梅雨季乾衣",
-    title: "2026 室內乾衣＋連續排水除濕機推薦｜10L 以上梅雨季防霉首選",
-    h1: "2026 室內乾衣＋連續排水除濕機推薦",
+    title: "2027 室內乾衣＋連續排水除濕機推薦｜10L 以上梅雨季防霉首選",
+    h1: "2027 室內乾衣＋連續排水除濕機推薦",
     description:
       "租屋族與小家庭室內晾衣必看！嚴選支援專屬乾衣模式、可外接連續排水管、日除濕量 10L 以上的一級能效除濕機規格評比。",
     intro:
@@ -310,8 +310,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "large-space-16l",
     categoryId: "dehumidifiers",
     badge: "大坪數主力",
-    title: "2026 大坪數 16L 以上除濕機推薦｜客廳、透天與林口基隆潮濕區必備",
-    h1: "2026 大坪數 16L 以上除濕機規格推薦",
+    title: "2027 大坪數 16L 以上除濕機推薦｜客廳、透天與林口基隆潮濕區必備",
+    h1: "2027 大坪數 16L 以上除濕機規格推薦",
     description:
       "專為 18 坪以上大客廳、開放式空間及基隆、林口、汐止等重度潮濕區整理，對比 16L～25L 大容量除濕機的水箱、噪音與變頻規格。",
     intro:
@@ -336,8 +336,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "macbook-usbc-65w",
     categoryId: "monitors",
     badge: "Mac 辦公創作",
-    title: "2026 MacBook 外接 4K Type-C 65W+ 供電螢幕推薦｜單線直連規格比較",
-    h1: "2026 MacBook 單線 65W+ 供電 4K 螢幕推薦",
+    title: "2027 MacBook 外接 4K Type-C 65W+ 供電螢幕推薦｜單線直連規格比較",
+    h1: "2027 MacBook 單線 65W+ 供電 4K 螢幕推薦",
     description:
       "精選支援 USB-C 65W～96W 反向供電與 4K UHD 高解析度的外接螢幕，完整比較 DCI-P3 色域、KVM 切換器與支架可調性。",
     intro:
@@ -367,8 +367,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "oled-240hz-gaming",
     categoryId: "monitors",
     badge: "電競旗艦",
-    title: "2026 OLED／QD-OLED 240Hz 電競螢幕推薦｜0.03ms 面板與防烙印保固對比",
-    h1: "2026 OLED／QD-OLED 240Hz 旗艦電競螢幕推薦",
+    title: "2027 OLED／QD-OLED 240Hz 電競螢幕推薦｜0.03ms 面板與防烙印保固對比",
+    h1: "2027 OLED／QD-OLED 240Hz 旗艦電競螢幕推薦",
     description:
       "完整比較台灣市售 OLED 與 QD-OLED 高刷新率電競螢幕，整理雙模 480Hz、亮面／霧面抗反光差異、DP 2.1、HDMI 2.1 與各廠烙印保固年限。",
     intro:
@@ -398,8 +398,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "ps5-hdmi21-4k",
     categoryId: "monitors",
     badge: "主機玩家",
-    title: "2026 PS5／Xbox 主機 4K 144Hz HDMI 2.1 螢幕推薦｜滿血 VRR 規格對比",
-    h1: "2026 PS5／主機用 HDMI 2.1 4K 螢幕推薦",
+    title: "2027 PS5／Xbox 主機 4K 144Hz HDMI 2.1 螢幕推薦｜滿血 VRR 規格對比",
+    h1: "2027 PS5／主機用 HDMI 2.1 4K 螢幕推薦",
     description:
       "專為 PS5、PS5 Pro 與 Xbox Series X 玩家篩選，列出所有具備 4K 解析度、120Hz 以上高刷與原生 HDMI 2.1 連接埠的熱門螢幕。",
     intro:
@@ -427,8 +427,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "budget-under-10k",
     categoryId: "dehumidifiers",
     badge: "高 CP 值入門",
-    title: "2026 萬元以下一級能效除濕機推薦｜租屋套房小資省電首選",
-    h1: "2026 萬元內高 CP 值一級能效除濕機推薦",
+    title: "2027 萬元以下一級能效除濕機推薦｜租屋套房小資省電首選",
+    h1: "2027 萬元內高 CP 值一級能效除濕機推薦",
     description:
       "預算 1 萬元以內也能買到台灣一級能效除濕機！完整比較 6L～12L 入門高銷量機型的水箱容量、運轉噪音、貨物稅減免與全機保固年限。",
     intro:
@@ -458,8 +458,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "kvm-work-gaming",
     categoryId: "monitors",
     badge: "雙機一鍵切換",
-    title: "2026 內建 KVM 切換器 4K 螢幕推薦｜MacBook 辦公＋桌機電競一鍵切換",
-    h1: "2026 內建 KVM 切換器 4K 螢幕推薦清單",
+    title: "2027 內建 KVM 切換器 4K 螢幕推薦｜MacBook 辦公＋桌機電競一鍵切換",
+    h1: "2027 內建 KVM 切換器 4K 螢幕推薦清單",
     description:
       "一套鍵盤滑鼠同時控制公司筆電與家用桌機！精選內建硬體 KVM 切換器的 4K 辦公與電競螢幕，對比 Type-C 供電瓦數、更新率與面板類型。",
     intro:
@@ -483,8 +483,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "flight-safe",
     categoryId: "power-banks",
     badge: "出國登機必備",
-    title: "2026 可上飛機行動電源推薦｜符合民航 100Wh 規範＋快充規格比較",
-    h1: "2026 可上飛機行動電源推薦清單（符合民航規定）",
+    title: "2027 可上飛機行動電源推薦｜符合民航 100Wh 規範＋快充規格比較",
+    h1: "2027 可上飛機行動電源推薦清單（符合民航規定）",
     description:
       "出國旅遊、日本韓國自由行必看！篩選容量 27,000mAh（100Wh）以內、符合國際民航登機隨身攜帶規範的行動電源，完整比較輸出瓦數、Qi2 磁吸與自帶線規格。",
     intro:
@@ -518,8 +518,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "countertop-renter",
     categoryId: "dishwashers",
     badge: "租屋免改裝",
-    title: "2026 免安裝桌上型洗碗機推薦｜租屋族免改廚櫃、烘乾技術與容量比較",
-    h1: "2026 免安裝桌上型／租屋族洗碗機推薦清單",
+    title: "2027 免安裝桌上型洗碗機推薦｜租屋族免改廚櫃、烘乾技術與容量比較",
+    h1: "2027 免安裝桌上型／租屋族洗碗機推薦清單",
     description:
       "租屋族與小家庭救星！嚴選台灣市售免改廚櫃的桌上型洗碗機，完整比較可洗人份數、獨立熱風／自動開門烘乾技術與官方參考定價。",
     intro:
@@ -546,8 +546,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "ps5-pcie4",
     categoryId: "ssds",
     badge: "PS5 擴充必看",
-    title: "2026 PS5 擴充 PCIe 4.0 SSD 推薦｜7000MB/s 讀寫、TBW 壽命與散熱片對比",
-    h1: "2026 PS5 擴充／高速 PCIe 4.0 NVMe SSD 推薦",
+    title: "2027 PS5 擴充 PCIe 4.0 SSD 推薦｜7000MB/s 讀寫、TBW 壽命與散熱片對比",
+    h1: "2027 PS5 擴充／高速 PCIe 4.0 NVMe SSD 推薦",
     description:
       "符合 Sony PS5 官方 5500MB/s 以上讀取標準的 M.2 PCIe 4.0 NVMe SSD 完整整理，對比連續讀寫速度、TBW 寫入壽命、TLC 顆粒、獨立 DRAM 快取與保固。",
     intro:
@@ -577,8 +577,8 @@ export const SEO_GUIDES: SeoGuideConfig[] = [
     slug: "grade-1-inverter",
     categoryId: "air-conditioners",
     badge: "省電退稅首選",
-    title: "2026 一級能效變頻冷氣推薦｜高 CSPF 省電指標＋貨物稅減免總整理",
-    h1: "2026 一級能效變頻冷氣＋貨物稅減免推薦清單",
+    title: "2027 一級能效變頻冷氣推薦｜高 CSPF 省電指標＋貨物稅減免總整理",
+    h1: "2027 一級能效變頻冷氣＋貨物稅減免推薦清單",
     description:
       "夏季吹冷氣不怕電費爆表！整理台灣市售高 CSPF 效率值的一級能效變頻冷氣，完整比較冷房能力 kW、適用坪數、冷暖功能與智慧 App 控制。",
     intro:

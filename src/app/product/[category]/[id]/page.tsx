@@ -56,7 +56,7 @@ export async function generateMetadata({
     const ogImg = categoryEligible
       ? `${SITE_URL}/og/prod-${category}-${id}.png`
       : `${SITE_URL}/og/home.png`;
-    const title = `${product.brand} ${product.model} 完整規格、優缺點與避雷評價（2026）`;
+    const title = `${product.brand} ${product.model} 完整規格、優缺點與避雷評價（2027）`;
     const description = `${product.tagline}。參考定價 ${formatCurrencyTwd(
       product.msrp_twd
     )}，${product.buyingTip}`;

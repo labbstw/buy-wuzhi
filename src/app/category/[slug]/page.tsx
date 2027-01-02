@@ -33,7 +33,7 @@ export async function generateMetadata({
     const ogImg = isIndexed
       ? `${SITE_URL}/og/cat-${slug}.png`
       : `${SITE_URL}/og/home.png`;
-    const title = `2026 ${schema.name}規格篩選與比較推薦（收錄 ${products.length} 款）`;
+    const title = `2027 ${schema.name}規格篩選與比較推薦（收錄 ${products.length} 款）`;
     const description = `${schema.description} 支援多條件規格篩選與並排對比，快速找出最適合的台灣市售 ${schema.name}。`;
 
     return {

@@ -189,7 +189,7 @@ export default function HomePage() {
         <div className="flex items-center gap-2">
           <Gift className="h-5 w-5 text-brand-600" />
           <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-            2026 節慶送禮、尾牙採購與生活情境專題
+            2027 節慶送禮、尾牙採購與生活情境專題
           </h2>
         </div>
         <p className="mt-1 text-sm text-slate-500">
@@ -223,12 +223,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 快速選購情境與 2026 熱門選購指南（靜態 SEO 專題入口） */}
+      {/* 快速選購情境與 2027 熱門選購指南（靜態 SEO 專題入口） */}
       <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
         <div className="flex items-center gap-2">
           <Sparkles className="h-5 w-5 text-brand-600" />
           <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
-            快速選購情境與 2026 規格排行指南
+            快速選購情境與 2027 規格排行指南
           </h2>
         </div>
         <p className="mt-1 text-sm text-slate-500">
