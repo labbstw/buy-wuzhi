@@ -1,6 +1,6 @@
 {
   "categoryId": "robot-vacuums",
-  "lastUpdated": "2027-01-02T06:16:57+08:00",
+  "lastUpdated": "2027-01-02T14:08:51+08:00",
   "products": [
     {
       "id": "roborock-qrevo-master",
@@ -1587,23 +1587,23 @@
       "brand": "Narwal 雲鯨",
       "model": "Flow",
       "name": "narwal 雲鯨 Flow《自游履神》熱活水履帶 AI掃拖機器人",
-      "tagline": "真雙目AI全智能避障，活水履帶搭配動態熱水洗拖布常保潔淨。",
-      "buyingTip": "適合家中有幼童或寵物、重視避障能力與拖地潔淨程度的高端使用者。",
+      "tagline": "搭載活水履帶與雙目AI避障，實現高效地面深度清潔與自動化維護。",
+      "buyingTip": "適合預算充足、重視重度拖地表現與活水清潔功能的家庭。",
       "msrp_twd": 23906,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2027-01-01",
+      "priceUpdatedAt": "2027-01-02",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2027-01-01",
+      "last_updated": "2027-01-02",
       "specs": {
         "suction_pa": null,
         "mop_auto_lift": true,
         "edge_mop_arm": true,
-        "anti_tangle_brush": null,
+        "anti_tangle_brush": true,
         "auto_empty_dust": true,
         "hot_water_mop_wash": true,
         "hot_air_drying": true,
@@ -1611,12 +1611,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "真雙目AI全智能避障感知能力強",
-        "活水履帶與動態熱水洗拖布，清潔效果佳且不悶臭"
+        "具備真雙目 AI 全智能避障感知",
+        "擁有動態熱水洗拖布與活水履帶清潔功能"
       ],
       "cons": [
-        "官方定價較高",
-        "確切最大吸力數值未在規格中明確標示"
+        "機身售價較高",
+        "未明確標示具體吸力數值"
       ],
       "links": {
         "shopee": null,
@@ -1626,7 +1626,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h 商品規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     },
     {
@@ -2572,18 +2573,18 @@
       "brand": "Xiaomi 小米",
       "model": "S60+",
       "name": "Xiaomi 小米 掃拖機器人 S60+",
-      "tagline": "超強吸力與聲波震動拖地，超薄自動集塵座最長120天免動手。",
-      "buyingTip": "適合追求高性價比、空間有限且不想頻繁清理集塵袋的家庭。",
+      "tagline": "超強吸力搭配聲波震動拖地與超薄自動集塵座，清潔更省心。",
+      "buyingTip": "適合追求高 CP 值、喜歡聲波震動拖地與長效免倒垃圾的使用者。",
       "msrp_twd": 6999,
       "streetPriceMin": null,
       "streetPriceMax": null,
-      "priceUpdatedAt": "2027-01-01",
+      "priceUpdatedAt": "2027-01-02",
       "image": null,
       "imageAlt": null,
       "releaseYear": 2024,
       "isEvergreen": false,
       "lifecycleStatus": "active",
-      "last_updated": "2027-01-01",
+      "last_updated": "2027-01-02",
       "specs": {
         "suction_pa": 28000,
         "mop_auto_lift": null,
@@ -2596,12 +2597,12 @@
         "body_height_mm": null
       },
       "pros": [
-        "28,000Pa超強吸力，灰塵毛髮輕鬆吸除",
-        "超薄自動集塵座設計，最高120天免換塵袋"
+        "具備 28,000Pa 強勁吸力",
+        "支援聲波震動拖地與超薄自動集塵座"
       ],
       "cons": [
-        "部分進階避障與拖布自動抬升功能未詳細標註",
-        "機身高度數據未提供"
+        "未搭載熱水洗功能",
+        "避障規格較為基礎"
       ],
       "links": {
         "shopee": null,
@@ -2611,7 +2612,8 @@
         "official": null
       },
       "sources": [
-        "PChome 24h 商品規格"
+        "台灣電商公開規格",
+        "品牌官網與社群評價"
       ]
     }
   ]
